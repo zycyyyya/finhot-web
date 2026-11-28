@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-11-28T13:02:00.050Z",
+  "generatedAt": "2026-11-28T17:00:52.432Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
@@ -9,11 +9,10 @@
       "clusterVersion": 2,
       "title": "特朗普拯救黄仁勋，也救了美股！高盛交易员感叹“全市场命运系于一人，这是好事还是坏事，管他呢！”",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-11-28T13:02:00.050Z",
-      "latestItemPublishedAt": "2026-11-28T02:03:35.000Z",
+      "lastSeenAt": "2026-11-28T17:00:52.432Z",
+      "latestItemPublishedAt": "2026-11-28T05:13:15.000Z",
       "primaryItemId": "news_b2373274a25b",
       "evidenceItemIds": [
-        "news_b982bbb04c43",
         "news_366ef54fa01e",
         "news_da914c82bd57",
         "news_f83a4ab4b57d",
@@ -62,7 +61,8 @@
         "news_a6a83ab39959",
         "news_6d3f8385defa",
         "news_5fa38b55d25c",
-        "news_b2373274a25b"
+        "news_b2373274a25b",
+        "news_9e70d00c3c02"
       ],
       "status": "developing",
       "summary": "特朗普相关举措救黄仁勋也提振美股，AI、芯片股集体走强。",
@@ -73,11 +73,10 @@
       "clusterVersion": 2,
       "title": "A股重要指数调整，万科A被调出深证100",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-11-28T13:02:00.050Z",
-      "latestItemPublishedAt": "2026-11-28T11:12:28.000Z",
+      "lastSeenAt": "2026-11-28T17:00:52.432Z",
+      "latestItemPublishedAt": "2026-11-28T14:41:34.000Z",
       "primaryItemId": "news_da5233a4b2ff",
       "evidenceItemIds": [
-        "news_a5d15d8b31b5",
         "news_cdf2f050cad5",
         "news_3a0b89e0d27c",
         "news_685f80a73d93",
@@ -126,7 +125,8 @@
         "news_da5233a4b2ff",
         "news_4db8b7ef424a",
         "news_8e4befac4332",
-        "news_c3afd36c6300"
+        "news_c3afd36c6300",
+        "news_dbdf9058891e"
       ],
       "status": "developing",
       "summary": "国常会稳市举措引爆A股波动，黄仁勋复职成科技圈热点。",
@@ -137,7 +137,7 @@
       "clusterVersion": 2,
       "title": "港股异动 | 诺诚健华(09969)涨超6% 佐来曲替尼获批治疗儿童实体瘤 此前获纳入2026年国家医保目录",
       "firstSeenAt": "2026-09-30T15:04:45.414Z",
-      "lastSeenAt": "2026-11-28T13:02:00.050Z",
+      "lastSeenAt": "2026-11-28T17:00:52.432Z",
       "latestItemPublishedAt": "2026-11-28T02:25:48.000Z",
       "primaryItemId": "news_2632c451f39e",
       "evidenceItemIds": [
@@ -201,7 +201,7 @@
       "clusterVersion": 2,
       "title": "特朗普政府拟加征新关税，美联储12月加息及利率走高可能性上升",
       "firstSeenAt": "2026-11-06T07:06:11.933Z",
-      "lastSeenAt": "2026-11-28T13:02:00.050Z",
+      "lastSeenAt": "2026-11-28T17:00:52.432Z",
       "latestItemPublishedAt": "2026-11-28T02:01:04.000Z",
       "primaryItemId": "news_14180afc34d2",
       "evidenceItemIds": [
@@ -265,7 +265,7 @@
       "clusterVersion": 2,
       "title": "央行完善贷款罚息规则：从“加收30%—50%”改为“协商确定”",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-11-28T13:02:00.050Z",
+      "lastSeenAt": "2026-11-28T17:00:52.432Z",
       "latestItemPublishedAt": "2026-11-28T03:52:54.000Z",
       "primaryItemId": "news_f56de5dc3b01",
       "evidenceItemIds": [
@@ -327,11 +327,11 @@
     {
       "eventId": "event_afd95bcad936",
       "clusterVersion": 2,
-      "title": "视线｜从花游运动员到欧洲央行行长 拉加德期待新角色",
+      "title": "欧洲央行调查显示2026年10月欧元区通胀预期上升",
       "firstSeenAt": "2026-11-18T13:08:32.597Z",
-      "lastSeenAt": "2026-11-28T13:02:00.050Z",
+      "lastSeenAt": "2026-11-28T17:00:52.432Z",
       "latestItemPublishedAt": "2026-11-27T17:40:11.000Z",
-      "primaryItemId": "news_2ed3a27b6a8e",
+      "primaryItemId": "news_7b49dbe25f10",
       "evidenceItemIds": [
         "news_3d2c9988f514",
         "news_6793eb6100ef",
@@ -357,6 +357,55 @@
       "status": "developing",
       "summary": "拉加德履新欧洲央行行长，欧元区通胀高企，欧央行暗示将延续加息",
       "latestProgress": "欧央行管委内格尔预计2027年通胀将持续高于3%，释放继续加息信号"
+    },
+    {
+      "eventId": "event_ce0ad577e997",
+      "clusterVersion": 2,
+      "title": "财联社11月28日电，在岸人民币兑美元（CNY）北京时间03:00收报6.6541元，较周四夜盘收盘涨68点。成交量49",
+      "firstSeenAt": "2026-11-27T21:25:09.999Z",
+      "lastSeenAt": "2026-11-28T17:00:52.432Z",
+      "latestItemPublishedAt": "2026-11-27T19:07:14.000Z",
+      "primaryItemId": "news_2455774564fa",
+      "evidenceItemIds": [
+        "news_2455774564fa",
+        "news_0d9da82c7d27"
+      ],
+      "status": "developing",
+      "summary": "11月28日财联社消息，在岸人民币兑美元收报6.6541元，较前一收盘涨68点，成交496.49亿美元。",
+      "latestProgress": "在岸人民币兑美元最新收盘报6.6541元，较前一收盘上涨68点，成交496.49亿美元。"
+    },
+    {
+      "eventId": "event_df92815718a0",
+      "clusterVersion": 2,
+      "title": "每人每月补助5000元，澳门居民珠海养老服务落地：参与计划的澳门居民须年满65岁，持有有效证件，并已参加珠海医保",
+      "firstSeenAt": "2026-11-28T07:50:28.407Z",
+      "lastSeenAt": "2026-11-28T17:00:52.432Z",
+      "latestItemPublishedAt": "2026-11-28T06:39:35.000Z",
+      "primaryItemId": "news_520c7b5dd2f3",
+      "evidenceItemIds": [
+        "news_520c7b5dd2f3",
+        "news_caf13a750d7e"
+      ],
+      "status": "developing",
+      "summary": "澳门年满65岁、持有效证件且参加珠海医保的居民可享珠海养老每人每月5000元补助。",
+      "latestProgress": "该计划明确参与需年满65岁、持有效证件并已参加珠海医保。"
+    },
+    {
+      "eventId": "event_724b092c24ae",
+      "clusterVersion": 2,
+      "title": "中信证券：AH两地上市公司数量或仍将快速提升 AH价差研究愈发重要",
+      "firstSeenAt": "2026-11-28T07:50:28.407Z",
+      "lastSeenAt": "2026-11-28T17:00:52.432Z",
+      "latestItemPublishedAt": "2026-11-28T04:08:16.000Z",
+      "primaryItemId": "news_365481b6c473",
+      "evidenceItemIds": [
+        "news_365481b6c473",
+        "news_caad9c3a17fc",
+        "news_0ccb6c7d2925"
+      ],
+      "status": "developing",
+      "summary": "中信证券指出AH两地上市公司数量或快速提升，AH价差研究重要性上升。",
+      "latestProgress": "中信证券重申AH两地上市公司数量或仍将快速提升。"
     },
     {
       "eventId": "event_87c1aa38ff4b",
@@ -406,55 +455,6 @@
       "status": "developing",
       "summary": "欧洲AI数据中心开发商LIAN选定伦敦上市，拟募资约5亿美元",
       "latestProgress": "LIAN已敲定伦敦上市，IPO拟募资约5亿美元"
-    },
-    {
-      "eventId": "event_ce0ad577e997",
-      "clusterVersion": 2,
-      "title": "财联社11月28日电，在岸人民币兑美元（CNY）北京时间03:00收报6.6541元，较周四夜盘收盘涨68点。成交量49",
-      "firstSeenAt": "2026-11-27T21:25:09.999Z",
-      "lastSeenAt": "2026-11-28T13:02:00.050Z",
-      "latestItemPublishedAt": "2026-11-27T19:07:14.000Z",
-      "primaryItemId": "news_2455774564fa",
-      "evidenceItemIds": [
-        "news_2455774564fa",
-        "news_0d9da82c7d27"
-      ],
-      "status": "developing",
-      "summary": "11月28日财联社消息，在岸人民币兑美元收报6.6541元，较前一收盘涨68点，成交496.49亿美元。",
-      "latestProgress": "在岸人民币兑美元最新收盘报6.6541元，较前一收盘上涨68点，成交496.49亿美元。"
-    },
-    {
-      "eventId": "event_df92815718a0",
-      "clusterVersion": 2,
-      "title": "每人每月补助5000元，澳门居民珠海养老服务落地：参与计划的澳门居民须年满65岁，持有有效证件，并已参加珠海医保",
-      "firstSeenAt": "2026-11-28T07:50:28.407Z",
-      "lastSeenAt": "2026-11-28T13:02:00.050Z",
-      "latestItemPublishedAt": "2026-11-28T06:39:35.000Z",
-      "primaryItemId": "news_520c7b5dd2f3",
-      "evidenceItemIds": [
-        "news_520c7b5dd2f3",
-        "news_caf13a750d7e"
-      ],
-      "status": "developing",
-      "summary": "澳门年满65岁、持有效证件且参加珠海医保的居民可享珠海养老每人每月5000元补助。",
-      "latestProgress": "该计划明确参与需年满65岁、持有效证件并已参加珠海医保。"
-    },
-    {
-      "eventId": "event_724b092c24ae",
-      "clusterVersion": 2,
-      "title": "中信证券：AH两地上市公司数量或仍将快速提升 AH价差研究愈发重要",
-      "firstSeenAt": "2026-11-28T07:50:28.407Z",
-      "lastSeenAt": "2026-11-28T13:02:00.050Z",
-      "latestItemPublishedAt": "2026-11-28T04:08:16.000Z",
-      "primaryItemId": "news_365481b6c473",
-      "evidenceItemIds": [
-        "news_365481b6c473",
-        "news_caad9c3a17fc",
-        "news_0ccb6c7d2925"
-      ],
-      "status": "developing",
-      "summary": "中信证券指出AH两地上市公司数量或快速提升，AH价差研究重要性上升。",
-      "latestProgress": "中信证券重申AH两地上市公司数量或仍将快速提升。"
     },
     {
       "eventId": "event_02ed3f9449a8",

@@ -1,11 +1,11 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-11-29T17:01:41.090Z",
+  "updatedAt": "2026-11-29T20:39:21.448Z",
   "consecutiveFailures": 0,
   "sourceLimitRuns": {
     "source_a6a2153c0b": 0,
     "source_6a677efcc2": 0,
-    "source_71b645ddf5": 2,
+    "source_71b645ddf5": 3,
     "source_dae28d24f5": 0,
     "source_7b954bfc72": 0,
     "source_4087f16353": 0,
@@ -19,7 +19,7 @@
   "scheduleRuns": {
     "17 4 * * *": "2026-11-29T13:23:03Z",
     "19 8 * * *": "2026-11-29T16:59:09Z",
-    "21 12 * * *": "2026-11-28T20:11:49Z",
+    "21 12 * * *": "2026-11-29T20:37:18Z",
     "15 0 * * *": "2026-11-29T07:16:56Z"
   }
 }

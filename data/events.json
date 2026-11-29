@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-11-29T13:28:59.680Z",
+  "generatedAt": "2026-11-29T17:01:41.090Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
@@ -9,7 +9,7 @@
       "clusterVersion": 2,
       "title": "美股抄底力量消失了？散户11月个股净卖出创疫情以来最差纪录",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-11-29T13:28:59.680Z",
+      "lastSeenAt": "2026-11-29T17:01:41.090Z",
       "latestItemPublishedAt": "2026-11-29T05:48:53.000Z",
       "primaryItemId": "news_a1b361fe583e",
       "evidenceItemIds": [
@@ -71,13 +71,12 @@
     {
       "eventId": "event_a3c5d0364922",
       "clusterVersion": 2,
-      "title": "国常会稳市引爆A股；黄仁勋闪电复职｜一周热点回顾",
+      "title": "东方财富证券：A股市场的重要政策底或已确立",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-11-29T13:28:59.680Z",
+      "lastSeenAt": "2026-11-29T17:01:41.090Z",
       "latestItemPublishedAt": "2026-11-29T12:56:45.000Z",
-      "primaryItemId": "news_8e4befac4332",
+      "primaryItemId": "news_7379793c718f",
       "evidenceItemIds": [
-        "news_472ec41cf14c",
         "news_123be981c732",
         "news_26a151b29bc6",
         "news_82888f66184e",
@@ -126,7 +125,8 @@
         "news_2252facf2cda",
         "news_781dc762e751",
         "news_88f87a3abb1e",
-        "news_c3dfddf19cda"
+        "news_c3dfddf19cda",
+        "news_7379793c718f"
       ],
       "status": "developing",
       "summary": "四天8家A股公司戴帽，部分摘帽仅4个月再被ST，监管持续规范市场",
@@ -137,7 +137,7 @@
       "clusterVersion": 2,
       "title": "通胀压力快速消退，分析警告：美联储12月若加息，就是把顽固伪装成信誉！",
       "firstSeenAt": "2026-11-06T07:06:11.933Z",
-      "lastSeenAt": "2026-11-29T13:28:59.680Z",
+      "lastSeenAt": "2026-11-29T17:01:41.090Z",
       "latestItemPublishedAt": "2026-11-29T09:01:27.000Z",
       "primaryItemId": "news_0d294410be14",
       "evidenceItemIds": [
@@ -201,7 +201,7 @@
       "clusterVersion": 2,
       "title": "赞比亚通胀维持目标区间内，央行基准利率按兵不动于10.75%",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-11-29T13:28:59.680Z",
+      "lastSeenAt": "2026-11-29T17:01:41.090Z",
       "latestItemPublishedAt": "2026-11-29T10:52:27.000Z",
       "primaryItemId": "news_0f68521fd728",
       "evidenceItemIds": [
@@ -265,7 +265,7 @@
       "clusterVersion": 2,
       "title": "欧洲央行调查显示2026年10月欧元区通胀预期上升",
       "firstSeenAt": "2026-11-18T13:08:32.597Z",
-      "lastSeenAt": "2026-11-29T13:28:59.680Z",
+      "lastSeenAt": "2026-11-29T17:01:41.090Z",
       "latestItemPublishedAt": "2026-11-27T17:40:11.000Z",
       "primaryItemId": "news_7b49dbe25f10",
       "evidenceItemIds": [
@@ -295,27 +295,11 @@
       "latestProgress": "2026年11月27日欧洲央行公布该通胀预期调查结果"
     },
     {
-      "eventId": "event_df92815718a0",
-      "clusterVersion": 2,
-      "title": "每人每月补助5000元，澳门居民珠海养老服务落地：参与计划的澳门居民须年满65岁，持有有效证件，并已参加珠海医保",
-      "firstSeenAt": "2026-11-28T07:50:28.407Z",
-      "lastSeenAt": "2026-11-29T13:28:59.680Z",
-      "latestItemPublishedAt": "2026-11-28T06:39:35.000Z",
-      "primaryItemId": "news_520c7b5dd2f3",
-      "evidenceItemIds": [
-        "news_520c7b5dd2f3",
-        "news_caf13a750d7e"
-      ],
-      "status": "developing",
-      "summary": "年满65岁、持有效证件且参加珠海医保的澳门居民可享每月5000元珠海养老服务补助。",
-      "latestProgress": "最新披露参与该计划的澳门居民须年满65岁、持有效证件并已参加珠海医保。"
-    },
-    {
       "eventId": "event_724b092c24ae",
       "clusterVersion": 2,
       "title": "中信证券：历史最快调整后的应对",
       "firstSeenAt": "2026-11-28T07:50:28.407Z",
-      "lastSeenAt": "2026-11-29T13:28:59.680Z",
+      "lastSeenAt": "2026-11-29T17:01:41.090Z",
       "latestItemPublishedAt": "2026-11-29T11:43:14.000Z",
       "primaryItemId": "news_ef1990156626",
       "evidenceItemIds": [
@@ -333,7 +317,7 @@
       "clusterVersion": 2,
       "title": "韩国股市剧烈震荡，救市基金规模或翻倍至20万亿韩元",
       "firstSeenAt": "2026-11-22T12:40:06.425Z",
-      "lastSeenAt": "2026-11-29T13:28:59.680Z",
+      "lastSeenAt": "2026-11-29T17:01:41.090Z",
       "latestItemPublishedAt": "2026-11-29T11:56:21.000Z",
       "primaryItemId": "news_66ef9d73b72d",
       "evidenceItemIds": [
@@ -356,7 +340,7 @@
       "clusterVersion": 2,
       "title": "美国联合忠诚银行被关闭 为两年多来美最大银行倒闭案",
       "firstSeenAt": "2026-11-29T07:29:06.203Z",
-      "lastSeenAt": "2026-11-29T13:28:59.680Z",
+      "lastSeenAt": "2026-11-29T17:01:41.090Z",
       "latestItemPublishedAt": "2026-11-29T01:14:52.000Z",
       "primaryItemId": "news_8e810ec44f9f",
       "evidenceItemIds": [
@@ -372,7 +356,7 @@
       "clusterVersion": 2,
       "title": "周末要闻汇总：事关资本市场，国务院、央行、证监会最新部署来了",
       "firstSeenAt": "2026-11-29T13:28:59.680Z",
-      "lastSeenAt": "2026-11-29T13:28:59.680Z",
+      "lastSeenAt": "2026-11-29T17:01:41.090Z",
       "latestItemPublishedAt": "2026-11-29T08:05:40.000Z",
       "primaryItemId": "news_c0f826e1c947",
       "evidenceItemIds": [
@@ -386,13 +370,12 @@
     {
       "eventId": "event_c68d651d4ff9",
       "clusterVersion": 2,
-      "title": "港股异动 | 诺诚健华(09969)涨超6% 佐来曲替尼获批治疗儿童实体瘤 此前获纳入2026年国家医保目录",
+      "title": "智通港股投资日志|11月30日",
       "firstSeenAt": "2026-09-30T15:04:45.414Z",
-      "lastSeenAt": "2026-11-29T07:29:06.203Z",
-      "latestItemPublishedAt": "2026-11-28T02:25:48.000Z",
-      "primaryItemId": "news_2632c451f39e",
+      "lastSeenAt": "2026-11-29T17:01:41.090Z",
+      "latestItemPublishedAt": "2026-11-29T08:05:55.000Z",
+      "primaryItemId": "news_c9e89fcf4759",
       "evidenceItemIds": [
-        "news_c01a288d4ba6",
         "news_825390506e03",
         "news_b327496a0d55",
         "news_c2c337957d86",
@@ -441,11 +424,28 @@
         "news_a79b7b532832",
         "news_03c869b4db7c",
         "news_e5b86ab8d720",
-        "news_88c348843e75"
+        "news_88c348843e75",
+        "news_c9e89fcf4759"
       ],
       "status": "developing",
       "summary": "诺诚健华因佐来曲替尼获批治疗儿童实体瘤且纳入2026年国家医保目录，股价涨超6%",
       "latestProgress": "2026年港股IPO全年募资料超4300亿港元，“A+H”与科技企业成主力"
+    },
+    {
+      "eventId": "event_df92815718a0",
+      "clusterVersion": 2,
+      "title": "每人每月补助5000元，澳门居民珠海养老服务落地：参与计划的澳门居民须年满65岁，持有有效证件，并已参加珠海医保",
+      "firstSeenAt": "2026-11-28T07:50:28.407Z",
+      "lastSeenAt": "2026-11-29T13:28:59.680Z",
+      "latestItemPublishedAt": "2026-11-28T06:39:35.000Z",
+      "primaryItemId": "news_520c7b5dd2f3",
+      "evidenceItemIds": [
+        "news_520c7b5dd2f3",
+        "news_caf13a750d7e"
+      ],
+      "status": "developing",
+      "summary": "年满65岁、持有效证件且参加珠海医保的澳门居民可享每月5000元珠海养老服务补助。",
+      "latestProgress": "最新披露参与该计划的澳门居民须年满65岁、持有效证件并已参加珠海医保。"
     },
     {
       "eventId": "event_88669a84654b",

@@ -1,20 +1,18 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-11-28T20:14:26.812Z",
+  "generatedAt": "2026-11-29T07:29:06.203Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
     {
       "eventId": "event_f101880ef7bc",
       "clusterVersion": 2,
-      "title": "特朗普拯救黄仁勋，也救了美股！高盛交易员感叹“全市场命运系于一人，这是好事还是坏事，管他呢！”",
+      "title": "美股新股前瞻｜Guitar Group：9人团队撑起420%营收暴增 IP引流与项目的双刃剑",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-11-28T20:14:26.812Z",
-      "latestItemPublishedAt": "2026-11-28T17:53:22.000Z",
-      "primaryItemId": "news_b2373274a25b",
+      "lastSeenAt": "2026-11-29T07:29:06.203Z",
+      "latestItemPublishedAt": "2026-11-28T19:40:10.000Z",
+      "primaryItemId": "news_1f142a24fc33",
       "evidenceItemIds": [
-        "news_da914c82bd57",
-        "news_f83a4ab4b57d",
         "news_d419c4c0d2aa",
         "news_4eea42ac8ea5",
         "news_cdf5aa66781d",
@@ -62,24 +60,23 @@
         "news_5fa38b55d25c",
         "news_b2373274a25b",
         "news_9e70d00c3c02",
-        "news_60f1f42d93ca"
+        "news_60f1f42d93ca",
+        "news_a48d82a9d80b",
+        "news_1f142a24fc33"
       ],
       "status": "developing",
-      "summary": "特朗普相关举措救黄仁勋也提振美股，AI、芯片股集体走强。",
-      "latestProgress": "高盛交易员感叹全市场命运系于黄仁勋，感慨利弊难论。"
+      "summary": "Guitar Group仅9人团队实现420%营收暴增，IP引流模式兼具机遇与风险",
+      "latestProgress": "纳指两次试探熊市边缘，超跌反弹后市场研判AI交易后续走向"
     },
     {
       "eventId": "event_a3c5d0364922",
       "clusterVersion": 2,
-      "title": "A股重要指数调整，万科A被调出深证100",
+      "title": "四天8家A股公司“戴帽”！有的“摘帽”仅4个月再被ST",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-11-28T20:14:26.812Z",
-      "latestItemPublishedAt": "2026-11-28T14:41:34.000Z",
-      "primaryItemId": "news_da5233a4b2ff",
+      "lastSeenAt": "2026-11-29T07:29:06.203Z",
+      "latestItemPublishedAt": "2026-11-28T11:12:28.000Z",
+      "primaryItemId": "news_0e44ee3a51c0",
       "evidenceItemIds": [
-        "news_cdf2f050cad5",
-        "news_3a0b89e0d27c",
-        "news_685f80a73d93",
         "news_bccf16f59abe",
         "news_296bbdaf87d3",
         "news_472ec41cf14c",
@@ -126,18 +123,21 @@
         "news_4db8b7ef424a",
         "news_8e4befac4332",
         "news_c3afd36c6300",
-        "news_dbdf9058891e"
+        "news_dbdf9058891e",
+        "news_dae73f034891",
+        "news_2252facf2cda",
+        "news_781dc762e751"
       ],
       "status": "developing",
-      "summary": "国常会稳市举措引爆A股波动，黄仁勋复职成科技圈热点。",
-      "latestProgress": "11月28日发布一周热点回顾，涵盖国常会稳市、黄仁勋复职等事件。"
+      "summary": "四天8家A股公司戴帽，部分摘帽仅4个月再被ST，监管持续规范市场",
+      "latestProgress": "11月29日起A股重要调整正式实施，证监局出手整治忽悠式增持违规"
     },
     {
       "eventId": "event_c68d651d4ff9",
       "clusterVersion": 2,
       "title": "港股异动 | 诺诚健华(09969)涨超6% 佐来曲替尼获批治疗儿童实体瘤 此前获纳入2026年国家医保目录",
       "firstSeenAt": "2026-09-30T15:04:45.414Z",
-      "lastSeenAt": "2026-11-28T20:14:26.812Z",
+      "lastSeenAt": "2026-11-29T07:29:06.203Z",
       "latestItemPublishedAt": "2026-11-28T02:25:48.000Z",
       "primaryItemId": "news_2632c451f39e",
       "evidenceItemIds": [
@@ -193,15 +193,15 @@
         "news_88c348843e75"
       ],
       "status": "developing",
-      "summary": "诺诚健华因佐来曲替尼获批治疗儿童实体瘤且纳入2026年国家医保目录，港股涨超6%。",
-      "latestProgress": "2026年前11月港股IPO募资超4300亿港元，\"A+H\"与科技企业成主力。"
+      "summary": "诺诚健华因佐来曲替尼获批治疗儿童实体瘤且纳入2026年国家医保目录，股价涨超6%",
+      "latestProgress": "2026年港股IPO全年募资料超4300亿港元，“A+H”与科技企业成主力"
     },
     {
       "eventId": "event_9e320dba578d",
       "clusterVersion": 2,
       "title": "特朗普政府拟加征新关税，美联储12月加息及利率走高可能性上升",
       "firstSeenAt": "2026-11-06T07:06:11.933Z",
-      "lastSeenAt": "2026-11-28T20:14:26.812Z",
+      "lastSeenAt": "2026-11-29T07:29:06.203Z",
       "latestItemPublishedAt": "2026-11-28T02:01:04.000Z",
       "primaryItemId": "news_14180afc34d2",
       "evidenceItemIds": [
@@ -257,19 +257,18 @@
         "news_41a32f2bdf54"
       ],
       "status": "developing",
-      "summary": "特朗普政府拟加征新关税，美联储12月加息及利率走高可能性上升",
-      "latestProgress": "交易员缩减对美联储加息押注，预计明年晚些转向宽松"
+      "summary": "特朗普政府拟加征新关税，市场此前预期美联储12月加息及利率走高概率上升",
+      "latestProgress": "最新报道显示交易员已缩减美联储加息押注，预计明年晚些转向宽松"
     },
     {
       "eventId": "event_2cf716748ce1",
       "clusterVersion": 2,
-      "title": "央行完善贷款罚息规则：从“加收30%—50%”改为“协商确定”",
+      "title": "赞比亚通胀维持目标区间内，央行基准利率按兵不动于10.75%",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-11-28T20:14:26.812Z",
-      "latestItemPublishedAt": "2026-11-28T03:52:54.000Z",
-      "primaryItemId": "news_f56de5dc3b01",
+      "lastSeenAt": "2026-11-29T07:29:06.203Z",
+      "latestItemPublishedAt": "2026-11-27T12:16:36.000Z",
+      "primaryItemId": "news_0f68521fd728",
       "evidenceItemIds": [
-        "news_9538d4f5bbcc",
         "news_cec05dba791b",
         "news_314a3ea3cbaa",
         "news_6583c776c95f",
@@ -318,18 +317,19 @@
         "news_66e4aff7118e",
         "news_a20e43527d60",
         "news_f56de5dc3b01",
-        "news_78857759f909"
+        "news_78857759f909",
+        "news_2bb9eb774d67"
       ],
       "status": "developing",
-      "summary": "赞比亚通胀维持目标区间，央行基准利率按兵不动于10.75%，同期出台系列金融新规",
-      "latestProgress": "11.28央行调贷款罚息规则，改加收30%-50%为协商，研究推大额存单转让服务"
+      "summary": "赞比亚通胀处于目标区间，央行维持10.75%基准利率不变。",
+      "latestProgress": "央行完善贷款罚息规则，改由借贷双方协商确定罚息比例。"
     },
     {
       "eventId": "event_afd95bcad936",
       "clusterVersion": 2,
       "title": "欧洲央行调查显示2026年10月欧元区通胀预期上升",
       "firstSeenAt": "2026-11-18T13:08:32.597Z",
-      "lastSeenAt": "2026-11-28T20:14:26.812Z",
+      "lastSeenAt": "2026-11-29T07:29:06.203Z",
       "latestItemPublishedAt": "2026-11-27T17:40:11.000Z",
       "primaryItemId": "news_7b49dbe25f10",
       "evidenceItemIds": [
@@ -355,15 +355,15 @@
         "news_2ee3c5453f4a"
       ],
       "status": "developing",
-      "summary": "拉加德履新欧洲央行行长，欧元区通胀高企，欧央行暗示将延续加息",
-      "latestProgress": "欧央行管委内格尔预计2027年通胀将持续高于3%，释放继续加息信号"
+      "summary": "欧洲央行调查显示2026年10月欧元区通胀预期上升",
+      "latestProgress": "2026年11月27日欧洲央行公布该通胀预期调查结果"
     },
     {
       "eventId": "event_df92815718a0",
       "clusterVersion": 2,
       "title": "每人每月补助5000元，澳门居民珠海养老服务落地：参与计划的澳门居民须年满65岁，持有有效证件，并已参加珠海医保",
       "firstSeenAt": "2026-11-28T07:50:28.407Z",
-      "lastSeenAt": "2026-11-28T20:14:26.812Z",
+      "lastSeenAt": "2026-11-29T07:29:06.203Z",
       "latestItemPublishedAt": "2026-11-28T06:39:35.000Z",
       "primaryItemId": "news_520c7b5dd2f3",
       "evidenceItemIds": [
@@ -371,15 +371,15 @@
         "news_caf13a750d7e"
       ],
       "status": "developing",
-      "summary": "澳门年满65岁、持有效证件且参加珠海医保的居民可享珠海养老每人每月5000元补助。",
-      "latestProgress": "该计划明确参与需年满65岁、持有效证件并已参加珠海医保。"
+      "summary": "年满65岁、持有效证件且参加珠海医保的澳门居民可享每月5000元珠海养老服务补助。",
+      "latestProgress": "最新披露参与该计划的澳门居民须年满65岁、持有效证件并已参加珠海医保。"
     },
     {
       "eventId": "event_724b092c24ae",
       "clusterVersion": 2,
       "title": "中信证券：AH两地上市公司数量或仍将快速提升 AH价差研究愈发重要",
       "firstSeenAt": "2026-11-28T07:50:28.407Z",
-      "lastSeenAt": "2026-11-28T20:14:26.812Z",
+      "lastSeenAt": "2026-11-29T07:29:06.203Z",
       "latestItemPublishedAt": "2026-11-28T04:08:16.000Z",
       "primaryItemId": "news_365481b6c473",
       "evidenceItemIds": [
@@ -388,8 +388,93 @@
         "news_0ccb6c7d2925"
       ],
       "status": "developing",
-      "summary": "中信证券指出AH两地上市公司数量或快速提升，AH价差研究重要性上升。",
-      "latestProgress": "中信证券重申AH两地上市公司数量或仍将快速提升。"
+      "summary": "中信证券称AH股公司数量或快速提升，AH价差研究重要性上升，中资境外融资市场或重塑",
+      "latestProgress": "中信证券最新指出中资境外融资市场或加速结构重塑，信用定价将随产业重心转移演变"
+    },
+    {
+      "eventId": "event_6e4b6fb8b203",
+      "clusterVersion": 2,
+      "title": "韩国金融机构周日磋商股市稳定基金细则 规模有望扩至20万亿韩元",
+      "firstSeenAt": "2026-11-22T12:40:06.425Z",
+      "lastSeenAt": "2026-11-29T07:29:06.203Z",
+      "latestItemPublishedAt": "2026-11-29T05:00:53.000Z",
+      "primaryItemId": "news_b811990f99e4",
+      "evidenceItemIds": [
+        "news_db6cc91a72e9",
+        "news_8dc3b3b3e42f",
+        "news_4d971130fec8",
+        "news_621bb95f012c",
+        "news_84a0f5d179d7",
+        "news_b811990f99e4",
+        "news_dc3ff277ebce"
+      ],
+      "status": "developing",
+      "summary": "韩国金融机构周日磋商股市稳定基金细则，规模有望扩至20万亿韩元。",
+      "latestProgress": "韩国暂不倾向全面禁止卖空，推进股市稳定基金相关安排。"
+    },
+    {
+      "eventId": "event_3bfa4a358ded",
+      "clusterVersion": 2,
+      "title": "美国联合忠诚银行被关闭 为两年多来美最大银行倒闭案",
+      "firstSeenAt": "2026-11-29T07:29:06.203Z",
+      "lastSeenAt": "2026-11-29T07:29:06.203Z",
+      "latestItemPublishedAt": "2026-11-29T01:14:52.000Z",
+      "primaryItemId": "news_8e810ec44f9f",
+      "evidenceItemIds": [
+        "news_8e810ec44f9f",
+        "news_36935d3c72eb"
+      ],
+      "status": "developing",
+      "summary": "美国联合忠诚银行被关闭，系两年多来美国最大银行倒闭案。",
+      "latestProgress": "FDIC宣布关闭联合忠诚银行，该行为美国近两年规模最大银行破产案。"
+    },
+    {
+      "eventId": "event_88669a84654b",
+      "clusterVersion": 2,
+      "title": "网络星期一：InvestingPro 4折优惠限时回归，解锁专业投资工具",
+      "firstSeenAt": "2026-11-29T07:29:06.203Z",
+      "lastSeenAt": "2026-11-29T07:29:06.203Z",
+      "latestItemPublishedAt": "2026-11-28T20:38:56.000Z",
+      "primaryItemId": "news_7c21c30fb124",
+      "evidenceItemIds": [
+        "news_7c21c30fb124",
+        "news_2c322a1c10b5"
+      ],
+      "status": "developing",
+      "summary": "网络星期一InvestingPro 4折优惠限时回归，可解锁全套专业投资工具",
+      "latestProgress": "InvestingPro网络星期一特惠月费仅55.8元，可解锁全套专业投资工具"
+    },
+    {
+      "eventId": "event_90e124a4bec0",
+      "clusterVersion": 2,
+      "title": "国泰海通：国常会重磅定调稳市 券商板块确定性提升",
+      "firstSeenAt": "2026-11-29T07:29:06.203Z",
+      "lastSeenAt": "2026-11-29T07:29:06.203Z",
+      "latestItemPublishedAt": "2026-11-28T10:10:28.000Z",
+      "primaryItemId": "news_20459e7532d7",
+      "evidenceItemIds": [
+        "news_20459e7532d7",
+        "news_808bd6637de7"
+      ],
+      "status": "developing",
+      "summary": "国泰海通称国常会定调稳市，券商板块确定性提升。",
+      "latestProgress": "国泰海通证券持续看好券商板块发展。"
+    },
+    {
+      "eventId": "event_375c66e6b693",
+      "clusterVersion": 2,
+      "title": "港交所决定取消恒大汽车上市地位",
+      "firstSeenAt": "2026-11-29T07:29:06.203Z",
+      "lastSeenAt": "2026-11-29T07:29:06.203Z",
+      "latestItemPublishedAt": "2026-11-28T07:50:53.000Z",
+      "primaryItemId": "news_199e3f2ea949",
+      "evidenceItemIds": [
+        "news_199e3f2ea949",
+        "news_955a08a04300"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
     },
     {
       "eventId": "event_ce0ad577e997",
@@ -471,25 +556,6 @@
       "status": "developing",
       "summary": "",
       "latestProgress": ""
-    },
-    {
-      "eventId": "event_6e4b6fb8b203",
-      "clusterVersion": 2,
-      "title": "10万亿不够“救市”，韩国酝酿扩大股市稳定基金！",
-      "firstSeenAt": "2026-11-22T12:40:06.425Z",
-      "lastSeenAt": "2026-11-27T18:19:04.925Z",
-      "latestItemPublishedAt": "2026-11-27T08:03:17.000Z",
-      "primaryItemId": "news_621bb95f012c",
-      "evidenceItemIds": [
-        "news_db6cc91a72e9",
-        "news_8dc3b3b3e42f",
-        "news_4d971130fec8",
-        "news_621bb95f012c",
-        "news_84a0f5d179d7"
-      ],
-      "status": "developing",
-      "summary": "韩国10万亿股市稳定基金被认为不足以救市，当局正酝酿扩大规模。",
-      "latestProgress": "2026年11月27日，韩国当局拟扩大股市稳定基金规模，遭散户抱怨行动太迟。"
     },
     {
       "eventId": "event_cc19047dbbb1",

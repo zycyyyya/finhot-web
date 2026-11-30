@@ -1,22 +1,18 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-11-30T08:16:57.568Z",
+  "generatedAt": "2026-11-30T15:28:28.442Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
     {
       "eventId": "event_f101880ef7bc",
       "clusterVersion": 2,
-      "title": "美股抄底力量消失了？散户11月个股净卖出创疫情以来最差纪录",
+      "title": "美股异动 | Anthropic(ANT.US)涨逾8% 洽谈租赁GS集团AI数据中心",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-11-30T08:16:57.568Z",
-      "latestItemPublishedAt": "2026-11-29T05:48:53.000Z",
-      "primaryItemId": "news_a1b361fe583e",
+      "lastSeenAt": "2026-11-30T15:28:28.442Z",
+      "latestItemPublishedAt": "2026-11-30T14:41:15.000Z",
+      "primaryItemId": "news_b50146662066",
       "evidenceItemIds": [
-        "news_cdf5aa66781d",
-        "news_ec1697e851bb",
-        "news_d7e240cdb9ee",
-        "news_4c7f498bc1a9",
         "news_85ae9db0d410",
         "news_8f0686a31a72",
         "news_81bf28c05e1c",
@@ -62,7 +58,11 @@
         "news_a48d82a9d80b",
         "news_1f142a24fc33",
         "news_a1b361fe583e",
-        "news_6bcfe127c39f"
+        "news_6bcfe127c39f",
+        "news_b50146662066",
+        "news_15df855ee583",
+        "news_666ffb50942f",
+        "news_8fd88b03b824"
       ],
       "status": "developing",
       "summary": "11月美股散户个股净卖出创疫情以来最差，市场抄底力量明显减弱",
@@ -71,16 +71,12 @@
     {
       "eventId": "event_a3c5d0364922",
       "clusterVersion": 2,
-      "title": "Sand.ai发布视频模型MAGI-2，三家A股公司参与产业布局",
+      "title": "A股半天成交近1.5万亿元，市场期待跨年行情｜市场观察",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-11-30T08:16:57.568Z",
-      "latestItemPublishedAt": "2026-11-29T03:08:24.000Z",
-      "primaryItemId": "news_4fe863a8ab4b",
+      "lastSeenAt": "2026-11-30T15:28:28.442Z",
+      "latestItemPublishedAt": "2026-11-30T14:16:09.000Z",
+      "primaryItemId": "news_59ea3a1ff722",
       "evidenceItemIds": [
-        "news_b9e23bb5890c",
-        "news_4fddb72b685c",
-        "news_c15583dfa9b0",
-        "news_cb7d2eef5ce6",
         "news_9c176624e742",
         "news_ad6121da529e",
         "news_466532c195e1",
@@ -126,7 +122,11 @@
         "news_534a585f0d8f",
         "news_980c1e4d8ac6",
         "news_0fdde1fce556",
-        "news_667da8f67480"
+        "news_667da8f67480",
+        "news_af54de9ad4ef",
+        "news_8a6cecd5b320",
+        "news_8f8116e7b5ba",
+        "news_58dd97e9dd63"
       ],
       "status": "developing",
       "summary": "Sand.ai发布视频模型MAGI-2，三家A股公司参与产业布局，带动A股科技板块走强。",
@@ -135,14 +135,12 @@
     {
       "eventId": "event_9e320dba578d",
       "clusterVersion": 2,
-      "title": "通胀压力快速消退，分析警告：美联储12月若加息，就是把顽固伪装成信誉！",
+      "title": "瑞银看涨白银至65美元：一旦美联储暂停加息，买家将重新入场",
       "firstSeenAt": "2026-11-06T07:06:11.933Z",
-      "lastSeenAt": "2026-11-30T08:16:57.568Z",
-      "latestItemPublishedAt": "2026-11-29T09:01:27.000Z",
-      "primaryItemId": "news_0d294410be14",
+      "lastSeenAt": "2026-11-30T15:28:28.442Z",
+      "latestItemPublishedAt": "2026-11-30T11:44:35.000Z",
+      "primaryItemId": "news_6382f6063f26",
       "evidenceItemIds": [
-        "news_a2021c26f2c4",
-        "news_a72856298f64",
         "news_1cdc132a325c",
         "news_68ff199885f0",
         "news_a9ce3d3de796",
@@ -190,7 +188,9 @@
         "news_45073e69578e",
         "news_14180afc34d2",
         "news_41a32f2bdf54",
-        "news_0d294410be14"
+        "news_0d294410be14",
+        "news_6382f6063f26",
+        "news_fccd6b04a019"
       ],
       "status": "developing",
       "summary": "通胀压力快速消退，有分析警告美联储12月加息是把顽固伪装成信誉。",
@@ -199,13 +199,12 @@
     {
       "eventId": "event_2cf716748ce1",
       "clusterVersion": 2,
-      "title": "2536家银行压力测试结果出炉，央行关注三类资产质量",
+      "title": "土耳其净外储告急，央行变相加息300基点，黄金储备再受关注",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-11-30T08:16:57.568Z",
-      "latestItemPublishedAt": "2026-11-29T10:52:27.000Z",
-      "primaryItemId": "news_af96fbe7fbbd",
+      "lastSeenAt": "2026-11-30T15:28:28.442Z",
+      "latestItemPublishedAt": "2026-11-30T13:46:36.000Z",
+      "primaryItemId": "news_bafb0dd24eb6",
       "evidenceItemIds": [
-        "news_314a3ea3cbaa",
         "news_6583c776c95f",
         "news_0d1bd161627a",
         "news_beaa24fcbb19",
@@ -254,7 +253,8 @@
         "news_f56de5dc3b01",
         "news_78857759f909",
         "news_2bb9eb774d67",
-        "news_af96fbe7fbbd"
+        "news_af96fbe7fbbd",
+        "news_bafb0dd24eb6"
       ],
       "status": "developing",
       "summary": "2536家银行压力测试结果出炉，央行重点关注三类资产质量。",
@@ -265,7 +265,7 @@
       "clusterVersion": 2,
       "title": "中信证券：历史最快调整后的应对",
       "firstSeenAt": "2026-11-28T07:50:28.407Z",
-      "lastSeenAt": "2026-11-30T08:16:57.568Z",
+      "lastSeenAt": "2026-11-30T15:28:28.442Z",
       "latestItemPublishedAt": "2026-11-29T11:43:14.000Z",
       "primaryItemId": "news_ef1990156626",
       "evidenceItemIds": [
@@ -283,7 +283,7 @@
       "clusterVersion": 2,
       "title": "韩国股市剧烈震荡，救市基金规模或翻倍至20万亿韩元",
       "firstSeenAt": "2026-11-22T12:40:06.425Z",
-      "lastSeenAt": "2026-11-30T08:16:57.568Z",
+      "lastSeenAt": "2026-11-30T15:28:28.442Z",
       "latestItemPublishedAt": "2026-11-30T03:45:19.000Z",
       "primaryItemId": "news_66ef9d73b72d",
       "evidenceItemIds": [
@@ -307,7 +307,7 @@
       "clusterVersion": 2,
       "title": "美国商业银行风险事件再现，影响几何",
       "firstSeenAt": "2026-11-29T07:29:06.203Z",
-      "lastSeenAt": "2026-11-30T08:16:57.568Z",
+      "lastSeenAt": "2026-11-30T15:28:28.442Z",
       "latestItemPublishedAt": "2026-11-30T06:36:08.000Z",
       "primaryItemId": "news_24bc7fb99d37",
       "evidenceItemIds": [
@@ -318,6 +318,107 @@
       "status": "developing",
       "summary": "美国联合忠诚银行被关闭，为两年多来美最大银行倒闭案，引发商业银行风险担忧。",
       "latestProgress": "美国商业银行风险事件再现，市场正评估其潜在影响。"
+    },
+    {
+      "eventId": "event_fba4c6fac1ef",
+      "clusterVersion": 2,
+      "title": "强烈暗示12月加息！日本央行行长警告“核心CPI或破3%”",
+      "firstSeenAt": "2026-11-30T08:16:57.568Z",
+      "lastSeenAt": "2026-11-30T15:28:28.442Z",
+      "latestItemPublishedAt": "2026-11-30T07:40:48.000Z",
+      "primaryItemId": "news_5e7bc9dfa5b8",
+      "evidenceItemIds": [
+        "news_5e7bc9dfa5b8",
+        "news_f5c651a70ce4"
+      ],
+      "status": "developing",
+      "summary": "日本央行行长强烈暗示12月加息，警告核心CPI或破3%",
+      "latestProgress": "日本央行行长称每次会议均将研判是否加息"
+    },
+    {
+      "eventId": "event_1eac40da9fa3",
+      "clusterVersion": 2,
+      "title": "机构：三季度全球电视出货量同比下滑5%，Mini LED渗透率翻倍至17%",
+      "firstSeenAt": "2026-11-30T08:16:57.568Z",
+      "lastSeenAt": "2026-11-30T15:28:28.442Z",
+      "latestItemPublishedAt": "2026-11-30T07:56:57.000Z",
+      "primaryItemId": "news_1a6db593fda8",
+      "evidenceItemIds": [
+        "news_1a6db593fda8",
+        "news_8f3c664d5318"
+      ],
+      "status": "developing",
+      "summary": "机构数据：今年三季度全球电视出货量同比降5%，MiniLED渗透率翻倍至17%",
+      "latestProgress": "Omdia于2026年11月30日发布三季度全球电视市场相关统计数据"
+    },
+    {
+      "eventId": "event_029e2b2c5b46",
+      "clusterVersion": 2,
+      "title": "11月大跌后华尔街扎堆发布美股展望：2027年标普500最高看涨至8900点，AI周期持续性引分歧",
+      "firstSeenAt": "2026-11-30T08:16:57.568Z",
+      "lastSeenAt": "2026-11-30T15:28:28.442Z",
+      "latestItemPublishedAt": "2026-11-29T23:45:27.000Z",
+      "primaryItemId": "news_a7c6a98582ab",
+      "evidenceItemIds": [
+        "news_a7c6a98582ab",
+        "news_335e92c3a610"
+      ],
+      "status": "developing",
+      "summary": "11月美股大跌后华尔街扎堆发布2027年展望，标普500最高看涨至8900点，AI周期持续性引分歧",
+      "latestProgress": "2026年11月29日华尔街集中发布2027年美股展望，标普500最高看涨至8900点，AI周期持续性存分歧"
+    },
+    {
+      "eventId": "event_afd95bcad936",
+      "clusterVersion": 2,
+      "title": "欧洲央行官员暗示将继续加息，通胀仍居高不下",
+      "firstSeenAt": "2026-11-18T13:08:32.597Z",
+      "lastSeenAt": "2026-11-30T15:28:28.442Z",
+      "latestItemPublishedAt": "2026-11-30T14:35:15.000Z",
+      "primaryItemId": "news_2ee3c5453f4a",
+      "evidenceItemIds": [
+        "news_3d2c9988f514",
+        "news_6793eb6100ef",
+        "news_cf8282c9f1c1",
+        "news_add32f1d16d6",
+        "news_0930c31f05ae",
+        "news_3b8f996961f6",
+        "news_48567d3aa7f4",
+        "news_cd26c971edc6",
+        "news_f77ff13b7518",
+        "news_e6f4d8e4e562",
+        "news_974c5715e9a3",
+        "news_c7a15a139cb2",
+        "news_c450fa57723a",
+        "news_f4a1a4fca580",
+        "news_7b49dbe25f10",
+        "news_f91d9eff1613",
+        "news_51e250b00159",
+        "news_b178dd20dc9b",
+        "news_2ed3a27b6a8e",
+        "news_2ee3c5453f4a",
+        "news_cb393ecb835e",
+        "news_6688e1666911"
+      ],
+      "status": "developing",
+      "summary": "欧洲央行调查显示2026年10月欧元区通胀预期上升",
+      "latestProgress": "2026年11月27日欧洲央行公布该通胀预期调查结果"
+    },
+    {
+      "eventId": "event_77076cd37c95",
+      "clusterVersion": 2,
+      "title": "商务部：对部分腿式机器人相关物项实施出口管制",
+      "firstSeenAt": "2026-11-30T15:28:28.442Z",
+      "lastSeenAt": "2026-11-30T15:28:28.442Z",
+      "latestItemPublishedAt": "2026-11-30T12:31:03.000Z",
+      "primaryItemId": "news_7c297d0de7a8",
+      "evidenceItemIds": [
+        "news_7c297d0de7a8",
+        "news_3188d1bd44ae",
+        "news_eede4adecbc3"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
     },
     {
       "eventId": "event_a4e16902c3cb",
@@ -398,88 +499,6 @@
       "status": "developing",
       "summary": "智通财经发布11月30日港股投资日志，梳理当日港股投资相关要点",
       "latestProgress": "该投资日志已于11月29日发布，可供投资者参考港股相关动态"
-    },
-    {
-      "eventId": "event_fba4c6fac1ef",
-      "clusterVersion": 2,
-      "title": "强烈暗示12月加息！日本央行行长警告“核心CPI或破3%”",
-      "firstSeenAt": "2026-11-30T08:16:57.568Z",
-      "lastSeenAt": "2026-11-30T08:16:57.568Z",
-      "latestItemPublishedAt": "2026-11-30T07:40:48.000Z",
-      "primaryItemId": "news_5e7bc9dfa5b8",
-      "evidenceItemIds": [
-        "news_5e7bc9dfa5b8",
-        "news_f5c651a70ce4"
-      ],
-      "status": "developing",
-      "summary": "日本央行行长强烈暗示12月加息，警告核心CPI或破3%",
-      "latestProgress": "日本央行行长称每次会议均将研判是否加息"
-    },
-    {
-      "eventId": "event_1eac40da9fa3",
-      "clusterVersion": 2,
-      "title": "机构：三季度全球电视出货量同比下滑5%，Mini LED渗透率翻倍至17%",
-      "firstSeenAt": "2026-11-30T08:16:57.568Z",
-      "lastSeenAt": "2026-11-30T08:16:57.568Z",
-      "latestItemPublishedAt": "2026-11-30T07:56:57.000Z",
-      "primaryItemId": "news_1a6db593fda8",
-      "evidenceItemIds": [
-        "news_1a6db593fda8",
-        "news_8f3c664d5318"
-      ],
-      "status": "developing",
-      "summary": "机构数据：今年三季度全球电视出货量同比降5%，MiniLED渗透率翻倍至17%",
-      "latestProgress": "Omdia于2026年11月30日发布三季度全球电视市场相关统计数据"
-    },
-    {
-      "eventId": "event_029e2b2c5b46",
-      "clusterVersion": 2,
-      "title": "11月大跌后华尔街扎堆发布美股展望：2027年标普500最高看涨至8900点，AI周期持续性引分歧",
-      "firstSeenAt": "2026-11-30T08:16:57.568Z",
-      "lastSeenAt": "2026-11-30T08:16:57.568Z",
-      "latestItemPublishedAt": "2026-11-29T23:45:27.000Z",
-      "primaryItemId": "news_a7c6a98582ab",
-      "evidenceItemIds": [
-        "news_a7c6a98582ab",
-        "news_335e92c3a610"
-      ],
-      "status": "developing",
-      "summary": "11月美股大跌后华尔街扎堆发布2027年展望，标普500最高看涨至8900点，AI周期持续性引分歧",
-      "latestProgress": "2026年11月29日华尔街集中发布2027年美股展望，标普500最高看涨至8900点，AI周期持续性存分歧"
-    },
-    {
-      "eventId": "event_afd95bcad936",
-      "clusterVersion": 2,
-      "title": "欧洲央行调查显示2026年10月欧元区通胀预期上升",
-      "firstSeenAt": "2026-11-18T13:08:32.597Z",
-      "lastSeenAt": "2026-11-29T20:39:21.448Z",
-      "latestItemPublishedAt": "2026-11-27T17:40:11.000Z",
-      "primaryItemId": "news_7b49dbe25f10",
-      "evidenceItemIds": [
-        "news_3d2c9988f514",
-        "news_6793eb6100ef",
-        "news_cf8282c9f1c1",
-        "news_add32f1d16d6",
-        "news_0930c31f05ae",
-        "news_3b8f996961f6",
-        "news_48567d3aa7f4",
-        "news_cd26c971edc6",
-        "news_f77ff13b7518",
-        "news_e6f4d8e4e562",
-        "news_974c5715e9a3",
-        "news_c7a15a139cb2",
-        "news_c450fa57723a",
-        "news_f4a1a4fca580",
-        "news_7b49dbe25f10",
-        "news_f91d9eff1613",
-        "news_51e250b00159",
-        "news_b178dd20dc9b",
-        "news_2ed3a27b6a8e",
-        "news_2ee3c5453f4a"
-      ],
-      "status": "developing",
-      "summary": "欧洲央行调查显示2026年10月欧元区通胀预期上升",
-      "latestProgress": "2026年11月27日欧洲央行公布该通胀预期调查结果"
     },
     {
       "eventId": "event_df92815718a0",

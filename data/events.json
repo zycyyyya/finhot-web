@@ -1,23 +1,18 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-11-30T15:28:28.442Z",
+  "generatedAt": "2026-11-30T21:33:56.632Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
     {
       "eventId": "event_f101880ef7bc",
       "clusterVersion": 2,
-      "title": "美股异动 | Anthropic(ANT.US)涨逾8% 洽谈租赁GS集团AI数据中心",
+      "title": "全球股市强势延续，美股存储走高，闪迪大涨10%，油涨金跌",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-11-30T15:28:28.442Z",
-      "latestItemPublishedAt": "2026-11-30T14:41:15.000Z",
-      "primaryItemId": "news_b50146662066",
+      "lastSeenAt": "2026-11-30T21:33:56.632Z",
+      "latestItemPublishedAt": "2026-11-30T18:58:35.000Z",
+      "primaryItemId": "news_94ce4f27f3fa",
       "evidenceItemIds": [
-        "news_85ae9db0d410",
-        "news_8f0686a31a72",
-        "news_81bf28c05e1c",
-        "news_8d72917528b6",
-        "news_032a4d5ca68b",
         "news_cb9e445ae73d",
         "news_7850fd7694e7",
         "news_0bdbfdd1ee65",
@@ -62,7 +57,12 @@
         "news_b50146662066",
         "news_15df855ee583",
         "news_666ffb50942f",
-        "news_8fd88b03b824"
+        "news_8fd88b03b824",
+        "news_94ce4f27f3fa",
+        "news_3a3c65e0c4d1",
+        "news_05c98c22dc4d",
+        "news_73e3f952e100",
+        "news_a2e258dd5d71"
       ],
       "status": "developing",
       "summary": "11月美股散户个股净卖出创疫情以来最差，市场抄底力量明显减弱",
@@ -71,13 +71,12 @@
     {
       "eventId": "event_a3c5d0364922",
       "clusterVersion": 2,
-      "title": "A股半天成交近1.5万亿元，市场期待跨年行情｜市场观察",
+      "title": "A股放量回升，科创50指数站上60日线，跨年行情可期",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-11-30T15:28:28.442Z",
+      "lastSeenAt": "2026-11-30T21:33:56.632Z",
       "latestItemPublishedAt": "2026-11-30T14:16:09.000Z",
-      "primaryItemId": "news_59ea3a1ff722",
+      "primaryItemId": "news_58dd97e9dd63",
       "evidenceItemIds": [
-        "news_9c176624e742",
         "news_ad6121da529e",
         "news_466532c195e1",
         "news_ef0128698514",
@@ -126,7 +125,8 @@
         "news_af54de9ad4ef",
         "news_8a6cecd5b320",
         "news_8f8116e7b5ba",
-        "news_58dd97e9dd63"
+        "news_58dd97e9dd63",
+        "news_00c474c2c8b4"
       ],
       "status": "developing",
       "summary": "Sand.ai发布视频模型MAGI-2，三家A股公司参与产业布局，带动A股科技板块走强。",
@@ -137,7 +137,7 @@
       "clusterVersion": 2,
       "title": "瑞银看涨白银至65美元：一旦美联储暂停加息，买家将重新入场",
       "firstSeenAt": "2026-11-06T07:06:11.933Z",
-      "lastSeenAt": "2026-11-30T15:28:28.442Z",
+      "lastSeenAt": "2026-11-30T21:33:56.632Z",
       "latestItemPublishedAt": "2026-11-30T11:44:35.000Z",
       "primaryItemId": "news_6382f6063f26",
       "evidenceItemIds": [
@@ -201,7 +201,7 @@
       "clusterVersion": 2,
       "title": "土耳其净外储告急，央行变相加息300基点，黄金储备再受关注",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-11-30T15:28:28.442Z",
+      "lastSeenAt": "2026-11-30T21:33:56.632Z",
       "latestItemPublishedAt": "2026-11-30T13:46:36.000Z",
       "primaryItemId": "news_bafb0dd24eb6",
       "evidenceItemIds": [
@@ -261,53 +261,11 @@
       "latestProgress": "央行将依据测试结果针对性强化三类资产风险防控举措。"
     },
     {
-      "eventId": "event_724b092c24ae",
-      "clusterVersion": 2,
-      "title": "中信证券：历史最快调整后的应对",
-      "firstSeenAt": "2026-11-28T07:50:28.407Z",
-      "lastSeenAt": "2026-11-30T15:28:28.442Z",
-      "latestItemPublishedAt": "2026-11-29T11:43:14.000Z",
-      "primaryItemId": "news_ef1990156626",
-      "evidenceItemIds": [
-        "news_365481b6c473",
-        "news_caad9c3a17fc",
-        "news_0ccb6c7d2925",
-        "news_ef1990156626"
-      ],
-      "status": "developing",
-      "summary": "中信证券针对历史最快市场调整推出系列应对方案，稳定市场运行预期",
-      "latestProgress": "2026年11月29日中信证券正式发布历史最快调整应对方案"
-    },
-    {
-      "eventId": "event_6e4b6fb8b203",
-      "clusterVersion": 2,
-      "title": "韩国股市剧烈震荡，救市基金规模或翻倍至20万亿韩元",
-      "firstSeenAt": "2026-11-22T12:40:06.425Z",
-      "lastSeenAt": "2026-11-30T15:28:28.442Z",
-      "latestItemPublishedAt": "2026-11-30T03:45:19.000Z",
-      "primaryItemId": "news_66ef9d73b72d",
-      "evidenceItemIds": [
-        "news_db6cc91a72e9",
-        "news_8dc3b3b3e42f",
-        "news_4d971130fec8",
-        "news_621bb95f012c",
-        "news_84a0f5d179d7",
-        "news_b811990f99e4",
-        "news_dc3ff277ebce",
-        "news_66ef9d73b72d",
-        "news_ff7da584f606",
-        "news_03ef82c5613a"
-      ],
-      "status": "developing",
-      "summary": "韩国股市剧烈震荡，救市基金规模或翻倍至20万亿韩元",
-      "latestProgress": "受稳定基金规模或翻倍消息提振，韩国股市大涨近4%"
-    },
-    {
       "eventId": "event_3bfa4a358ded",
       "clusterVersion": 2,
       "title": "美国商业银行风险事件再现，影响几何",
       "firstSeenAt": "2026-11-29T07:29:06.203Z",
-      "lastSeenAt": "2026-11-30T15:28:28.442Z",
+      "lastSeenAt": "2026-11-30T21:33:56.632Z",
       "latestItemPublishedAt": "2026-11-30T06:36:08.000Z",
       "primaryItemId": "news_24bc7fb99d37",
       "evidenceItemIds": [
@@ -324,7 +282,7 @@
       "clusterVersion": 2,
       "title": "强烈暗示12月加息！日本央行行长警告“核心CPI或破3%”",
       "firstSeenAt": "2026-11-30T08:16:57.568Z",
-      "lastSeenAt": "2026-11-30T15:28:28.442Z",
+      "lastSeenAt": "2026-11-30T21:33:56.632Z",
       "latestItemPublishedAt": "2026-11-30T07:40:48.000Z",
       "primaryItemId": "news_5e7bc9dfa5b8",
       "evidenceItemIds": [
@@ -340,7 +298,7 @@
       "clusterVersion": 2,
       "title": "机构：三季度全球电视出货量同比下滑5%，Mini LED渗透率翻倍至17%",
       "firstSeenAt": "2026-11-30T08:16:57.568Z",
-      "lastSeenAt": "2026-11-30T15:28:28.442Z",
+      "lastSeenAt": "2026-11-30T21:33:56.632Z",
       "latestItemPublishedAt": "2026-11-30T07:56:57.000Z",
       "primaryItemId": "news_1a6db593fda8",
       "evidenceItemIds": [
@@ -352,29 +310,13 @@
       "latestProgress": "Omdia于2026年11月30日发布三季度全球电视市场相关统计数据"
     },
     {
-      "eventId": "event_029e2b2c5b46",
-      "clusterVersion": 2,
-      "title": "11月大跌后华尔街扎堆发布美股展望：2027年标普500最高看涨至8900点，AI周期持续性引分歧",
-      "firstSeenAt": "2026-11-30T08:16:57.568Z",
-      "lastSeenAt": "2026-11-30T15:28:28.442Z",
-      "latestItemPublishedAt": "2026-11-29T23:45:27.000Z",
-      "primaryItemId": "news_a7c6a98582ab",
-      "evidenceItemIds": [
-        "news_a7c6a98582ab",
-        "news_335e92c3a610"
-      ],
-      "status": "developing",
-      "summary": "11月美股大跌后华尔街扎堆发布2027年展望，标普500最高看涨至8900点，AI周期持续性引分歧",
-      "latestProgress": "2026年11月29日华尔街集中发布2027年美股展望，标普500最高看涨至8900点，AI周期持续性存分歧"
-    },
-    {
       "eventId": "event_afd95bcad936",
       "clusterVersion": 2,
-      "title": "欧洲央行官员暗示将继续加息，通胀仍居高不下",
+      "title": "德国通胀放缓 但仍远高于欧洲央行2%目标",
       "firstSeenAt": "2026-11-18T13:08:32.597Z",
-      "lastSeenAt": "2026-11-30T15:28:28.442Z",
-      "latestItemPublishedAt": "2026-11-30T14:35:15.000Z",
-      "primaryItemId": "news_2ee3c5453f4a",
+      "lastSeenAt": "2026-11-30T21:33:56.632Z",
+      "latestItemPublishedAt": "2026-11-30T17:45:37.000Z",
+      "primaryItemId": "news_6688e1666911",
       "evidenceItemIds": [
         "news_3d2c9988f514",
         "news_6793eb6100ef",
@@ -397,7 +339,8 @@
         "news_2ed3a27b6a8e",
         "news_2ee3c5453f4a",
         "news_cb393ecb835e",
-        "news_6688e1666911"
+        "news_6688e1666911",
+        "news_e4360e43c7f2"
       ],
       "status": "developing",
       "summary": "欧洲央行调查显示2026年10月欧元区通胀预期上升",
@@ -408,45 +351,28 @@
       "clusterVersion": 2,
       "title": "商务部：对部分腿式机器人相关物项实施出口管制",
       "firstSeenAt": "2026-11-30T15:28:28.442Z",
-      "lastSeenAt": "2026-11-30T15:28:28.442Z",
+      "lastSeenAt": "2026-11-30T21:33:56.632Z",
       "latestItemPublishedAt": "2026-11-30T12:31:03.000Z",
       "primaryItemId": "news_7c297d0de7a8",
       "evidenceItemIds": [
         "news_7c297d0de7a8",
         "news_3188d1bd44ae",
-        "news_eede4adecbc3"
+        "news_eede4adecbc3",
+        "news_313e4c600995"
       ],
       "status": "developing",
       "summary": "",
       "latestProgress": ""
     },
     {
-      "eventId": "event_a4e16902c3cb",
-      "clusterVersion": 2,
-      "title": "周末要闻汇总：事关资本市场，国务院、央行、证监会最新部署来了",
-      "firstSeenAt": "2026-11-29T13:28:59.680Z",
-      "lastSeenAt": "2026-11-30T08:16:57.568Z",
-      "latestItemPublishedAt": "2026-11-29T08:05:40.000Z",
-      "primaryItemId": "news_c0f826e1c947",
-      "evidenceItemIds": [
-        "news_c0f826e1c947",
-        "news_a33371fe2012"
-      ],
-      "status": "developing",
-      "summary": "周末国务院、央行、证监会集中发布资本市场相关部署",
-      "latestProgress": "2026年11月29日多部门资本市场最新部署汇总发布"
-    },
-    {
       "eventId": "event_c68d651d4ff9",
       "clusterVersion": 2,
       "title": "智通港股投资日志|11月30日",
       "firstSeenAt": "2026-09-30T15:04:45.414Z",
-      "lastSeenAt": "2026-11-30T08:16:57.568Z",
-      "latestItemPublishedAt": "2026-11-29T08:05:55.000Z",
+      "lastSeenAt": "2026-11-30T21:33:56.632Z",
+      "latestItemPublishedAt": "2026-11-30T13:20:19.000Z",
       "primaryItemId": "news_c9e89fcf4759",
       "evidenceItemIds": [
-        "news_825390506e03",
-        "news_b327496a0d55",
         "news_c2c337957d86",
         "news_70a52465a7ab",
         "news_5549049535b5",
@@ -494,11 +420,103 @@
         "news_03c869b4db7c",
         "news_e5b86ab8d720",
         "news_88c348843e75",
-        "news_c9e89fcf4759"
+        "news_c9e89fcf4759",
+        "news_8a18af1dc7ff",
+        "news_79a49c4321db"
       ],
       "status": "developing",
       "summary": "智通财经发布11月30日港股投资日志，梳理当日港股投资相关要点",
       "latestProgress": "该投资日志已于11月29日发布，可供投资者参考港股相关动态"
+    },
+    {
+      "eventId": "event_c55747f47295",
+      "clusterVersion": 2,
+      "title": "商务部：对原产于日本、美国、韩国和马来西亚的进口聚苯硫醚继续征收反倾销税",
+      "firstSeenAt": "2026-11-30T21:33:56.632Z",
+      "lastSeenAt": "2026-11-30T21:33:56.632Z",
+      "latestItemPublishedAt": "2026-11-30T07:26:28.000Z",
+      "primaryItemId": "news_173835e37bdc",
+      "evidenceItemIds": [
+        "news_173835e37bdc",
+        "news_cf920d26ed65"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_724b092c24ae",
+      "clusterVersion": 2,
+      "title": "中信证券：历史最快调整后的应对",
+      "firstSeenAt": "2026-11-28T07:50:28.407Z",
+      "lastSeenAt": "2026-11-30T15:28:28.442Z",
+      "latestItemPublishedAt": "2026-11-29T11:43:14.000Z",
+      "primaryItemId": "news_ef1990156626",
+      "evidenceItemIds": [
+        "news_365481b6c473",
+        "news_caad9c3a17fc",
+        "news_0ccb6c7d2925",
+        "news_ef1990156626"
+      ],
+      "status": "developing",
+      "summary": "中信证券针对历史最快市场调整推出系列应对方案，稳定市场运行预期",
+      "latestProgress": "2026年11月29日中信证券正式发布历史最快调整应对方案"
+    },
+    {
+      "eventId": "event_6e4b6fb8b203",
+      "clusterVersion": 2,
+      "title": "韩国股市剧烈震荡，救市基金规模或翻倍至20万亿韩元",
+      "firstSeenAt": "2026-11-22T12:40:06.425Z",
+      "lastSeenAt": "2026-11-30T15:28:28.442Z",
+      "latestItemPublishedAt": "2026-11-30T03:45:19.000Z",
+      "primaryItemId": "news_66ef9d73b72d",
+      "evidenceItemIds": [
+        "news_db6cc91a72e9",
+        "news_8dc3b3b3e42f",
+        "news_4d971130fec8",
+        "news_621bb95f012c",
+        "news_84a0f5d179d7",
+        "news_b811990f99e4",
+        "news_dc3ff277ebce",
+        "news_66ef9d73b72d",
+        "news_ff7da584f606",
+        "news_03ef82c5613a"
+      ],
+      "status": "developing",
+      "summary": "韩国股市剧烈震荡，救市基金规模或翻倍至20万亿韩元",
+      "latestProgress": "受稳定基金规模或翻倍消息提振，韩国股市大涨近4%"
+    },
+    {
+      "eventId": "event_029e2b2c5b46",
+      "clusterVersion": 2,
+      "title": "11月大跌后华尔街扎堆发布美股展望：2027年标普500最高看涨至8900点，AI周期持续性引分歧",
+      "firstSeenAt": "2026-11-30T08:16:57.568Z",
+      "lastSeenAt": "2026-11-30T15:28:28.442Z",
+      "latestItemPublishedAt": "2026-11-29T23:45:27.000Z",
+      "primaryItemId": "news_a7c6a98582ab",
+      "evidenceItemIds": [
+        "news_a7c6a98582ab",
+        "news_335e92c3a610"
+      ],
+      "status": "developing",
+      "summary": "11月美股大跌后华尔街扎堆发布2027年展望，标普500最高看涨至8900点，AI周期持续性引分歧",
+      "latestProgress": "2026年11月29日华尔街集中发布2027年美股展望，标普500最高看涨至8900点，AI周期持续性存分歧"
+    },
+    {
+      "eventId": "event_a4e16902c3cb",
+      "clusterVersion": 2,
+      "title": "周末要闻汇总：事关资本市场，国务院、央行、证监会最新部署来了",
+      "firstSeenAt": "2026-11-29T13:28:59.680Z",
+      "lastSeenAt": "2026-11-30T08:16:57.568Z",
+      "latestItemPublishedAt": "2026-11-29T08:05:40.000Z",
+      "primaryItemId": "news_c0f826e1c947",
+      "evidenceItemIds": [
+        "news_c0f826e1c947",
+        "news_a33371fe2012"
+      ],
+      "status": "developing",
+      "summary": "周末国务院、央行、证监会集中发布资本市场相关部署",
+      "latestProgress": "2026年11月29日多部门资本市场最新部署汇总发布"
     },
     {
       "eventId": "event_df92815718a0",

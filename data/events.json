@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-11-30T21:33:56.632Z",
+  "generatedAt": "2026-12-01T02:24:59.819Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
@@ -9,13 +9,10 @@
       "clusterVersion": 2,
       "title": "全球股市强势延续，美股存储走高，闪迪大涨10%，油涨金跌",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-11-30T21:33:56.632Z",
-      "latestItemPublishedAt": "2026-11-30T18:58:35.000Z",
+      "lastSeenAt": "2026-12-01T02:24:59.819Z",
+      "latestItemPublishedAt": "2026-12-01T00:04:18.000Z",
       "primaryItemId": "news_94ce4f27f3fa",
       "evidenceItemIds": [
-        "news_cb9e445ae73d",
-        "news_7850fd7694e7",
-        "news_0bdbfdd1ee65",
         "news_1fc89cc568d0",
         "news_30da4f49fc63",
         "news_9978c625decf",
@@ -62,7 +59,10 @@
         "news_3a3c65e0c4d1",
         "news_05c98c22dc4d",
         "news_73e3f952e100",
-        "news_a2e258dd5d71"
+        "news_a2e258dd5d71",
+        "news_bfff7c3c1d36",
+        "news_8ca9ae6420fc",
+        "news_40c066ef8fb3"
       ],
       "status": "developing",
       "summary": "11月美股散户个股净卖出创疫情以来最差，市场抄底力量明显减弱",
@@ -71,16 +71,12 @@
     {
       "eventId": "event_a3c5d0364922",
       "clusterVersion": 2,
-      "title": "A股放量回升，科创50指数站上60日线，跨年行情可期",
+      "title": "A股四大指数集体低开，生物制品、重组蛋白等板块逆势走强",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-11-30T21:33:56.632Z",
-      "latestItemPublishedAt": "2026-11-30T14:16:09.000Z",
-      "primaryItemId": "news_58dd97e9dd63",
+      "lastSeenAt": "2026-12-01T02:24:59.819Z",
+      "latestItemPublishedAt": "2026-12-01T01:34:05.000Z",
+      "primaryItemId": "news_ea7eed219b06",
       "evidenceItemIds": [
-        "news_ad6121da529e",
-        "news_466532c195e1",
-        "news_ef0128698514",
-        "news_a20c629d12f4",
         "news_08a3e2b72631",
         "news_47529134d306",
         "news_24d81b57b600",
@@ -126,7 +122,11 @@
         "news_8a6cecd5b320",
         "news_8f8116e7b5ba",
         "news_58dd97e9dd63",
-        "news_00c474c2c8b4"
+        "news_00c474c2c8b4",
+        "news_ea7eed219b06",
+        "news_7f04cf0722fe",
+        "news_8ffc8aa7ec50",
+        "news_49027862e0f5"
       ],
       "status": "developing",
       "summary": "Sand.ai发布视频模型MAGI-2，三家A股公司参与产业布局，带动A股科技板块走强。",
@@ -137,7 +137,7 @@
       "clusterVersion": 2,
       "title": "瑞银看涨白银至65美元：一旦美联储暂停加息，买家将重新入场",
       "firstSeenAt": "2026-11-06T07:06:11.933Z",
-      "lastSeenAt": "2026-11-30T21:33:56.632Z",
+      "lastSeenAt": "2026-12-01T02:24:59.819Z",
       "latestItemPublishedAt": "2026-11-30T11:44:35.000Z",
       "primaryItemId": "news_6382f6063f26",
       "evidenceItemIds": [
@@ -201,12 +201,10 @@
       "clusterVersion": 2,
       "title": "土耳其净外储告急，央行变相加息300基点，黄金储备再受关注",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-11-30T21:33:56.632Z",
-      "latestItemPublishedAt": "2026-11-30T13:46:36.000Z",
+      "lastSeenAt": "2026-12-01T02:24:59.819Z",
+      "latestItemPublishedAt": "2026-12-01T01:24:03.000Z",
       "primaryItemId": "news_bafb0dd24eb6",
       "evidenceItemIds": [
-        "news_6583c776c95f",
-        "news_0d1bd161627a",
         "news_beaa24fcbb19",
         "news_a32f5ef26e34",
         "news_ffdd35cbd4cb",
@@ -254,7 +252,9 @@
         "news_78857759f909",
         "news_2bb9eb774d67",
         "news_af96fbe7fbbd",
-        "news_bafb0dd24eb6"
+        "news_bafb0dd24eb6",
+        "news_dc2eda87746c",
+        "news_570c2bc358a1"
       ],
       "status": "developing",
       "summary": "2536家银行压力测试结果出炉，央行重点关注三类资产质量。",
@@ -263,59 +263,28 @@
     {
       "eventId": "event_3bfa4a358ded",
       "clusterVersion": 2,
-      "title": "美国商业银行风险事件再现，影响几何",
+      "title": "美国再现区域银行倒闭：59亿美元资产银行被接管，公寓贷款风险浮出水面",
       "firstSeenAt": "2026-11-29T07:29:06.203Z",
-      "lastSeenAt": "2026-11-30T21:33:56.632Z",
-      "latestItemPublishedAt": "2026-11-30T06:36:08.000Z",
-      "primaryItemId": "news_24bc7fb99d37",
+      "lastSeenAt": "2026-12-01T02:24:59.819Z",
+      "latestItemPublishedAt": "2026-11-30T22:43:07.000Z",
+      "primaryItemId": "news_468e03ce88a7",
       "evidenceItemIds": [
         "news_8e810ec44f9f",
         "news_36935d3c72eb",
-        "news_24bc7fb99d37"
+        "news_24bc7fb99d37",
+        "news_468e03ce88a7"
       ],
       "status": "developing",
       "summary": "美国联合忠诚银行被关闭，为两年多来美最大银行倒闭案，引发商业银行风险担忧。",
       "latestProgress": "美国商业银行风险事件再现，市场正评估其潜在影响。"
     },
     {
-      "eventId": "event_fba4c6fac1ef",
-      "clusterVersion": 2,
-      "title": "强烈暗示12月加息！日本央行行长警告“核心CPI或破3%”",
-      "firstSeenAt": "2026-11-30T08:16:57.568Z",
-      "lastSeenAt": "2026-11-30T21:33:56.632Z",
-      "latestItemPublishedAt": "2026-11-30T07:40:48.000Z",
-      "primaryItemId": "news_5e7bc9dfa5b8",
-      "evidenceItemIds": [
-        "news_5e7bc9dfa5b8",
-        "news_f5c651a70ce4"
-      ],
-      "status": "developing",
-      "summary": "日本央行行长强烈暗示12月加息，警告核心CPI或破3%",
-      "latestProgress": "日本央行行长称每次会议均将研判是否加息"
-    },
-    {
-      "eventId": "event_1eac40da9fa3",
-      "clusterVersion": 2,
-      "title": "机构：三季度全球电视出货量同比下滑5%，Mini LED渗透率翻倍至17%",
-      "firstSeenAt": "2026-11-30T08:16:57.568Z",
-      "lastSeenAt": "2026-11-30T21:33:56.632Z",
-      "latestItemPublishedAt": "2026-11-30T07:56:57.000Z",
-      "primaryItemId": "news_1a6db593fda8",
-      "evidenceItemIds": [
-        "news_1a6db593fda8",
-        "news_8f3c664d5318"
-      ],
-      "status": "developing",
-      "summary": "机构数据：今年三季度全球电视出货量同比降5%，MiniLED渗透率翻倍至17%",
-      "latestProgress": "Omdia于2026年11月30日发布三季度全球电视市场相关统计数据"
-    },
-    {
       "eventId": "event_afd95bcad936",
       "clusterVersion": 2,
       "title": "德国通胀放缓 但仍远高于欧洲央行2%目标",
       "firstSeenAt": "2026-11-18T13:08:32.597Z",
-      "lastSeenAt": "2026-11-30T21:33:56.632Z",
-      "latestItemPublishedAt": "2026-11-30T17:45:37.000Z",
+      "lastSeenAt": "2026-12-01T02:24:59.819Z",
+      "latestItemPublishedAt": "2026-12-01T01:56:12.000Z",
       "primaryItemId": "news_6688e1666911",
       "evidenceItemIds": [
         "news_3d2c9988f514",
@@ -340,7 +309,8 @@
         "news_2ee3c5453f4a",
         "news_cb393ecb835e",
         "news_6688e1666911",
-        "news_e4360e43c7f2"
+        "news_e4360e43c7f2",
+        "news_cdde821f6e3c"
       ],
       "status": "developing",
       "summary": "欧洲央行调查显示2026年10月欧元区通胀预期上升",
@@ -351,7 +321,7 @@
       "clusterVersion": 2,
       "title": "商务部：对部分腿式机器人相关物项实施出口管制",
       "firstSeenAt": "2026-11-30T15:28:28.442Z",
-      "lastSeenAt": "2026-11-30T21:33:56.632Z",
+      "lastSeenAt": "2026-12-01T02:24:59.819Z",
       "latestItemPublishedAt": "2026-11-30T12:31:03.000Z",
       "primaryItemId": "news_7c297d0de7a8",
       "evidenceItemIds": [
@@ -367,17 +337,12 @@
     {
       "eventId": "event_c68d651d4ff9",
       "clusterVersion": 2,
-      "title": "智通港股投资日志|11月30日",
+      "title": "港股异动 | 三环集团(06951)再涨近8% MLCC缺口预计将延续至明年上半年",
       "firstSeenAt": "2026-09-30T15:04:45.414Z",
-      "lastSeenAt": "2026-11-30T21:33:56.632Z",
-      "latestItemPublishedAt": "2026-11-30T13:20:19.000Z",
-      "primaryItemId": "news_c9e89fcf4759",
+      "lastSeenAt": "2026-12-01T02:24:59.819Z",
+      "latestItemPublishedAt": "2026-12-01T01:37:18.000Z",
+      "primaryItemId": "news_c0133c34a696",
       "evidenceItemIds": [
-        "news_c2c337957d86",
-        "news_70a52465a7ab",
-        "news_5549049535b5",
-        "news_b02e36fc300e",
-        "news_1558b077feec",
         "news_bf0baf839408",
         "news_77699488e837",
         "news_daf12f0b983a",
@@ -422,7 +387,12 @@
         "news_88c348843e75",
         "news_c9e89fcf4759",
         "news_8a18af1dc7ff",
-        "news_79a49c4321db"
+        "news_79a49c4321db",
+        "news_c0133c34a696",
+        "news_9c2fb856a887",
+        "news_0ee64b2fc7f7",
+        "news_61f92ef37a67",
+        "news_5d0e47f74239"
       ],
       "status": "developing",
       "summary": "智通财经发布11月30日港股投资日志，梳理当日港股投资相关要点",
@@ -433,7 +403,7 @@
       "clusterVersion": 2,
       "title": "商务部：对原产于日本、美国、韩国和马来西亚的进口聚苯硫醚继续征收反倾销税",
       "firstSeenAt": "2026-11-30T21:33:56.632Z",
-      "lastSeenAt": "2026-11-30T21:33:56.632Z",
+      "lastSeenAt": "2026-12-01T02:24:59.819Z",
       "latestItemPublishedAt": "2026-11-30T07:26:28.000Z",
       "primaryItemId": "news_173835e37bdc",
       "evidenceItemIds": [
@@ -443,6 +413,54 @@
       "status": "developing",
       "summary": "",
       "latestProgress": ""
+    },
+    {
+      "eventId": "event_24c2ea28647a",
+      "clusterVersion": 2,
+      "title": "“中科长空”完成数千万元天使轮融资",
+      "firstSeenAt": "2026-12-01T02:24:59.819Z",
+      "lastSeenAt": "2026-12-01T02:24:59.819Z",
+      "latestItemPublishedAt": "2026-12-01T01:30:57.000Z",
+      "primaryItemId": "news_07550b93b6dc",
+      "evidenceItemIds": [
+        "news_07550b93b6dc",
+        "news_7d5203c95622"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_fba4c6fac1ef",
+      "clusterVersion": 2,
+      "title": "强烈暗示12月加息！日本央行行长警告“核心CPI或破3%”",
+      "firstSeenAt": "2026-11-30T08:16:57.568Z",
+      "lastSeenAt": "2026-11-30T21:33:56.632Z",
+      "latestItemPublishedAt": "2026-11-30T07:40:48.000Z",
+      "primaryItemId": "news_5e7bc9dfa5b8",
+      "evidenceItemIds": [
+        "news_5e7bc9dfa5b8",
+        "news_f5c651a70ce4"
+      ],
+      "status": "developing",
+      "summary": "日本央行行长强烈暗示12月加息，警告核心CPI或破3%",
+      "latestProgress": "日本央行行长称每次会议均将研判是否加息"
+    },
+    {
+      "eventId": "event_1eac40da9fa3",
+      "clusterVersion": 2,
+      "title": "机构：三季度全球电视出货量同比下滑5%，Mini LED渗透率翻倍至17%",
+      "firstSeenAt": "2026-11-30T08:16:57.568Z",
+      "lastSeenAt": "2026-11-30T21:33:56.632Z",
+      "latestItemPublishedAt": "2026-11-30T07:56:57.000Z",
+      "primaryItemId": "news_1a6db593fda8",
+      "evidenceItemIds": [
+        "news_1a6db593fda8",
+        "news_8f3c664d5318"
+      ],
+      "status": "developing",
+      "summary": "机构数据：今年三季度全球电视出货量同比降5%，MiniLED渗透率翻倍至17%",
+      "latestProgress": "Omdia于2026年11月30日发布三季度全球电视市场相关统计数据"
     },
     {
       "eventId": "event_724b092c24ae",

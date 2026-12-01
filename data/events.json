@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-01T02:24:59.819Z",
+  "generatedAt": "2026-12-01T16:10:02.254Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
@@ -9,14 +9,10 @@
       "clusterVersion": 2,
       "title": "全球股市强势延续，美股存储走高，闪迪大涨10%，油涨金跌",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-12-01T02:24:59.819Z",
-      "latestItemPublishedAt": "2026-12-01T00:04:18.000Z",
+      "lastSeenAt": "2026-12-01T16:10:02.254Z",
+      "latestItemPublishedAt": "2026-12-01T00:03:16.000Z",
       "primaryItemId": "news_94ce4f27f3fa",
       "evidenceItemIds": [
-        "news_1fc89cc568d0",
-        "news_30da4f49fc63",
-        "news_9978c625decf",
-        "news_a7a1d6d147a7",
         "news_1a53096acfed",
         "news_d02d4b2c98d2",
         "news_6a9c47c70607",
@@ -62,25 +58,25 @@
         "news_a2e258dd5d71",
         "news_bfff7c3c1d36",
         "news_8ca9ae6420fc",
-        "news_40c066ef8fb3"
+        "news_40c066ef8fb3",
+        "news_38458d7fb5c4",
+        "news_ec66adec0f70",
+        "news_e3c7ce96cf03",
+        "news_c38e81d27794"
       ],
       "status": "developing",
-      "summary": "11月美股散户个股净卖出创疫情以来最差，市场抄底力量明显减弱",
-      "latestProgress": "最新研判显示纳指两次试探熊市边缘，超跌反弹后AI交易走向受关注"
+      "summary": "全球股市强势延续，美股存储走高，闪迪涨10%，油涨金跌，年末反弹预期升温",
+      "latestProgress": "美政府被曝曾考虑入股英伟达，美股三大股指集体高开，芯片股走强"
     },
     {
       "eventId": "event_a3c5d0364922",
       "clusterVersion": 2,
-      "title": "A股四大指数集体低开，生物制品、重组蛋白等板块逆势走强",
+      "title": "A股又现杠杆资金跑步入场，机构开始展望跨年行情",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-12-01T02:24:59.819Z",
-      "latestItemPublishedAt": "2026-12-01T01:34:05.000Z",
-      "primaryItemId": "news_ea7eed219b06",
+      "lastSeenAt": "2026-12-01T16:10:02.254Z",
+      "latestItemPublishedAt": "2026-12-01T13:06:14.000Z",
+      "primaryItemId": "news_35a7241f2e8c",
       "evidenceItemIds": [
-        "news_08a3e2b72631",
-        "news_47529134d306",
-        "news_24d81b57b600",
-        "news_3fc157c598c6",
         "news_749adb770f60",
         "news_90a43d126d7f",
         "news_58d98a0c4446",
@@ -126,22 +122,25 @@
         "news_ea7eed219b06",
         "news_7f04cf0722fe",
         "news_8ffc8aa7ec50",
-        "news_49027862e0f5"
+        "news_49027862e0f5",
+        "news_91c77e9bb3e6",
+        "news_ec9258d67dd0",
+        "news_35a7241f2e8c",
+        "news_348b5baa92a1"
       ],
       "status": "developing",
-      "summary": "Sand.ai发布视频模型MAGI-2，三家A股公司参与产业布局，带动A股科技板块走强。",
-      "latestProgress": "11月30日A股三大指数集体收涨，半导体板块领涨，相关概念股表现活跃。"
+      "summary": "A股杠杆资金跑步入场，机构展望跨年行情，生物医药等板块逆势走强。",
+      "latestProgress": "12月1日A股融资净买额创阶段新高，半导体板块获超百亿加仓。"
     },
     {
       "eventId": "event_9e320dba578d",
       "clusterVersion": 2,
-      "title": "瑞银看涨白银至65美元：一旦美联储暂停加息，买家将重新入场",
+      "title": "2020年以来首次转向，贝莱德看多美债：美联储加息空间或低于预期",
       "firstSeenAt": "2026-11-06T07:06:11.933Z",
-      "lastSeenAt": "2026-12-01T02:24:59.819Z",
-      "latestItemPublishedAt": "2026-11-30T11:44:35.000Z",
-      "primaryItemId": "news_6382f6063f26",
+      "lastSeenAt": "2026-12-01T16:10:02.254Z",
+      "latestItemPublishedAt": "2026-12-01T13:17:13.000Z",
+      "primaryItemId": "news_e8ef9223a8be",
       "evidenceItemIds": [
-        "news_1cdc132a325c",
         "news_68ff199885f0",
         "news_a9ce3d3de796",
         "news_1fed81f3d7e2",
@@ -190,18 +189,19 @@
         "news_41a32f2bdf54",
         "news_0d294410be14",
         "news_6382f6063f26",
-        "news_fccd6b04a019"
+        "news_fccd6b04a019",
+        "news_e8ef9223a8be"
       ],
       "status": "developing",
-      "summary": "通胀压力快速消退，有分析警告美联储12月加息是把顽固伪装成信誉。",
-      "latestProgress": "最新分析警告美联储12月若加息即是将顽固伪装成信誉。"
+      "summary": "贝莱德2020年以来首次转向看多美债，认为美联储加息空间或低于预期",
+      "latestProgress": "贝莱德2020年来首次转向看多美债，预计美联储加息空间低于预期"
     },
     {
       "eventId": "event_2cf716748ce1",
       "clusterVersion": 2,
       "title": "土耳其净外储告急，央行变相加息300基点，黄金储备再受关注",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-12-01T02:24:59.819Z",
+      "lastSeenAt": "2026-12-01T16:10:02.254Z",
       "latestItemPublishedAt": "2026-12-01T01:24:03.000Z",
       "primaryItemId": "news_bafb0dd24eb6",
       "evidenceItemIds": [
@@ -257,15 +257,15 @@
         "news_570c2bc358a1"
       ],
       "status": "developing",
-      "summary": "2536家银行压力测试结果出炉，央行重点关注三类资产质量。",
-      "latestProgress": "央行将依据测试结果针对性强化三类资产风险防控举措。"
+      "summary": "土耳其净外储告急，央行变相加息300基点，黄金储备再受关注",
+      "latestProgress": "2026年12月1日央行开展13970亿元隔夜逆回购操作，利率1.25%"
     },
     {
       "eventId": "event_3bfa4a358ded",
       "clusterVersion": 2,
       "title": "美国再现区域银行倒闭：59亿美元资产银行被接管，公寓贷款风险浮出水面",
       "firstSeenAt": "2026-11-29T07:29:06.203Z",
-      "lastSeenAt": "2026-12-01T02:24:59.819Z",
+      "lastSeenAt": "2026-12-01T16:10:02.254Z",
       "latestItemPublishedAt": "2026-11-30T22:43:07.000Z",
       "primaryItemId": "news_468e03ce88a7",
       "evidenceItemIds": [
@@ -275,17 +275,17 @@
         "news_468e03ce88a7"
       ],
       "status": "developing",
-      "summary": "美国联合忠诚银行被关闭，为两年多来美最大银行倒闭案，引发商业银行风险担忧。",
-      "latestProgress": "美国商业银行风险事件再现，市场正评估其潜在影响。"
+      "summary": "美国一资产59亿美元的区域银行倒闭被接管，公寓贷款风险随之暴露。",
+      "latestProgress": "目前该银行已被接管，正推进相关风险排查与资产处置工作。"
     },
     {
       "eventId": "event_afd95bcad936",
       "clusterVersion": 2,
-      "title": "德国通胀放缓 但仍远高于欧洲央行2%目标",
+      "title": "欧元区通胀五个月来首次降温，11月回落至3.7%，欧洲央行仍可能加息",
       "firstSeenAt": "2026-11-18T13:08:32.597Z",
-      "lastSeenAt": "2026-12-01T02:24:59.819Z",
-      "latestItemPublishedAt": "2026-12-01T01:56:12.000Z",
-      "primaryItemId": "news_6688e1666911",
+      "lastSeenAt": "2026-12-01T16:10:02.254Z",
+      "latestItemPublishedAt": "2026-12-01T14:28:42.000Z",
+      "primaryItemId": "news_f8eff220b8ff",
       "evidenceItemIds": [
         "news_3d2c9988f514",
         "news_6793eb6100ef",
@@ -310,42 +310,22 @@
         "news_cb393ecb835e",
         "news_6688e1666911",
         "news_e4360e43c7f2",
-        "news_cdde821f6e3c"
+        "news_cdde821f6e3c",
+        "news_f8eff220b8ff"
       ],
       "status": "developing",
-      "summary": "欧洲央行调查显示2026年10月欧元区通胀预期上升",
-      "latestProgress": "2026年11月27日欧洲央行公布该通胀预期调查结果"
-    },
-    {
-      "eventId": "event_77076cd37c95",
-      "clusterVersion": 2,
-      "title": "商务部：对部分腿式机器人相关物项实施出口管制",
-      "firstSeenAt": "2026-11-30T15:28:28.442Z",
-      "lastSeenAt": "2026-12-01T02:24:59.819Z",
-      "latestItemPublishedAt": "2026-11-30T12:31:03.000Z",
-      "primaryItemId": "news_7c297d0de7a8",
-      "evidenceItemIds": [
-        "news_7c297d0de7a8",
-        "news_3188d1bd44ae",
-        "news_eede4adecbc3",
-        "news_313e4c600995"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
+      "summary": "欧元区11月通胀五个月来首次回落至3.7%，仍远高于欧央行目标，欧央行仍可能加息",
+      "latestProgress": "12月1日欧元区11月通胀回落至3.7%，拉加德称欧央行仍可能加息"
     },
     {
       "eventId": "event_c68d651d4ff9",
       "clusterVersion": 2,
       "title": "港股异动 | 三环集团(06951)再涨近8% MLCC缺口预计将延续至明年上半年",
       "firstSeenAt": "2026-09-30T15:04:45.414Z",
-      "lastSeenAt": "2026-12-01T02:24:59.819Z",
-      "latestItemPublishedAt": "2026-12-01T01:37:18.000Z",
+      "lastSeenAt": "2026-12-01T16:10:02.254Z",
+      "latestItemPublishedAt": "2026-11-30T18:08:33.000Z",
       "primaryItemId": "news_c0133c34a696",
       "evidenceItemIds": [
-        "news_bf0baf839408",
-        "news_77699488e837",
-        "news_daf12f0b983a",
         "news_999e90ae2a03",
         "news_c89455df1e4c",
         "news_a444d34a114f",
@@ -392,11 +372,81 @@
         "news_9c2fb856a887",
         "news_0ee64b2fc7f7",
         "news_61f92ef37a67",
-        "news_5d0e47f74239"
+        "news_5d0e47f74239",
+        "news_e6193984bfa3",
+        "news_550d053c120b",
+        "news_096b0beddd56"
       ],
       "status": "developing",
-      "summary": "智通财经发布11月30日港股投资日志，梳理当日港股投资相关要点",
-      "latestProgress": "该投资日志已于11月29日发布，可供投资者参考港股相关动态"
+      "summary": "2026年11月30日至12月1日多只港股异动，覆盖科技、医药、出行等多领域，个股涨幅亮眼。",
+      "latestProgress": "康方生物港股一度大涨逾60%，抗肿瘤药物临床数据好于预期。"
+    },
+    {
+      "eventId": "event_24c2ea28647a",
+      "clusterVersion": 2,
+      "title": "“中科长空”完成数千万元天使轮融资",
+      "firstSeenAt": "2026-12-01T02:24:59.819Z",
+      "lastSeenAt": "2026-12-01T16:10:02.254Z",
+      "latestItemPublishedAt": "2026-12-01T01:30:57.000Z",
+      "primaryItemId": "news_07550b93b6dc",
+      "evidenceItemIds": [
+        "news_07550b93b6dc",
+        "news_7d5203c95622"
+      ],
+      "status": "developing",
+      "summary": "“中科长空”完成数千万元天使轮融资",
+      "latestProgress": "本轮融资将用于核心技术研发与产能建设"
+    },
+    {
+      "eventId": "event_029e2b2c5b46",
+      "clusterVersion": 2,
+      "title": "11月大跌后华尔街扎堆发布美股展望：2027年标普500最高看涨至8900点，AI周期持续性引分歧",
+      "firstSeenAt": "2026-11-30T08:16:57.568Z",
+      "lastSeenAt": "2026-12-01T16:10:02.254Z",
+      "latestItemPublishedAt": "2026-12-01T15:20:48.000Z",
+      "primaryItemId": "news_a7c6a98582ab",
+      "evidenceItemIds": [
+        "news_a7c6a98582ab",
+        "news_335e92c3a610",
+        "news_57e2df5f62a9"
+      ],
+      "status": "developing",
+      "summary": "11月美股大跌后华尔街扎堆发布展望，2027年标普500最高看涨至8900点，AI周期持续性引分歧。",
+      "latestProgress": "12月1日美股三大股指涨跌互现，道指微跌，标普纳指小幅上涨。"
+    },
+    {
+      "eventId": "event_ac05e6d8bcdc",
+      "clusterVersion": 2,
+      "title": "DeepSeek 开源生产级昇腾推理代码：国产算力换挡提速",
+      "firstSeenAt": "2026-12-01T16:10:02.254Z",
+      "lastSeenAt": "2026-12-01T16:10:02.254Z",
+      "latestItemPublishedAt": "2026-12-01T12:36:24.000Z",
+      "primaryItemId": "news_c30a2e8a018b",
+      "evidenceItemIds": [
+        "news_c30a2e8a018b",
+        "news_bf96e2f9d329"
+      ],
+      "status": "developing",
+      "summary": "DeepSeek开源生产级昇腾推理代码，助力国产算力换挡提速。",
+      "latestProgress": "DeepSeek正式发布适配昇腾的生产级开源推理代码，加速国产算力落地。"
+    },
+    {
+      "eventId": "event_77076cd37c95",
+      "clusterVersion": 2,
+      "title": "商务部：对部分腿式机器人相关物项实施出口管制",
+      "firstSeenAt": "2026-11-30T15:28:28.442Z",
+      "lastSeenAt": "2026-12-01T02:24:59.819Z",
+      "latestItemPublishedAt": "2026-11-30T12:31:03.000Z",
+      "primaryItemId": "news_7c297d0de7a8",
+      "evidenceItemIds": [
+        "news_7c297d0de7a8",
+        "news_3188d1bd44ae",
+        "news_eede4adecbc3",
+        "news_313e4c600995"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
     },
     {
       "eventId": "event_c55747f47295",
@@ -409,22 +459,6 @@
       "evidenceItemIds": [
         "news_173835e37bdc",
         "news_cf920d26ed65"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_24c2ea28647a",
-      "clusterVersion": 2,
-      "title": "“中科长空”完成数千万元天使轮融资",
-      "firstSeenAt": "2026-12-01T02:24:59.819Z",
-      "lastSeenAt": "2026-12-01T02:24:59.819Z",
-      "latestItemPublishedAt": "2026-12-01T01:30:57.000Z",
-      "primaryItemId": "news_07550b93b6dc",
-      "evidenceItemIds": [
-        "news_07550b93b6dc",
-        "news_7d5203c95622"
       ],
       "status": "developing",
       "summary": "",
@@ -503,22 +537,6 @@
       "status": "developing",
       "summary": "韩国股市剧烈震荡，救市基金规模或翻倍至20万亿韩元",
       "latestProgress": "受稳定基金规模或翻倍消息提振，韩国股市大涨近4%"
-    },
-    {
-      "eventId": "event_029e2b2c5b46",
-      "clusterVersion": 2,
-      "title": "11月大跌后华尔街扎堆发布美股展望：2027年标普500最高看涨至8900点，AI周期持续性引分歧",
-      "firstSeenAt": "2026-11-30T08:16:57.568Z",
-      "lastSeenAt": "2026-11-30T15:28:28.442Z",
-      "latestItemPublishedAt": "2026-11-29T23:45:27.000Z",
-      "primaryItemId": "news_a7c6a98582ab",
-      "evidenceItemIds": [
-        "news_a7c6a98582ab",
-        "news_335e92c3a610"
-      ],
-      "status": "developing",
-      "summary": "11月美股大跌后华尔街扎堆发布2027年展望，标普500最高看涨至8900点，AI周期持续性引分歧",
-      "latestProgress": "2026年11月29日华尔街集中发布2027年美股展望，标普500最高看涨至8900点，AI周期持续性存分歧"
     },
     {
       "eventId": "event_a4e16902c3cb",
@@ -1702,8 +1720,8 @@
         "news_2e2e3f034ef1"
       ],
       "status": "developing",
-      "summary": "中国证监会新闻发言人就市场关切问题答记者问，传递监管政策导向",
-      "latestProgress": "2026年11月17日证监会新闻发言人完成记者问询回应工作"
+      "summary": "中国证监会新闻发言人出席答记者问，回应市场关切问题",
+      "latestProgress": "2026年11月17日中国证监会新闻发言人已完成答记者问，回应市场关切"
     },
     {
       "eventId": "event_36735390d58b",

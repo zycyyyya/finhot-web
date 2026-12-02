@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-02T05:57:00.774Z",
+  "generatedAt": "2026-12-02T10:58:21.700Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
@@ -9,13 +9,10 @@
       "clusterVersion": 2,
       "title": "科技股大抛售后，“全球最大资管”转向看涨美股",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-12-02T05:57:00.774Z",
-      "latestItemPublishedAt": "2026-12-02T03:14:07.000Z",
+      "lastSeenAt": "2026-12-02T10:58:21.700Z",
+      "latestItemPublishedAt": "2026-12-02T08:18:02.000Z",
       "primaryItemId": "news_f39784ca83b3",
       "evidenceItemIds": [
-        "news_51f874cdc341",
-        "news_2864163cdfa8",
-        "news_751f9e97e4d7",
         "news_31a54a25dab0",
         "news_a8c0e1b9b893",
         "news_11c668ca0587",
@@ -62,7 +59,10 @@
         "news_f39784ca83b3",
         "news_536093394236",
         "news_5157a91d1eec",
-        "news_c3258e4a2285"
+        "news_c3258e4a2285",
+        "news_11b09244aeb6",
+        "news_da874b7b176b",
+        "news_a3b8fe74abf6"
       ],
       "status": "developing",
       "summary": "全球股市强势延续，美股存储走高，闪迪涨10%，油涨金跌，年末反弹预期升温",
@@ -71,14 +71,12 @@
     {
       "eventId": "event_a3c5d0364922",
       "clusterVersion": 2,
-      "title": "【量化观察】A股高质量因子量化策略月报（2026年11月）",
+      "title": "A股三大股指震荡回落，创业板早盘涨超1%后翻绿，太空算力、AI安全爆发，恒科指、恒指均跌超1%，科网股走低",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-12-02T05:57:00.774Z",
-      "latestItemPublishedAt": "2026-12-02T04:03:02.000Z",
-      "primaryItemId": "news_ec9258d67dd0",
+      "lastSeenAt": "2026-12-02T10:58:21.700Z",
+      "latestItemPublishedAt": "2026-12-02T09:35:24.000Z",
+      "primaryItemId": "news_16947a6875ac",
       "evidenceItemIds": [
-        "news_1e844639d6b4",
-        "news_e626cf80009f",
         "news_c98253586a05",
         "news_06668c83df15",
         "news_0e44ee3a51c0",
@@ -126,7 +124,9 @@
         "news_16947a6875ac",
         "news_9a9d5563e13c",
         "news_260ce475dea8",
-        "news_fc617e2ca19a"
+        "news_fc617e2ca19a",
+        "news_1be1ebfcd58c",
+        "news_aa71e865e8ed"
       ],
       "status": "developing",
       "summary": "A股杠杆资金跑步入场，机构展望跨年行情，生物医药等板块逆势走强。",
@@ -137,7 +137,7 @@
       "clusterVersion": 2,
       "title": "2020年以来首次转向，贝莱德看多美债：美联储加息空间或低于预期",
       "firstSeenAt": "2026-11-06T07:06:11.933Z",
-      "lastSeenAt": "2026-12-02T05:57:00.774Z",
+      "lastSeenAt": "2026-12-02T10:58:21.700Z",
       "latestItemPublishedAt": "2026-12-02T02:34:48.000Z",
       "primaryItemId": "news_e8ef9223a8be",
       "evidenceItemIds": [
@@ -197,55 +197,14 @@
       "latestProgress": "贝莱德2020年来首次转向看多美债，预计美联储加息空间低于预期"
     },
     {
-      "eventId": "event_afd95bcad936",
-      "clusterVersion": 2,
-      "title": "欧元区通胀五个月来首次降温，11月回落至3.7%，欧洲央行仍可能加息",
-      "firstSeenAt": "2026-11-18T13:08:32.597Z",
-      "lastSeenAt": "2026-12-02T05:57:00.774Z",
-      "latestItemPublishedAt": "2026-12-01T14:28:42.000Z",
-      "primaryItemId": "news_f8eff220b8ff",
-      "evidenceItemIds": [
-        "news_3d2c9988f514",
-        "news_6793eb6100ef",
-        "news_cf8282c9f1c1",
-        "news_add32f1d16d6",
-        "news_0930c31f05ae",
-        "news_3b8f996961f6",
-        "news_48567d3aa7f4",
-        "news_cd26c971edc6",
-        "news_f77ff13b7518",
-        "news_e6f4d8e4e562",
-        "news_974c5715e9a3",
-        "news_c7a15a139cb2",
-        "news_c450fa57723a",
-        "news_f4a1a4fca580",
-        "news_7b49dbe25f10",
-        "news_f91d9eff1613",
-        "news_51e250b00159",
-        "news_b178dd20dc9b",
-        "news_2ed3a27b6a8e",
-        "news_2ee3c5453f4a",
-        "news_cb393ecb835e",
-        "news_6688e1666911",
-        "news_e4360e43c7f2",
-        "news_cdde821f6e3c",
-        "news_f8eff220b8ff",
-        "news_ddf4f9fdc93e"
-      ],
-      "status": "developing",
-      "summary": "欧元区11月通胀五个月来首次回落至3.7%，仍远高于欧央行目标，欧央行仍可能加息",
-      "latestProgress": "12月1日欧元区11月通胀回落至3.7%，拉加德称欧央行仍可能加息"
-    },
-    {
       "eventId": "event_c68d651d4ff9",
       "clusterVersion": 2,
       "title": "蔚来港股大跌超10%",
       "firstSeenAt": "2026-09-30T15:04:45.414Z",
-      "lastSeenAt": "2026-12-02T05:57:00.774Z",
-      "latestItemPublishedAt": "2026-12-02T02:37:21.000Z",
+      "lastSeenAt": "2026-12-02T10:58:21.700Z",
+      "latestItemPublishedAt": "2026-12-02T08:37:02.000Z",
       "primaryItemId": "news_0dcd1b58a1e8",
       "evidenceItemIds": [
-        "news_a444d34a114f",
         "news_e704aa556d71",
         "news_005f9021c363",
         "news_759f8053ca0c",
@@ -294,51 +253,19 @@
         "news_550d053c120b",
         "news_096b0beddd56",
         "news_0dcd1b58a1e8",
-        "news_a260ca6f7bbd"
+        "news_a260ca6f7bbd",
+        "news_ec52ede10493"
       ],
       "status": "developing",
       "summary": "2026年11月30日至12月1日多只港股异动，覆盖科技、医药、出行等多领域，个股涨幅亮眼。",
       "latestProgress": "康方生物港股一度大涨逾60%，抗肿瘤药物临床数据好于预期。"
     },
     {
-      "eventId": "event_029e2b2c5b46",
-      "clusterVersion": 2,
-      "title": "11月大跌后华尔街扎堆发布美股展望：2027年标普500最高看涨至8900点，AI周期持续性引分歧",
-      "firstSeenAt": "2026-11-30T08:16:57.568Z",
-      "lastSeenAt": "2026-12-02T05:57:00.774Z",
-      "latestItemPublishedAt": "2026-12-01T15:20:48.000Z",
-      "primaryItemId": "news_a7c6a98582ab",
-      "evidenceItemIds": [
-        "news_a7c6a98582ab",
-        "news_335e92c3a610",
-        "news_57e2df5f62a9"
-      ],
-      "status": "developing",
-      "summary": "11月美股大跌后华尔街扎堆发布展望，2027年标普500最高看涨至8900点，AI周期持续性引分歧。",
-      "latestProgress": "12月1日美股三大股指涨跌互现，道指微跌，标普纳指小幅上涨。"
-    },
-    {
-      "eventId": "event_ac05e6d8bcdc",
-      "clusterVersion": 2,
-      "title": "DeepSeek 开源生产级昇腾推理代码：国产算力换挡提速",
-      "firstSeenAt": "2026-12-01T16:10:02.254Z",
-      "lastSeenAt": "2026-12-02T05:57:00.774Z",
-      "latestItemPublishedAt": "2026-12-01T12:36:24.000Z",
-      "primaryItemId": "news_c30a2e8a018b",
-      "evidenceItemIds": [
-        "news_c30a2e8a018b",
-        "news_bf96e2f9d329"
-      ],
-      "status": "developing",
-      "summary": "DeepSeek开源生产级昇腾推理代码，助力国产算力换挡提速。",
-      "latestProgress": "DeepSeek正式发布适配昇腾的生产级开源推理代码，加速国产算力落地。"
-    },
-    {
       "eventId": "event_4e149a8eee67",
       "clusterVersion": 2,
       "title": "财联社12月2日电，周二（12月1日），美联储隔夜逆回购协议（RRP）使用规模为5.7亿美元。",
       "firstSeenAt": "2026-12-01T22:38:50.902Z",
-      "lastSeenAt": "2026-12-02T05:57:00.774Z",
+      "lastSeenAt": "2026-12-02T10:58:21.700Z",
       "latestItemPublishedAt": "2026-12-01T18:18:00.000Z",
       "primaryItemId": "news_a416c66e7895",
       "evidenceItemIds": [
@@ -352,14 +279,12 @@
     {
       "eventId": "event_2cf716748ce1",
       "clusterVersion": 2,
-      "title": "韩国11月CPI创7个月新低，核心CPI持续高于韩国央行目标",
+      "title": "韩国AI相关出口额3年激增约305%，韩国央行为何“泼冷水”",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-12-02T05:57:00.774Z",
-      "latestItemPublishedAt": "2026-12-02T04:57:14.000Z",
-      "primaryItemId": "news_cbcb28f9c320",
+      "lastSeenAt": "2026-12-02T10:58:21.700Z",
+      "latestItemPublishedAt": "2026-12-02T10:12:58.000Z",
+      "primaryItemId": "news_a4ba593b552d",
       "evidenceItemIds": [
-        "news_ffdd35cbd4cb",
-        "news_71ca786aee5a",
         "news_0c0f31cb4fb7",
         "news_7da1ff89010c",
         "news_60ec54146c4c",
@@ -407,7 +332,9 @@
         "news_dc2eda87746c",
         "news_570c2bc358a1",
         "news_cbcb28f9c320",
-        "news_23a42a6f0b7a"
+        "news_23a42a6f0b7a",
+        "news_a4ba593b552d",
+        "news_f277a8765ef1"
       ],
       "status": "developing",
       "summary": "土耳其净外储告急，央行变相加息300基点，黄金储备再受关注",
@@ -418,7 +345,7 @@
       "clusterVersion": 2,
       "title": "【华尔街原声】美国银行CEO追忆巴菲特：50亿美元投资如何一日敲定",
       "firstSeenAt": "2026-11-29T07:29:06.203Z",
-      "lastSeenAt": "2026-12-02T05:57:00.774Z",
+      "lastSeenAt": "2026-12-02T10:58:21.700Z",
       "latestItemPublishedAt": "2026-12-02T03:25:37.000Z",
       "primaryItemId": "news_aa63b3202637",
       "evidenceItemIds": [
@@ -437,7 +364,7 @@
       "clusterVersion": 2,
       "title": "华尔街见闻早餐FM-Radio | 2026年12月2日",
       "firstSeenAt": "2026-12-02T05:57:00.774Z",
-      "lastSeenAt": "2026-12-02T05:57:00.774Z",
+      "lastSeenAt": "2026-12-02T10:58:21.700Z",
       "latestItemPublishedAt": "2026-12-01T23:22:26.000Z",
       "primaryItemId": "news_51561964635b",
       "evidenceItemIds": [
@@ -453,7 +380,7 @@
       "clusterVersion": 2,
       "title": "电子布12月涨价落地 产业链上市公司回应",
       "firstSeenAt": "2026-12-02T05:57:00.774Z",
-      "lastSeenAt": "2026-12-02T05:57:00.774Z",
+      "lastSeenAt": "2026-12-02T10:58:21.700Z",
       "latestItemPublishedAt": "2026-12-02T05:06:14.000Z",
       "primaryItemId": "news_d4a41db8ceb5",
       "evidenceItemIds": [
@@ -463,6 +390,143 @@
       "status": "developing",
       "summary": "",
       "latestProgress": ""
+    },
+    {
+      "eventId": "event_95683ab45dc4",
+      "clusterVersion": 2,
+      "title": "美联储“明年底开启降息”？有交易员下重注",
+      "firstSeenAt": "2026-12-02T10:58:21.700Z",
+      "lastSeenAt": "2026-12-02T10:58:21.700Z",
+      "latestItemPublishedAt": "2026-12-02T06:45:42.000Z",
+      "primaryItemId": "news_c55cbc0a4ec0",
+      "evidenceItemIds": [
+        "news_c55cbc0a4ec0",
+        "news_b8c09db7e6a9"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_ab95bf3c231e",
+      "clusterVersion": 2,
+      "title": "禾迈股份：拟1亿元—2亿元回购公司股份",
+      "firstSeenAt": "2026-12-02T10:58:21.700Z",
+      "lastSeenAt": "2026-12-02T10:58:21.700Z",
+      "latestItemPublishedAt": "2026-12-02T10:29:02.000Z",
+      "primaryItemId": "news_3bb7e4726dbc",
+      "evidenceItemIds": [
+        "news_3bb7e4726dbc",
+        "news_f19496624927"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_1081037b84fa",
+      "clusterVersion": 2,
+      "title": "凯尔达：董事长提议公司1亿元—1.5亿元回购股份",
+      "firstSeenAt": "2026-12-02T10:58:21.700Z",
+      "lastSeenAt": "2026-12-02T10:58:21.700Z",
+      "latestItemPublishedAt": "2026-12-02T09:47:47.000Z",
+      "primaryItemId": "news_38f851889507",
+      "evidenceItemIds": [
+        "news_38f851889507",
+        "news_afbe816157f3"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_4124591d8075",
+      "clusterVersion": 2,
+      "title": "德力股份(002571.SZ)：涉嫌未按规定暂停证券交易 主要股东锦江集团被中国证监会立案",
+      "firstSeenAt": "2026-12-02T10:58:21.700Z",
+      "lastSeenAt": "2026-12-02T10:58:21.700Z",
+      "latestItemPublishedAt": "2026-12-02T09:26:38.000Z",
+      "primaryItemId": "news_ffa0187756eb",
+      "evidenceItemIds": [
+        "news_ffa0187756eb",
+        "news_c2d7df00f046"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_afd95bcad936",
+      "clusterVersion": 2,
+      "title": "欧元区通胀五个月来首次降温，11月回落至3.7%，欧洲央行仍可能加息",
+      "firstSeenAt": "2026-11-18T13:08:32.597Z",
+      "lastSeenAt": "2026-12-02T05:57:00.774Z",
+      "latestItemPublishedAt": "2026-12-01T14:28:42.000Z",
+      "primaryItemId": "news_f8eff220b8ff",
+      "evidenceItemIds": [
+        "news_3d2c9988f514",
+        "news_6793eb6100ef",
+        "news_cf8282c9f1c1",
+        "news_add32f1d16d6",
+        "news_0930c31f05ae",
+        "news_3b8f996961f6",
+        "news_48567d3aa7f4",
+        "news_cd26c971edc6",
+        "news_f77ff13b7518",
+        "news_e6f4d8e4e562",
+        "news_974c5715e9a3",
+        "news_c7a15a139cb2",
+        "news_c450fa57723a",
+        "news_f4a1a4fca580",
+        "news_7b49dbe25f10",
+        "news_f91d9eff1613",
+        "news_51e250b00159",
+        "news_b178dd20dc9b",
+        "news_2ed3a27b6a8e",
+        "news_2ee3c5453f4a",
+        "news_cb393ecb835e",
+        "news_6688e1666911",
+        "news_e4360e43c7f2",
+        "news_cdde821f6e3c",
+        "news_f8eff220b8ff",
+        "news_ddf4f9fdc93e"
+      ],
+      "status": "developing",
+      "summary": "欧元区11月通胀五个月来首次回落至3.7%，仍远高于欧央行目标，欧央行仍可能加息",
+      "latestProgress": "12月1日欧元区11月通胀回落至3.7%，拉加德称欧央行仍可能加息"
+    },
+    {
+      "eventId": "event_029e2b2c5b46",
+      "clusterVersion": 2,
+      "title": "11月大跌后华尔街扎堆发布美股展望：2027年标普500最高看涨至8900点，AI周期持续性引分歧",
+      "firstSeenAt": "2026-11-30T08:16:57.568Z",
+      "lastSeenAt": "2026-12-02T05:57:00.774Z",
+      "latestItemPublishedAt": "2026-12-01T15:20:48.000Z",
+      "primaryItemId": "news_a7c6a98582ab",
+      "evidenceItemIds": [
+        "news_a7c6a98582ab",
+        "news_335e92c3a610",
+        "news_57e2df5f62a9"
+      ],
+      "status": "developing",
+      "summary": "11月美股大跌后华尔街扎堆发布展望，2027年标普500最高看涨至8900点，AI周期持续性引分歧。",
+      "latestProgress": "12月1日美股三大股指涨跌互现，道指微跌，标普纳指小幅上涨。"
+    },
+    {
+      "eventId": "event_ac05e6d8bcdc",
+      "clusterVersion": 2,
+      "title": "DeepSeek 开源生产级昇腾推理代码：国产算力换挡提速",
+      "firstSeenAt": "2026-12-01T16:10:02.254Z",
+      "lastSeenAt": "2026-12-02T05:57:00.774Z",
+      "latestItemPublishedAt": "2026-12-01T12:36:24.000Z",
+      "primaryItemId": "news_c30a2e8a018b",
+      "evidenceItemIds": [
+        "news_c30a2e8a018b",
+        "news_bf96e2f9d329"
+      ],
+      "status": "developing",
+      "summary": "DeepSeek开源生产级昇腾推理代码，助力国产算力换挡提速。",
+      "latestProgress": "DeepSeek正式发布适配昇腾的生产级开源推理代码，加速国产算力落地。"
     },
     {
       "eventId": "event_24c2ea28647a",

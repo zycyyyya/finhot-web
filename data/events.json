@@ -1,22 +1,18 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-01T22:38:50.902Z",
+  "generatedAt": "2026-12-02T05:57:00.774Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
     {
       "eventId": "event_f101880ef7bc",
       "clusterVersion": 2,
-      "title": "美政府被曝曾考虑入股英伟达！美股三大股指集体高开，芯片股走强",
+      "title": "科技股大抛售后，“全球最大资管”转向看涨美股",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-12-01T22:38:50.902Z",
-      "latestItemPublishedAt": "2026-12-01T22:25:05.000Z",
-      "primaryItemId": "news_e3c7ce96cf03",
+      "lastSeenAt": "2026-12-02T05:57:00.774Z",
+      "latestItemPublishedAt": "2026-12-02T03:14:07.000Z",
+      "primaryItemId": "news_f39784ca83b3",
       "evidenceItemIds": [
-        "news_6a9c47c70607",
-        "news_c22d809ce280",
-        "news_0dcdb5c3bc2d",
-        "news_802c164f0c40",
         "news_51f874cdc341",
         "news_2864163cdfa8",
         "news_751f9e97e4d7",
@@ -62,7 +58,11 @@
         "news_e3c7ce96cf03",
         "news_c38e81d27794",
         "news_611a0834fba9",
-        "news_5dcf4ec5de6e"
+        "news_5dcf4ec5de6e",
+        "news_f39784ca83b3",
+        "news_536093394236",
+        "news_5157a91d1eec",
+        "news_c3258e4a2285"
       ],
       "status": "developing",
       "summary": "全球股市强势延续，美股存储走高，闪迪涨10%，油涨金跌，年末反弹预期升温",
@@ -73,14 +73,10 @@
       "clusterVersion": 2,
       "title": "【量化观察】A股高质量因子量化策略月报（2026年11月）",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-12-01T22:38:50.902Z",
-      "latestItemPublishedAt": "2026-12-01T13:06:14.000Z",
+      "lastSeenAt": "2026-12-02T05:57:00.774Z",
+      "latestItemPublishedAt": "2026-12-02T04:03:02.000Z",
       "primaryItemId": "news_ec9258d67dd0",
       "evidenceItemIds": [
-        "news_749adb770f60",
-        "news_90a43d126d7f",
-        "news_58d98a0c4446",
-        "news_6e8e597a7eae",
         "news_1e844639d6b4",
         "news_e626cf80009f",
         "news_c98253586a05",
@@ -126,7 +122,11 @@
         "news_91c77e9bb3e6",
         "news_ec9258d67dd0",
         "news_35a7241f2e8c",
-        "news_348b5baa92a1"
+        "news_348b5baa92a1",
+        "news_16947a6875ac",
+        "news_9a9d5563e13c",
+        "news_260ce475dea8",
+        "news_fc617e2ca19a"
       ],
       "status": "developing",
       "summary": "A股杠杆资金跑步入场，机构展望跨年行情，生物医药等板块逆势走强。",
@@ -137,12 +137,10 @@
       "clusterVersion": 2,
       "title": "2020年以来首次转向，贝莱德看多美债：美联储加息空间或低于预期",
       "firstSeenAt": "2026-11-06T07:06:11.933Z",
-      "lastSeenAt": "2026-12-01T22:38:50.902Z",
-      "latestItemPublishedAt": "2026-12-01T13:17:13.000Z",
+      "lastSeenAt": "2026-12-02T05:57:00.774Z",
+      "latestItemPublishedAt": "2026-12-02T02:34:48.000Z",
       "primaryItemId": "news_e8ef9223a8be",
       "evidenceItemIds": [
-        "news_68ff199885f0",
-        "news_a9ce3d3de796",
         "news_1fed81f3d7e2",
         "news_547e35f53fc0",
         "news_56e6350b7ece",
@@ -190,7 +188,9 @@
         "news_0d294410be14",
         "news_6382f6063f26",
         "news_fccd6b04a019",
-        "news_e8ef9223a8be"
+        "news_e8ef9223a8be",
+        "news_68886379ce8d",
+        "news_f303dc4cb0f6"
       ],
       "status": "developing",
       "summary": "贝莱德2020年以来首次转向看多美债，认为美联储加息空间或低于预期",
@@ -201,7 +201,7 @@
       "clusterVersion": 2,
       "title": "欧元区通胀五个月来首次降温，11月回落至3.7%，欧洲央行仍可能加息",
       "firstSeenAt": "2026-11-18T13:08:32.597Z",
-      "lastSeenAt": "2026-12-01T22:38:50.902Z",
+      "lastSeenAt": "2026-12-02T05:57:00.774Z",
       "latestItemPublishedAt": "2026-12-01T14:28:42.000Z",
       "primaryItemId": "news_f8eff220b8ff",
       "evidenceItemIds": [
@@ -239,14 +239,12 @@
     {
       "eventId": "event_c68d651d4ff9",
       "clusterVersion": 2,
-      "title": "港股异动 | 曹操出行(02643)早盘涨超8% 与拉斯海玛交通管理局达成战略合作 进一步推进Robotaxi项目出海",
+      "title": "蔚来港股大跌超10%",
       "firstSeenAt": "2026-09-30T15:04:45.414Z",
-      "lastSeenAt": "2026-12-01T22:38:50.902Z",
-      "latestItemPublishedAt": "2026-12-01T13:45:52.000Z",
-      "primaryItemId": "news_5d0e47f74239",
+      "lastSeenAt": "2026-12-02T05:57:00.774Z",
+      "latestItemPublishedAt": "2026-12-02T02:37:21.000Z",
+      "primaryItemId": "news_0dcd1b58a1e8",
       "evidenceItemIds": [
-        "news_999e90ae2a03",
-        "news_c89455df1e4c",
         "news_a444d34a114f",
         "news_e704aa556d71",
         "news_005f9021c363",
@@ -294,34 +292,20 @@
         "news_5d0e47f74239",
         "news_e6193984bfa3",
         "news_550d053c120b",
-        "news_096b0beddd56"
+        "news_096b0beddd56",
+        "news_0dcd1b58a1e8",
+        "news_a260ca6f7bbd"
       ],
       "status": "developing",
       "summary": "2026年11月30日至12月1日多只港股异动，覆盖科技、医药、出行等多领域，个股涨幅亮眼。",
       "latestProgress": "康方生物港股一度大涨逾60%，抗肿瘤药物临床数据好于预期。"
     },
     {
-      "eventId": "event_24c2ea28647a",
-      "clusterVersion": 2,
-      "title": "“中科长空”完成数千万元天使轮融资",
-      "firstSeenAt": "2026-12-01T02:24:59.819Z",
-      "lastSeenAt": "2026-12-01T22:38:50.902Z",
-      "latestItemPublishedAt": "2026-12-01T01:30:57.000Z",
-      "primaryItemId": "news_07550b93b6dc",
-      "evidenceItemIds": [
-        "news_07550b93b6dc",
-        "news_7d5203c95622"
-      ],
-      "status": "developing",
-      "summary": "“中科长空”完成数千万元天使轮融资",
-      "latestProgress": "本轮融资将用于核心技术研发与产能建设"
-    },
-    {
       "eventId": "event_029e2b2c5b46",
       "clusterVersion": 2,
       "title": "11月大跌后华尔街扎堆发布美股展望：2027年标普500最高看涨至8900点，AI周期持续性引分歧",
       "firstSeenAt": "2026-11-30T08:16:57.568Z",
-      "lastSeenAt": "2026-12-01T22:38:50.902Z",
+      "lastSeenAt": "2026-12-02T05:57:00.774Z",
       "latestItemPublishedAt": "2026-12-01T15:20:48.000Z",
       "primaryItemId": "news_a7c6a98582ab",
       "evidenceItemIds": [
@@ -338,7 +322,7 @@
       "clusterVersion": 2,
       "title": "DeepSeek 开源生产级昇腾推理代码：国产算力换挡提速",
       "firstSeenAt": "2026-12-01T16:10:02.254Z",
-      "lastSeenAt": "2026-12-01T22:38:50.902Z",
+      "lastSeenAt": "2026-12-02T05:57:00.774Z",
       "latestItemPublishedAt": "2026-12-01T12:36:24.000Z",
       "primaryItemId": "news_c30a2e8a018b",
       "evidenceItemIds": [
@@ -354,7 +338,7 @@
       "clusterVersion": 2,
       "title": "财联社12月2日电，周二（12月1日），美联储隔夜逆回购协议（RRP）使用规模为5.7亿美元。",
       "firstSeenAt": "2026-12-01T22:38:50.902Z",
-      "lastSeenAt": "2026-12-01T22:38:50.902Z",
+      "lastSeenAt": "2026-12-02T05:57:00.774Z",
       "latestItemPublishedAt": "2026-12-01T18:18:00.000Z",
       "primaryItemId": "news_a416c66e7895",
       "evidenceItemIds": [
@@ -368,14 +352,12 @@
     {
       "eventId": "event_2cf716748ce1",
       "clusterVersion": 2,
-      "title": "土耳其净外储告急，央行变相加息300基点，黄金储备再受关注",
+      "title": "韩国11月CPI创7个月新低，核心CPI持续高于韩国央行目标",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-12-01T16:10:02.254Z",
-      "latestItemPublishedAt": "2026-12-01T01:24:03.000Z",
-      "primaryItemId": "news_bafb0dd24eb6",
+      "lastSeenAt": "2026-12-02T05:57:00.774Z",
+      "latestItemPublishedAt": "2026-12-02T04:57:14.000Z",
+      "primaryItemId": "news_cbcb28f9c320",
       "evidenceItemIds": [
-        "news_beaa24fcbb19",
-        "news_a32f5ef26e34",
         "news_ffdd35cbd4cb",
         "news_71ca786aee5a",
         "news_0c0f31cb4fb7",
@@ -423,7 +405,9 @@
         "news_af96fbe7fbbd",
         "news_bafb0dd24eb6",
         "news_dc2eda87746c",
-        "news_570c2bc358a1"
+        "news_570c2bc358a1",
+        "news_cbcb28f9c320",
+        "news_23a42a6f0b7a"
       ],
       "status": "developing",
       "summary": "土耳其净外储告急，央行变相加息300基点，黄金储备再受关注",
@@ -432,20 +416,69 @@
     {
       "eventId": "event_3bfa4a358ded",
       "clusterVersion": 2,
-      "title": "美国再现区域银行倒闭：59亿美元资产银行被接管，公寓贷款风险浮出水面",
+      "title": "【华尔街原声】美国银行CEO追忆巴菲特：50亿美元投资如何一日敲定",
       "firstSeenAt": "2026-11-29T07:29:06.203Z",
-      "lastSeenAt": "2026-12-01T16:10:02.254Z",
-      "latestItemPublishedAt": "2026-11-30T22:43:07.000Z",
-      "primaryItemId": "news_468e03ce88a7",
+      "lastSeenAt": "2026-12-02T05:57:00.774Z",
+      "latestItemPublishedAt": "2026-12-02T03:25:37.000Z",
+      "primaryItemId": "news_aa63b3202637",
       "evidenceItemIds": [
         "news_8e810ec44f9f",
         "news_36935d3c72eb",
         "news_24bc7fb99d37",
-        "news_468e03ce88a7"
+        "news_468e03ce88a7",
+        "news_aa63b3202637"
       ],
       "status": "developing",
       "summary": "美国一资产59亿美元的区域银行倒闭被接管，公寓贷款风险随之暴露。",
       "latestProgress": "目前该银行已被接管，正推进相关风险排查与资产处置工作。"
+    },
+    {
+      "eventId": "event_d727ef04ff42",
+      "clusterVersion": 2,
+      "title": "华尔街见闻早餐FM-Radio | 2026年12月2日",
+      "firstSeenAt": "2026-12-02T05:57:00.774Z",
+      "lastSeenAt": "2026-12-02T05:57:00.774Z",
+      "latestItemPublishedAt": "2026-12-01T23:22:26.000Z",
+      "primaryItemId": "news_51561964635b",
+      "evidenceItemIds": [
+        "news_51561964635b",
+        "news_41ca2dd6aaf4"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_4ff5d22e4765",
+      "clusterVersion": 2,
+      "title": "电子布12月涨价落地 产业链上市公司回应",
+      "firstSeenAt": "2026-12-02T05:57:00.774Z",
+      "lastSeenAt": "2026-12-02T05:57:00.774Z",
+      "latestItemPublishedAt": "2026-12-02T05:06:14.000Z",
+      "primaryItemId": "news_d4a41db8ceb5",
+      "evidenceItemIds": [
+        "news_d4a41db8ceb5",
+        "news_a7ba85a7020c"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_24c2ea28647a",
+      "clusterVersion": 2,
+      "title": "“中科长空”完成数千万元天使轮融资",
+      "firstSeenAt": "2026-12-01T02:24:59.819Z",
+      "lastSeenAt": "2026-12-01T22:38:50.902Z",
+      "latestItemPublishedAt": "2026-12-01T01:30:57.000Z",
+      "primaryItemId": "news_07550b93b6dc",
+      "evidenceItemIds": [
+        "news_07550b93b6dc",
+        "news_7d5203c95622"
+      ],
+      "status": "developing",
+      "summary": "“中科长空”完成数千万元天使轮融资",
+      "latestProgress": "本轮融资将用于核心技术研发与产能建设"
     },
     {
       "eventId": "event_77076cd37c95",

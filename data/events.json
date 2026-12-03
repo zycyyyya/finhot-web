@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-03T10:24:20.050Z",
+  "generatedAt": "2026-12-03T15:10:23.062Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
@@ -9,14 +9,10 @@
       "clusterVersion": 2,
       "title": "市盈率崩了30%后，法兴认为美股“史诗级杀估值”接近尾声",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-12-03T10:24:20.050Z",
-      "latestItemPublishedAt": "2026-12-03T08:31:34.000Z",
+      "lastSeenAt": "2026-12-03T15:10:23.062Z",
+      "latestItemPublishedAt": "2026-12-03T14:58:14.000Z",
       "primaryItemId": "news_beac9de661fc",
       "evidenceItemIds": [
-        "news_9045adf0f09d",
-        "news_bac1e269a9e4",
-        "news_5f3d250089ed",
-        "news_604f7a2d54a2",
         "news_633341570904",
         "news_dbc41d218996",
         "news_ae8f7f42a566",
@@ -62,7 +58,11 @@
         "news_0bc37d0db36b",
         "news_d212556c240f",
         "news_289cc3a674b4",
-        "news_beac9de661fc"
+        "news_beac9de661fc",
+        "news_47586d54c171",
+        "news_73092a9738ab",
+        "news_74eb71930cde",
+        "news_b0bf0245e16e"
       ],
       "status": "developing",
       "summary": "美股反弹有隐忧，三大指数逼近强阻力，债市信用未同步，机构对AI主线存分歧。",
@@ -71,14 +71,12 @@
     {
       "eventId": "event_a3c5d0364922",
       "clusterVersion": 2,
-      "title": "A股三大股早盘震荡上涨，网络安全再度爆发，GPU调整，恒指、恒科指齐跌，生物医药大涨",
+      "title": "11月A股新开户数环比回升，机构新开户创年内单月新高",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-12-03T10:24:20.050Z",
-      "latestItemPublishedAt": "2026-12-03T05:15:16.000Z",
-      "primaryItemId": "news_e50ef53469da",
+      "lastSeenAt": "2026-12-03T15:10:23.062Z",
+      "latestItemPublishedAt": "2026-12-03T12:43:03.000Z",
+      "primaryItemId": "news_52a676d2005c",
       "evidenceItemIds": [
-        "news_d51b827f7461",
-        "news_4fe863a8ab4b",
         "news_ecba615d06ab",
         "news_19c4291ec091",
         "news_b0a73dfd980b",
@@ -126,7 +124,9 @@
         "news_e50ef53469da",
         "news_18e84413a7b9",
         "news_934be8b63a12",
-        "news_2469a3adb655"
+        "news_2469a3adb655",
+        "news_52a676d2005c",
+        "news_f31187864ff1"
       ],
       "status": "developing",
       "summary": "2026年12月2日A股三大股指震荡回落，创业板涨超1%后翻绿，太空算力、AI安全爆发，恒科指、恒指跌超1%，科网股走低",
@@ -137,7 +137,7 @@
       "clusterVersion": 2,
       "title": "美国11月“小非农”放缓至7.6万，花旗预测美联储将连续加息",
       "firstSeenAt": "2026-11-06T07:06:11.933Z",
-      "lastSeenAt": "2026-12-03T10:24:20.050Z",
+      "lastSeenAt": "2026-12-03T15:10:23.062Z",
       "latestItemPublishedAt": "2026-12-03T06:43:09.000Z",
       "primaryItemId": "news_908eff9aaa3c",
       "evidenceItemIds": [
@@ -199,13 +199,12 @@
     {
       "eventId": "event_c68d651d4ff9",
       "clusterVersion": 2,
-      "title": "港股异动 | 大森控股(01580)暴跌超85% 年内涨幅已尽数回吐 近期多次出现存转仓行为",
+      "title": "港股异动 | 汽车股延续近期跌势 大行预计新车型节奏放缓 欧盟新政或扰动出口",
       "firstSeenAt": "2026-09-30T15:04:45.414Z",
-      "lastSeenAt": "2026-12-03T10:24:20.050Z",
-      "latestItemPublishedAt": "2026-12-03T07:22:52.000Z",
-      "primaryItemId": "news_1797d3b0f040",
+      "lastSeenAt": "2026-12-03T15:10:23.062Z",
+      "latestItemPublishedAt": "2026-12-03T13:16:58.000Z",
+      "primaryItemId": "news_a45ced61574b",
       "evidenceItemIds": [
-        "news_4974ce674377",
         "news_b58e67c3a6d3",
         "news_08abd859e276",
         "news_b878df0be08f",
@@ -254,41 +253,22 @@
         "news_1797d3b0f040",
         "news_a45ced61574b",
         "news_a21f75361dac",
-        "news_3c8f42459413"
+        "news_3c8f42459413",
+        "news_ff5701a10a49"
       ],
       "status": "developing",
       "summary": "港股恒指上攻遇阻连续缩量，机构称圣诞行情或有望开启。",
       "latestProgress": "2026年12月2日港股三大指数集体收跌，半导体及光通信股领涨。"
     },
     {
-      "eventId": "event_4e149a8eee67",
-      "clusterVersion": 2,
-      "title": "财联社12月3日电，周三（12月2日），美联储隔夜逆回购协议（RRP）使用规模为8.76亿美元。",
-      "firstSeenAt": "2026-12-01T22:38:50.902Z",
-      "lastSeenAt": "2026-12-03T10:24:20.050Z",
-      "latestItemPublishedAt": "2026-12-02T18:17:21.000Z",
-      "primaryItemId": "news_2f81bcfa6dc3",
-      "evidenceItemIds": [
-        "news_a416c66e7895",
-        "news_93343c77b18f",
-        "news_2f81bcfa6dc3"
-      ],
-      "status": "developing",
-      "summary": "12月2日美联储隔夜逆回购协议使用规模达8.76亿美元",
-      "latestProgress": "财联社12月3日公布12月2日美联储隔夜逆回购协议使用规模为8.76亿美元"
-    },
-    {
       "eventId": "event_2cf716748ce1",
       "clusterVersion": 2,
-      "title": "潘功胜：人工智能正成为央行关注的重要宏观变量",
+      "title": "全球央行迎宏观调控新课题，潘功胜、IMF总裁共议AI挑战",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-12-03T10:24:20.050Z",
-      "latestItemPublishedAt": "2026-12-03T05:28:15.000Z",
-      "primaryItemId": "news_ce7afaf12166",
+      "lastSeenAt": "2026-12-03T15:10:23.062Z",
+      "latestItemPublishedAt": "2026-12-03T13:50:59.000Z",
+      "primaryItemId": "news_879424099a1d",
       "evidenceItemIds": [
-        "news_7c78b0f47641",
-        "news_1a787add26bb",
-        "news_df381a62beca",
         "news_c92297e2a027",
         "news_7a950635f158",
         "news_de659997460e",
@@ -335,7 +315,10 @@
         "news_f277a8765ef1",
         "news_174789deffab",
         "news_34c68907c83f",
-        "news_ce7afaf12166"
+        "news_ce7afaf12166",
+        "news_879424099a1d",
+        "news_1a1abfb489b6",
+        "news_bbdda7801bc8"
       ],
       "status": "developing",
       "summary": "韩国AI相关出口额3年激增约305%，韩国央行因通胀压力等因素泼冷水。",
@@ -346,8 +329,8 @@
       "clusterVersion": 2,
       "title": "欧元区通胀五个月来首次降温，11月回落至3.7%，欧洲央行仍可能加息",
       "firstSeenAt": "2026-11-18T13:08:32.597Z",
-      "lastSeenAt": "2026-12-03T10:24:20.050Z",
-      "latestItemPublishedAt": "2026-12-02T17:39:55.000Z",
+      "lastSeenAt": "2026-12-03T15:10:23.062Z",
+      "latestItemPublishedAt": "2026-12-03T12:04:22.000Z",
       "primaryItemId": "news_f8eff220b8ff",
       "evidenceItemIds": [
         "news_3d2c9988f514",
@@ -376,11 +359,147 @@
         "news_cdde821f6e3c",
         "news_f8eff220b8ff",
         "news_ddf4f9fdc93e",
-        "news_3f401e0b9978"
+        "news_3f401e0b9978",
+        "news_62e7b0cd7395"
       ],
       "status": "developing",
       "summary": "欧元区11月通胀率降至3.7%为五个月来首次回落，欧洲央行仍存加息可能",
       "latestProgress": "2026年12月2日欧央行行长候选人de Cos称其货币政策工具箱广泛有效"
+    },
+    {
+      "eventId": "event_27a6e7db6d1e",
+      "clusterVersion": 2,
+      "title": "YiwealthSMI | 公益与科技金融，共同构成银行10月高赞内容主线",
+      "firstSeenAt": "2026-12-03T10:24:20.050Z",
+      "lastSeenAt": "2026-12-03T15:10:23.062Z",
+      "latestItemPublishedAt": "2026-12-03T04:02:18.000Z",
+      "primaryItemId": "news_2076441cb499",
+      "evidenceItemIds": [
+        "news_2076441cb499",
+        "news_2998c28dd939"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_009cab424afb",
+      "clusterVersion": 2,
+      "title": "财联社12月3日电，纳斯达克100ETF招商(159659)将于2026年12月4日开市起停牌，自2026年12月4日1",
+      "firstSeenAt": "2026-12-03T10:24:20.050Z",
+      "lastSeenAt": "2026-12-03T15:10:23.062Z",
+      "latestItemPublishedAt": "2026-12-03T09:23:19.000Z",
+      "primaryItemId": "news_a8470dcb00ca",
+      "evidenceItemIds": [
+        "news_a8470dcb00ca",
+        "news_49a9910335b3",
+        "news_28ae709a0a20",
+        "news_4f2eead63fe5"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_de800154ea42",
+      "clusterVersion": 2,
+      "title": "中国人民银行行长潘功胜：进一步完善人工智能企业融资支持体系，提升融资对科技创新的支持强度和多元化水平",
+      "firstSeenAt": "2026-12-03T10:24:20.050Z",
+      "lastSeenAt": "2026-12-03T15:10:23.062Z",
+      "latestItemPublishedAt": "2026-12-03T10:12:54.000Z",
+      "primaryItemId": "news_e46c66c0a6e8",
+      "evidenceItemIds": [
+        "news_e46c66c0a6e8",
+        "news_8873c2b6903d"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_061abad6b822",
+      "clusterVersion": 2,
+      "title": "建设银行助力全市场首单跨国企业自贸离岸债落地",
+      "firstSeenAt": "2026-12-03T10:24:20.050Z",
+      "lastSeenAt": "2026-12-03T15:10:23.062Z",
+      "latestItemPublishedAt": "2026-12-03T12:12:33.000Z",
+      "primaryItemId": "news_b9673cc27f70",
+      "evidenceItemIds": [
+        "news_b9673cc27f70",
+        "news_46cd21ab9a92",
+        "news_eaa1790759ad"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_ee620ff24e1f",
+      "clusterVersion": 2,
+      "title": "中汽协：10月汽车整车进口2.3万辆 环比增长7.8% 同比下降47.7%",
+      "firstSeenAt": "2026-12-03T10:24:20.050Z",
+      "lastSeenAt": "2026-12-03T15:10:23.062Z",
+      "latestItemPublishedAt": "2026-12-03T09:32:11.000Z",
+      "primaryItemId": "news_cfc30dd6b60e",
+      "evidenceItemIds": [
+        "news_cfc30dd6b60e",
+        "news_86334a20d439"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_029e2b2c5b46",
+      "clusterVersion": 2,
+      "title": "花旗展望2027年美股：标普500看至8300点，周期股将接棒、芯片股“最坏时刻已过”",
+      "firstSeenAt": "2026-11-30T08:16:57.568Z",
+      "lastSeenAt": "2026-12-03T15:10:23.062Z",
+      "latestItemPublishedAt": "2026-12-03T13:20:26.000Z",
+      "primaryItemId": "news_37a269402716",
+      "evidenceItemIds": [
+        "news_a7c6a98582ab",
+        "news_335e92c3a610",
+        "news_57e2df5f62a9",
+        "news_37a269402716",
+        "news_351627f7e9b9"
+      ],
+      "status": "developing",
+      "summary": "11月美股大跌后华尔街扎堆发布展望，2027年标普500最高看涨至8900点，AI周期持续性引分歧。",
+      "latestProgress": "12月1日美股三大股指涨跌互现，道指微跌，标普纳指小幅上涨。"
+    },
+    {
+      "eventId": "event_ed963bfb0a27",
+      "clusterVersion": 2,
+      "title": "央行管委：欧央行12月加息25基点可能性很高，明年走势仍难判断",
+      "firstSeenAt": "2026-12-03T15:10:23.062Z",
+      "lastSeenAt": "2026-12-03T15:10:23.062Z",
+      "latestItemPublishedAt": "2026-12-03T11:29:41.000Z",
+      "primaryItemId": "news_c6b5dd9b5804",
+      "evidenceItemIds": [
+        "news_c6b5dd9b5804",
+        "news_322aa306cc59"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_4e149a8eee67",
+      "clusterVersion": 2,
+      "title": "财联社12月3日电，周三（12月2日），美联储隔夜逆回购协议（RRP）使用规模为8.76亿美元。",
+      "firstSeenAt": "2026-12-01T22:38:50.902Z",
+      "lastSeenAt": "2026-12-03T10:24:20.050Z",
+      "latestItemPublishedAt": "2026-12-02T18:17:21.000Z",
+      "primaryItemId": "news_2f81bcfa6dc3",
+      "evidenceItemIds": [
+        "news_a416c66e7895",
+        "news_93343c77b18f",
+        "news_2f81bcfa6dc3"
+      ],
+      "status": "developing",
+      "summary": "12月2日美联储隔夜逆回购协议使用规模达8.76亿美元",
+      "latestProgress": "财联社12月3日公布12月2日美联储隔夜逆回购协议使用规模为8.76亿美元"
     },
     {
       "eventId": "event_54f740321d97",
@@ -443,88 +562,6 @@
       "evidenceItemIds": [
         "news_f4983167de00",
         "news_34e84cdadbe3"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_27a6e7db6d1e",
-      "clusterVersion": 2,
-      "title": "YiwealthSMI | 公益与科技金融，共同构成银行10月高赞内容主线",
-      "firstSeenAt": "2026-12-03T10:24:20.050Z",
-      "lastSeenAt": "2026-12-03T10:24:20.050Z",
-      "latestItemPublishedAt": "2026-12-03T04:02:18.000Z",
-      "primaryItemId": "news_2076441cb499",
-      "evidenceItemIds": [
-        "news_2076441cb499",
-        "news_2998c28dd939"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_009cab424afb",
-      "clusterVersion": 2,
-      "title": "财联社12月3日电，纳斯达克100ETF招商(159659)将于2026年12月4日开市起停牌，自2026年12月4日1",
-      "firstSeenAt": "2026-12-03T10:24:20.050Z",
-      "lastSeenAt": "2026-12-03T10:24:20.050Z",
-      "latestItemPublishedAt": "2026-12-03T09:23:19.000Z",
-      "primaryItemId": "news_a8470dcb00ca",
-      "evidenceItemIds": [
-        "news_a8470dcb00ca",
-        "news_49a9910335b3",
-        "news_28ae709a0a20",
-        "news_4f2eead63fe5"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_de800154ea42",
-      "clusterVersion": 2,
-      "title": "中国人民银行行长潘功胜：进一步完善人工智能企业融资支持体系，提升融资对科技创新的支持强度和多元化水平",
-      "firstSeenAt": "2026-12-03T10:24:20.050Z",
-      "lastSeenAt": "2026-12-03T10:24:20.050Z",
-      "latestItemPublishedAt": "2026-12-03T10:12:54.000Z",
-      "primaryItemId": "news_e46c66c0a6e8",
-      "evidenceItemIds": [
-        "news_e46c66c0a6e8",
-        "news_8873c2b6903d"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_061abad6b822",
-      "clusterVersion": 2,
-      "title": "建设银行助力全市场首单跨国企业自贸离岸债落地",
-      "firstSeenAt": "2026-12-03T10:24:20.050Z",
-      "lastSeenAt": "2026-12-03T10:24:20.050Z",
-      "latestItemPublishedAt": "2026-12-03T09:56:33.000Z",
-      "primaryItemId": "news_b9673cc27f70",
-      "evidenceItemIds": [
-        "news_b9673cc27f70",
-        "news_46cd21ab9a92"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_ee620ff24e1f",
-      "clusterVersion": 2,
-      "title": "中汽协：10月汽车整车进口2.3万辆 环比增长7.8% 同比下降47.7%",
-      "firstSeenAt": "2026-12-03T10:24:20.050Z",
-      "lastSeenAt": "2026-12-03T10:24:20.050Z",
-      "latestItemPublishedAt": "2026-12-03T09:32:11.000Z",
-      "primaryItemId": "news_cfc30dd6b60e",
-      "evidenceItemIds": [
-        "news_cfc30dd6b60e",
-        "news_86334a20d439"
       ],
       "status": "developing",
       "summary": "",
@@ -724,23 +761,6 @@
       "status": "developing",
       "summary": "",
       "latestProgress": ""
-    },
-    {
-      "eventId": "event_029e2b2c5b46",
-      "clusterVersion": 2,
-      "title": "11月大跌后华尔街扎堆发布美股展望：2027年标普500最高看涨至8900点，AI周期持续性引分歧",
-      "firstSeenAt": "2026-11-30T08:16:57.568Z",
-      "lastSeenAt": "2026-12-02T05:57:00.774Z",
-      "latestItemPublishedAt": "2026-12-01T15:20:48.000Z",
-      "primaryItemId": "news_a7c6a98582ab",
-      "evidenceItemIds": [
-        "news_a7c6a98582ab",
-        "news_335e92c3a610",
-        "news_57e2df5f62a9"
-      ],
-      "status": "developing",
-      "summary": "11月美股大跌后华尔街扎堆发布展望，2027年标普500最高看涨至8900点，AI周期持续性引分歧。",
-      "latestProgress": "12月1日美股三大股指涨跌互现，道指微跌，标普纳指小幅上涨。"
     },
     {
       "eventId": "event_ac05e6d8bcdc",

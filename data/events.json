@@ -1,19 +1,18 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-03T03:50:54.349Z",
+  "generatedAt": "2026-12-03T10:24:20.050Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
     {
       "eventId": "event_f101880ef7bc",
       "clusterVersion": 2,
-      "title": "每个人都将美股类比2018，这对吗？",
+      "title": "市盈率崩了30%后，法兴认为美股“史诗级杀估值”接近尾声",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-12-03T03:50:54.349Z",
-      "latestItemPublishedAt": "2026-12-03T03:09:20.000Z",
-      "primaryItemId": "news_289cc3a674b4",
+      "lastSeenAt": "2026-12-03T10:24:20.050Z",
+      "latestItemPublishedAt": "2026-12-03T08:31:34.000Z",
+      "primaryItemId": "news_beac9de661fc",
       "evidenceItemIds": [
-        "news_4f309b8908df",
         "news_9045adf0f09d",
         "news_bac1e269a9e4",
         "news_5f3d250089ed",
@@ -62,7 +61,8 @@
         "news_b880ab5f89a2",
         "news_0bc37d0db36b",
         "news_d212556c240f",
-        "news_289cc3a674b4"
+        "news_289cc3a674b4",
+        "news_beac9de661fc"
       ],
       "status": "developing",
       "summary": "美股反弹有隐忧，三大指数逼近强阻力，债市信用未同步，机构对AI主线存分歧。",
@@ -73,8 +73,8 @@
       "clusterVersion": 2,
       "title": "A股三大股早盘震荡上涨，网络安全再度爆发，GPU调整，恒指、恒科指齐跌，生物医药大涨",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-12-03T03:50:54.349Z",
-      "latestItemPublishedAt": "2026-12-03T02:35:58.000Z",
+      "lastSeenAt": "2026-12-03T10:24:20.050Z",
+      "latestItemPublishedAt": "2026-12-03T05:15:16.000Z",
       "primaryItemId": "news_e50ef53469da",
       "evidenceItemIds": [
         "news_d51b827f7461",
@@ -137,11 +137,10 @@
       "clusterVersion": 2,
       "title": "美国11月“小非农”放缓至7.6万，花旗预测美联储将连续加息",
       "firstSeenAt": "2026-11-06T07:06:11.933Z",
-      "lastSeenAt": "2026-12-03T03:50:54.349Z",
-      "latestItemPublishedAt": "2026-12-03T00:04:07.000Z",
+      "lastSeenAt": "2026-12-03T10:24:20.050Z",
+      "latestItemPublishedAt": "2026-12-03T06:43:09.000Z",
       "primaryItemId": "news_908eff9aaa3c",
       "evidenceItemIds": [
-        "news_e27982c871b4",
         "news_f22260794d45",
         "news_65289ae17eb9",
         "news_95b43b909674",
@@ -190,7 +189,8 @@
         "news_f303dc4cb0f6",
         "news_caf82832bbbb",
         "news_c55cbc0a4ec0",
-        "news_908eff9aaa3c"
+        "news_908eff9aaa3c",
+        "news_6f28e4d6508a"
       ],
       "status": "developing",
       "summary": "机构列出2027年十大冷门交易，涵盖美联储先加息后降息、AI资本开支收缩、日元升向140等预判。",
@@ -201,11 +201,10 @@
       "clusterVersion": 2,
       "title": "港股异动 | 大森控股(01580)暴跌超85% 年内涨幅已尽数回吐 近期多次出现存转仓行为",
       "firstSeenAt": "2026-09-30T15:04:45.414Z",
-      "lastSeenAt": "2026-12-03T03:50:54.349Z",
-      "latestItemPublishedAt": "2026-12-02T19:12:41.000Z",
+      "lastSeenAt": "2026-12-03T10:24:20.050Z",
+      "latestItemPublishedAt": "2026-12-03T07:22:52.000Z",
       "primaryItemId": "news_1797d3b0f040",
       "evidenceItemIds": [
-        "news_e7953446ca8d",
         "news_4974ce674377",
         "news_b58e67c3a6d3",
         "news_08abd859e276",
@@ -254,7 +253,8 @@
         "news_f9c1546af43d",
         "news_1797d3b0f040",
         "news_a45ced61574b",
-        "news_a21f75361dac"
+        "news_a21f75361dac",
+        "news_3c8f42459413"
       ],
       "status": "developing",
       "summary": "港股恒指上攻遇阻连续缩量，机构称圣诞行情或有望开启。",
@@ -265,7 +265,7 @@
       "clusterVersion": 2,
       "title": "财联社12月3日电，周三（12月2日），美联储隔夜逆回购协议（RRP）使用规模为8.76亿美元。",
       "firstSeenAt": "2026-12-01T22:38:50.902Z",
-      "lastSeenAt": "2026-12-03T03:50:54.349Z",
+      "lastSeenAt": "2026-12-03T10:24:20.050Z",
       "latestItemPublishedAt": "2026-12-02T18:17:21.000Z",
       "primaryItemId": "news_2f81bcfa6dc3",
       "evidenceItemIds": [
@@ -280,13 +280,12 @@
     {
       "eventId": "event_2cf716748ce1",
       "clusterVersion": 2,
-      "title": "韩国11月CPI创7个月新低，核心CPI持续高于韩国央行目标",
+      "title": "潘功胜：人工智能正成为央行关注的重要宏观变量",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-12-03T03:50:54.349Z",
-      "latestItemPublishedAt": "2026-12-03T01:53:50.000Z",
-      "primaryItemId": "news_cbcb28f9c320",
+      "lastSeenAt": "2026-12-03T10:24:20.050Z",
+      "latestItemPublishedAt": "2026-12-03T05:28:15.000Z",
+      "primaryItemId": "news_ce7afaf12166",
       "evidenceItemIds": [
-        "news_60ec54146c4c",
         "news_7c78b0f47641",
         "news_1a787add26bb",
         "news_df381a62beca",
@@ -335,34 +334,19 @@
         "news_a4ba593b552d",
         "news_f277a8765ef1",
         "news_174789deffab",
-        "news_34c68907c83f"
+        "news_34c68907c83f",
+        "news_ce7afaf12166"
       ],
       "status": "developing",
       "summary": "韩国AI相关出口额3年激增约305%，韩国央行因通胀压力等因素泼冷水。",
       "latestProgress": "韩国央行预计AI热潮将推动潜在经济增速升至2.4%"
     },
     {
-      "eventId": "event_ab95bf3c231e",
-      "clusterVersion": 2,
-      "title": "禾迈股份：拟1亿元—2亿元回购公司股份",
-      "firstSeenAt": "2026-12-02T10:58:21.700Z",
-      "lastSeenAt": "2026-12-03T03:50:54.349Z",
-      "latestItemPublishedAt": "2026-12-02T10:29:02.000Z",
-      "primaryItemId": "news_3bb7e4726dbc",
-      "evidenceItemIds": [
-        "news_3bb7e4726dbc",
-        "news_f19496624927"
-      ],
-      "status": "developing",
-      "summary": "禾迈股份披露拟斥资1亿元至2亿元回购公司股份",
-      "latestProgress": "目前该回购方案已对外披露，暂无后续实施相关公告"
-    },
-    {
       "eventId": "event_afd95bcad936",
       "clusterVersion": 2,
       "title": "欧元区通胀五个月来首次降温，11月回落至3.7%，欧洲央行仍可能加息",
       "firstSeenAt": "2026-11-18T13:08:32.597Z",
-      "lastSeenAt": "2026-12-03T03:50:54.349Z",
+      "lastSeenAt": "2026-12-03T10:24:20.050Z",
       "latestItemPublishedAt": "2026-12-02T17:39:55.000Z",
       "primaryItemId": "news_f8eff220b8ff",
       "evidenceItemIds": [
@@ -403,7 +387,7 @@
       "clusterVersion": 2,
       "title": "国际原油期货结算价小幅收涨",
       "firstSeenAt": "2026-12-02T21:48:31.457Z",
-      "lastSeenAt": "2026-12-03T03:50:54.349Z",
+      "lastSeenAt": "2026-12-03T10:24:20.050Z",
       "latestItemPublishedAt": "2026-12-02T19:31:42.000Z",
       "primaryItemId": "news_5e99734ea4f6",
       "evidenceItemIds": [
@@ -419,7 +403,7 @@
       "clusterVersion": 2,
       "title": "华尔街见闻早餐FM-Radio | 2026年12月3日",
       "firstSeenAt": "2026-12-02T05:57:00.774Z",
-      "lastSeenAt": "2026-12-03T03:50:54.349Z",
+      "lastSeenAt": "2026-12-03T10:24:20.050Z",
       "latestItemPublishedAt": "2026-12-02T23:14:36.000Z",
       "primaryItemId": "news_5c811348fb58",
       "evidenceItemIds": [
@@ -436,12 +420,13 @@
       "clusterVersion": 2,
       "title": "中国11月RatingDog服务业PMI 51.4，前值 50.8",
       "firstSeenAt": "2026-12-03T03:50:54.349Z",
-      "lastSeenAt": "2026-12-03T03:50:54.349Z",
+      "lastSeenAt": "2026-12-03T10:24:20.050Z",
       "latestItemPublishedAt": "2026-12-03T01:45:42.000Z",
       "primaryItemId": "news_90cd286ee898",
       "evidenceItemIds": [
         "news_90cd286ee898",
-        "news_d9ec661cb65d"
+        "news_d9ec661cb65d",
+        "news_ed28561ab8e2"
       ],
       "status": "developing",
       "summary": "",
@@ -452,7 +437,7 @@
       "clusterVersion": 2,
       "title": "尼泊尔：泥石流灾害中失踪的3915人全部遇难",
       "firstSeenAt": "2026-12-03T03:50:54.349Z",
-      "lastSeenAt": "2026-12-03T03:50:54.349Z",
+      "lastSeenAt": "2026-12-03T10:24:20.050Z",
       "latestItemPublishedAt": "2026-12-03T02:28:23.000Z",
       "primaryItemId": "news_f4983167de00",
       "evidenceItemIds": [
@@ -462,6 +447,104 @@
       "status": "developing",
       "summary": "",
       "latestProgress": ""
+    },
+    {
+      "eventId": "event_27a6e7db6d1e",
+      "clusterVersion": 2,
+      "title": "YiwealthSMI | 公益与科技金融，共同构成银行10月高赞内容主线",
+      "firstSeenAt": "2026-12-03T10:24:20.050Z",
+      "lastSeenAt": "2026-12-03T10:24:20.050Z",
+      "latestItemPublishedAt": "2026-12-03T04:02:18.000Z",
+      "primaryItemId": "news_2076441cb499",
+      "evidenceItemIds": [
+        "news_2076441cb499",
+        "news_2998c28dd939"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_009cab424afb",
+      "clusterVersion": 2,
+      "title": "财联社12月3日电，纳斯达克100ETF招商(159659)将于2026年12月4日开市起停牌，自2026年12月4日1",
+      "firstSeenAt": "2026-12-03T10:24:20.050Z",
+      "lastSeenAt": "2026-12-03T10:24:20.050Z",
+      "latestItemPublishedAt": "2026-12-03T09:23:19.000Z",
+      "primaryItemId": "news_a8470dcb00ca",
+      "evidenceItemIds": [
+        "news_a8470dcb00ca",
+        "news_49a9910335b3",
+        "news_28ae709a0a20",
+        "news_4f2eead63fe5"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_de800154ea42",
+      "clusterVersion": 2,
+      "title": "中国人民银行行长潘功胜：进一步完善人工智能企业融资支持体系，提升融资对科技创新的支持强度和多元化水平",
+      "firstSeenAt": "2026-12-03T10:24:20.050Z",
+      "lastSeenAt": "2026-12-03T10:24:20.050Z",
+      "latestItemPublishedAt": "2026-12-03T10:12:54.000Z",
+      "primaryItemId": "news_e46c66c0a6e8",
+      "evidenceItemIds": [
+        "news_e46c66c0a6e8",
+        "news_8873c2b6903d"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_061abad6b822",
+      "clusterVersion": 2,
+      "title": "建设银行助力全市场首单跨国企业自贸离岸债落地",
+      "firstSeenAt": "2026-12-03T10:24:20.050Z",
+      "lastSeenAt": "2026-12-03T10:24:20.050Z",
+      "latestItemPublishedAt": "2026-12-03T09:56:33.000Z",
+      "primaryItemId": "news_b9673cc27f70",
+      "evidenceItemIds": [
+        "news_b9673cc27f70",
+        "news_46cd21ab9a92"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_ee620ff24e1f",
+      "clusterVersion": 2,
+      "title": "中汽协：10月汽车整车进口2.3万辆 环比增长7.8% 同比下降47.7%",
+      "firstSeenAt": "2026-12-03T10:24:20.050Z",
+      "lastSeenAt": "2026-12-03T10:24:20.050Z",
+      "latestItemPublishedAt": "2026-12-03T09:32:11.000Z",
+      "primaryItemId": "news_cfc30dd6b60e",
+      "evidenceItemIds": [
+        "news_cfc30dd6b60e",
+        "news_86334a20d439"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_ab95bf3c231e",
+      "clusterVersion": 2,
+      "title": "禾迈股份：拟1亿元—2亿元回购公司股份",
+      "firstSeenAt": "2026-12-02T10:58:21.700Z",
+      "lastSeenAt": "2026-12-03T03:50:54.349Z",
+      "latestItemPublishedAt": "2026-12-02T10:29:02.000Z",
+      "primaryItemId": "news_3bb7e4726dbc",
+      "evidenceItemIds": [
+        "news_3bb7e4726dbc",
+        "news_f19496624927"
+      ],
+      "status": "developing",
+      "summary": "禾迈股份披露拟斥资1亿元至2亿元回购公司股份",
+      "latestProgress": "目前该回购方案已对外披露，暂无后续实施相关公告"
     },
     {
       "eventId": "event_92a2199bbe39",

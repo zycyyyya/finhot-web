@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-04T17:09:59.163Z",
+  "generatedAt": "2026-12-04T20:58:02.323Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
@@ -9,7 +9,7 @@
       "clusterVersion": 2,
       "title": "美股年末行情可期？Citadel复盘83年历史：标普10次遭遇10月、11月连跌，12月全部收涨",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-12-04T17:09:59.163Z",
+      "lastSeenAt": "2026-12-04T20:58:02.323Z",
       "latestItemPublishedAt": "2026-12-04T15:17:49.000Z",
       "primaryItemId": "news_710a20fbfb2e",
       "evidenceItemIds": [
@@ -71,13 +71,12 @@
     {
       "eventId": "event_a3c5d0364922",
       "clusterVersion": 2,
-      "title": "A股四大指数集体高开，江南化工、北化股份再度一字涨停",
+      "title": "谷歌A股价今日为何下跌？",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-12-04T17:09:59.163Z",
-      "latestItemPublishedAt": "2026-12-04T08:07:51.000Z",
-      "primaryItemId": "news_6680a283cfc8",
+      "lastSeenAt": "2026-12-04T20:58:02.323Z",
+      "latestItemPublishedAt": "2026-12-04T10:16:08.000Z",
+      "primaryItemId": "news_7e01cf09d5e5",
       "evidenceItemIds": [
-        "news_993ab5172aa0",
         "news_febf8f3e6c5e",
         "news_1dcc4fe1ed1a",
         "news_2d6d2c89c2e2",
@@ -126,7 +125,8 @@
         "news_f31187864ff1",
         "news_6680a283cfc8",
         "news_4115aa34e1a8",
-        "news_5e4cd0fa9823"
+        "news_5e4cd0fa9823",
+        "news_7e01cf09d5e5"
       ],
       "status": "developing",
       "summary": "11月A股新开户数环比回升，机构新开户创年内单月新高",
@@ -135,13 +135,12 @@
     {
       "eventId": "event_9e320dba578d",
       "clusterVersion": 2,
-      "title": "美国11月“小非农”放缓至7.6万，花旗预测美联储将连续加息",
+      "title": "急刹车！美国11月非农意外下滑，美联储明年重启降息？",
       "firstSeenAt": "2026-11-06T07:06:11.933Z",
-      "lastSeenAt": "2026-12-04T17:09:59.163Z",
-      "latestItemPublishedAt": "2026-12-04T14:35:49.000Z",
-      "primaryItemId": "news_908eff9aaa3c",
+      "lastSeenAt": "2026-12-04T20:58:02.323Z",
+      "latestItemPublishedAt": "2026-12-04T16:02:12.000Z",
+      "primaryItemId": "news_5a0052c97445",
       "evidenceItemIds": [
-        "news_080efdf0b020",
         "news_6244fd3cb0e4",
         "news_8d7f964f4aeb",
         "news_11b705b3aebd",
@@ -190,7 +189,8 @@
         "news_b8c09db7e6a9",
         "news_b0709e2df709",
         "news_5a0052c97445",
-        "news_5e4dcd097750"
+        "news_5e4dcd097750",
+        "news_f2c20effe1f3"
       ],
       "status": "developing",
       "summary": "黄仁勋出席美国参议院听证会，特朗普同期要求美联储降低利率。",
@@ -201,7 +201,7 @@
       "clusterVersion": 2,
       "title": "智通港股通持股解析|12月4日",
       "firstSeenAt": "2026-09-30T15:04:45.414Z",
-      "lastSeenAt": "2026-12-04T17:09:59.163Z",
+      "lastSeenAt": "2026-12-04T20:58:02.323Z",
       "latestItemPublishedAt": "2026-12-04T13:18:19.000Z",
       "primaryItemId": "news_1efe6f6163dd",
       "evidenceItemIds": [
@@ -265,11 +265,10 @@
       "clusterVersion": 2,
       "title": "全球央行“积极抄底”黄金",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-12-04T17:09:59.163Z",
-      "latestItemPublishedAt": "2026-12-04T04:43:23.000Z",
+      "lastSeenAt": "2026-12-04T20:58:02.323Z",
+      "latestItemPublishedAt": "2026-12-04T17:23:55.000Z",
       "primaryItemId": "news_d3125c1fd459",
       "evidenceItemIds": [
-        "news_68ec63728586",
         "news_d5169422c3cb",
         "news_bf10af887209",
         "news_02f00fd6bc94",
@@ -318,11 +317,177 @@
         "news_8b9bf8205883",
         "news_828973faafdf",
         "news_2eb8ab92f16c",
-        "news_ae3043f93ac7"
+        "news_ae3043f93ac7",
+        "news_e0cad16760c7"
       ],
       "status": "developing",
       "summary": "全球央行面临宏观调控新课题，潘功胜与IMF总裁共议AI挑战",
       "latestProgress": "印尼央行因美元走强致新兴市场货币贬值，进场干预稳定市场"
+    },
+    {
+      "eventId": "event_a19e515e125e",
+      "clusterVersion": 2,
+      "title": "能源内参｜新央企中国特种化工集团成立；欧洲部分汽车工厂产能利用率偏低 中国车企有何机会？",
+      "firstSeenAt": "2026-12-04T05:14:35.544Z",
+      "lastSeenAt": "2026-12-04T20:58:02.323Z",
+      "latestItemPublishedAt": "2026-12-04T04:40:43.000Z",
+      "primaryItemId": "news_26a5ce476eb9",
+      "evidenceItemIds": [
+        "news_26a5ce476eb9",
+        "news_13fb0dad1a59"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_afd95bcad936",
+      "clusterVersion": 2,
+      "title": "纳格尔称欧洲央行或需加息至限制性水平 明年底通胀有望接近目标",
+      "firstSeenAt": "2026-11-18T13:08:32.597Z",
+      "lastSeenAt": "2026-12-04T20:58:02.323Z",
+      "latestItemPublishedAt": "2026-12-04T18:36:42.000Z",
+      "primaryItemId": "news_1106b9c61e24",
+      "evidenceItemIds": [
+        "news_3d2c9988f514",
+        "news_6793eb6100ef",
+        "news_cf8282c9f1c1",
+        "news_add32f1d16d6",
+        "news_0930c31f05ae",
+        "news_3b8f996961f6",
+        "news_48567d3aa7f4",
+        "news_cd26c971edc6",
+        "news_f77ff13b7518",
+        "news_e6f4d8e4e562",
+        "news_974c5715e9a3",
+        "news_c7a15a139cb2",
+        "news_c450fa57723a",
+        "news_f4a1a4fca580",
+        "news_7b49dbe25f10",
+        "news_f91d9eff1613",
+        "news_51e250b00159",
+        "news_b178dd20dc9b",
+        "news_2ed3a27b6a8e",
+        "news_2ee3c5453f4a",
+        "news_cb393ecb835e",
+        "news_6688e1666911",
+        "news_e4360e43c7f2",
+        "news_cdde821f6e3c",
+        "news_f8eff220b8ff",
+        "news_ddf4f9fdc93e",
+        "news_3f401e0b9978",
+        "news_62e7b0cd7395",
+        "news_6264fb8c6311",
+        "news_1106b9c61e24",
+        "news_03f5e3748b36"
+      ],
+      "status": "developing",
+      "summary": "欧元区11月通胀率回落至3.7%，为五个月来首次降温，欧洲央行仍可能加息。",
+      "latestProgress": "2026年12月3日欧央行管委斯图纳拉斯称12月很可能加息25个基点，明年利率路径尚不明朗。"
+    },
+    {
+      "eventId": "event_92a2199bbe39",
+      "clusterVersion": 2,
+      "title": "俄罗斯外贸银行“俄罗斯在召唤！”投资论坛闭幕：经济人工智能化、新投资周期与长期投资成主线",
+      "firstSeenAt": "2026-12-03T03:50:54.349Z",
+      "lastSeenAt": "2026-12-04T20:58:02.323Z",
+      "latestItemPublishedAt": "2026-12-04T09:21:58.000Z",
+      "primaryItemId": "news_e900676f8cc8",
+      "evidenceItemIds": [
+        "news_e77041b6a7c1",
+        "news_dca79eec2415",
+        "news_e900676f8cc8"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_4124591d8075",
+      "clusterVersion": 2,
+      "title": "中国证监会就《证券市场内幕交易案件行政处罚实施规则（征求意见稿）》公开征求意见",
+      "firstSeenAt": "2026-12-02T10:58:21.700Z",
+      "lastSeenAt": "2026-12-04T20:58:02.323Z",
+      "latestItemPublishedAt": "2026-12-04T14:49:35.000Z",
+      "primaryItemId": "news_2dabaee88b4c",
+      "evidenceItemIds": [
+        "news_ffa0187756eb",
+        "news_c2d7df00f046",
+        "news_2dabaee88b4c",
+        "news_84d5c14831c4",
+        "news_f391f1faac6b",
+        "news_fc256a552c1e"
+      ],
+      "status": "developing",
+      "summary": "德力股份主要股东锦江集团因涉嫌未按规定暂停证券交易被证监会立案",
+      "latestProgress": "证监会已对锦江集团涉嫌违规事项正式立案调查"
+    },
+    {
+      "eventId": "event_1240f763fca0",
+      "clusterVersion": 2,
+      "title": "“2026第一财经金融价值标杆·年度投行服务机构”揭晓",
+      "firstSeenAt": "2026-12-04T17:09:59.163Z",
+      "lastSeenAt": "2026-12-04T20:58:02.323Z",
+      "latestItemPublishedAt": "2026-12-04T12:22:34.000Z",
+      "primaryItemId": "news_33a5fb84c706",
+      "evidenceItemIds": [
+        "news_33a5fb84c706",
+        "news_e2e267ba17b9"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_4e149a8eee67",
+      "clusterVersion": 2,
+      "title": "财联社12月5日电，周五（12月4日），美联储隔夜逆回购协议（RRP）使用规模为5.04亿美元。",
+      "firstSeenAt": "2026-12-01T22:38:50.902Z",
+      "lastSeenAt": "2026-12-04T20:58:02.323Z",
+      "latestItemPublishedAt": "2026-12-04T18:16:05.000Z",
+      "primaryItemId": "news_626abeeba60b",
+      "evidenceItemIds": [
+        "news_a416c66e7895",
+        "news_93343c77b18f",
+        "news_2f81bcfa6dc3",
+        "news_626abeeba60b"
+      ],
+      "status": "developing",
+      "summary": "12月2日美联储隔夜逆回购协议使用规模达8.76亿美元",
+      "latestProgress": "财联社12月3日公布12月2日美联储隔夜逆回购协议使用规模为8.76亿美元"
+    },
+    {
+      "eventId": "event_54f740321d97",
+      "clusterVersion": 2,
+      "title": "国际原油期货结算价收跌",
+      "firstSeenAt": "2026-12-02T21:48:31.457Z",
+      "lastSeenAt": "2026-12-04T20:58:02.323Z",
+      "latestItemPublishedAt": "2026-12-04T19:31:32.000Z",
+      "primaryItemId": "news_4be03a7dc74e",
+      "evidenceItemIds": [
+        "news_5e99734ea4f6",
+        "news_eed0dd26800f",
+        "news_4be03a7dc74e"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_b844034c3147",
+      "clusterVersion": 2,
+      "title": "在岸人民币兑美元较周四夜盘收盘跌32点",
+      "firstSeenAt": "2026-12-04T20:58:02.323Z",
+      "lastSeenAt": "2026-12-04T20:58:02.323Z",
+      "latestItemPublishedAt": "2026-12-04T19:05:09.000Z",
+      "primaryItemId": "news_6c6d116868fe",
+      "evidenceItemIds": [
+        "news_6c6d116868fe",
+        "news_6b4acf0d8451"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
     },
     {
       "eventId": "event_d727ef04ff42",
@@ -361,22 +526,6 @@
       "latestProgress": ""
     },
     {
-      "eventId": "event_a19e515e125e",
-      "clusterVersion": 2,
-      "title": "能源内参｜新央企中国特种化工集团成立；欧洲部分汽车工厂产能利用率偏低 中国车企有何机会？",
-      "firstSeenAt": "2026-12-04T05:14:35.544Z",
-      "lastSeenAt": "2026-12-04T17:09:59.163Z",
-      "latestItemPublishedAt": "2026-12-04T04:40:43.000Z",
-      "primaryItemId": "news_26a5ce476eb9",
-      "evidenceItemIds": [
-        "news_26a5ce476eb9",
-        "news_13fb0dad1a59"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
       "eventId": "event_b53d77edcd97",
       "clusterVersion": 2,
       "title": "中信证券：未来十年国内乘用车年销量中枢有望稳定在1800万辆—2000万辆",
@@ -403,102 +552,6 @@
       "evidenceItemIds": [
         "news_2223f13a18a7",
         "news_0c01a5c9579b"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_afd95bcad936",
-      "clusterVersion": 2,
-      "title": "欧洲央行Radev：存在再度加息的切实可能性",
-      "firstSeenAt": "2026-11-18T13:08:32.597Z",
-      "lastSeenAt": "2026-12-04T17:09:59.163Z",
-      "latestItemPublishedAt": "2026-12-04T12:33:04.000Z",
-      "primaryItemId": "news_6264fb8c6311",
-      "evidenceItemIds": [
-        "news_3d2c9988f514",
-        "news_6793eb6100ef",
-        "news_cf8282c9f1c1",
-        "news_add32f1d16d6",
-        "news_0930c31f05ae",
-        "news_3b8f996961f6",
-        "news_48567d3aa7f4",
-        "news_cd26c971edc6",
-        "news_f77ff13b7518",
-        "news_e6f4d8e4e562",
-        "news_974c5715e9a3",
-        "news_c7a15a139cb2",
-        "news_c450fa57723a",
-        "news_f4a1a4fca580",
-        "news_7b49dbe25f10",
-        "news_f91d9eff1613",
-        "news_51e250b00159",
-        "news_b178dd20dc9b",
-        "news_2ed3a27b6a8e",
-        "news_2ee3c5453f4a",
-        "news_cb393ecb835e",
-        "news_6688e1666911",
-        "news_e4360e43c7f2",
-        "news_cdde821f6e3c",
-        "news_f8eff220b8ff",
-        "news_ddf4f9fdc93e",
-        "news_3f401e0b9978",
-        "news_62e7b0cd7395",
-        "news_6264fb8c6311"
-      ],
-      "status": "developing",
-      "summary": "欧元区11月通胀率回落至3.7%，为五个月来首次降温，欧洲央行仍可能加息。",
-      "latestProgress": "2026年12月3日欧央行管委斯图纳拉斯称12月很可能加息25个基点，明年利率路径尚不明朗。"
-    },
-    {
-      "eventId": "event_92a2199bbe39",
-      "clusterVersion": 2,
-      "title": "俄罗斯外贸银行“俄罗斯在召唤！”投资论坛闭幕：经济人工智能化、新投资周期与长期投资成主线",
-      "firstSeenAt": "2026-12-03T03:50:54.349Z",
-      "lastSeenAt": "2026-12-04T17:09:59.163Z",
-      "latestItemPublishedAt": "2026-12-04T09:21:58.000Z",
-      "primaryItemId": "news_e900676f8cc8",
-      "evidenceItemIds": [
-        "news_e77041b6a7c1",
-        "news_dca79eec2415",
-        "news_e900676f8cc8"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_4124591d8075",
-      "clusterVersion": 2,
-      "title": "中国证监会就《证券市场内幕交易案件行政处罚实施规则（征求意见稿）》公开征求意见",
-      "firstSeenAt": "2026-12-02T10:58:21.700Z",
-      "lastSeenAt": "2026-12-04T17:09:59.163Z",
-      "latestItemPublishedAt": "2026-12-04T14:49:35.000Z",
-      "primaryItemId": "news_2dabaee88b4c",
-      "evidenceItemIds": [
-        "news_ffa0187756eb",
-        "news_c2d7df00f046",
-        "news_2dabaee88b4c",
-        "news_84d5c14831c4",
-        "news_f391f1faac6b",
-        "news_fc256a552c1e"
-      ],
-      "status": "developing",
-      "summary": "德力股份主要股东锦江集团因涉嫌未按规定暂停证券交易被证监会立案",
-      "latestProgress": "证监会已对锦江集团涉嫌违规事项正式立案调查"
-    },
-    {
-      "eventId": "event_1240f763fca0",
-      "clusterVersion": 2,
-      "title": "“2026第一财经金融价值标杆·年度投行服务机构”揭晓",
-      "firstSeenAt": "2026-12-04T17:09:59.163Z",
-      "lastSeenAt": "2026-12-04T17:09:59.163Z",
-      "latestItemPublishedAt": "2026-12-04T12:22:34.000Z",
-      "primaryItemId": "news_33a5fb84c706",
-      "evidenceItemIds": [
-        "news_33a5fb84c706",
-        "news_e2e267ba17b9"
       ],
       "status": "developing",
       "summary": "",
@@ -666,39 +719,6 @@
         "news_49a9910335b3",
         "news_28ae709a0a20",
         "news_4f2eead63fe5"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_4e149a8eee67",
-      "clusterVersion": 2,
-      "title": "财联社12月3日电，周三（12月2日），美联储隔夜逆回购协议（RRP）使用规模为8.76亿美元。",
-      "firstSeenAt": "2026-12-01T22:38:50.902Z",
-      "lastSeenAt": "2026-12-03T10:24:20.050Z",
-      "latestItemPublishedAt": "2026-12-02T18:17:21.000Z",
-      "primaryItemId": "news_2f81bcfa6dc3",
-      "evidenceItemIds": [
-        "news_a416c66e7895",
-        "news_93343c77b18f",
-        "news_2f81bcfa6dc3"
-      ],
-      "status": "developing",
-      "summary": "12月2日美联储隔夜逆回购协议使用规模达8.76亿美元",
-      "latestProgress": "财联社12月3日公布12月2日美联储隔夜逆回购协议使用规模为8.76亿美元"
-    },
-    {
-      "eventId": "event_54f740321d97",
-      "clusterVersion": 2,
-      "title": "国际原油期货结算价小幅收涨",
-      "firstSeenAt": "2026-12-02T21:48:31.457Z",
-      "lastSeenAt": "2026-12-03T10:24:20.050Z",
-      "latestItemPublishedAt": "2026-12-02T19:31:42.000Z",
-      "primaryItemId": "news_5e99734ea4f6",
-      "evidenceItemIds": [
-        "news_5e99734ea4f6",
-        "news_eed0dd26800f"
       ],
       "status": "developing",
       "summary": "",

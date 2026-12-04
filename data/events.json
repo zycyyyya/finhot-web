@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-04T01:14:43.377Z",
+  "generatedAt": "2026-12-04T05:14:35.544Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
@@ -9,11 +9,10 @@
       "clusterVersion": 2,
       "title": "美股回购创纪录：科技巨头收缩，银行与能源加码，AI资本开支改变企业现金分配格局",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-12-04T01:14:43.377Z",
+      "lastSeenAt": "2026-12-04T05:14:35.544Z",
       "latestItemPublishedAt": "2026-12-03T22:59:29.000Z",
       "primaryItemId": "news_a7ea14ffb410",
       "evidenceItemIds": [
-        "news_b303e4f8cb82",
         "news_da2701136ed7",
         "news_90a0f49e0282",
         "news_a6a83ab39959",
@@ -62,7 +61,8 @@
         "news_b0bf0245e16e",
         "news_a7ea14ffb410",
         "news_bff86977d33f",
-        "news_a06f9a7feab4"
+        "news_a06f9a7feab4",
+        "news_69176bbe7fca"
       ],
       "status": "developing",
       "summary": "美股回购创历史新高，科技巨头收缩回购，银行能源加码，AI开支重塑现金分配格局",
@@ -71,14 +71,12 @@
     {
       "eventId": "event_a3c5d0364922",
       "clusterVersion": 2,
-      "title": "11月A股新开户数环比回升，机构新开户创年内单月新高",
+      "title": "A股四大指数集体高开，江南化工、北化股份再度一字涨停",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-12-04T01:14:43.377Z",
-      "latestItemPublishedAt": "2026-12-03T12:43:03.000Z",
-      "primaryItemId": "news_52a676d2005c",
+      "lastSeenAt": "2026-12-04T05:14:35.544Z",
+      "latestItemPublishedAt": "2026-12-04T04:08:37.000Z",
+      "primaryItemId": "news_6680a283cfc8",
       "evidenceItemIds": [
-        "news_ecba615d06ab",
-        "news_19c4291ec091",
         "news_b0a73dfd980b",
         "news_993ab5172aa0",
         "news_febf8f3e6c5e",
@@ -126,7 +124,9 @@
         "news_934be8b63a12",
         "news_2469a3adb655",
         "news_52a676d2005c",
-        "news_f31187864ff1"
+        "news_f31187864ff1",
+        "news_6680a283cfc8",
+        "news_4115aa34e1a8"
       ],
       "status": "developing",
       "summary": "11月A股新开户数环比回升，机构新开户创年内单月新高",
@@ -135,11 +135,11 @@
     {
       "eventId": "event_9e320dba578d",
       "clusterVersion": 2,
-      "title": "黄仁勋出席美国参议院听证会 特朗普要求美联储降低利率 | 环球市场",
+      "title": "美联储“明年底开启降息”？有交易员下重注",
       "firstSeenAt": "2026-11-06T07:06:11.933Z",
-      "lastSeenAt": "2026-12-04T01:14:43.377Z",
-      "latestItemPublishedAt": "2026-12-03T22:57:42.000Z",
-      "primaryItemId": "news_b0709e2df709",
+      "lastSeenAt": "2026-12-04T05:14:35.544Z",
+      "latestItemPublishedAt": "2026-12-04T00:17:19.000Z",
+      "primaryItemId": "news_c55cbc0a4ec0",
       "evidenceItemIds": [
         "news_8216144b96c2",
         "news_91ca3df537e1",
@@ -201,7 +201,7 @@
       "clusterVersion": 2,
       "title": "智通港股通持股解析|12月4日",
       "firstSeenAt": "2026-09-30T15:04:45.414Z",
-      "lastSeenAt": "2026-12-04T01:14:43.377Z",
+      "lastSeenAt": "2026-12-04T05:14:35.544Z",
       "latestItemPublishedAt": "2026-12-03T16:41:28.000Z",
       "primaryItemId": "news_1efe6f6163dd",
       "evidenceItemIds": [
@@ -265,13 +265,10 @@
       "clusterVersion": 2,
       "title": "全球央行迎宏观调控新课题，潘功胜、IMF总裁共议AI挑战",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-12-04T01:14:43.377Z",
-      "latestItemPublishedAt": "2026-12-04T00:52:31.000Z",
+      "lastSeenAt": "2026-12-04T05:14:35.544Z",
+      "latestItemPublishedAt": "2026-12-04T04:43:23.000Z",
       "primaryItemId": "news_879424099a1d",
       "evidenceItemIds": [
-        "news_de659997460e",
-        "news_22805ba4de9b",
-        "news_09e7fb3afed4",
         "news_68ec63728586",
         "news_d5169422c3cb",
         "news_bf10af887209",
@@ -318,11 +315,117 @@
         "news_1a1abfb489b6",
         "news_bbdda7801bc8",
         "news_d3125c1fd459",
-        "news_8b9bf8205883"
+        "news_8b9bf8205883",
+        "news_828973faafdf",
+        "news_2eb8ab92f16c",
+        "news_ae3043f93ac7"
       ],
       "status": "developing",
       "summary": "全球央行面临宏观调控新课题，潘功胜与IMF总裁共议AI挑战",
       "latestProgress": "印尼央行因美元走强致新兴市场货币贬值，进场干预稳定市场"
+    },
+    {
+      "eventId": "event_029e2b2c5b46",
+      "clusterVersion": 2,
+      "title": "花旗展望2027年美股：标普500看至8300点，周期股将接棒、芯片股“最坏时刻已过”",
+      "firstSeenAt": "2026-11-30T08:16:57.568Z",
+      "lastSeenAt": "2026-12-04T05:14:35.544Z",
+      "latestItemPublishedAt": "2026-12-03T13:20:26.000Z",
+      "primaryItemId": "news_37a269402716",
+      "evidenceItemIds": [
+        "news_a7c6a98582ab",
+        "news_335e92c3a610",
+        "news_57e2df5f62a9",
+        "news_37a269402716",
+        "news_351627f7e9b9"
+      ],
+      "status": "developing",
+      "summary": "花旗展望2027年美股，称标普500看至8300点，周期股将接棒、芯片股最坏时刻已过。",
+      "latestProgress": "2026年12月3日，AI投资热潮下美股回购规模创历史新高。"
+    },
+    {
+      "eventId": "event_d727ef04ff42",
+      "clusterVersion": 2,
+      "title": "华尔街见闻早餐FM-Radio | 2026年12月4日",
+      "firstSeenAt": "2026-12-02T05:57:00.774Z",
+      "lastSeenAt": "2026-12-04T05:14:35.544Z",
+      "latestItemPublishedAt": "2026-12-03T23:18:11.000Z",
+      "primaryItemId": "news_eec1a894f3da",
+      "evidenceItemIds": [
+        "news_51561964635b",
+        "news_41ca2dd6aaf4",
+        "news_5c811348fb58",
+        "news_eec1a894f3da"
+      ],
+      "status": "developing",
+      "summary": "华尔街见闻发布2026年12月4日早餐FM广播，汇总当日财经相关资讯",
+      "latestProgress": "2026年12月3日该期早餐FM广播已正式上线推送"
+    },
+    {
+      "eventId": "event_6b3190577b2a",
+      "clusterVersion": 2,
+      "title": "财联社12月4日电，30年期日本国债收益率上升3.0个基点，至3.720%。",
+      "firstSeenAt": "2026-12-04T01:14:43.377Z",
+      "lastSeenAt": "2026-12-04T05:14:35.544Z",
+      "latestItemPublishedAt": "2026-12-04T00:46:07.000Z",
+      "primaryItemId": "news_c8ba467ee4b9",
+      "evidenceItemIds": [
+        "news_c8ba467ee4b9",
+        "news_0cc413746e5e",
+        "news_5d8b405835c5",
+        "news_77fc86ef6885"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_a19e515e125e",
+      "clusterVersion": 2,
+      "title": "能源内参｜新央企中国特种化工集团成立；欧洲部分汽车工厂产能利用率偏低 中国车企有何机会？",
+      "firstSeenAt": "2026-12-04T05:14:35.544Z",
+      "lastSeenAt": "2026-12-04T05:14:35.544Z",
+      "latestItemPublishedAt": "2026-12-04T04:40:43.000Z",
+      "primaryItemId": "news_26a5ce476eb9",
+      "evidenceItemIds": [
+        "news_26a5ce476eb9",
+        "news_13fb0dad1a59"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_b53d77edcd97",
+      "clusterVersion": 2,
+      "title": "中信证券：未来十年国内乘用车年销量中枢有望稳定在1800万辆—2000万辆",
+      "firstSeenAt": "2026-12-04T05:14:35.544Z",
+      "lastSeenAt": "2026-12-04T05:14:35.544Z",
+      "latestItemPublishedAt": "2026-12-04T00:43:57.000Z",
+      "primaryItemId": "news_c9f24732166b",
+      "evidenceItemIds": [
+        "news_c9f24732166b",
+        "news_433a62b170b8"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_7739e0177afe",
+      "clusterVersion": 2,
+      "title": "国金证券：端侧AI处于厚积薄发蓄势期",
+      "firstSeenAt": "2026-12-04T05:14:35.544Z",
+      "lastSeenAt": "2026-12-04T05:14:35.544Z",
+      "latestItemPublishedAt": "2026-12-04T00:22:48.000Z",
+      "primaryItemId": "news_2223f13a18a7",
+      "evidenceItemIds": [
+        "news_2223f13a18a7",
+        "news_0c01a5c9579b"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
     },
     {
       "eventId": "event_afd95bcad936",
@@ -417,25 +520,6 @@
       "latestProgress": "2026年12月3日中汽协公布10月汽车整车进口量达2.3万辆，环比增7.8%"
     },
     {
-      "eventId": "event_029e2b2c5b46",
-      "clusterVersion": 2,
-      "title": "花旗展望2027年美股：标普500看至8300点，周期股将接棒、芯片股“最坏时刻已过”",
-      "firstSeenAt": "2026-11-30T08:16:57.568Z",
-      "lastSeenAt": "2026-12-04T01:14:43.377Z",
-      "latestItemPublishedAt": "2026-12-03T13:20:26.000Z",
-      "primaryItemId": "news_37a269402716",
-      "evidenceItemIds": [
-        "news_a7c6a98582ab",
-        "news_335e92c3a610",
-        "news_57e2df5f62a9",
-        "news_37a269402716",
-        "news_351627f7e9b9"
-      ],
-      "status": "developing",
-      "summary": "花旗展望2027年美股，称标普500看至8300点，周期股将接棒、芯片股最坏时刻已过。",
-      "latestProgress": "2026年12月3日，AI投资热潮下美股回购规模创历史新高。"
-    },
-    {
       "eventId": "event_ed963bfb0a27",
       "clusterVersion": 2,
       "title": "央行管委：欧央行12月加息25基点可能性很高，明年走势仍难判断",
@@ -452,24 +536,6 @@
       "latestProgress": "欧央行管委最新表态12月大概率加息25基点，明年走势仍不明朗。"
     },
     {
-      "eventId": "event_d727ef04ff42",
-      "clusterVersion": 2,
-      "title": "华尔街见闻早餐FM-Radio | 2026年12月4日",
-      "firstSeenAt": "2026-12-02T05:57:00.774Z",
-      "lastSeenAt": "2026-12-04T01:14:43.377Z",
-      "latestItemPublishedAt": "2026-12-03T23:18:11.000Z",
-      "primaryItemId": "news_eec1a894f3da",
-      "evidenceItemIds": [
-        "news_51561964635b",
-        "news_41ca2dd6aaf4",
-        "news_5c811348fb58",
-        "news_eec1a894f3da"
-      ],
-      "status": "developing",
-      "summary": "华尔街见闻发布2026年12月4日早餐FM广播，汇总当日财经相关资讯",
-      "latestProgress": "2026年12月3日该期早餐FM广播已正式上线推送"
-    },
-    {
       "eventId": "event_4171b0edb2b2",
       "clusterVersion": 2,
       "title": "Nscale据报将IPO推迟至2027年，融资压力加剧：Anthropic合同需筹资300亿美元",
@@ -480,24 +546,6 @@
       "evidenceItemIds": [
         "news_91cf0ae4c009",
         "news_0aa3dc1577b1"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_6b3190577b2a",
-      "clusterVersion": 2,
-      "title": "财联社12月4日电，30年期日本国债收益率上升3.0个基点，至3.720%。",
-      "firstSeenAt": "2026-12-04T01:14:43.377Z",
-      "lastSeenAt": "2026-12-04T01:14:43.377Z",
-      "latestItemPublishedAt": "2026-12-04T00:46:07.000Z",
-      "primaryItemId": "news_c8ba467ee4b9",
-      "evidenceItemIds": [
-        "news_c8ba467ee4b9",
-        "news_0cc413746e5e",
-        "news_5d8b405835c5",
-        "news_77fc86ef6885"
       ],
       "status": "developing",
       "summary": "",

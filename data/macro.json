@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-04T05:14:35.544Z",
+  "updatedAt": "2026-12-04T17:09:59.163Z",
   "note": "auto 指标由 scripts/macro.js 每日自动刷新；manual 指标为人工核实值，核实日期见 asOf。",
   "indicators": [
     {
@@ -111,21 +111,17 @@
     {
       "key": "usdcny",
       "name": "美元兑人民币",
-      "value": "6.6587",
-      "numericValue": 6.6587,
-      "note": "较12月2日 6.6605 下降",
-      "direction": "down",
-      "asOf": "2026-12-03",
+      "value": "6.6706",
+      "numericValue": 6.6706,
+      "note": "较12月3日 6.6587 上升",
+      "direction": "up",
+      "asOf": "2026-12-04",
       "source": "Frankfurter/ECB",
       "mode": "auto",
-      "prevValue": "6.6605",
-      "prevNumericValue": 6.6605,
-      "prevAsOf": "2026-12-02",
+      "prevValue": "6.6587",
+      "prevNumericValue": 6.6587,
+      "prevAsOf": "2026-12-03",
       "series": [
-        {
-          "date": "2026-11-25",
-          "value": 6.6757
-        },
         {
           "date": "2026-11-26",
           "value": 6.6602
@@ -149,16 +145,20 @@
         {
           "date": "2026-12-03",
           "value": 6.6587
+        },
+        {
+          "date": "2026-12-04",
+          "value": 6.6706
         }
       ]
     },
     {
       "key": "gold",
       "name": "现货黄金",
-      "value": "$3,671",
-      "numericValue": 3670.899902,
-      "note": "较12月3日 $3,764 下降",
-      "direction": "down",
+      "value": "$3,768",
+      "numericValue": 3767.790039,
+      "note": "较12月3日 $3,764 上升",
+      "direction": "up",
       "asOf": "2026-12-04",
       "source": "gold-api.com",
       "mode": "auto",
@@ -169,18 +169,14 @@
     {
       "key": "cngold",
       "name": "国内金价",
-      "value": "¥786.00",
-      "numericValue": 786,
-      "note": "较12月2日 ¥773.80 上升",
-      "direction": "up",
-      "asOf": "2026-12-03",
+      "value": "¥782.49",
+      "numericValue": 782.49,
+      "note": "较12月3日 ¥786.00 下降",
+      "direction": "down",
+      "asOf": "2026-12-04",
       "source": "上海黄金交易所 Au99.99",
       "mode": "auto",
       "series": [
-        {
-          "date": "2026-11-25",
-          "value": 757.35
-        },
         {
           "date": "2026-11-26",
           "value": 765.82
@@ -204,11 +200,15 @@
         {
           "date": "2026-12-03",
           "value": 786
+        },
+        {
+          "date": "2026-12-04",
+          "value": 782.49
         }
       ],
-      "prevValue": "¥773.80",
-      "prevNumericValue": 773.8,
-      "prevAsOf": "2026-12-02"
+      "prevValue": "¥786.00",
+      "prevNumericValue": 786,
+      "prevAsOf": "2026-12-03"
     }
   ]
 }

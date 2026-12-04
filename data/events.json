@@ -1,21 +1,18 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-03T15:10:23.062Z",
+  "generatedAt": "2026-12-04T01:14:43.377Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
     {
       "eventId": "event_f101880ef7bc",
       "clusterVersion": 2,
-      "title": "市盈率崩了30%后，法兴认为美股“史诗级杀估值”接近尾声",
+      "title": "美股回购创纪录：科技巨头收缩，银行与能源加码，AI资本开支改变企业现金分配格局",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-12-03T15:10:23.062Z",
-      "latestItemPublishedAt": "2026-12-03T14:58:14.000Z",
-      "primaryItemId": "news_beac9de661fc",
+      "lastSeenAt": "2026-12-04T01:14:43.377Z",
+      "latestItemPublishedAt": "2026-12-03T22:59:29.000Z",
+      "primaryItemId": "news_a7ea14ffb410",
       "evidenceItemIds": [
-        "news_633341570904",
-        "news_dbc41d218996",
-        "news_ae8f7f42a566",
         "news_b303e4f8cb82",
         "news_da2701136ed7",
         "news_90a0f49e0282",
@@ -62,18 +59,21 @@
         "news_47586d54c171",
         "news_73092a9738ab",
         "news_74eb71930cde",
-        "news_b0bf0245e16e"
+        "news_b0bf0245e16e",
+        "news_a7ea14ffb410",
+        "news_bff86977d33f",
+        "news_a06f9a7feab4"
       ],
       "status": "developing",
-      "summary": "美股反弹有隐忧，三大指数逼近强阻力，债市信用未同步，机构对AI主线存分歧。",
-      "latestProgress": "黄仁勋听证扰动AI交易，英伟达跌超2%，美股科技普跌，黄金站上3660美元。"
+      "summary": "美股回购创历史新高，科技巨头收缩回购，银行能源加码，AI开支重塑现金分配格局",
+      "latestProgress": "12月3日美股收盘，三大指数涨跌不一，网络安全股飙升超13%，加密货币股重挫"
     },
     {
       "eventId": "event_a3c5d0364922",
       "clusterVersion": 2,
       "title": "11月A股新开户数环比回升，机构新开户创年内单月新高",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-12-03T15:10:23.062Z",
+      "lastSeenAt": "2026-12-04T01:14:43.377Z",
       "latestItemPublishedAt": "2026-12-03T12:43:03.000Z",
       "primaryItemId": "news_52a676d2005c",
       "evidenceItemIds": [
@@ -129,21 +129,18 @@
         "news_f31187864ff1"
       ],
       "status": "developing",
-      "summary": "2026年12月2日A股三大股指震荡回落，创业板涨超1%后翻绿，太空算力、AI安全爆发，恒科指、恒指跌超1%，科网股走低",
-      "latestProgress": "A股融资余额三连增，TMT板块净买额占比近半，融资客重点加仓标的"
+      "summary": "11月A股新开户数环比回升，机构新开户创年内单月新高",
+      "latestProgress": "12月3日赣锋锂业斥资约1999.84万元回购57.12万股A股"
     },
     {
       "eventId": "event_9e320dba578d",
       "clusterVersion": 2,
-      "title": "美国11月“小非农”放缓至7.6万，花旗预测美联储将连续加息",
+      "title": "黄仁勋出席美国参议院听证会 特朗普要求美联储降低利率 | 环球市场",
       "firstSeenAt": "2026-11-06T07:06:11.933Z",
-      "lastSeenAt": "2026-12-03T15:10:23.062Z",
-      "latestItemPublishedAt": "2026-12-03T06:43:09.000Z",
-      "primaryItemId": "news_908eff9aaa3c",
+      "lastSeenAt": "2026-12-04T01:14:43.377Z",
+      "latestItemPublishedAt": "2026-12-03T22:57:42.000Z",
+      "primaryItemId": "news_b0709e2df709",
       "evidenceItemIds": [
-        "news_f22260794d45",
-        "news_65289ae17eb9",
-        "news_95b43b909674",
         "news_8216144b96c2",
         "news_91ca3df537e1",
         "news_080efdf0b020",
@@ -190,23 +187,24 @@
         "news_caf82832bbbb",
         "news_c55cbc0a4ec0",
         "news_908eff9aaa3c",
-        "news_6f28e4d6508a"
+        "news_6f28e4d6508a",
+        "news_a785e6f491aa",
+        "news_b8c09db7e6a9",
+        "news_b0709e2df709"
       ],
       "status": "developing",
-      "summary": "机构列出2027年十大冷门交易，涵盖美联储先加息后降息、AI资本开支收缩、日元升向140等预判。",
-      "latestProgress": "2026年12月2日，有交易员重注美联储将于明年底开启降息。"
+      "summary": "黄仁勋出席美国参议院听证会，特朗普同期要求美联储降低利率。",
+      "latestProgress": "非农数据公布前夕，特朗普再次催促美联储降息，炮轰美联储患通胀焦虑。"
     },
     {
       "eventId": "event_c68d651d4ff9",
       "clusterVersion": 2,
-      "title": "港股异动 | 汽车股延续近期跌势 大行预计新车型节奏放缓 欧盟新政或扰动出口",
+      "title": "智通港股通持股解析|12月4日",
       "firstSeenAt": "2026-09-30T15:04:45.414Z",
-      "lastSeenAt": "2026-12-03T15:10:23.062Z",
-      "latestItemPublishedAt": "2026-12-03T13:16:58.000Z",
-      "primaryItemId": "news_a45ced61574b",
+      "lastSeenAt": "2026-12-04T01:14:43.377Z",
+      "latestItemPublishedAt": "2026-12-03T16:41:28.000Z",
+      "primaryItemId": "news_1efe6f6163dd",
       "evidenceItemIds": [
-        "news_b58e67c3a6d3",
-        "news_08abd859e276",
         "news_b878df0be08f",
         "news_002556c25654",
         "news_977be85c3c5d",
@@ -254,23 +252,23 @@
         "news_a45ced61574b",
         "news_a21f75361dac",
         "news_3c8f42459413",
-        "news_ff5701a10a49"
+        "news_ff5701a10a49",
+        "news_1efe6f6163dd",
+        "news_82a0aaf56d88"
       ],
       "status": "developing",
-      "summary": "港股恒指上攻遇阻连续缩量，机构称圣诞行情或有望开启。",
-      "latestProgress": "2026年12月2日港股三大指数集体收跌，半导体及光通信股领涨。"
+      "summary": "智通12月4日发布港股通持股解析、沽空统计及相关港股公司公告",
+      "latestProgress": "最新披露越秀地产11月销售额同比增约7成、合生创展集团中期亏损或超25亿港元"
     },
     {
       "eventId": "event_2cf716748ce1",
       "clusterVersion": 2,
       "title": "全球央行迎宏观调控新课题，潘功胜、IMF总裁共议AI挑战",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-12-03T15:10:23.062Z",
-      "latestItemPublishedAt": "2026-12-03T13:50:59.000Z",
+      "lastSeenAt": "2026-12-04T01:14:43.377Z",
+      "latestItemPublishedAt": "2026-12-04T00:52:31.000Z",
       "primaryItemId": "news_879424099a1d",
       "evidenceItemIds": [
-        "news_c92297e2a027",
-        "news_7a950635f158",
         "news_de659997460e",
         "news_22805ba4de9b",
         "news_09e7fb3afed4",
@@ -318,18 +316,20 @@
         "news_ce7afaf12166",
         "news_879424099a1d",
         "news_1a1abfb489b6",
-        "news_bbdda7801bc8"
+        "news_bbdda7801bc8",
+        "news_d3125c1fd459",
+        "news_8b9bf8205883"
       ],
       "status": "developing",
-      "summary": "韩国AI相关出口额3年激增约305%，韩国央行因通胀压力等因素泼冷水。",
-      "latestProgress": "韩国央行预计AI热潮将推动潜在经济增速升至2.4%"
+      "summary": "全球央行面临宏观调控新课题，潘功胜与IMF总裁共议AI挑战",
+      "latestProgress": "印尼央行因美元走强致新兴市场货币贬值，进场干预稳定市场"
     },
     {
       "eventId": "event_afd95bcad936",
       "clusterVersion": 2,
       "title": "欧元区通胀五个月来首次降温，11月回落至3.7%，欧洲央行仍可能加息",
       "firstSeenAt": "2026-11-18T13:08:32.597Z",
-      "lastSeenAt": "2026-12-03T15:10:23.062Z",
+      "lastSeenAt": "2026-12-04T01:14:43.377Z",
       "latestItemPublishedAt": "2026-12-03T12:04:22.000Z",
       "primaryItemId": "news_f8eff220b8ff",
       "evidenceItemIds": [
@@ -363,8 +363,177 @@
         "news_62e7b0cd7395"
       ],
       "status": "developing",
-      "summary": "欧元区11月通胀率降至3.7%为五个月来首次回落，欧洲央行仍存加息可能",
-      "latestProgress": "2026年12月2日欧央行行长候选人de Cos称其货币政策工具箱广泛有效"
+      "summary": "欧元区11月通胀率回落至3.7%，为五个月来首次降温，欧洲央行仍可能加息。",
+      "latestProgress": "2026年12月3日欧央行管委斯图纳拉斯称12月很可能加息25个基点，明年利率路径尚不明朗。"
+    },
+    {
+      "eventId": "event_de800154ea42",
+      "clusterVersion": 2,
+      "title": "中国人民银行行长潘功胜：进一步完善人工智能企业融资支持体系，提升融资对科技创新的支持强度和多元化水平",
+      "firstSeenAt": "2026-12-03T10:24:20.050Z",
+      "lastSeenAt": "2026-12-04T01:14:43.377Z",
+      "latestItemPublishedAt": "2026-12-03T10:12:54.000Z",
+      "primaryItemId": "news_e46c66c0a6e8",
+      "evidenceItemIds": [
+        "news_e46c66c0a6e8",
+        "news_8873c2b6903d"
+      ],
+      "status": "developing",
+      "summary": "央行行长潘功胜表示将完善人工智能企业融资支持体系，提升科创融资支持水平。",
+      "latestProgress": "2026年12月3日潘功胜会见国际经济组织负责人时提出上述举措。"
+    },
+    {
+      "eventId": "event_061abad6b822",
+      "clusterVersion": 2,
+      "title": "建设银行助力全市场首单跨国企业自贸离岸债落地",
+      "firstSeenAt": "2026-12-03T10:24:20.050Z",
+      "lastSeenAt": "2026-12-04T01:14:43.377Z",
+      "latestItemPublishedAt": "2026-12-03T12:12:33.000Z",
+      "primaryItemId": "news_b9673cc27f70",
+      "evidenceItemIds": [
+        "news_b9673cc27f70",
+        "news_46cd21ab9a92",
+        "news_eaa1790759ad",
+        "news_d7b3d813188e"
+      ],
+      "status": "developing",
+      "summary": "2026年12月3日南向资金净买入超12亿港元，加仓小米、智谱，净卖出建设银行",
+      "latestProgress": "当日南向资金净卖出建设银行3.64亿港元"
+    },
+    {
+      "eventId": "event_ee620ff24e1f",
+      "clusterVersion": 2,
+      "title": "中汽协：10月汽车整车进口2.3万辆 环比增长7.8% 同比下降47.7%",
+      "firstSeenAt": "2026-12-03T10:24:20.050Z",
+      "lastSeenAt": "2026-12-04T01:14:43.377Z",
+      "latestItemPublishedAt": "2026-12-03T09:32:11.000Z",
+      "primaryItemId": "news_cfc30dd6b60e",
+      "evidenceItemIds": [
+        "news_cfc30dd6b60e",
+        "news_86334a20d439"
+      ],
+      "status": "developing",
+      "summary": "中汽协数据显示10月汽车整车进口2.3万辆，环比增长7.8%，同比下降47.7%",
+      "latestProgress": "2026年12月3日中汽协公布10月汽车整车进口量达2.3万辆，环比增7.8%"
+    },
+    {
+      "eventId": "event_029e2b2c5b46",
+      "clusterVersion": 2,
+      "title": "花旗展望2027年美股：标普500看至8300点，周期股将接棒、芯片股“最坏时刻已过”",
+      "firstSeenAt": "2026-11-30T08:16:57.568Z",
+      "lastSeenAt": "2026-12-04T01:14:43.377Z",
+      "latestItemPublishedAt": "2026-12-03T13:20:26.000Z",
+      "primaryItemId": "news_37a269402716",
+      "evidenceItemIds": [
+        "news_a7c6a98582ab",
+        "news_335e92c3a610",
+        "news_57e2df5f62a9",
+        "news_37a269402716",
+        "news_351627f7e9b9"
+      ],
+      "status": "developing",
+      "summary": "花旗展望2027年美股，称标普500看至8300点，周期股将接棒、芯片股最坏时刻已过。",
+      "latestProgress": "2026年12月3日，AI投资热潮下美股回购规模创历史新高。"
+    },
+    {
+      "eventId": "event_ed963bfb0a27",
+      "clusterVersion": 2,
+      "title": "央行管委：欧央行12月加息25基点可能性很高，明年走势仍难判断",
+      "firstSeenAt": "2026-12-03T15:10:23.062Z",
+      "lastSeenAt": "2026-12-04T01:14:43.377Z",
+      "latestItemPublishedAt": "2026-12-03T11:29:41.000Z",
+      "primaryItemId": "news_c6b5dd9b5804",
+      "evidenceItemIds": [
+        "news_c6b5dd9b5804",
+        "news_322aa306cc59"
+      ],
+      "status": "developing",
+      "summary": "欧央行管委称12月加息25基点可能性很高，明年利率走势仍难判断。",
+      "latestProgress": "欧央行管委最新表态12月大概率加息25基点，明年走势仍不明朗。"
+    },
+    {
+      "eventId": "event_d727ef04ff42",
+      "clusterVersion": 2,
+      "title": "华尔街见闻早餐FM-Radio | 2026年12月4日",
+      "firstSeenAt": "2026-12-02T05:57:00.774Z",
+      "lastSeenAt": "2026-12-04T01:14:43.377Z",
+      "latestItemPublishedAt": "2026-12-03T23:18:11.000Z",
+      "primaryItemId": "news_eec1a894f3da",
+      "evidenceItemIds": [
+        "news_51561964635b",
+        "news_41ca2dd6aaf4",
+        "news_5c811348fb58",
+        "news_eec1a894f3da"
+      ],
+      "status": "developing",
+      "summary": "华尔街见闻发布2026年12月4日早餐FM广播，汇总当日财经相关资讯",
+      "latestProgress": "2026年12月3日该期早餐FM广播已正式上线推送"
+    },
+    {
+      "eventId": "event_4171b0edb2b2",
+      "clusterVersion": 2,
+      "title": "Nscale据报将IPO推迟至2027年，融资压力加剧：Anthropic合同需筹资300亿美元",
+      "firstSeenAt": "2026-12-04T01:14:43.377Z",
+      "lastSeenAt": "2026-12-04T01:14:43.377Z",
+      "latestItemPublishedAt": "2026-12-03T19:32:35.000Z",
+      "primaryItemId": "news_91cf0ae4c009",
+      "evidenceItemIds": [
+        "news_91cf0ae4c009",
+        "news_0aa3dc1577b1"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_6b3190577b2a",
+      "clusterVersion": 2,
+      "title": "财联社12月4日电，30年期日本国债收益率上升3.0个基点，至3.720%。",
+      "firstSeenAt": "2026-12-04T01:14:43.377Z",
+      "lastSeenAt": "2026-12-04T01:14:43.377Z",
+      "latestItemPublishedAt": "2026-12-04T00:46:07.000Z",
+      "primaryItemId": "news_c8ba467ee4b9",
+      "evidenceItemIds": [
+        "news_c8ba467ee4b9",
+        "news_0cc413746e5e",
+        "news_5d8b405835c5",
+        "news_77fc86ef6885"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_21ebf4ab4b1b",
+      "clusterVersion": 2,
+      "title": "Meta正式推出Muse Charm AI随身设备 售价299美元",
+      "firstSeenAt": "2026-12-04T01:14:43.377Z",
+      "lastSeenAt": "2026-12-04T01:14:43.377Z",
+      "latestItemPublishedAt": "2026-12-03T23:47:12.000Z",
+      "primaryItemId": "news_ca40d72f683e",
+      "evidenceItemIds": [
+        "news_ca40d72f683e",
+        "news_5f7ec8153e9f"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_4b3f6b4e8b06",
+      "clusterVersion": 2,
+      "title": "剑桥科技：拟15.2亿元受让苏州鼎芯20%股权",
+      "firstSeenAt": "2026-12-04T01:14:43.377Z",
+      "lastSeenAt": "2026-12-04T01:14:43.377Z",
+      "latestItemPublishedAt": "2026-12-03T11:50:37.000Z",
+      "primaryItemId": "news_c20678d3e94a",
+      "evidenceItemIds": [
+        "news_c20678d3e94a",
+        "news_3f19b6dcc019"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
     },
     {
       "eventId": "event_27a6e7db6d1e",
@@ -401,90 +570,6 @@
       "latestProgress": ""
     },
     {
-      "eventId": "event_de800154ea42",
-      "clusterVersion": 2,
-      "title": "中国人民银行行长潘功胜：进一步完善人工智能企业融资支持体系，提升融资对科技创新的支持强度和多元化水平",
-      "firstSeenAt": "2026-12-03T10:24:20.050Z",
-      "lastSeenAt": "2026-12-03T15:10:23.062Z",
-      "latestItemPublishedAt": "2026-12-03T10:12:54.000Z",
-      "primaryItemId": "news_e46c66c0a6e8",
-      "evidenceItemIds": [
-        "news_e46c66c0a6e8",
-        "news_8873c2b6903d"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_061abad6b822",
-      "clusterVersion": 2,
-      "title": "建设银行助力全市场首单跨国企业自贸离岸债落地",
-      "firstSeenAt": "2026-12-03T10:24:20.050Z",
-      "lastSeenAt": "2026-12-03T15:10:23.062Z",
-      "latestItemPublishedAt": "2026-12-03T12:12:33.000Z",
-      "primaryItemId": "news_b9673cc27f70",
-      "evidenceItemIds": [
-        "news_b9673cc27f70",
-        "news_46cd21ab9a92",
-        "news_eaa1790759ad"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_ee620ff24e1f",
-      "clusterVersion": 2,
-      "title": "中汽协：10月汽车整车进口2.3万辆 环比增长7.8% 同比下降47.7%",
-      "firstSeenAt": "2026-12-03T10:24:20.050Z",
-      "lastSeenAt": "2026-12-03T15:10:23.062Z",
-      "latestItemPublishedAt": "2026-12-03T09:32:11.000Z",
-      "primaryItemId": "news_cfc30dd6b60e",
-      "evidenceItemIds": [
-        "news_cfc30dd6b60e",
-        "news_86334a20d439"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_029e2b2c5b46",
-      "clusterVersion": 2,
-      "title": "花旗展望2027年美股：标普500看至8300点，周期股将接棒、芯片股“最坏时刻已过”",
-      "firstSeenAt": "2026-11-30T08:16:57.568Z",
-      "lastSeenAt": "2026-12-03T15:10:23.062Z",
-      "latestItemPublishedAt": "2026-12-03T13:20:26.000Z",
-      "primaryItemId": "news_37a269402716",
-      "evidenceItemIds": [
-        "news_a7c6a98582ab",
-        "news_335e92c3a610",
-        "news_57e2df5f62a9",
-        "news_37a269402716",
-        "news_351627f7e9b9"
-      ],
-      "status": "developing",
-      "summary": "11月美股大跌后华尔街扎堆发布展望，2027年标普500最高看涨至8900点，AI周期持续性引分歧。",
-      "latestProgress": "12月1日美股三大股指涨跌互现，道指微跌，标普纳指小幅上涨。"
-    },
-    {
-      "eventId": "event_ed963bfb0a27",
-      "clusterVersion": 2,
-      "title": "央行管委：欧央行12月加息25基点可能性很高，明年走势仍难判断",
-      "firstSeenAt": "2026-12-03T15:10:23.062Z",
-      "lastSeenAt": "2026-12-03T15:10:23.062Z",
-      "latestItemPublishedAt": "2026-12-03T11:29:41.000Z",
-      "primaryItemId": "news_c6b5dd9b5804",
-      "evidenceItemIds": [
-        "news_c6b5dd9b5804",
-        "news_322aa306cc59"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
       "eventId": "event_4e149a8eee67",
       "clusterVersion": 2,
       "title": "财联社12月3日电，周三（12月2日），美联储隔夜逆回购协议（RRP）使用规模为8.76亿美元。",
@@ -512,23 +597,6 @@
       "evidenceItemIds": [
         "news_5e99734ea4f6",
         "news_eed0dd26800f"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_d727ef04ff42",
-      "clusterVersion": 2,
-      "title": "华尔街见闻早餐FM-Radio | 2026年12月3日",
-      "firstSeenAt": "2026-12-02T05:57:00.774Z",
-      "lastSeenAt": "2026-12-03T10:24:20.050Z",
-      "latestItemPublishedAt": "2026-12-02T23:14:36.000Z",
-      "primaryItemId": "news_5c811348fb58",
-      "evidenceItemIds": [
-        "news_51561964635b",
-        "news_41ca2dd6aaf4",
-        "news_5c811348fb58"
       ],
       "status": "developing",
       "summary": "",

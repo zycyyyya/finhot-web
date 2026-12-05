@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-05T17:20:55.583Z",
+  "generatedAt": "2026-12-05T20:39:55.814Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
@@ -9,7 +9,7 @@
       "clusterVersion": 2,
       "title": "比特币跌破5万美元后跌势加剧，加密安全担忧、ETF流出及美股科技抛售共同施压市场",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-12-05T17:20:55.583Z",
+      "lastSeenAt": "2026-12-05T20:39:55.814Z",
       "latestItemPublishedAt": "2026-12-05T10:53:00.000Z",
       "primaryItemId": "news_8c57ee77b7cf",
       "evidenceItemIds": [
@@ -73,7 +73,7 @@
       "clusterVersion": 2,
       "title": "谷歌A股价今日为何下跌？",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-12-05T17:20:55.583Z",
+      "lastSeenAt": "2026-12-05T20:39:55.814Z",
       "latestItemPublishedAt": "2026-12-05T12:24:56.000Z",
       "primaryItemId": "news_7e01cf09d5e5",
       "evidenceItemIds": [
@@ -137,7 +137,7 @@
       "clusterVersion": 2,
       "title": "非农数据意外爆冷，Yardeni放弃美联储下周加息50基点预测",
       "firstSeenAt": "2026-11-06T07:06:11.933Z",
-      "lastSeenAt": "2026-12-05T17:20:55.583Z",
+      "lastSeenAt": "2026-12-05T20:39:55.814Z",
       "latestItemPublishedAt": "2026-12-05T00:47:33.000Z",
       "primaryItemId": "news_db54956081f9",
       "evidenceItemIds": [
@@ -201,7 +201,7 @@
       "clusterVersion": 2,
       "title": "全球央行“积极抄底”黄金",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-12-05T17:20:55.583Z",
+      "lastSeenAt": "2026-12-05T20:39:55.814Z",
       "latestItemPublishedAt": "2026-12-04T17:23:55.000Z",
       "primaryItemId": "news_d3125c1fd459",
       "evidenceItemIds": [
@@ -265,7 +265,7 @@
       "clusterVersion": 2,
       "title": "拉加德当选世界经济论坛下一任主席 欧洲央行将提前迎来换帅",
       "firstSeenAt": "2026-11-18T13:08:32.597Z",
-      "lastSeenAt": "2026-12-05T17:20:55.583Z",
+      "lastSeenAt": "2026-12-05T20:39:55.814Z",
       "latestItemPublishedAt": "2026-12-04T18:36:42.000Z",
       "primaryItemId": "news_03f5e3748b36",
       "evidenceItemIds": [
@@ -310,7 +310,7 @@
       "clusterVersion": 2,
       "title": "中国证监会就《利用未公开信息交易案件行政处罚实施规则（征求意见稿）》公开征求意见",
       "firstSeenAt": "2026-12-02T10:58:21.700Z",
-      "lastSeenAt": "2026-12-05T17:20:55.583Z",
+      "lastSeenAt": "2026-12-05T20:39:55.814Z",
       "latestItemPublishedAt": "2026-12-04T14:49:35.000Z",
       "primaryItemId": "news_fc256a552c1e",
       "evidenceItemIds": [
@@ -324,6 +324,124 @@
       "status": "developing",
       "summary": "证监会就利用未公开信息交易、内幕交易行政处罚规则征求意见，强化市场监管",
       "latestProgress": "证监会明确\"老鼠仓\"最新处罚标准，趋同交易金额超2亿将重罚"
+    },
+    {
+      "eventId": "event_d727ef04ff42",
+      "clusterVersion": 2,
+      "title": "华尔街见闻早餐FM-Radio | 2026年12月5日",
+      "firstSeenAt": "2026-12-02T05:57:00.774Z",
+      "lastSeenAt": "2026-12-05T20:39:55.814Z",
+      "latestItemPublishedAt": "2026-12-04T23:14:51.000Z",
+      "primaryItemId": "news_1b7997019de8",
+      "evidenceItemIds": [
+        "news_51561964635b",
+        "news_41ca2dd6aaf4",
+        "news_5c811348fb58",
+        "news_eec1a894f3da",
+        "news_1b7997019de8"
+      ],
+      "status": "developing",
+      "summary": "华尔街见闻发布2026年12月4日早餐FM广播，汇总当日财经相关资讯",
+      "latestProgress": "2026年12月3日该期早餐FM广播已正式上线推送"
+    },
+    {
+      "eventId": "event_b53d77edcd97",
+      "clusterVersion": 2,
+      "title": "中信证券：当前南向资金持有银行板块仓位已处于高位",
+      "firstSeenAt": "2026-12-04T05:14:35.544Z",
+      "lastSeenAt": "2026-12-05T20:39:55.814Z",
+      "latestItemPublishedAt": "2026-12-05T08:04:24.000Z",
+      "primaryItemId": "news_b91f07595f77",
+      "evidenceItemIds": [
+        "news_c9f24732166b",
+        "news_433a62b170b8",
+        "news_7c232cba1f8c",
+        "news_b91f07595f77",
+        "news_6f3155a66ca6"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_257b995bad73",
+      "clusterVersion": 2,
+      "title": "美股抛售风险外溢：韩国与挪威资产损失首当其冲，全球经济拖累整体可控",
+      "firstSeenAt": "2026-12-05T07:48:57.451Z",
+      "lastSeenAt": "2026-12-05T20:39:55.814Z",
+      "latestItemPublishedAt": "2026-12-05T06:05:25.000Z",
+      "primaryItemId": "news_34cee17c5910",
+      "evidenceItemIds": [
+        "news_34cee17c5910",
+        "news_a2d367fbb0d7"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_1d8b4f2a8cfb",
+      "clusterVersion": 2,
+      "title": "美国货币基金单周净流入1242亿 创六年半新高",
+      "firstSeenAt": "2026-12-05T07:48:57.451Z",
+      "lastSeenAt": "2026-12-05T20:39:55.814Z",
+      "latestItemPublishedAt": "2026-12-05T05:09:53.000Z",
+      "primaryItemId": "news_f77aa4b47598",
+      "evidenceItemIds": [
+        "news_f77aa4b47598",
+        "news_fdb11fb2beb1"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_a1794706db57",
+      "clusterVersion": 2,
+      "title": "华泰证券：景气线索更为均衡 建议以超跌反弹思路布局",
+      "firstSeenAt": "2026-12-05T13:25:16.906Z",
+      "lastSeenAt": "2026-12-05T20:39:55.814Z",
+      "latestItemPublishedAt": "2026-12-05T10:41:39.000Z",
+      "primaryItemId": "news_d931231f9d44",
+      "evidenceItemIds": [
+        "news_d931231f9d44",
+        "news_10a16512a7ca"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_1240f763fca0",
+      "clusterVersion": 2,
+      "title": "“2026第一财经金融价值标杆·年度投行服务机构”揭晓",
+      "firstSeenAt": "2026-12-04T17:09:59.163Z",
+      "lastSeenAt": "2026-12-05T20:39:55.814Z",
+      "latestItemPublishedAt": "2026-12-04T12:22:34.000Z",
+      "primaryItemId": "news_33a5fb84c706",
+      "evidenceItemIds": [
+        "news_33a5fb84c706",
+        "news_e2e267ba17b9"
+      ],
+      "status": "developing",
+      "summary": "2026第一财经金融价值标杆年度投行服务机构、股权投资机构奖项揭晓",
+      "latestProgress": "12月4日两项年度金融价值标杆相关投行及股权投资机构奖项同步揭晓"
+    },
+    {
+      "eventId": "event_0f337cf28ce1",
+      "clusterVersion": 2,
+      "title": "财联社12月5日电，阿瑞尼对冲基金在11月下跌后亏损进一步扩大至35%。",
+      "firstSeenAt": "2026-12-05T17:20:55.583Z",
+      "lastSeenAt": "2026-12-05T20:39:55.814Z",
+      "latestItemPublishedAt": "2026-12-05T14:17:02.000Z",
+      "primaryItemId": "news_b364a68cf16b",
+      "evidenceItemIds": [
+        "news_b364a68cf16b",
+        "news_8a0a5439fcde"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
     },
     {
       "eventId": "event_4e149a8eee67",
@@ -375,124 +493,6 @@
       "status": "developing",
       "summary": "在岸人民币兑美元较周四夜盘收盘下跌32点",
       "latestProgress": "2026年12月4日，在岸人民币兑美元较周四夜盘收盘跌32点"
-    },
-    {
-      "eventId": "event_d727ef04ff42",
-      "clusterVersion": 2,
-      "title": "华尔街见闻早餐FM-Radio | 2026年12月5日",
-      "firstSeenAt": "2026-12-02T05:57:00.774Z",
-      "lastSeenAt": "2026-12-05T17:20:55.583Z",
-      "latestItemPublishedAt": "2026-12-04T23:14:51.000Z",
-      "primaryItemId": "news_1b7997019de8",
-      "evidenceItemIds": [
-        "news_51561964635b",
-        "news_41ca2dd6aaf4",
-        "news_5c811348fb58",
-        "news_eec1a894f3da",
-        "news_1b7997019de8"
-      ],
-      "status": "developing",
-      "summary": "华尔街见闻发布2026年12月4日早餐FM广播，汇总当日财经相关资讯",
-      "latestProgress": "2026年12月3日该期早餐FM广播已正式上线推送"
-    },
-    {
-      "eventId": "event_b53d77edcd97",
-      "clusterVersion": 2,
-      "title": "中信证券：当前南向资金持有银行板块仓位已处于高位",
-      "firstSeenAt": "2026-12-04T05:14:35.544Z",
-      "lastSeenAt": "2026-12-05T17:20:55.583Z",
-      "latestItemPublishedAt": "2026-12-05T08:04:24.000Z",
-      "primaryItemId": "news_b91f07595f77",
-      "evidenceItemIds": [
-        "news_c9f24732166b",
-        "news_433a62b170b8",
-        "news_7c232cba1f8c",
-        "news_b91f07595f77",
-        "news_6f3155a66ca6"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_257b995bad73",
-      "clusterVersion": 2,
-      "title": "美股抛售风险外溢：韩国与挪威资产损失首当其冲，全球经济拖累整体可控",
-      "firstSeenAt": "2026-12-05T07:48:57.451Z",
-      "lastSeenAt": "2026-12-05T17:20:55.583Z",
-      "latestItemPublishedAt": "2026-12-05T06:05:25.000Z",
-      "primaryItemId": "news_34cee17c5910",
-      "evidenceItemIds": [
-        "news_34cee17c5910",
-        "news_a2d367fbb0d7"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_1d8b4f2a8cfb",
-      "clusterVersion": 2,
-      "title": "美国货币基金单周净流入1242亿 创六年半新高",
-      "firstSeenAt": "2026-12-05T07:48:57.451Z",
-      "lastSeenAt": "2026-12-05T17:20:55.583Z",
-      "latestItemPublishedAt": "2026-12-05T05:09:53.000Z",
-      "primaryItemId": "news_f77aa4b47598",
-      "evidenceItemIds": [
-        "news_f77aa4b47598",
-        "news_fdb11fb2beb1"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_a1794706db57",
-      "clusterVersion": 2,
-      "title": "华泰证券：景气线索更为均衡 建议以超跌反弹思路布局",
-      "firstSeenAt": "2026-12-05T13:25:16.906Z",
-      "lastSeenAt": "2026-12-05T17:20:55.583Z",
-      "latestItemPublishedAt": "2026-12-05T10:41:39.000Z",
-      "primaryItemId": "news_d931231f9d44",
-      "evidenceItemIds": [
-        "news_d931231f9d44",
-        "news_10a16512a7ca"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_1240f763fca0",
-      "clusterVersion": 2,
-      "title": "“2026第一财经金融价值标杆·年度投行服务机构”揭晓",
-      "firstSeenAt": "2026-12-04T17:09:59.163Z",
-      "lastSeenAt": "2026-12-05T17:20:55.583Z",
-      "latestItemPublishedAt": "2026-12-04T12:22:34.000Z",
-      "primaryItemId": "news_33a5fb84c706",
-      "evidenceItemIds": [
-        "news_33a5fb84c706",
-        "news_e2e267ba17b9"
-      ],
-      "status": "developing",
-      "summary": "2026第一财经金融价值标杆年度投行服务机构、股权投资机构奖项揭晓",
-      "latestProgress": "12月4日两项年度金融价值标杆相关投行及股权投资机构奖项同步揭晓"
-    },
-    {
-      "eventId": "event_0f337cf28ce1",
-      "clusterVersion": 2,
-      "title": "财联社12月5日电，阿瑞尼对冲基金在11月下跌后亏损进一步扩大至35%。",
-      "firstSeenAt": "2026-12-05T17:20:55.583Z",
-      "lastSeenAt": "2026-12-05T17:20:55.583Z",
-      "latestItemPublishedAt": "2026-12-05T14:17:02.000Z",
-      "primaryItemId": "news_b364a68cf16b",
-      "evidenceItemIds": [
-        "news_b364a68cf16b",
-        "news_8a0a5439fcde"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
     },
     {
       "eventId": "event_c68d651d4ff9",

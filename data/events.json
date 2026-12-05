@@ -1,20 +1,18 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-05T07:48:57.451Z",
+  "generatedAt": "2026-12-05T13:25:16.906Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
     {
       "eventId": "event_f101880ef7bc",
       "clusterVersion": 2,
-      "title": "美股迈向23小时交易，华尔街却没那么热情",
+      "title": "比特币跌破5万美元后跌势加剧，加密安全担忧、ETF流出及美股科技抛售共同施压市场",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-12-05T07:48:57.451Z",
-      "latestItemPublishedAt": "2026-12-04T14:59:39.000Z",
-      "primaryItemId": "news_91bcdee1b686",
+      "lastSeenAt": "2026-12-05T13:25:16.906Z",
+      "latestItemPublishedAt": "2026-12-05T10:53:00.000Z",
+      "primaryItemId": "news_8c57ee77b7cf",
       "evidenceItemIds": [
-        "news_a48d82a9d80b",
-        "news_1f142a24fc33",
         "news_a1b361fe583e",
         "news_6bcfe127c39f",
         "news_b50146662066",
@@ -62,7 +60,9 @@
         "news_79d3a3ab5466",
         "news_8c57ee77b7cf",
         "news_52c10bbb4425",
-        "news_d3d38044e9a2"
+        "news_d3d38044e9a2",
+        "news_95afe1372894",
+        "news_4ee4f16f4ae1"
       ],
       "status": "developing",
       "summary": "美股下周迈入23小时交易时代，华尔街热情不足，年末行情及芯片股波动受关注。",
@@ -73,11 +73,10 @@
       "clusterVersion": 2,
       "title": "谷歌A股价今日为何下跌？",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-12-05T07:48:57.451Z",
-      "latestItemPublishedAt": "2026-12-04T10:16:08.000Z",
+      "lastSeenAt": "2026-12-05T13:25:16.906Z",
+      "latestItemPublishedAt": "2026-12-05T12:24:56.000Z",
       "primaryItemId": "news_7e01cf09d5e5",
       "evidenceItemIds": [
-        "news_febf8f3e6c5e",
         "news_1dcc4fe1ed1a",
         "news_2d6d2c89c2e2",
         "news_da5233a4b2ff",
@@ -126,7 +125,8 @@
         "news_6680a283cfc8",
         "news_4115aa34e1a8",
         "news_5e4cd0fa9823",
-        "news_7e01cf09d5e5"
+        "news_7e01cf09d5e5",
+        "news_dd8450c5a4fd"
       ],
       "status": "developing",
       "summary": "市场聚焦谷歌A股价下跌原因，相关分析研判正在开展",
@@ -137,7 +137,7 @@
       "clusterVersion": 2,
       "title": "急刹车！美国11月非农意外下滑，美联储明年重启降息？",
       "firstSeenAt": "2026-11-06T07:06:11.933Z",
-      "lastSeenAt": "2026-12-05T07:48:57.451Z",
+      "lastSeenAt": "2026-12-05T13:25:16.906Z",
       "latestItemPublishedAt": "2026-12-04T16:02:12.000Z",
       "primaryItemId": "news_5a0052c97445",
       "evidenceItemIds": [
@@ -201,7 +201,7 @@
       "clusterVersion": 2,
       "title": "智通港股通持股解析|12月4日",
       "firstSeenAt": "2026-09-30T15:04:45.414Z",
-      "lastSeenAt": "2026-12-05T07:48:57.451Z",
+      "lastSeenAt": "2026-12-05T13:25:16.906Z",
       "latestItemPublishedAt": "2026-12-04T13:18:19.000Z",
       "primaryItemId": "news_1efe6f6163dd",
       "evidenceItemIds": [
@@ -265,7 +265,7 @@
       "clusterVersion": 2,
       "title": "全球央行“积极抄底”黄金",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-12-05T07:48:57.451Z",
+      "lastSeenAt": "2026-12-05T13:25:16.906Z",
       "latestItemPublishedAt": "2026-12-04T17:23:55.000Z",
       "primaryItemId": "news_d3125c1fd459",
       "evidenceItemIds": [
@@ -329,7 +329,7 @@
       "clusterVersion": 2,
       "title": "纳格尔称欧洲央行或需加息至限制性水平 明年底通胀有望接近目标",
       "firstSeenAt": "2026-11-18T13:08:32.597Z",
-      "lastSeenAt": "2026-12-05T07:48:57.451Z",
+      "lastSeenAt": "2026-12-05T13:25:16.906Z",
       "latestItemPublishedAt": "2026-12-04T18:36:42.000Z",
       "primaryItemId": "news_1106b9c61e24",
       "evidenceItemIds": [
@@ -370,28 +370,11 @@
       "latestProgress": "拉加德当选世界经济论坛下任主席，欧洲央行将提前换帅。"
     },
     {
-      "eventId": "event_92a2199bbe39",
-      "clusterVersion": 2,
-      "title": "俄罗斯外贸银行“俄罗斯在召唤！”投资论坛闭幕：经济人工智能化、新投资周期与长期投资成主线",
-      "firstSeenAt": "2026-12-03T03:50:54.349Z",
-      "lastSeenAt": "2026-12-05T07:48:57.451Z",
-      "latestItemPublishedAt": "2026-12-04T09:21:58.000Z",
-      "primaryItemId": "news_e900676f8cc8",
-      "evidenceItemIds": [
-        "news_e77041b6a7c1",
-        "news_dca79eec2415",
-        "news_e900676f8cc8"
-      ],
-      "status": "developing",
-      "summary": "俄外贸银行\"俄罗斯在召唤！\"投资论坛闭幕，聚焦经济AI化、新投资周期与长期投资主线",
-      "latestProgress": "2026年12月4日，该投资论坛正式落幕，三大核心议题成讨论主线"
-    },
-    {
       "eventId": "event_4124591d8075",
       "clusterVersion": 2,
       "title": "中国证监会就《利用未公开信息交易案件行政处罚实施规则（征求意见稿）》公开征求意见",
       "firstSeenAt": "2026-12-02T10:58:21.700Z",
-      "lastSeenAt": "2026-12-05T07:48:57.451Z",
+      "lastSeenAt": "2026-12-05T13:25:16.906Z",
       "latestItemPublishedAt": "2026-12-04T14:49:35.000Z",
       "primaryItemId": "news_fc256a552c1e",
       "evidenceItemIds": [
@@ -407,27 +390,11 @@
       "latestProgress": "证监会明确\"老鼠仓\"最新处罚标准，趋同交易金额超2亿将重罚"
     },
     {
-      "eventId": "event_1240f763fca0",
-      "clusterVersion": 2,
-      "title": "“2026第一财经金融价值标杆·年度投行服务机构”揭晓",
-      "firstSeenAt": "2026-12-04T17:09:59.163Z",
-      "lastSeenAt": "2026-12-05T07:48:57.451Z",
-      "latestItemPublishedAt": "2026-12-04T12:22:34.000Z",
-      "primaryItemId": "news_33a5fb84c706",
-      "evidenceItemIds": [
-        "news_33a5fb84c706",
-        "news_e2e267ba17b9"
-      ],
-      "status": "developing",
-      "summary": "2026第一财经金融价值标杆年度投行服务机构、股权投资机构奖项揭晓",
-      "latestProgress": "12月4日两项年度金融价值标杆相关投行及股权投资机构奖项同步揭晓"
-    },
-    {
       "eventId": "event_4e149a8eee67",
       "clusterVersion": 2,
       "title": "财联社12月5日电，周五（12月4日），美联储隔夜逆回购协议（RRP）使用规模为5.04亿美元。",
       "firstSeenAt": "2026-12-01T22:38:50.902Z",
-      "lastSeenAt": "2026-12-05T07:48:57.451Z",
+      "lastSeenAt": "2026-12-05T13:25:16.906Z",
       "latestItemPublishedAt": "2026-12-04T18:16:05.000Z",
       "primaryItemId": "news_626abeeba60b",
       "evidenceItemIds": [
@@ -445,7 +412,7 @@
       "clusterVersion": 2,
       "title": "国际原油期货结算价收跌",
       "firstSeenAt": "2026-12-02T21:48:31.457Z",
-      "lastSeenAt": "2026-12-05T07:48:57.451Z",
+      "lastSeenAt": "2026-12-05T13:25:16.906Z",
       "latestItemPublishedAt": "2026-12-04T19:31:32.000Z",
       "primaryItemId": "news_4be03a7dc74e",
       "evidenceItemIds": [
@@ -462,7 +429,7 @@
       "clusterVersion": 2,
       "title": "在岸人民币兑美元较周四夜盘收盘跌32点",
       "firstSeenAt": "2026-12-04T20:58:02.323Z",
-      "lastSeenAt": "2026-12-05T07:48:57.451Z",
+      "lastSeenAt": "2026-12-05T13:25:16.906Z",
       "latestItemPublishedAt": "2026-12-04T19:05:09.000Z",
       "primaryItemId": "news_6c6d116868fe",
       "evidenceItemIds": [
@@ -478,7 +445,7 @@
       "clusterVersion": 2,
       "title": "华尔街见闻早餐FM-Radio | 2026年12月5日",
       "firstSeenAt": "2026-12-02T05:57:00.774Z",
-      "lastSeenAt": "2026-12-05T07:48:57.451Z",
+      "lastSeenAt": "2026-12-05T13:25:16.906Z",
       "latestItemPublishedAt": "2026-12-04T23:14:51.000Z",
       "primaryItemId": "news_1b7997019de8",
       "evidenceItemIds": [
@@ -495,15 +462,17 @@
     {
       "eventId": "event_b53d77edcd97",
       "clusterVersion": 2,
-      "title": "中信证券：叠加年末节点临近及权益市场有所反弹，配置上宜聚焦高等级品种",
+      "title": "中信证券：当前南向资金持有银行板块仓位已处于高位",
       "firstSeenAt": "2026-12-04T05:14:35.544Z",
-      "lastSeenAt": "2026-12-05T07:48:57.451Z",
-      "latestItemPublishedAt": "2026-12-05T07:10:17.000Z",
-      "primaryItemId": "news_7c232cba1f8c",
+      "lastSeenAt": "2026-12-05T13:25:16.906Z",
+      "latestItemPublishedAt": "2026-12-05T08:04:24.000Z",
+      "primaryItemId": "news_b91f07595f77",
       "evidenceItemIds": [
         "news_c9f24732166b",
         "news_433a62b170b8",
-        "news_7c232cba1f8c"
+        "news_7c232cba1f8c",
+        "news_b91f07595f77",
+        "news_6f3155a66ca6"
       ],
       "status": "developing",
       "summary": "",
@@ -514,7 +483,7 @@
       "clusterVersion": 2,
       "title": "美股抛售风险外溢：韩国与挪威资产损失首当其冲，全球经济拖累整体可控",
       "firstSeenAt": "2026-12-05T07:48:57.451Z",
-      "lastSeenAt": "2026-12-05T07:48:57.451Z",
+      "lastSeenAt": "2026-12-05T13:25:16.906Z",
       "latestItemPublishedAt": "2026-12-05T06:05:25.000Z",
       "primaryItemId": "news_34cee17c5910",
       "evidenceItemIds": [
@@ -530,7 +499,7 @@
       "clusterVersion": 2,
       "title": "美国货币基金单周净流入1242亿 创六年半新高",
       "firstSeenAt": "2026-12-05T07:48:57.451Z",
-      "lastSeenAt": "2026-12-05T07:48:57.451Z",
+      "lastSeenAt": "2026-12-05T13:25:16.906Z",
       "latestItemPublishedAt": "2026-12-05T05:09:53.000Z",
       "primaryItemId": "news_f77aa4b47598",
       "evidenceItemIds": [
@@ -540,6 +509,55 @@
       "status": "developing",
       "summary": "",
       "latestProgress": ""
+    },
+    {
+      "eventId": "event_a1794706db57",
+      "clusterVersion": 2,
+      "title": "华泰证券：景气线索更为均衡 建议以超跌反弹思路布局",
+      "firstSeenAt": "2026-12-05T13:25:16.906Z",
+      "lastSeenAt": "2026-12-05T13:25:16.906Z",
+      "latestItemPublishedAt": "2026-12-05T10:41:39.000Z",
+      "primaryItemId": "news_d931231f9d44",
+      "evidenceItemIds": [
+        "news_d931231f9d44",
+        "news_10a16512a7ca"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_92a2199bbe39",
+      "clusterVersion": 2,
+      "title": "俄罗斯外贸银行“俄罗斯在召唤！”投资论坛闭幕：经济人工智能化、新投资周期与长期投资成主线",
+      "firstSeenAt": "2026-12-03T03:50:54.349Z",
+      "lastSeenAt": "2026-12-05T07:48:57.451Z",
+      "latestItemPublishedAt": "2026-12-04T09:21:58.000Z",
+      "primaryItemId": "news_e900676f8cc8",
+      "evidenceItemIds": [
+        "news_e77041b6a7c1",
+        "news_dca79eec2415",
+        "news_e900676f8cc8"
+      ],
+      "status": "developing",
+      "summary": "俄外贸银行\"俄罗斯在召唤！\"投资论坛闭幕，聚焦经济AI化、新投资周期与长期投资主线",
+      "latestProgress": "2026年12月4日，该投资论坛正式落幕，三大核心议题成讨论主线"
+    },
+    {
+      "eventId": "event_1240f763fca0",
+      "clusterVersion": 2,
+      "title": "“2026第一财经金融价值标杆·年度投行服务机构”揭晓",
+      "firstSeenAt": "2026-12-04T17:09:59.163Z",
+      "lastSeenAt": "2026-12-05T07:48:57.451Z",
+      "latestItemPublishedAt": "2026-12-04T12:22:34.000Z",
+      "primaryItemId": "news_33a5fb84c706",
+      "evidenceItemIds": [
+        "news_33a5fb84c706",
+        "news_e2e267ba17b9"
+      ],
+      "status": "developing",
+      "summary": "2026第一财经金融价值标杆年度投行服务机构、股权投资机构奖项揭晓",
+      "latestProgress": "12月4日两项年度金融价值标杆相关投行及股权投资机构奖项同步揭晓"
     },
     {
       "eventId": "event_0e5725ea27aa",

@@ -1,21 +1,18 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-04T20:58:02.323Z",
+  "generatedAt": "2026-12-05T07:48:57.451Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
     {
       "eventId": "event_f101880ef7bc",
       "clusterVersion": 2,
-      "title": "美股年末行情可期？Citadel复盘83年历史：标普10次遭遇10月、11月连跌，12月全部收涨",
+      "title": "美股迈向23小时交易，华尔街却没那么热情",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-12-04T20:58:02.323Z",
-      "latestItemPublishedAt": "2026-12-04T15:17:49.000Z",
-      "primaryItemId": "news_710a20fbfb2e",
+      "lastSeenAt": "2026-12-05T07:48:57.451Z",
+      "latestItemPublishedAt": "2026-12-04T14:59:39.000Z",
+      "primaryItemId": "news_91bcdee1b686",
       "evidenceItemIds": [
-        "news_b2373274a25b",
-        "news_9e70d00c3c02",
-        "news_60f1f42d93ca",
         "news_a48d82a9d80b",
         "news_1f142a24fc33",
         "news_a1b361fe583e",
@@ -62,18 +59,21 @@
         "news_91bcdee1b686",
         "news_855ba52f3af8",
         "news_6b5734a85f8c",
-        "news_79d3a3ab5466"
+        "news_79d3a3ab5466",
+        "news_8c57ee77b7cf",
+        "news_52c10bbb4425",
+        "news_d3d38044e9a2"
       ],
       "status": "developing",
-      "summary": "美股回购创历史新高，科技巨头收缩回购，银行能源加码，AI开支重塑现金分配格局",
-      "latestProgress": "12月3日美股收盘，三大指数涨跌不一，网络安全股飙升超13%，加密货币股重挫"
+      "summary": "美股下周迈入23小时交易时代，华尔街热情不足，年末行情及芯片股波动受关注。",
+      "latestProgress": "英伟达领衔芯片股大跌，三大指数集体收低，比特币跌破5万美元。"
     },
     {
       "eventId": "event_a3c5d0364922",
       "clusterVersion": 2,
       "title": "谷歌A股价今日为何下跌？",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-12-04T20:58:02.323Z",
+      "lastSeenAt": "2026-12-05T07:48:57.451Z",
       "latestItemPublishedAt": "2026-12-04T10:16:08.000Z",
       "primaryItemId": "news_7e01cf09d5e5",
       "evidenceItemIds": [
@@ -129,20 +129,18 @@
         "news_7e01cf09d5e5"
       ],
       "status": "developing",
-      "summary": "11月A股新开户数环比回升，机构新开户创年内单月新高",
-      "latestProgress": "12月3日赣锋锂业斥资约1999.84万元回购57.12万股A股"
+      "summary": "市场聚焦谷歌A股价下跌原因，相关分析研判正在开展",
+      "latestProgress": "目前谷歌A股价下跌具体原因暂未披露，后续将及时跟进更新"
     },
     {
       "eventId": "event_9e320dba578d",
       "clusterVersion": 2,
       "title": "急刹车！美国11月非农意外下滑，美联储明年重启降息？",
       "firstSeenAt": "2026-11-06T07:06:11.933Z",
-      "lastSeenAt": "2026-12-04T20:58:02.323Z",
+      "lastSeenAt": "2026-12-05T07:48:57.451Z",
       "latestItemPublishedAt": "2026-12-04T16:02:12.000Z",
       "primaryItemId": "news_5a0052c97445",
       "evidenceItemIds": [
-        "news_6244fd3cb0e4",
-        "news_8d7f964f4aeb",
         "news_11b705b3aebd",
         "news_f53947b32ed8",
         "news_9e7f2ab5eb44",
@@ -190,18 +188,20 @@
         "news_b0709e2df709",
         "news_5a0052c97445",
         "news_5e4dcd097750",
-        "news_f2c20effe1f3"
+        "news_f2c20effe1f3",
+        "news_47f65ed03d22",
+        "news_db54956081f9"
       ],
       "status": "developing",
-      "summary": "黄仁勋出席美国参议院听证会，特朗普同期要求美联储降低利率。",
-      "latestProgress": "非农数据公布前夕，特朗普再次催促美联储降息，炮轰美联储患通胀焦虑。"
+      "summary": "美国11月非农数据意外下滑，市场对美联储后续加息节奏预期生变",
+      "latestProgress": "Yardeni放弃美联储下周加息50基点预测，经合组织仍预期其本月加息25基点"
     },
     {
       "eventId": "event_c68d651d4ff9",
       "clusterVersion": 2,
       "title": "智通港股通持股解析|12月4日",
       "firstSeenAt": "2026-09-30T15:04:45.414Z",
-      "lastSeenAt": "2026-12-04T20:58:02.323Z",
+      "lastSeenAt": "2026-12-05T07:48:57.451Z",
       "latestItemPublishedAt": "2026-12-04T13:18:19.000Z",
       "primaryItemId": "news_1efe6f6163dd",
       "evidenceItemIds": [
@@ -257,15 +257,15 @@
         "news_6ef539f03313"
       ],
       "status": "developing",
-      "summary": "智通12月4日发布港股通持股解析、沽空统计及相关港股公司公告",
-      "latestProgress": "最新披露越秀地产11月销售额同比增约7成、合生创展集团中期亏损或超25亿港元"
+      "summary": "12月4日智通港股通持股解析显示，广汽集团11月销量降三成，中国海外发展年内销售超2100亿元",
+      "latestProgress": "12月4日港股公告披露广汽集团11月销量降三成，中国海外发展年内销售超2100亿元"
     },
     {
       "eventId": "event_2cf716748ce1",
       "clusterVersion": 2,
       "title": "全球央行“积极抄底”黄金",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-12-04T20:58:02.323Z",
+      "lastSeenAt": "2026-12-05T07:48:57.451Z",
       "latestItemPublishedAt": "2026-12-04T17:23:55.000Z",
       "primaryItemId": "news_d3125c1fd459",
       "evidenceItemIds": [
@@ -321,31 +321,15 @@
         "news_e0cad16760c7"
       ],
       "status": "developing",
-      "summary": "全球央行面临宏观调控新课题，潘功胜与IMF总裁共议AI挑战",
-      "latestProgress": "印尼央行因美元走强致新兴市场货币贬值，进场干预稳定市场"
-    },
-    {
-      "eventId": "event_a19e515e125e",
-      "clusterVersion": 2,
-      "title": "能源内参｜新央企中国特种化工集团成立；欧洲部分汽车工厂产能利用率偏低 中国车企有何机会？",
-      "firstSeenAt": "2026-12-04T05:14:35.544Z",
-      "lastSeenAt": "2026-12-04T20:58:02.323Z",
-      "latestItemPublishedAt": "2026-12-04T04:40:43.000Z",
-      "primaryItemId": "news_26a5ce476eb9",
-      "evidenceItemIds": [
-        "news_26a5ce476eb9",
-        "news_13fb0dad1a59"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
+      "summary": "全球央行持续增持黄金，掀起储备配置热潮",
+      "latestProgress": "波兰央行提出2027年底黄金储备目标达1000吨"
     },
     {
       "eventId": "event_afd95bcad936",
       "clusterVersion": 2,
       "title": "纳格尔称欧洲央行或需加息至限制性水平 明年底通胀有望接近目标",
       "firstSeenAt": "2026-11-18T13:08:32.597Z",
-      "lastSeenAt": "2026-12-04T20:58:02.323Z",
+      "lastSeenAt": "2026-12-05T07:48:57.451Z",
       "latestItemPublishedAt": "2026-12-04T18:36:42.000Z",
       "primaryItemId": "news_1106b9c61e24",
       "evidenceItemIds": [
@@ -382,15 +366,15 @@
         "news_03f5e3748b36"
       ],
       "status": "developing",
-      "summary": "欧元区11月通胀率回落至3.7%，为五个月来首次降温，欧洲央行仍可能加息。",
-      "latestProgress": "2026年12月3日欧央行管委斯图纳拉斯称12月很可能加息25个基点，明年利率路径尚不明朗。"
+      "summary": "纳格尔称欧洲央行或需加息至限制性水平，明年底通胀有望接近目标。",
+      "latestProgress": "拉加德当选世界经济论坛下任主席，欧洲央行将提前换帅。"
     },
     {
       "eventId": "event_92a2199bbe39",
       "clusterVersion": 2,
       "title": "俄罗斯外贸银行“俄罗斯在召唤！”投资论坛闭幕：经济人工智能化、新投资周期与长期投资成主线",
       "firstSeenAt": "2026-12-03T03:50:54.349Z",
-      "lastSeenAt": "2026-12-04T20:58:02.323Z",
+      "lastSeenAt": "2026-12-05T07:48:57.451Z",
       "latestItemPublishedAt": "2026-12-04T09:21:58.000Z",
       "primaryItemId": "news_e900676f8cc8",
       "evidenceItemIds": [
@@ -399,17 +383,17 @@
         "news_e900676f8cc8"
       ],
       "status": "developing",
-      "summary": "",
-      "latestProgress": ""
+      "summary": "俄外贸银行\"俄罗斯在召唤！\"投资论坛闭幕，聚焦经济AI化、新投资周期与长期投资主线",
+      "latestProgress": "2026年12月4日，该投资论坛正式落幕，三大核心议题成讨论主线"
     },
     {
       "eventId": "event_4124591d8075",
       "clusterVersion": 2,
-      "title": "中国证监会就《证券市场内幕交易案件行政处罚实施规则（征求意见稿）》公开征求意见",
+      "title": "中国证监会就《利用未公开信息交易案件行政处罚实施规则（征求意见稿）》公开征求意见",
       "firstSeenAt": "2026-12-02T10:58:21.700Z",
-      "lastSeenAt": "2026-12-04T20:58:02.323Z",
+      "lastSeenAt": "2026-12-05T07:48:57.451Z",
       "latestItemPublishedAt": "2026-12-04T14:49:35.000Z",
-      "primaryItemId": "news_2dabaee88b4c",
+      "primaryItemId": "news_fc256a552c1e",
       "evidenceItemIds": [
         "news_ffa0187756eb",
         "news_c2d7df00f046",
@@ -419,15 +403,15 @@
         "news_fc256a552c1e"
       ],
       "status": "developing",
-      "summary": "德力股份主要股东锦江集团因涉嫌未按规定暂停证券交易被证监会立案",
-      "latestProgress": "证监会已对锦江集团涉嫌违规事项正式立案调查"
+      "summary": "证监会就利用未公开信息交易、内幕交易行政处罚规则征求意见，强化市场监管",
+      "latestProgress": "证监会明确\"老鼠仓\"最新处罚标准，趋同交易金额超2亿将重罚"
     },
     {
       "eventId": "event_1240f763fca0",
       "clusterVersion": 2,
       "title": "“2026第一财经金融价值标杆·年度投行服务机构”揭晓",
       "firstSeenAt": "2026-12-04T17:09:59.163Z",
-      "lastSeenAt": "2026-12-04T20:58:02.323Z",
+      "lastSeenAt": "2026-12-05T07:48:57.451Z",
       "latestItemPublishedAt": "2026-12-04T12:22:34.000Z",
       "primaryItemId": "news_33a5fb84c706",
       "evidenceItemIds": [
@@ -435,15 +419,15 @@
         "news_e2e267ba17b9"
       ],
       "status": "developing",
-      "summary": "",
-      "latestProgress": ""
+      "summary": "2026第一财经金融价值标杆年度投行服务机构、股权投资机构奖项揭晓",
+      "latestProgress": "12月4日两项年度金融价值标杆相关投行及股权投资机构奖项同步揭晓"
     },
     {
       "eventId": "event_4e149a8eee67",
       "clusterVersion": 2,
       "title": "财联社12月5日电，周五（12月4日），美联储隔夜逆回购协议（RRP）使用规模为5.04亿美元。",
       "firstSeenAt": "2026-12-01T22:38:50.902Z",
-      "lastSeenAt": "2026-12-04T20:58:02.323Z",
+      "lastSeenAt": "2026-12-05T07:48:57.451Z",
       "latestItemPublishedAt": "2026-12-04T18:16:05.000Z",
       "primaryItemId": "news_626abeeba60b",
       "evidenceItemIds": [
@@ -453,15 +437,15 @@
         "news_626abeeba60b"
       ],
       "status": "developing",
-      "summary": "12月2日美联储隔夜逆回购协议使用规模达8.76亿美元",
-      "latestProgress": "财联社12月3日公布12月2日美联储隔夜逆回购协议使用规模为8.76亿美元"
+      "summary": "12月4日美联储隔夜逆回购协议使用规模为5.04亿美元。",
+      "latestProgress": "财联社12月5日消息，12月4日美联储RRP使用规模达5.04亿美元。"
     },
     {
       "eventId": "event_54f740321d97",
       "clusterVersion": 2,
       "title": "国际原油期货结算价收跌",
       "firstSeenAt": "2026-12-02T21:48:31.457Z",
-      "lastSeenAt": "2026-12-04T20:58:02.323Z",
+      "lastSeenAt": "2026-12-05T07:48:57.451Z",
       "latestItemPublishedAt": "2026-12-04T19:31:32.000Z",
       "primaryItemId": "news_4be03a7dc74e",
       "evidenceItemIds": [
@@ -470,15 +454,15 @@
         "news_4be03a7dc74e"
       ],
       "status": "developing",
-      "summary": "",
-      "latestProgress": ""
+      "summary": "国际原油期货结算价收跌",
+      "latestProgress": "2026年12月4日国际原油期货结算价收跌"
     },
     {
       "eventId": "event_b844034c3147",
       "clusterVersion": 2,
       "title": "在岸人民币兑美元较周四夜盘收盘跌32点",
       "firstSeenAt": "2026-12-04T20:58:02.323Z",
-      "lastSeenAt": "2026-12-04T20:58:02.323Z",
+      "lastSeenAt": "2026-12-05T07:48:57.451Z",
       "latestItemPublishedAt": "2026-12-04T19:05:09.000Z",
       "primaryItemId": "news_6c6d116868fe",
       "evidenceItemIds": [
@@ -486,26 +470,124 @@
         "news_6b4acf0d8451"
       ],
       "status": "developing",
-      "summary": "",
-      "latestProgress": ""
+      "summary": "在岸人民币兑美元较周四夜盘收盘下跌32点",
+      "latestProgress": "2026年12月4日，在岸人民币兑美元较周四夜盘收盘跌32点"
     },
     {
       "eventId": "event_d727ef04ff42",
       "clusterVersion": 2,
-      "title": "华尔街见闻早餐FM-Radio | 2026年12月4日",
+      "title": "华尔街见闻早餐FM-Radio | 2026年12月5日",
       "firstSeenAt": "2026-12-02T05:57:00.774Z",
-      "lastSeenAt": "2026-12-04T17:09:59.163Z",
-      "latestItemPublishedAt": "2026-12-03T23:18:11.000Z",
-      "primaryItemId": "news_eec1a894f3da",
+      "lastSeenAt": "2026-12-05T07:48:57.451Z",
+      "latestItemPublishedAt": "2026-12-04T23:14:51.000Z",
+      "primaryItemId": "news_1b7997019de8",
       "evidenceItemIds": [
         "news_51561964635b",
         "news_41ca2dd6aaf4",
         "news_5c811348fb58",
-        "news_eec1a894f3da"
+        "news_eec1a894f3da",
+        "news_1b7997019de8"
       ],
       "status": "developing",
       "summary": "华尔街见闻发布2026年12月4日早餐FM广播，汇总当日财经相关资讯",
       "latestProgress": "2026年12月3日该期早餐FM广播已正式上线推送"
+    },
+    {
+      "eventId": "event_b53d77edcd97",
+      "clusterVersion": 2,
+      "title": "中信证券：叠加年末节点临近及权益市场有所反弹，配置上宜聚焦高等级品种",
+      "firstSeenAt": "2026-12-04T05:14:35.544Z",
+      "lastSeenAt": "2026-12-05T07:48:57.451Z",
+      "latestItemPublishedAt": "2026-12-05T07:10:17.000Z",
+      "primaryItemId": "news_7c232cba1f8c",
+      "evidenceItemIds": [
+        "news_c9f24732166b",
+        "news_433a62b170b8",
+        "news_7c232cba1f8c"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_257b995bad73",
+      "clusterVersion": 2,
+      "title": "美股抛售风险外溢：韩国与挪威资产损失首当其冲，全球经济拖累整体可控",
+      "firstSeenAt": "2026-12-05T07:48:57.451Z",
+      "lastSeenAt": "2026-12-05T07:48:57.451Z",
+      "latestItemPublishedAt": "2026-12-05T06:05:25.000Z",
+      "primaryItemId": "news_34cee17c5910",
+      "evidenceItemIds": [
+        "news_34cee17c5910",
+        "news_a2d367fbb0d7"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_1d8b4f2a8cfb",
+      "clusterVersion": 2,
+      "title": "美国货币基金单周净流入1242亿 创六年半新高",
+      "firstSeenAt": "2026-12-05T07:48:57.451Z",
+      "lastSeenAt": "2026-12-05T07:48:57.451Z",
+      "latestItemPublishedAt": "2026-12-05T05:09:53.000Z",
+      "primaryItemId": "news_f77aa4b47598",
+      "evidenceItemIds": [
+        "news_f77aa4b47598",
+        "news_fdb11fb2beb1"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_0e5725ea27aa",
+      "clusterVersion": 2,
+      "title": "财联社12月4日电，密歇根大学1年期通胀预期降至3.5%，此前为3.7%；5-10年通胀预期降至3.2%，此前为3.3%",
+      "firstSeenAt": "2026-12-05T07:48:57.451Z",
+      "lastSeenAt": "2026-12-05T07:48:57.451Z",
+      "latestItemPublishedAt": "2026-12-04T15:01:41.000Z",
+      "primaryItemId": "news_f8758abd7ed1",
+      "evidenceItemIds": [
+        "news_f8758abd7ed1",
+        "news_72d4f4f2c1de"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_c3d5801d7465",
+      "clusterVersion": 2,
+      "title": "比特币“二哥”扛不住了！Metaplanet拟出售15%持仓，放弃10万枚囤币目标",
+      "firstSeenAt": "2026-12-05T07:48:57.451Z",
+      "lastSeenAt": "2026-12-05T07:48:57.451Z",
+      "latestItemPublishedAt": "2026-12-04T13:47:34.000Z",
+      "primaryItemId": "news_6892608940f3",
+      "evidenceItemIds": [
+        "news_6892608940f3",
+        "news_1ff1305c53b9"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_a19e515e125e",
+      "clusterVersion": 2,
+      "title": "能源内参｜新央企中国特种化工集团成立；欧洲部分汽车工厂产能利用率偏低 中国车企有何机会？",
+      "firstSeenAt": "2026-12-04T05:14:35.544Z",
+      "lastSeenAt": "2026-12-04T20:58:02.323Z",
+      "latestItemPublishedAt": "2026-12-04T04:40:43.000Z",
+      "primaryItemId": "news_26a5ce476eb9",
+      "evidenceItemIds": [
+        "news_26a5ce476eb9",
+        "news_13fb0dad1a59"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
     },
     {
       "eventId": "event_6b3190577b2a",
@@ -520,22 +602,6 @@
         "news_0cc413746e5e",
         "news_5d8b405835c5",
         "news_77fc86ef6885"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_b53d77edcd97",
-      "clusterVersion": 2,
-      "title": "中信证券：未来十年国内乘用车年销量中枢有望稳定在1800万辆—2000万辆",
-      "firstSeenAt": "2026-12-04T05:14:35.544Z",
-      "lastSeenAt": "2026-12-04T17:09:59.163Z",
-      "latestItemPublishedAt": "2026-12-04T00:43:57.000Z",
-      "primaryItemId": "news_c9f24732166b",
-      "evidenceItemIds": [
-        "news_c9f24732166b",
-        "news_433a62b170b8"
       ],
       "status": "developing",
       "summary": "",

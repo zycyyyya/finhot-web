@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-06T13:31:17.341Z",
+  "generatedAt": "2026-12-06T17:19:16.325Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
@@ -9,11 +9,10 @@
       "clusterVersion": 2,
       "title": "明年，超万亿美元“股东解禁”冲击美股",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-12-06T13:31:17.341Z",
-      "latestItemPublishedAt": "2026-12-06T04:10:01.000Z",
+      "lastSeenAt": "2026-12-06T17:19:16.325Z",
+      "latestItemPublishedAt": "2026-12-06T15:15:55.000Z",
       "primaryItemId": "news_95afe1372894",
       "evidenceItemIds": [
-        "news_b50146662066",
         "news_15df855ee583",
         "news_666ffb50942f",
         "news_8fd88b03b824",
@@ -62,7 +61,8 @@
         "news_95afe1372894",
         "news_4ee4f16f4ae1",
         "news_59d4393362e2",
-        "news_b52ca49a9828"
+        "news_b52ca49a9828",
+        "news_b308ea658c74"
       ],
       "status": "developing",
       "summary": "比特币跌破5万美元后跌势加剧，加密安全、ETF流出及美股科技抛售共同施压市场",
@@ -71,13 +71,12 @@
     {
       "eventId": "event_a3c5d0364922",
       "clusterVersion": 2,
-      "title": "华金证券：A股短期或延续底部震荡 震荡反弹趋势未完",
+      "title": "A股“稳市一周”哪些事项落地？资金进场、监管升级",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-12-06T13:31:17.341Z",
-      "latestItemPublishedAt": "2026-12-06T11:29:13.000Z",
-      "primaryItemId": "news_bb8fb5be7af6",
+      "lastSeenAt": "2026-12-06T17:19:16.325Z",
+      "latestItemPublishedAt": "2026-12-06T13:32:34.000Z",
+      "primaryItemId": "news_defc53f3b6ee",
       "evidenceItemIds": [
-        "news_4db8b7ef424a",
         "news_8e4befac4332",
         "news_c3afd36c6300",
         "news_dbdf9058891e",
@@ -126,7 +125,8 @@
         "news_dd8450c5a4fd",
         "news_bb8fb5be7af6",
         "news_afbd9eb33926",
-        "news_b65780cbd408"
+        "news_b65780cbd408",
+        "news_defc53f3b6ee"
       ],
       "status": "developing",
       "summary": "多家机构研判A股短期或延续底部震荡，消费板块筑底信号已现，反弹趋势未完",
@@ -135,13 +135,12 @@
     {
       "eventId": "event_9e320dba578d",
       "clusterVersion": 2,
-      "title": "下周重点关注股票（2026年12月7日至11日）：AI财报、美联储利率决议与市场机遇",
+      "title": "经合组织：美联储本月加息25个基点，明年初再加息，2028年或可适度下调利率",
       "firstSeenAt": "2026-11-06T07:06:11.933Z",
-      "lastSeenAt": "2026-12-06T13:31:17.341Z",
-      "latestItemPublishedAt": "2026-12-05T07:59:44.000Z",
-      "primaryItemId": "news_4b29ac130c9b",
+      "lastSeenAt": "2026-12-06T17:19:16.325Z",
+      "latestItemPublishedAt": "2026-12-06T01:18:54.000Z",
+      "primaryItemId": "news_47f65ed03d22",
       "evidenceItemIds": [
-        "news_337730ad7c90",
         "news_d97fbe84f248",
         "news_48a82f34f3a2",
         "news_c7ea9a128e1e",
@@ -190,7 +189,8 @@
         "news_db54956081f9",
         "news_4b29ac130c9b",
         "news_9f341d95e33c",
-        "news_e515cc694ca9"
+        "news_e515cc694ca9",
+        "news_721ec90041cc"
       ],
       "status": "developing",
       "summary": "下周（2026年12月7日至11日）市场聚焦AI财报、美联储利率决议与市场机遇。",
@@ -201,7 +201,7 @@
       "clusterVersion": 2,
       "title": "全球央行“积极抄底”黄金",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-12-06T13:31:17.341Z",
+      "lastSeenAt": "2026-12-06T17:19:16.325Z",
       "latestItemPublishedAt": "2026-12-04T17:23:55.000Z",
       "primaryItemId": "news_d3125c1fd459",
       "evidenceItemIds": [
@@ -265,7 +265,7 @@
       "clusterVersion": 2,
       "title": "中国证监会就《证券市场内幕交易案件行政处罚实施规则（征求意见稿）》公开征求意见",
       "firstSeenAt": "2026-12-02T10:58:21.700Z",
-      "lastSeenAt": "2026-12-06T13:31:17.341Z",
+      "lastSeenAt": "2026-12-06T17:19:16.325Z",
       "latestItemPublishedAt": "2026-12-04T14:49:35.000Z",
       "primaryItemId": "news_2dabaee88b4c",
       "evidenceItemIds": [
@@ -283,77 +283,30 @@
     {
       "eventId": "event_b53d77edcd97",
       "clusterVersion": 2,
-      "title": "中信证券：内外流动性约束下主动降波 聚焦杠铃中段质量型组合",
+      "title": "中信证券：加息在即，2027年美债利率如何演绎？",
       "firstSeenAt": "2026-12-04T05:14:35.544Z",
-      "lastSeenAt": "2026-12-06T13:31:17.341Z",
-      "latestItemPublishedAt": "2026-12-06T03:34:04.000Z",
-      "primaryItemId": "news_45b9f415a2f0",
+      "lastSeenAt": "2026-12-06T17:19:16.325Z",
+      "latestItemPublishedAt": "2026-12-06T06:07:33.000Z",
+      "primaryItemId": "news_f6d1cc2b7713",
       "evidenceItemIds": [
         "news_c9f24732166b",
         "news_433a62b170b8",
         "news_7c232cba1f8c",
         "news_b91f07595f77",
         "news_6f3155a66ca6",
-        "news_45b9f415a2f0"
+        "news_45b9f415a2f0",
+        "news_f6d1cc2b7713"
       ],
       "status": "developing",
       "summary": "中信证券指出当前南向资金持有银行板块仓位已处高位，年末配置宜聚焦高等级品种。",
       "latestProgress": "中信证券预计头部科创企业仍将维持较大规模本外币双轨债券融资趋势。"
     },
     {
-      "eventId": "event_257b995bad73",
-      "clusterVersion": 2,
-      "title": "美股抛售风险外溢：韩国与挪威资产损失首当其冲，全球经济拖累整体可控",
-      "firstSeenAt": "2026-12-05T07:48:57.451Z",
-      "lastSeenAt": "2026-12-06T13:31:17.341Z",
-      "latestItemPublishedAt": "2026-12-05T06:05:25.000Z",
-      "primaryItemId": "news_34cee17c5910",
-      "evidenceItemIds": [
-        "news_34cee17c5910",
-        "news_a2d367fbb0d7"
-      ],
-      "status": "developing",
-      "summary": "美股抛售风险外溢，韩国与挪威资产损失首当其冲，全球经济拖累整体可控。",
-      "latestProgress": "美股将开启23小时交易，韩国券商加紧改造系统，市场担忧资金外流。"
-    },
-    {
-      "eventId": "event_1d8b4f2a8cfb",
-      "clusterVersion": 2,
-      "title": "美国货币基金净流入创六年半新高",
-      "firstSeenAt": "2026-12-05T07:48:57.451Z",
-      "lastSeenAt": "2026-12-06T13:31:17.341Z",
-      "latestItemPublishedAt": "2026-12-05T05:09:53.000Z",
-      "primaryItemId": "news_fdb11fb2beb1",
-      "evidenceItemIds": [
-        "news_f77aa4b47598",
-        "news_fdb11fb2beb1"
-      ],
-      "status": "developing",
-      "summary": "美国货币基金净流入创六年半新高，反映市场避险需求上升",
-      "latestProgress": "最新数据显示美国货币基金单周净流入1242亿，创六年半新高"
-    },
-    {
-      "eventId": "event_a1794706db57",
-      "clusterVersion": 2,
-      "title": "华泰证券：景气线索更为均衡 建议以超跌反弹思路布局",
-      "firstSeenAt": "2026-12-05T13:25:16.906Z",
-      "lastSeenAt": "2026-12-06T13:31:17.341Z",
-      "latestItemPublishedAt": "2026-12-05T10:41:39.000Z",
-      "primaryItemId": "news_d931231f9d44",
-      "evidenceItemIds": [
-        "news_d931231f9d44",
-        "news_10a16512a7ca"
-      ],
-      "status": "developing",
-      "summary": "华泰证券指出当前景气线索更为均衡，建议以超跌反弹思路布局。",
-      "latestProgress": "2026年12月5日华泰证券发布该市场布局策略建议。"
-    },
-    {
       "eventId": "event_0f337cf28ce1",
       "clusterVersion": 2,
       "title": "财联社12月5日电，阿瑞尼对冲基金在11月下跌后亏损进一步扩大至35%。",
       "firstSeenAt": "2026-12-05T17:20:55.583Z",
-      "lastSeenAt": "2026-12-06T13:31:17.341Z",
+      "lastSeenAt": "2026-12-06T17:19:16.325Z",
       "latestItemPublishedAt": "2026-12-05T14:17:02.000Z",
       "primaryItemId": "news_b364a68cf16b",
       "evidenceItemIds": [
@@ -367,13 +320,12 @@
     {
       "eventId": "event_c68d651d4ff9",
       "clusterVersion": 2,
-      "title": "欢创科技(06802)调入港股通标的 12月7日生效",
+      "title": "智通港股投资日志|12月7日",
       "firstSeenAt": "2026-09-30T15:04:45.414Z",
-      "lastSeenAt": "2026-12-06T13:31:17.341Z",
-      "latestItemPublishedAt": "2026-12-05T22:25:15.000Z",
-      "primaryItemId": "news_2c381df761d1",
+      "lastSeenAt": "2026-12-06T17:19:16.325Z",
+      "latestItemPublishedAt": "2026-12-06T08:09:58.000Z",
+      "primaryItemId": "news_cc43dd02a188",
       "evidenceItemIds": [
-        "news_977be85c3c5d",
         "news_7679bbc45721",
         "news_06011bdb5f42",
         "news_ecc4bd9e4482",
@@ -422,7 +374,8 @@
         "news_1efe6f6163dd",
         "news_82a0aaf56d88",
         "news_6ef539f03313",
-        "news_2c381df761d1"
+        "news_2c381df761d1",
+        "news_cc43dd02a188"
       ],
       "status": "developing",
       "summary": "12月4日智通港股通持股解析显示，广汽集团11月销量降三成，中国海外发展年内销售超2100亿元",
@@ -433,7 +386,7 @@
       "clusterVersion": 2,
       "title": "日本央行计划在下一次货币政策会议上将政策利率提高至1.5%",
       "firstSeenAt": "2026-12-06T07:35:14.442Z",
-      "lastSeenAt": "2026-12-06T13:31:17.341Z",
+      "lastSeenAt": "2026-12-06T17:19:16.325Z",
       "latestItemPublishedAt": "2026-12-06T06:21:52.000Z",
       "primaryItemId": "news_c2cd27bffb69",
       "evidenceItemIds": [
@@ -449,7 +402,7 @@
       "clusterVersion": 2,
       "title": "中国证监会有关部门负责人就公司治理专项行动进展情况答记者问",
       "firstSeenAt": "2026-12-06T13:31:17.341Z",
-      "lastSeenAt": "2026-12-06T13:31:17.341Z",
+      "lastSeenAt": "2026-12-06T17:19:16.325Z",
       "latestItemPublishedAt": "2026-12-06T10:26:25.000Z",
       "primaryItemId": "news_13c3f324f1f5",
       "evidenceItemIds": [
@@ -465,7 +418,7 @@
       "clusterVersion": 2,
       "title": "财联社12月6日电，纳斯达克100ETF招商(159659)将于2026年12月07日开市起停牌，自2026年12月07",
       "firstSeenAt": "2026-12-06T13:31:17.341Z",
-      "lastSeenAt": "2026-12-06T13:31:17.341Z",
+      "lastSeenAt": "2026-12-06T17:19:16.325Z",
       "latestItemPublishedAt": "2026-12-06T10:55:31.000Z",
       "primaryItemId": "news_bb3aaca65a13",
       "evidenceItemIds": [
@@ -484,7 +437,7 @@
       "clusterVersion": 2,
       "title": "美国公路安全监管机构关闭特斯拉意外加速召回请愿案",
       "firstSeenAt": "2026-12-06T13:31:17.341Z",
-      "lastSeenAt": "2026-12-06T13:31:17.341Z",
+      "lastSeenAt": "2026-12-06T17:19:16.325Z",
       "latestItemPublishedAt": "2026-12-06T08:25:57.000Z",
       "primaryItemId": "news_bba0fd67b09c",
       "evidenceItemIds": [
@@ -500,7 +453,7 @@
       "clusterVersion": 2,
       "title": "下周外盘看点丨美联储领衔年内最后一次“超级央行周”，美股迈入23小时交易时代",
       "firstSeenAt": "2026-12-06T13:31:17.341Z",
-      "lastSeenAt": "2026-12-06T13:31:17.341Z",
+      "lastSeenAt": "2026-12-06T17:19:16.325Z",
       "latestItemPublishedAt": "2026-12-06T02:03:34.000Z",
       "primaryItemId": "news_fd510a543c8f",
       "evidenceItemIds": [
@@ -510,6 +463,54 @@
       "status": "developing",
       "summary": "",
       "latestProgress": ""
+    },
+    {
+      "eventId": "event_257b995bad73",
+      "clusterVersion": 2,
+      "title": "美股抛售风险外溢：韩国与挪威资产损失首当其冲，全球经济拖累整体可控",
+      "firstSeenAt": "2026-12-05T07:48:57.451Z",
+      "lastSeenAt": "2026-12-06T13:31:17.341Z",
+      "latestItemPublishedAt": "2026-12-05T06:05:25.000Z",
+      "primaryItemId": "news_34cee17c5910",
+      "evidenceItemIds": [
+        "news_34cee17c5910",
+        "news_a2d367fbb0d7"
+      ],
+      "status": "developing",
+      "summary": "美股抛售风险外溢，韩国与挪威资产损失首当其冲，全球经济拖累整体可控。",
+      "latestProgress": "美股将开启23小时交易，韩国券商加紧改造系统，市场担忧资金外流。"
+    },
+    {
+      "eventId": "event_1d8b4f2a8cfb",
+      "clusterVersion": 2,
+      "title": "美国货币基金净流入创六年半新高",
+      "firstSeenAt": "2026-12-05T07:48:57.451Z",
+      "lastSeenAt": "2026-12-06T13:31:17.341Z",
+      "latestItemPublishedAt": "2026-12-05T05:09:53.000Z",
+      "primaryItemId": "news_fdb11fb2beb1",
+      "evidenceItemIds": [
+        "news_f77aa4b47598",
+        "news_fdb11fb2beb1"
+      ],
+      "status": "developing",
+      "summary": "美国货币基金净流入创六年半新高，反映市场避险需求上升",
+      "latestProgress": "最新数据显示美国货币基金单周净流入1242亿，创六年半新高"
+    },
+    {
+      "eventId": "event_a1794706db57",
+      "clusterVersion": 2,
+      "title": "华泰证券：景气线索更为均衡 建议以超跌反弹思路布局",
+      "firstSeenAt": "2026-12-05T13:25:16.906Z",
+      "lastSeenAt": "2026-12-06T13:31:17.341Z",
+      "latestItemPublishedAt": "2026-12-05T10:41:39.000Z",
+      "primaryItemId": "news_d931231f9d44",
+      "evidenceItemIds": [
+        "news_d931231f9d44",
+        "news_10a16512a7ca"
+      ],
+      "status": "developing",
+      "summary": "华泰证券指出当前景气线索更为均衡，建议以超跌反弹思路布局。",
+      "latestProgress": "2026年12月5日华泰证券发布该市场布局策略建议。"
     },
     {
       "eventId": "event_afd95bcad936",

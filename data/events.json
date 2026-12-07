@@ -1,19 +1,18 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-06T20:39:51.402Z",
+  "generatedAt": "2026-12-07T08:08:46.194Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
     {
       "eventId": "event_f101880ef7bc",
       "clusterVersion": 2,
-      "title": "明年，超万亿美元“股东解禁”冲击美股",
+      "title": "华尔街在睡觉，亚洲散户在狂欢，美股变“不夜城赌场”？",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-12-06T20:39:51.402Z",
-      "latestItemPublishedAt": "2026-12-06T15:15:55.000Z",
-      "primaryItemId": "news_95afe1372894",
+      "lastSeenAt": "2026-12-07T08:08:46.194Z",
+      "latestItemPublishedAt": "2026-12-07T06:11:25.000Z",
+      "primaryItemId": "news_0d687b624398",
       "evidenceItemIds": [
-        "news_15df855ee583",
         "news_666ffb50942f",
         "news_8fd88b03b824",
         "news_94ce4f27f3fa",
@@ -62,24 +61,22 @@
         "news_4ee4f16f4ae1",
         "news_59d4393362e2",
         "news_b52ca49a9828",
-        "news_b308ea658c74"
+        "news_b308ea658c74",
+        "news_0d687b624398"
       ],
       "status": "developing",
-      "summary": "比特币跌破5万美元后跌势加剧，加密安全、ETF流出及美股科技抛售共同施压市场",
-      "latestProgress": "美股23小时交易博弈明晨开启，科技巨头将成为市场主战场"
+      "summary": "美股即将开启23小时交易模式，填补华尔街休市空白，引发亚洲投资者关注。",
+      "latestProgress": "美股23小时交易模式即将落地，华尔街休市时亚洲散户可参与，被指为不夜城赌场。"
     },
     {
       "eventId": "event_a3c5d0364922",
       "clusterVersion": 2,
       "title": "A股“稳市一周”哪些事项落地？资金进场、监管升级",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-12-06T20:39:51.402Z",
+      "lastSeenAt": "2026-12-07T08:08:46.194Z",
       "latestItemPublishedAt": "2026-12-06T13:32:34.000Z",
       "primaryItemId": "news_defc53f3b6ee",
       "evidenceItemIds": [
-        "news_8e4befac4332",
-        "news_c3afd36c6300",
-        "news_dbdf9058891e",
         "news_dae73f034891",
         "news_2252facf2cda",
         "news_781dc762e751",
@@ -126,23 +123,24 @@
         "news_bb8fb5be7af6",
         "news_afbd9eb33926",
         "news_b65780cbd408",
-        "news_defc53f3b6ee"
+        "news_defc53f3b6ee",
+        "news_c767e69d3712",
+        "news_ca02ecd8deb5",
+        "news_0c38ebee6dee"
       ],
       "status": "developing",
-      "summary": "多家机构研判A股短期或延续底部震荡，消费板块筑底信号已现，反弹趋势未完",
-      "latestProgress": "当日公募基金研判A股消费板块筑底信号已现，华金证券称短期底部震荡反弹未完"
+      "summary": "A股“稳市一周”多项举措落地，资金进场、监管升级，市场稳市合力正形成",
+      "latestProgress": "12月7日A股三大指数集体收跌，沪指险守3600点，大消费等板块逆势走强"
     },
     {
       "eventId": "event_9e320dba578d",
       "clusterVersion": 2,
-      "title": "经合组织：美联储本月加息25个基点，明年初再加息，2028年或可适度下调利率",
+      "title": "美银警告：美联储想要重新降息，市场可能得先经历一轮阵痛",
       "firstSeenAt": "2026-11-06T07:06:11.933Z",
-      "lastSeenAt": "2026-12-06T20:39:51.402Z",
-      "latestItemPublishedAt": "2026-12-06T01:18:54.000Z",
-      "primaryItemId": "news_47f65ed03d22",
+      "lastSeenAt": "2026-12-07T08:08:46.194Z",
+      "latestItemPublishedAt": "2026-12-06T15:16:41.000Z",
+      "primaryItemId": "news_e515cc694ca9",
       "evidenceItemIds": [
-        "news_d97fbe84f248",
-        "news_48a82f34f3a2",
         "news_c7ea9a128e1e",
         "news_538ec7e49995",
         "news_67977307a1a7",
@@ -190,18 +188,20 @@
         "news_4b29ac130c9b",
         "news_9f341d95e33c",
         "news_e515cc694ca9",
-        "news_721ec90041cc"
+        "news_721ec90041cc",
+        "news_7d1dc309d60c",
+        "news_a00c02da7be5"
       ],
       "status": "developing",
-      "summary": "下周（2026年12月7日至11日）市场聚焦AI财报、美联储利率决议与市场机遇。",
-      "latestProgress": "12月6日最新报道称\"负非农\"难改加息预期，美联储下周或加息且明年仍可能继续加息。"
+      "summary": "美银警告美联储重启降息前市场或先经历阵痛，就业疲软难挡加息趋势",
+      "latestProgress": "前美联储副主席称就业疲软难阻美联储加息，本周决议焦点为2027年加息次数"
     },
     {
       "eventId": "event_2cf716748ce1",
       "clusterVersion": 2,
       "title": "全球央行“积极抄底”黄金",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-12-06T20:39:51.402Z",
+      "lastSeenAt": "2026-12-07T08:08:46.194Z",
       "latestItemPublishedAt": "2026-12-04T17:23:55.000Z",
       "primaryItemId": "news_d3125c1fd459",
       "evidenceItemIds": [
@@ -257,17 +257,17 @@
         "news_e0cad16760c7"
       ],
       "status": "developing",
-      "summary": "全球央行持续增持黄金，多国释放购金信号优化储备。",
-      "latestProgress": "波兰央行提出2027年底黄金储备达1000吨目标。"
+      "summary": "全球多国央行持续增持黄金，积极抄底黄金趋势显著",
+      "latestProgress": "波兰央行释放购金信号，计划2027年底黄金储备达1000吨"
     },
     {
       "eventId": "event_4124591d8075",
       "clusterVersion": 2,
-      "title": "中国证监会就《证券市场内幕交易案件行政处罚实施规则（征求意见稿）》公开征求意见",
+      "title": "中国证监会就《利用未公开信息交易案件行政处罚实施规则（征求意见稿）》公开征求意见",
       "firstSeenAt": "2026-12-02T10:58:21.700Z",
-      "lastSeenAt": "2026-12-06T20:39:51.402Z",
+      "lastSeenAt": "2026-12-07T08:08:46.194Z",
       "latestItemPublishedAt": "2026-12-04T14:49:35.000Z",
-      "primaryItemId": "news_2dabaee88b4c",
+      "primaryItemId": "news_fc256a552c1e",
       "evidenceItemIds": [
         "news_ffa0187756eb",
         "news_c2d7df00f046",
@@ -277,15 +277,15 @@
         "news_fc256a552c1e"
       ],
       "status": "developing",
-      "summary": "中国证监会就证券市场内幕交易行政处罚规则征求意见，同步明确老鼠仓处罚标准",
-      "latestProgress": "证监会明确老鼠仓最新处罚标准，趋同交易金额超2亿将被重罚"
+      "summary": "中国证监会同步就利用未公开信息交易、内幕交易案件行政处罚规则公开征求意见",
+      "latestProgress": "证监会同步公开两类证券期货违法案件行政处罚规则征求意见稿"
     },
     {
       "eventId": "event_b53d77edcd97",
       "clusterVersion": 2,
       "title": "中信证券：加息在即，2027年美债利率如何演绎？",
       "firstSeenAt": "2026-12-04T05:14:35.544Z",
-      "lastSeenAt": "2026-12-06T20:39:51.402Z",
+      "lastSeenAt": "2026-12-07T08:08:46.194Z",
       "latestItemPublishedAt": "2026-12-06T06:07:33.000Z",
       "primaryItemId": "news_f6d1cc2b7713",
       "evidenceItemIds": [
@@ -298,21 +298,18 @@
         "news_f6d1cc2b7713"
       ],
       "status": "developing",
-      "summary": "中信证券指出当前南向资金持有银行板块仓位已处高位，年末配置宜聚焦高等级品种。",
-      "latestProgress": "中信证券预计头部科创企业仍将维持较大规模本外币双轨债券融资趋势。"
+      "summary": "中信证券研报分析加息背景下2027年美债利率的演绎路径。",
+      "latestProgress": "中信证券最新建议在流动性约束下主动降波，聚焦杠铃中段质量型组合。"
     },
     {
       "eventId": "event_c68d651d4ff9",
       "clusterVersion": 2,
-      "title": "智通港股投资日志|12月7日",
+      "title": "美股启动23小时交易，港股定价逻辑生变？",
       "firstSeenAt": "2026-09-30T15:04:45.414Z",
-      "lastSeenAt": "2026-12-06T20:39:51.402Z",
-      "latestItemPublishedAt": "2026-12-06T08:09:58.000Z",
-      "primaryItemId": "news_cc43dd02a188",
+      "lastSeenAt": "2026-12-07T08:08:46.194Z",
+      "latestItemPublishedAt": "2026-12-07T06:18:23.000Z",
+      "primaryItemId": "news_de4182080bbc",
       "evidenceItemIds": [
-        "news_7679bbc45721",
-        "news_06011bdb5f42",
-        "news_ecc4bd9e4482",
         "news_c93ffe724510",
         "news_9087d7dd93f4",
         "news_a3ce4e7a0538",
@@ -359,18 +356,21 @@
         "news_82a0aaf56d88",
         "news_6ef539f03313",
         "news_2c381df761d1",
-        "news_cc43dd02a188"
+        "news_cc43dd02a188",
+        "news_de4182080bbc",
+        "news_5c5ab6036ccb",
+        "news_a097513abbd7"
       ],
       "status": "developing",
-      "summary": "12月4日智通港股通持股解析显示，广汽集团11月销量降三成，中国海外发展年内销售超2100亿元",
-      "latestProgress": "12月4日港股公告披露广汽集团11月销量降三成，中国海外发展年内销售超2100亿元"
+      "summary": "美股启动23小时交易，或对港股定价逻辑产生影响。",
+      "latestProgress": "12月7日港股内房股午后拉升，融创中国涨超7%，多股跟涨。"
     },
     {
       "eventId": "event_e1f3abd7bea0",
       "clusterVersion": 2,
       "title": "日本央行计划在下一次货币政策会议上将政策利率提高至1.5%",
       "firstSeenAt": "2026-12-06T07:35:14.442Z",
-      "lastSeenAt": "2026-12-06T20:39:51.402Z",
+      "lastSeenAt": "2026-12-07T08:08:46.194Z",
       "latestItemPublishedAt": "2026-12-06T06:21:52.000Z",
       "primaryItemId": "news_c2cd27bffb69",
       "evidenceItemIds": [
@@ -378,15 +378,15 @@
         "news_456707b27fb3"
       ],
       "status": "developing",
-      "summary": "",
-      "latestProgress": ""
+      "summary": "日本央行计划于下次货币政策会议将政策利率提高至1.5%",
+      "latestProgress": "日本央行公布将在下次货币政策会议加息至1.5%的计划"
     },
     {
       "eventId": "event_5299fb4d1968",
       "clusterVersion": 2,
       "title": "中国证监会有关部门负责人就公司治理专项行动进展情况答记者问",
       "firstSeenAt": "2026-12-06T13:31:17.341Z",
-      "lastSeenAt": "2026-12-06T20:39:51.402Z",
+      "lastSeenAt": "2026-12-07T08:08:46.194Z",
       "latestItemPublishedAt": "2026-12-06T10:26:25.000Z",
       "primaryItemId": "news_13c3f324f1f5",
       "evidenceItemIds": [
@@ -394,15 +394,15 @@
         "news_c92b839aab35"
       ],
       "status": "developing",
-      "summary": "",
-      "latestProgress": ""
+      "summary": "中国证监会有关部门负责人就公司治理专项行动进展答记者问",
+      "latestProgress": "证监会就公司治理专项行动进展答记者问，回应市场关切"
     },
     {
       "eventId": "event_195c61e17c65",
       "clusterVersion": 2,
       "title": "财联社12月6日电，纳斯达克100ETF招商(159659)将于2026年12月07日开市起停牌，自2026年12月07",
       "firstSeenAt": "2026-12-06T13:31:17.341Z",
-      "lastSeenAt": "2026-12-06T20:39:51.402Z",
+      "lastSeenAt": "2026-12-07T08:08:46.194Z",
       "latestItemPublishedAt": "2026-12-06T10:55:31.000Z",
       "primaryItemId": "news_bb3aaca65a13",
       "evidenceItemIds": [
@@ -413,15 +413,15 @@
         "news_df51b7af9080"
       ],
       "status": "developing",
-      "summary": "",
-      "latestProgress": ""
+      "summary": "12月6日，多只纳指相关ETF公告12月7日开市起停牌，10:30复牌且赎回业务照常办理。",
+      "latestProgress": "上述ETF停复牌及赎回业务安排已正式公告，投资者可正常办理相关业务。"
     },
     {
       "eventId": "event_9c4afb1a5f8c",
       "clusterVersion": 2,
       "title": "美国公路安全监管机构关闭特斯拉意外加速召回请愿案",
       "firstSeenAt": "2026-12-06T13:31:17.341Z",
-      "lastSeenAt": "2026-12-06T20:39:51.402Z",
+      "lastSeenAt": "2026-12-07T08:08:46.194Z",
       "latestItemPublishedAt": "2026-12-06T08:25:57.000Z",
       "primaryItemId": "news_bba0fd67b09c",
       "evidenceItemIds": [
@@ -429,15 +429,15 @@
         "news_8e4c2ccdc38b"
       ],
       "status": "developing",
-      "summary": "",
-      "latestProgress": ""
+      "summary": "美公路安全监管机构驳回特斯拉220万辆车型意外加速召回申请，认定异常加速多因驾驶员操作失误。",
+      "latestProgress": "2026年12月6日，美监管机构关闭特斯拉意外加速召回请愿案，驳回相关召回申请。"
     },
     {
       "eventId": "event_674e7c50bdf6",
       "clusterVersion": 2,
       "title": "下周外盘看点丨美联储领衔年内最后一次“超级央行周”，美股迈入23小时交易时代",
       "firstSeenAt": "2026-12-06T13:31:17.341Z",
-      "lastSeenAt": "2026-12-06T20:39:51.402Z",
+      "lastSeenAt": "2026-12-07T08:08:46.194Z",
       "latestItemPublishedAt": "2026-12-06T02:03:34.000Z",
       "primaryItemId": "news_fd510a543c8f",
       "evidenceItemIds": [
@@ -445,15 +445,15 @@
         "news_0ad7e8bcd85b"
       ],
       "status": "developing",
-      "summary": "",
-      "latestProgress": ""
+      "summary": "下周迎来年内最后一次超级央行周，美联储领衔，美股同步开启23小时交易。",
+      "latestProgress": "AI交易波动再起，市场担忧美联储政策或成压垮科技股稻草。"
     },
     {
       "eventId": "event_afd95bcad936",
       "clusterVersion": 2,
       "title": "财联社12月7日电，欧洲央行Moulin表示，12月加息“可能有必要”。但政策反应仍将保持克制，具体决定取决于数据。",
       "firstSeenAt": "2026-11-18T13:08:32.597Z",
-      "lastSeenAt": "2026-12-06T20:39:51.402Z",
+      "lastSeenAt": "2026-12-07T08:08:46.194Z",
       "latestItemPublishedAt": "2026-12-06T18:25:45.000Z",
       "primaryItemId": "news_d28c81333880",
       "evidenceItemIds": [
@@ -493,6 +493,102 @@
       "status": "developing",
       "summary": "拉加德当选世界经济论坛下一任主席，欧洲央行将提前迎来换帅",
       "latestProgress": "2026年12月4日，拉加德正式当选世界经济论坛下一任主席"
+    },
+    {
+      "eventId": "event_6cfc30f5d5d8",
+      "clusterVersion": 2,
+      "title": "中共中央政治局召开会议 分析研究2027年经济工作 研究部署党风廉政建设和反腐败工作",
+      "firstSeenAt": "2026-12-07T08:08:46.194Z",
+      "lastSeenAt": "2026-12-07T08:08:46.194Z",
+      "latestItemPublishedAt": "2026-12-07T06:07:08.000Z",
+      "primaryItemId": "news_27d68b9461b8",
+      "evidenceItemIds": [
+        "news_27d68b9461b8",
+        "news_4b79a2333433"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_f39ff0d76b4f",
+      "clusterVersion": 2,
+      "title": "美国司法部长：目前没有证据显示英伟达及黄仁勋涉嫌犯罪",
+      "firstSeenAt": "2026-12-07T08:08:46.194Z",
+      "lastSeenAt": "2026-12-07T08:08:46.194Z",
+      "latestItemPublishedAt": "2026-12-07T03:03:21.000Z",
+      "primaryItemId": "news_4bdb4c428d4f",
+      "evidenceItemIds": [
+        "news_4bdb4c428d4f",
+        "news_d2f4a842540a"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_fa4984d9286d",
+      "clusterVersion": 2,
+      "title": "财联社12月7日电，日本40年期国债收益率下跌4个基点至4.165%。",
+      "firstSeenAt": "2026-12-07T08:08:46.194Z",
+      "lastSeenAt": "2026-12-07T08:08:46.194Z",
+      "latestItemPublishedAt": "2026-12-07T06:12:00.000Z",
+      "primaryItemId": "news_5ec063c97ad0",
+      "evidenceItemIds": [
+        "news_5ec063c97ad0",
+        "news_e866ca758eef"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_89ed2d9f9d4b",
+      "clusterVersion": 2,
+      "title": "摩尔线程近四成股本迎解禁 多家国资股东表态继续持有",
+      "firstSeenAt": "2026-12-07T08:08:46.194Z",
+      "lastSeenAt": "2026-12-07T08:08:46.194Z",
+      "latestItemPublishedAt": "2026-12-06T13:23:10.000Z",
+      "primaryItemId": "news_81007ef4af0f",
+      "evidenceItemIds": [
+        "news_81007ef4af0f",
+        "news_f6488813abd7"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_e4c6a174f759",
+      "clusterVersion": 2,
+      "title": "马拉松“超级比赛日”收官：运动品牌发力，催热文旅商机",
+      "firstSeenAt": "2026-12-07T08:08:46.194Z",
+      "lastSeenAt": "2026-12-07T08:08:46.194Z",
+      "latestItemPublishedAt": "2026-12-06T13:08:32.000Z",
+      "primaryItemId": "news_89f866f1de4c",
+      "evidenceItemIds": [
+        "news_89f866f1de4c",
+        "news_ab14cdd83faa"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_4506e5d9a647",
+      "clusterVersion": 2,
+      "title": "法拉第未来收到纳斯达克退市决定",
+      "firstSeenAt": "2026-12-07T08:08:46.194Z",
+      "lastSeenAt": "2026-12-07T08:08:46.194Z",
+      "latestItemPublishedAt": "2026-12-06T08:40:39.000Z",
+      "primaryItemId": "news_8085deecc29c",
+      "evidenceItemIds": [
+        "news_8085deecc29c",
+        "news_715a5dfa77a4"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
     },
     {
       "eventId": "event_0f337cf28ce1",

@@ -1,22 +1,18 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-07T08:08:46.194Z",
+  "generatedAt": "2026-12-07T15:24:29.003Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
     {
       "eventId": "event_f101880ef7bc",
       "clusterVersion": 2,
-      "title": "华尔街在睡觉，亚洲散户在狂欢，美股变“不夜城赌场”？",
+      "title": "美股迈向23小时交易，华尔街却没那么热情",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-12-07T08:08:46.194Z",
-      "latestItemPublishedAt": "2026-12-07T06:11:25.000Z",
-      "primaryItemId": "news_0d687b624398",
+      "lastSeenAt": "2026-12-07T15:24:29.003Z",
+      "latestItemPublishedAt": "2026-12-04T11:58:30.000Z",
+      "primaryItemId": "news_91bcdee1b686",
       "evidenceItemIds": [
-        "news_666ffb50942f",
-        "news_8fd88b03b824",
-        "news_94ce4f27f3fa",
-        "news_3a3c65e0c4d1",
         "news_05c98c22dc4d",
         "news_73e3f952e100",
         "news_a2e258dd5d71",
@@ -62,7 +58,11 @@
         "news_59d4393362e2",
         "news_b52ca49a9828",
         "news_b308ea658c74",
-        "news_0d687b624398"
+        "news_0d687b624398",
+        "news_b2f75a7fbcf2",
+        "news_0b325736ff99",
+        "news_179f7d351405",
+        "news_a45af68f6c5c"
       ],
       "status": "developing",
       "summary": "美股即将开启23小时交易模式，填补华尔街休市空白，引发亚洲投资者关注。",
@@ -73,8 +73,8 @@
       "clusterVersion": 2,
       "title": "A股“稳市一周”哪些事项落地？资金进场、监管升级",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-12-07T08:08:46.194Z",
-      "latestItemPublishedAt": "2026-12-06T13:32:34.000Z",
+      "lastSeenAt": "2026-12-07T15:24:29.003Z",
+      "latestItemPublishedAt": "2026-12-07T08:19:46.000Z",
       "primaryItemId": "news_defc53f3b6ee",
       "evidenceItemIds": [
         "news_dae73f034891",
@@ -137,11 +137,10 @@
       "clusterVersion": 2,
       "title": "美银警告：美联储想要重新降息，市场可能得先经历一轮阵痛",
       "firstSeenAt": "2026-11-06T07:06:11.933Z",
-      "lastSeenAt": "2026-12-07T08:08:46.194Z",
+      "lastSeenAt": "2026-12-07T15:24:29.003Z",
       "latestItemPublishedAt": "2026-12-06T15:16:41.000Z",
       "primaryItemId": "news_e515cc694ca9",
       "evidenceItemIds": [
-        "news_c7ea9a128e1e",
         "news_538ec7e49995",
         "news_67977307a1a7",
         "news_325ca4c9d061",
@@ -190,7 +189,8 @@
         "news_e515cc694ca9",
         "news_721ec90041cc",
         "news_7d1dc309d60c",
-        "news_a00c02da7be5"
+        "news_a00c02da7be5",
+        "news_35912827bfa5"
       ],
       "status": "developing",
       "summary": "美银警告美联储重启降息前市场或先经历阵痛，就业疲软难挡加息趋势",
@@ -199,13 +199,12 @@
     {
       "eventId": "event_2cf716748ce1",
       "clusterVersion": 2,
-      "title": "全球央行“积极抄底”黄金",
+      "title": "中国央行连续25个月增持黄金，11月购金步伐环比放缓",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-12-07T08:08:46.194Z",
-      "latestItemPublishedAt": "2026-12-04T17:23:55.000Z",
-      "primaryItemId": "news_d3125c1fd459",
+      "lastSeenAt": "2026-12-07T15:24:29.003Z",
+      "latestItemPublishedAt": "2026-12-07T08:27:53.000Z",
+      "primaryItemId": "news_b8bc3f3211af",
       "evidenceItemIds": [
-        "news_d5169422c3cb",
         "news_bf10af887209",
         "news_02f00fd6bc94",
         "news_aa1851f89d8e",
@@ -254,7 +253,8 @@
         "news_828973faafdf",
         "news_2eb8ab92f16c",
         "news_ae3043f93ac7",
-        "news_e0cad16760c7"
+        "news_e0cad16760c7",
+        "news_b8bc3f3211af"
       ],
       "status": "developing",
       "summary": "全球多国央行持续增持黄金，积极抄底黄金趋势显著",
@@ -265,7 +265,7 @@
       "clusterVersion": 2,
       "title": "中国证监会就《利用未公开信息交易案件行政处罚实施规则（征求意见稿）》公开征求意见",
       "firstSeenAt": "2026-12-02T10:58:21.700Z",
-      "lastSeenAt": "2026-12-07T08:08:46.194Z",
+      "lastSeenAt": "2026-12-07T15:24:29.003Z",
       "latestItemPublishedAt": "2026-12-04T14:49:35.000Z",
       "primaryItemId": "news_fc256a552c1e",
       "evidenceItemIds": [
@@ -281,32 +281,11 @@
       "latestProgress": "证监会同步公开两类证券期货违法案件行政处罚规则征求意见稿"
     },
     {
-      "eventId": "event_b53d77edcd97",
-      "clusterVersion": 2,
-      "title": "中信证券：加息在即，2027年美债利率如何演绎？",
-      "firstSeenAt": "2026-12-04T05:14:35.544Z",
-      "lastSeenAt": "2026-12-07T08:08:46.194Z",
-      "latestItemPublishedAt": "2026-12-06T06:07:33.000Z",
-      "primaryItemId": "news_f6d1cc2b7713",
-      "evidenceItemIds": [
-        "news_c9f24732166b",
-        "news_433a62b170b8",
-        "news_7c232cba1f8c",
-        "news_b91f07595f77",
-        "news_6f3155a66ca6",
-        "news_45b9f415a2f0",
-        "news_f6d1cc2b7713"
-      ],
-      "status": "developing",
-      "summary": "中信证券研报分析加息背景下2027年美债利率的演绎路径。",
-      "latestProgress": "中信证券最新建议在流动性约束下主动降波，聚焦杠铃中段质量型组合。"
-    },
-    {
       "eventId": "event_c68d651d4ff9",
       "clusterVersion": 2,
       "title": "美股启动23小时交易，港股定价逻辑生变？",
       "firstSeenAt": "2026-09-30T15:04:45.414Z",
-      "lastSeenAt": "2026-12-07T08:08:46.194Z",
+      "lastSeenAt": "2026-12-07T15:24:29.003Z",
       "latestItemPublishedAt": "2026-12-07T06:18:23.000Z",
       "primaryItemId": "news_de4182080bbc",
       "evidenceItemIds": [
@@ -368,14 +347,15 @@
     {
       "eventId": "event_e1f3abd7bea0",
       "clusterVersion": 2,
-      "title": "日本央行计划在下一次货币政策会议上将政策利率提高至1.5%",
+      "title": "日本央行“放风”：12月拟加息25个基点，政府据称表态支持，但对加息50基点保持谨慎",
       "firstSeenAt": "2026-12-06T07:35:14.442Z",
-      "lastSeenAt": "2026-12-07T08:08:46.194Z",
-      "latestItemPublishedAt": "2026-12-06T06:21:52.000Z",
-      "primaryItemId": "news_c2cd27bffb69",
+      "lastSeenAt": "2026-12-07T15:24:29.003Z",
+      "latestItemPublishedAt": "2026-12-07T08:12:05.000Z",
+      "primaryItemId": "news_81c1d52851f8",
       "evidenceItemIds": [
         "news_c2cd27bffb69",
-        "news_456707b27fb3"
+        "news_456707b27fb3",
+        "news_81c1d52851f8"
       ],
       "status": "developing",
       "summary": "日本央行计划于下次货币政策会议将政策利率提高至1.5%",
@@ -386,7 +366,7 @@
       "clusterVersion": 2,
       "title": "中国证监会有关部门负责人就公司治理专项行动进展情况答记者问",
       "firstSeenAt": "2026-12-06T13:31:17.341Z",
-      "lastSeenAt": "2026-12-07T08:08:46.194Z",
+      "lastSeenAt": "2026-12-07T15:24:29.003Z",
       "latestItemPublishedAt": "2026-12-06T10:26:25.000Z",
       "primaryItemId": "news_13c3f324f1f5",
       "evidenceItemIds": [
@@ -402,7 +382,7 @@
       "clusterVersion": 2,
       "title": "财联社12月6日电，纳斯达克100ETF招商(159659)将于2026年12月07日开市起停牌，自2026年12月07",
       "firstSeenAt": "2026-12-06T13:31:17.341Z",
-      "lastSeenAt": "2026-12-07T08:08:46.194Z",
+      "lastSeenAt": "2026-12-07T15:24:29.003Z",
       "latestItemPublishedAt": "2026-12-06T10:55:31.000Z",
       "primaryItemId": "news_bb3aaca65a13",
       "evidenceItemIds": [
@@ -421,41 +401,26 @@
       "clusterVersion": 2,
       "title": "美国公路安全监管机构关闭特斯拉意外加速召回请愿案",
       "firstSeenAt": "2026-12-06T13:31:17.341Z",
-      "lastSeenAt": "2026-12-07T08:08:46.194Z",
-      "latestItemPublishedAt": "2026-12-06T08:25:57.000Z",
+      "lastSeenAt": "2026-12-07T15:24:29.003Z",
+      "latestItemPublishedAt": "2026-12-07T11:35:00.000Z",
       "primaryItemId": "news_bba0fd67b09c",
       "evidenceItemIds": [
         "news_bba0fd67b09c",
-        "news_8e4c2ccdc38b"
+        "news_8e4c2ccdc38b",
+        "news_d71912d00510"
       ],
       "status": "developing",
       "summary": "美公路安全监管机构驳回特斯拉220万辆车型意外加速召回申请，认定异常加速多因驾驶员操作失误。",
       "latestProgress": "2026年12月6日，美监管机构关闭特斯拉意外加速召回请愿案，驳回相关召回申请。"
     },
     {
-      "eventId": "event_674e7c50bdf6",
-      "clusterVersion": 2,
-      "title": "下周外盘看点丨美联储领衔年内最后一次“超级央行周”，美股迈入23小时交易时代",
-      "firstSeenAt": "2026-12-06T13:31:17.341Z",
-      "lastSeenAt": "2026-12-07T08:08:46.194Z",
-      "latestItemPublishedAt": "2026-12-06T02:03:34.000Z",
-      "primaryItemId": "news_fd510a543c8f",
-      "evidenceItemIds": [
-        "news_fd510a543c8f",
-        "news_0ad7e8bcd85b"
-      ],
-      "status": "developing",
-      "summary": "下周迎来年内最后一次超级央行周，美联储领衔，美股同步开启23小时交易。",
-      "latestProgress": "AI交易波动再起，市场担忧美联储政策或成压垮科技股稻草。"
-    },
-    {
       "eventId": "event_afd95bcad936",
       "clusterVersion": 2,
-      "title": "财联社12月7日电，欧洲央行Moulin表示，12月加息“可能有必要”。但政策反应仍将保持克制，具体决定取决于数据。",
+      "title": "财联社12月7日电，欧洲央行行长候选人德科斯表示，他将随时准备采取行动以维护物价稳定；将继续推动欧洲央行更加多元化。",
       "firstSeenAt": "2026-11-18T13:08:32.597Z",
-      "lastSeenAt": "2026-12-07T08:08:46.194Z",
-      "latestItemPublishedAt": "2026-12-06T18:25:45.000Z",
-      "primaryItemId": "news_d28c81333880",
+      "lastSeenAt": "2026-12-07T15:24:29.003Z",
+      "latestItemPublishedAt": "2026-12-07T13:54:04.000Z",
+      "primaryItemId": "news_da03a1b75145",
       "evidenceItemIds": [
         "news_3d2c9988f514",
         "news_6793eb6100ef",
@@ -488,7 +453,8 @@
         "news_6264fb8c6311",
         "news_1106b9c61e24",
         "news_03f5e3748b36",
-        "news_d28c81333880"
+        "news_d28c81333880",
+        "news_da03a1b75145"
       ],
       "status": "developing",
       "summary": "拉加德当选世界经济论坛下一任主席，欧洲央行将提前迎来换帅",
@@ -499,7 +465,7 @@
       "clusterVersion": 2,
       "title": "中共中央政治局召开会议 分析研究2027年经济工作 研究部署党风廉政建设和反腐败工作",
       "firstSeenAt": "2026-12-07T08:08:46.194Z",
-      "lastSeenAt": "2026-12-07T08:08:46.194Z",
+      "lastSeenAt": "2026-12-07T15:24:29.003Z",
       "latestItemPublishedAt": "2026-12-07T06:07:08.000Z",
       "primaryItemId": "news_27d68b9461b8",
       "evidenceItemIds": [
@@ -515,7 +481,7 @@
       "clusterVersion": 2,
       "title": "美国司法部长：目前没有证据显示英伟达及黄仁勋涉嫌犯罪",
       "firstSeenAt": "2026-12-07T08:08:46.194Z",
-      "lastSeenAt": "2026-12-07T08:08:46.194Z",
+      "lastSeenAt": "2026-12-07T15:24:29.003Z",
       "latestItemPublishedAt": "2026-12-07T03:03:21.000Z",
       "primaryItemId": "news_4bdb4c428d4f",
       "evidenceItemIds": [
@@ -531,7 +497,7 @@
       "clusterVersion": 2,
       "title": "财联社12月7日电，日本40年期国债收益率下跌4个基点至4.165%。",
       "firstSeenAt": "2026-12-07T08:08:46.194Z",
-      "lastSeenAt": "2026-12-07T08:08:46.194Z",
+      "lastSeenAt": "2026-12-07T15:24:29.003Z",
       "latestItemPublishedAt": "2026-12-07T06:12:00.000Z",
       "primaryItemId": "news_5ec063c97ad0",
       "evidenceItemIds": [
@@ -541,6 +507,59 @@
       "status": "developing",
       "summary": "",
       "latestProgress": ""
+    },
+    {
+      "eventId": "event_a122556618c3",
+      "clusterVersion": 2,
+      "title": "微短剧强监管落地红果清理“重生”“甜宠”“穿越”等分类标签",
+      "firstSeenAt": "2026-12-07T15:24:29.003Z",
+      "lastSeenAt": "2026-12-07T15:24:29.003Z",
+      "latestItemPublishedAt": "2026-12-06T05:24:45.000Z",
+      "primaryItemId": "news_2d3c60db237e",
+      "evidenceItemIds": [
+        "news_2d3c60db237e",
+        "news_582ed589eddb"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_b53d77edcd97",
+      "clusterVersion": 2,
+      "title": "中信证券：加息在即，2027年美债利率如何演绎？",
+      "firstSeenAt": "2026-12-04T05:14:35.544Z",
+      "lastSeenAt": "2026-12-07T08:08:46.194Z",
+      "latestItemPublishedAt": "2026-12-06T06:07:33.000Z",
+      "primaryItemId": "news_f6d1cc2b7713",
+      "evidenceItemIds": [
+        "news_c9f24732166b",
+        "news_433a62b170b8",
+        "news_7c232cba1f8c",
+        "news_b91f07595f77",
+        "news_6f3155a66ca6",
+        "news_45b9f415a2f0",
+        "news_f6d1cc2b7713"
+      ],
+      "status": "developing",
+      "summary": "中信证券研报分析加息背景下2027年美债利率的演绎路径。",
+      "latestProgress": "中信证券最新建议在流动性约束下主动降波，聚焦杠铃中段质量型组合。"
+    },
+    {
+      "eventId": "event_674e7c50bdf6",
+      "clusterVersion": 2,
+      "title": "下周外盘看点丨美联储领衔年内最后一次“超级央行周”，美股迈入23小时交易时代",
+      "firstSeenAt": "2026-12-06T13:31:17.341Z",
+      "lastSeenAt": "2026-12-07T08:08:46.194Z",
+      "latestItemPublishedAt": "2026-12-06T02:03:34.000Z",
+      "primaryItemId": "news_fd510a543c8f",
+      "evidenceItemIds": [
+        "news_fd510a543c8f",
+        "news_0ad7e8bcd85b"
+      ],
+      "status": "developing",
+      "summary": "下周迎来年内最后一次超级央行周，美联储领衔，美股同步开启23小时交易。",
+      "latestProgress": "AI交易波动再起，市场担忧美联储政策或成压垮科技股稻草。"
     },
     {
       "eventId": "event_89ed2d9f9d4b",

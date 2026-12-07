@@ -1,22 +1,18 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-07T15:24:29.003Z",
+  "generatedAt": "2026-12-07T21:59:20.112Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
     {
       "eventId": "event_f101880ef7bc",
       "clusterVersion": 2,
-      "title": "美股迈向23小时交易，华尔街却没那么热情",
+      "title": "亚太市场影响力将提高？详解美股开启23/5交易模式的逻辑",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-12-07T15:24:29.003Z",
-      "latestItemPublishedAt": "2026-12-04T11:58:30.000Z",
-      "primaryItemId": "news_91bcdee1b686",
+      "lastSeenAt": "2026-12-07T21:59:20.112Z",
+      "latestItemPublishedAt": "2026-12-07T21:00:26.000Z",
+      "primaryItemId": "news_893edf2586a1",
       "evidenceItemIds": [
-        "news_05c98c22dc4d",
-        "news_73e3f952e100",
-        "news_a2e258dd5d71",
-        "news_bfff7c3c1d36",
         "news_8ca9ae6420fc",
         "news_40c066ef8fb3",
         "news_38458d7fb5c4",
@@ -62,7 +58,11 @@
         "news_b2f75a7fbcf2",
         "news_0b325736ff99",
         "news_179f7d351405",
-        "news_a45af68f6c5c"
+        "news_a45af68f6c5c",
+        "news_893edf2586a1",
+        "news_aa6065ca584c",
+        "news_a2f2023cd29b",
+        "news_365e3ed65d64"
       ],
       "status": "developing",
       "summary": "美股即将开启23小时交易模式，填补华尔街休市空白，引发亚洲投资者关注。",
@@ -71,11 +71,11 @@
     {
       "eventId": "event_a3c5d0364922",
       "clusterVersion": 2,
-      "title": "A股“稳市一周”哪些事项落地？资金进场、监管升级",
+      "title": "A股三大股指早盘齐跌，大消费走强，AI硬件集体调整，恒指、恒科指双双上涨，MINIMAX再涨近20%",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-12-07T15:24:29.003Z",
+      "lastSeenAt": "2026-12-07T21:59:20.112Z",
       "latestItemPublishedAt": "2026-12-07T08:19:46.000Z",
-      "primaryItemId": "news_defc53f3b6ee",
+      "primaryItemId": "news_c767e69d3712",
       "evidenceItemIds": [
         "news_dae73f034891",
         "news_2252facf2cda",
@@ -135,13 +135,12 @@
     {
       "eventId": "event_9e320dba578d",
       "clusterVersion": 2,
-      "title": "美银警告：美联储想要重新降息，市场可能得先经历一轮阵痛",
+      "title": "本周美联储决议最大焦点：2027年加息几次？",
       "firstSeenAt": "2026-11-06T07:06:11.933Z",
-      "lastSeenAt": "2026-12-07T15:24:29.003Z",
-      "latestItemPublishedAt": "2026-12-06T15:16:41.000Z",
-      "primaryItemId": "news_e515cc694ca9",
+      "lastSeenAt": "2026-12-07T21:59:20.112Z",
+      "latestItemPublishedAt": "2026-12-07T21:30:51.000Z",
+      "primaryItemId": "news_7d1dc309d60c",
       "evidenceItemIds": [
-        "news_538ec7e49995",
         "news_67977307a1a7",
         "news_325ca4c9d061",
         "news_24d9d5a979ce",
@@ -190,7 +189,8 @@
         "news_721ec90041cc",
         "news_7d1dc309d60c",
         "news_a00c02da7be5",
-        "news_35912827bfa5"
+        "news_35912827bfa5",
+        "news_f05e84d45fd6"
       ],
       "status": "developing",
       "summary": "美银警告美联储重启降息前市场或先经历阵痛，就业疲软难挡加息趋势",
@@ -201,7 +201,7 @@
       "clusterVersion": 2,
       "title": "中国央行连续25个月增持黄金，11月购金步伐环比放缓",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-12-07T15:24:29.003Z",
+      "lastSeenAt": "2026-12-07T21:59:20.112Z",
       "latestItemPublishedAt": "2026-12-07T08:27:53.000Z",
       "primaryItemId": "news_b8bc3f3211af",
       "evidenceItemIds": [
@@ -265,7 +265,7 @@
       "clusterVersion": 2,
       "title": "中国证监会就《利用未公开信息交易案件行政处罚实施规则（征求意见稿）》公开征求意见",
       "firstSeenAt": "2026-12-02T10:58:21.700Z",
-      "lastSeenAt": "2026-12-07T15:24:29.003Z",
+      "lastSeenAt": "2026-12-07T21:59:20.112Z",
       "latestItemPublishedAt": "2026-12-04T14:49:35.000Z",
       "primaryItemId": "news_fc256a552c1e",
       "evidenceItemIds": [
@@ -285,12 +285,10 @@
       "clusterVersion": 2,
       "title": "美股启动23小时交易，港股定价逻辑生变？",
       "firstSeenAt": "2026-09-30T15:04:45.414Z",
-      "lastSeenAt": "2026-12-07T15:24:29.003Z",
-      "latestItemPublishedAt": "2026-12-07T06:18:23.000Z",
+      "lastSeenAt": "2026-12-07T21:59:20.112Z",
+      "latestItemPublishedAt": "2026-12-07T13:35:35.000Z",
       "primaryItemId": "news_de4182080bbc",
       "evidenceItemIds": [
-        "news_c93ffe724510",
-        "news_9087d7dd93f4",
         "news_a3ce4e7a0538",
         "news_e2714582ec17",
         "news_2508e32ed786",
@@ -338,7 +336,9 @@
         "news_cc43dd02a188",
         "news_de4182080bbc",
         "news_5c5ab6036ccb",
-        "news_a097513abbd7"
+        "news_a097513abbd7",
+        "news_371a6e53e9cf",
+        "news_091589174030"
       ],
       "status": "developing",
       "summary": "美股启动23小时交易，或对港股定价逻辑产生影响。",
@@ -349,7 +349,7 @@
       "clusterVersion": 2,
       "title": "日本央行“放风”：12月拟加息25个基点，政府据称表态支持，但对加息50基点保持谨慎",
       "firstSeenAt": "2026-12-06T07:35:14.442Z",
-      "lastSeenAt": "2026-12-07T15:24:29.003Z",
+      "lastSeenAt": "2026-12-07T21:59:20.112Z",
       "latestItemPublishedAt": "2026-12-07T08:12:05.000Z",
       "primaryItemId": "news_81c1d52851f8",
       "evidenceItemIds": [
@@ -366,48 +366,31 @@
       "clusterVersion": 2,
       "title": "中国证监会有关部门负责人就公司治理专项行动进展情况答记者问",
       "firstSeenAt": "2026-12-06T13:31:17.341Z",
-      "lastSeenAt": "2026-12-07T15:24:29.003Z",
+      "lastSeenAt": "2026-12-07T21:59:20.112Z",
       "latestItemPublishedAt": "2026-12-06T10:26:25.000Z",
-      "primaryItemId": "news_13c3f324f1f5",
+      "primaryItemId": "news_009efba1e945",
       "evidenceItemIds": [
         "news_13c3f324f1f5",
-        "news_c92b839aab35"
+        "news_c92b839aab35",
+        "news_009efba1e945"
       ],
       "status": "developing",
       "summary": "中国证监会有关部门负责人就公司治理专项行动进展答记者问",
       "latestProgress": "证监会就公司治理专项行动进展答记者问，回应市场关切"
     },
     {
-      "eventId": "event_195c61e17c65",
-      "clusterVersion": 2,
-      "title": "财联社12月6日电，纳斯达克100ETF招商(159659)将于2026年12月07日开市起停牌，自2026年12月07",
-      "firstSeenAt": "2026-12-06T13:31:17.341Z",
-      "lastSeenAt": "2026-12-07T15:24:29.003Z",
-      "latestItemPublishedAt": "2026-12-06T10:55:31.000Z",
-      "primaryItemId": "news_bb3aaca65a13",
-      "evidenceItemIds": [
-        "news_bb3aaca65a13",
-        "news_3fbcfa4d9368",
-        "news_a128940b7c7c",
-        "news_6d251ba13de2",
-        "news_df51b7af9080"
-      ],
-      "status": "developing",
-      "summary": "12月6日，多只纳指相关ETF公告12月7日开市起停牌，10:30复牌且赎回业务照常办理。",
-      "latestProgress": "上述ETF停复牌及赎回业务安排已正式公告，投资者可正常办理相关业务。"
-    },
-    {
       "eventId": "event_9c4afb1a5f8c",
       "clusterVersion": 2,
-      "title": "美国公路安全监管机构关闭特斯拉意外加速召回请愿案",
+      "title": "报道：美国拟再松绑火箭发射监管，瞄准2035年年发射1万次",
       "firstSeenAt": "2026-12-06T13:31:17.341Z",
-      "lastSeenAt": "2026-12-07T15:24:29.003Z",
-      "latestItemPublishedAt": "2026-12-07T11:35:00.000Z",
-      "primaryItemId": "news_bba0fd67b09c",
+      "lastSeenAt": "2026-12-07T21:59:20.112Z",
+      "latestItemPublishedAt": "2026-12-07T12:28:07.000Z",
+      "primaryItemId": "news_9acbdcea2fab",
       "evidenceItemIds": [
         "news_bba0fd67b09c",
         "news_8e4c2ccdc38b",
-        "news_d71912d00510"
+        "news_d71912d00510",
+        "news_9acbdcea2fab"
       ],
       "status": "developing",
       "summary": "美公路安全监管机构驳回特斯拉220万辆车型意外加速召回申请，认定异常加速多因驾驶员操作失误。",
@@ -416,11 +399,11 @@
     {
       "eventId": "event_afd95bcad936",
       "clusterVersion": 2,
-      "title": "财联社12月7日电，欧洲央行行长候选人德科斯表示，他将随时准备采取行动以维护物价稳定；将继续推动欧洲央行更加多元化。",
+      "title": "欧洲央行新一任掌门释放政策信号：支持渐进加息 必要时将果断出手遏制通胀",
       "firstSeenAt": "2026-11-18T13:08:32.597Z",
-      "lastSeenAt": "2026-12-07T15:24:29.003Z",
-      "latestItemPublishedAt": "2026-12-07T13:54:04.000Z",
-      "primaryItemId": "news_da03a1b75145",
+      "lastSeenAt": "2026-12-07T21:59:20.112Z",
+      "latestItemPublishedAt": "2026-12-07T20:16:04.000Z",
+      "primaryItemId": "news_b59ba59925a5",
       "evidenceItemIds": [
         "news_3d2c9988f514",
         "news_6793eb6100ef",
@@ -454,7 +437,9 @@
         "news_1106b9c61e24",
         "news_03f5e3748b36",
         "news_d28c81333880",
-        "news_da03a1b75145"
+        "news_da03a1b75145",
+        "news_b59ba59925a5",
+        "news_99a31318eb92"
       ],
       "status": "developing",
       "summary": "拉加德当选世界经济论坛下一任主席，欧洲央行将提前迎来换帅",
@@ -465,7 +450,7 @@
       "clusterVersion": 2,
       "title": "中共中央政治局召开会议 分析研究2027年经济工作 研究部署党风廉政建设和反腐败工作",
       "firstSeenAt": "2026-12-07T08:08:46.194Z",
-      "lastSeenAt": "2026-12-07T15:24:29.003Z",
+      "lastSeenAt": "2026-12-07T21:59:20.112Z",
       "latestItemPublishedAt": "2026-12-07T06:07:08.000Z",
       "primaryItemId": "news_27d68b9461b8",
       "evidenceItemIds": [
@@ -475,6 +460,75 @@
       "status": "developing",
       "summary": "",
       "latestProgress": ""
+    },
+    {
+      "eventId": "event_fa4984d9286d",
+      "clusterVersion": 2,
+      "title": "财联社12月7日电，日本40年期国债收益率下跌4个基点至4.165%。",
+      "firstSeenAt": "2026-12-07T08:08:46.194Z",
+      "lastSeenAt": "2026-12-07T21:59:20.112Z",
+      "latestItemPublishedAt": "2026-12-07T06:12:00.000Z",
+      "primaryItemId": "news_5ec063c97ad0",
+      "evidenceItemIds": [
+        "news_5ec063c97ad0",
+        "news_e866ca758eef"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_674e7c50bdf6",
+      "clusterVersion": 2,
+      "title": "三个月连跌后，12月“圣诞行情”能否翻身？美股先过美联储这一关",
+      "firstSeenAt": "2026-12-06T13:31:17.341Z",
+      "lastSeenAt": "2026-12-07T21:59:20.112Z",
+      "latestItemPublishedAt": "2026-12-07T12:47:29.000Z",
+      "primaryItemId": "news_c5d740249253",
+      "evidenceItemIds": [
+        "news_fd510a543c8f",
+        "news_0ad7e8bcd85b",
+        "news_c5d740249253",
+        "news_96513c5f7c8b"
+      ],
+      "status": "developing",
+      "summary": "下周迎来年内最后一次超级央行周，美联储领衔，美股同步开启23小时交易。",
+      "latestProgress": "AI交易波动再起，市场担忧美联储政策或成压垮科技股稻草。"
+    },
+    {
+      "eventId": "event_fdd822e66033",
+      "clusterVersion": 2,
+      "title": "政治局会议定调明年经济工作，内需与就业同列突出位置",
+      "firstSeenAt": "2026-12-07T21:59:20.112Z",
+      "lastSeenAt": "2026-12-07T21:59:20.112Z",
+      "latestItemPublishedAt": "2026-12-07T14:10:29.000Z",
+      "primaryItemId": "news_12e1c9233eb3",
+      "evidenceItemIds": [
+        "news_12e1c9233eb3",
+        "news_ffc7ce4aeef2"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_195c61e17c65",
+      "clusterVersion": 2,
+      "title": "财联社12月6日电，纳斯达克100ETF招商(159659)将于2026年12月07日开市起停牌，自2026年12月07",
+      "firstSeenAt": "2026-12-06T13:31:17.341Z",
+      "lastSeenAt": "2026-12-07T15:24:29.003Z",
+      "latestItemPublishedAt": "2026-12-06T10:55:31.000Z",
+      "primaryItemId": "news_bb3aaca65a13",
+      "evidenceItemIds": [
+        "news_bb3aaca65a13",
+        "news_3fbcfa4d9368",
+        "news_a128940b7c7c",
+        "news_6d251ba13de2",
+        "news_df51b7af9080"
+      ],
+      "status": "developing",
+      "summary": "12月6日，多只纳指相关ETF公告12月7日开市起停牌，10:30复牌且赎回业务照常办理。",
+      "latestProgress": "上述ETF停复牌及赎回业务安排已正式公告，投资者可正常办理相关业务。"
     },
     {
       "eventId": "event_f39ff0d76b4f",
@@ -487,22 +541,6 @@
       "evidenceItemIds": [
         "news_4bdb4c428d4f",
         "news_d2f4a842540a"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_fa4984d9286d",
-      "clusterVersion": 2,
-      "title": "财联社12月7日电，日本40年期国债收益率下跌4个基点至4.165%。",
-      "firstSeenAt": "2026-12-07T08:08:46.194Z",
-      "lastSeenAt": "2026-12-07T15:24:29.003Z",
-      "latestItemPublishedAt": "2026-12-07T06:12:00.000Z",
-      "primaryItemId": "news_5ec063c97ad0",
-      "evidenceItemIds": [
-        "news_5ec063c97ad0",
-        "news_e866ca758eef"
       ],
       "status": "developing",
       "summary": "",
@@ -544,22 +582,6 @@
       "status": "developing",
       "summary": "中信证券研报分析加息背景下2027年美债利率的演绎路径。",
       "latestProgress": "中信证券最新建议在流动性约束下主动降波，聚焦杠铃中段质量型组合。"
-    },
-    {
-      "eventId": "event_674e7c50bdf6",
-      "clusterVersion": 2,
-      "title": "下周外盘看点丨美联储领衔年内最后一次“超级央行周”，美股迈入23小时交易时代",
-      "firstSeenAt": "2026-12-06T13:31:17.341Z",
-      "lastSeenAt": "2026-12-07T08:08:46.194Z",
-      "latestItemPublishedAt": "2026-12-06T02:03:34.000Z",
-      "primaryItemId": "news_fd510a543c8f",
-      "evidenceItemIds": [
-        "news_fd510a543c8f",
-        "news_0ad7e8bcd85b"
-      ],
-      "status": "developing",
-      "summary": "下周迎来年内最后一次超级央行周，美联储领衔，美股同步开启23小时交易。",
-      "latestProgress": "AI交易波动再起，市场担忧美联储政策或成压垮科技股稻草。"
     },
     {
       "eventId": "event_89ed2d9f9d4b",

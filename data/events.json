@@ -1,20 +1,18 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-08T15:33:30.230Z",
+  "generatedAt": "2026-12-08T20:35:56.694Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
     {
       "eventId": "event_f101880ef7bc",
       "clusterVersion": 2,
-      "title": "美股“全天候交易”首秀：亚洲资金抢滩，华尔街的定价权要变天了？",
+      "title": "美股散户告别“逢跌就买”？11月大举卖股，英伟达仍获加仓",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-12-08T15:33:30.230Z",
-      "latestItemPublishedAt": "2026-12-08T09:28:24.000Z",
-      "primaryItemId": "news_22eff3a988a7",
+      "lastSeenAt": "2026-12-08T20:35:56.694Z",
+      "latestItemPublishedAt": "2026-12-08T17:17:54.000Z",
+      "primaryItemId": "news_78eda862a244",
       "evidenceItemIds": [
-        "news_e3c7ce96cf03",
-        "news_c38e81d27794",
         "news_611a0834fba9",
         "news_5dcf4ec5de6e",
         "news_f39784ca83b3",
@@ -62,7 +60,9 @@
         "news_dea37ade6d24",
         "news_22eff3a988a7",
         "news_96ddf0e015ca",
-        "news_57804f68c935"
+        "news_57804f68c935",
+        "news_78eda862a244",
+        "news_052f5a1a5e1f"
       ],
       "status": "developing",
       "summary": "瑞银交易台警示：沃什若更鹰派，美股或回前低；不鹰则黄金胜出。",
@@ -71,13 +71,12 @@
     {
       "eventId": "event_a3c5d0364922",
       "clusterVersion": 2,
-      "title": "美股开启23小时交易时代，A股、港股定价逻辑生变？",
+      "title": "大摩王滢：政策托底力度前所未有，A股已完成筑底",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-12-08T15:33:30.230Z",
+      "lastSeenAt": "2026-12-08T20:35:56.694Z",
       "latestItemPublishedAt": "2026-12-08T11:38:41.000Z",
-      "primaryItemId": "news_32fc32c250ff",
+      "primaryItemId": "news_225c485a85b2",
       "evidenceItemIds": [
-        "news_0fdde1fce556",
         "news_667da8f67480",
         "news_af54de9ad4ef",
         "news_8a6cecd5b320",
@@ -126,7 +125,8 @@
         "news_3ac8639ba210",
         "news_135ee9793b74",
         "news_3d67519e7bef",
-        "news_225c485a85b2"
+        "news_225c485a85b2",
+        "news_d870affd23da"
       ],
       "status": "developing",
       "summary": "A股“稳市一周”多项举措落地，资金进场、监管升级，市场稳市合力正形成",
@@ -137,11 +137,10 @@
       "clusterVersion": 2,
       "title": "新“美联储通讯社”：周四加息“板上钉钉”，问题是明年还加几次？",
       "firstSeenAt": "2026-11-06T07:06:11.933Z",
-      "lastSeenAt": "2026-12-08T15:33:30.230Z",
+      "lastSeenAt": "2026-12-08T20:35:56.694Z",
       "latestItemPublishedAt": "2026-12-08T12:53:09.000Z",
       "primaryItemId": "news_dd9f48074e5f",
       "evidenceItemIds": [
-        "news_a1aec32ce7c2",
         "news_61e2009156c5",
         "news_aa0f226e3bdb",
         "news_07bf181a2c3d",
@@ -190,7 +189,8 @@
         "news_177cf7e9777d",
         "news_631539251ed1",
         "news_96513c5f7c8b",
-        "news_dd9f48074e5f"
+        "news_dd9f48074e5f",
+        "news_ce420511d9cf"
       ],
       "status": "developing",
       "summary": "美银警告美联储重启降息前市场或先经历阵痛，就业疲软难挡加息趋势",
@@ -201,7 +201,7 @@
       "clusterVersion": 2,
       "title": "国泰基金：11月非农意外减少，中国央行连续25个月增持黄金，黄金股迎“加息50bp风险或解除+避险资金迁移”共振",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-12-08T15:33:30.230Z",
+      "lastSeenAt": "2026-12-08T20:35:56.694Z",
       "latestItemPublishedAt": "2026-12-08T11:46:32.000Z",
       "primaryItemId": "news_e9f8015f7ecf",
       "evidenceItemIds": [
@@ -265,8 +265,8 @@
       "clusterVersion": 2,
       "title": "中国证监会就《利用未公开信息交易案件行政处罚实施规则（征求意见稿）》公开征求意见",
       "firstSeenAt": "2026-12-02T10:58:21.700Z",
-      "lastSeenAt": "2026-12-08T15:33:30.230Z",
-      "latestItemPublishedAt": "2026-12-04T12:39:04.000Z",
+      "lastSeenAt": "2026-12-08T20:35:56.694Z",
+      "latestItemPublishedAt": "2026-12-03T23:25:05.000Z",
       "primaryItemId": "news_fc256a552c1e",
       "evidenceItemIds": [
         "news_ffa0187756eb",
@@ -285,11 +285,10 @@
       "clusterVersion": 2,
       "title": "新股解读|携多家老字号保济元和敲开港股大门，政策暖风下成长势能有多大？",
       "firstSeenAt": "2026-09-30T15:04:45.414Z",
-      "lastSeenAt": "2026-12-08T15:33:30.230Z",
-      "latestItemPublishedAt": "2026-12-08T13:22:17.000Z",
+      "lastSeenAt": "2026-12-08T20:35:56.694Z",
+      "latestItemPublishedAt": "2026-12-08T16:08:41.000Z",
       "primaryItemId": "news_aa069275c50e",
       "evidenceItemIds": [
-        "news_46cc26579105",
         "news_0bc4be144079",
         "news_2334da778b2d",
         "news_def34c366eb1",
@@ -338,7 +337,8 @@
         "news_f9ad28cdcfbd",
         "news_f1f09fcd91ea",
         "news_6350e5716d70",
-        "news_c9b326502dc6"
+        "news_c9b326502dc6",
+        "news_df9a77dfebbb"
       ],
       "status": "developing",
       "summary": "酷芯今日港股上市，公开发售获4515.73倍认购，暗盘收涨逾1倍。",
@@ -349,7 +349,7 @@
       "clusterVersion": 2,
       "title": "中国证监会有关部门负责人就公司治理专项行动进展情况答记者问",
       "firstSeenAt": "2026-12-06T13:31:17.341Z",
-      "lastSeenAt": "2026-12-08T15:33:30.230Z",
+      "lastSeenAt": "2026-12-08T20:35:56.694Z",
       "latestItemPublishedAt": "2026-12-06T10:26:25.000Z",
       "primaryItemId": "news_009efba1e945",
       "evidenceItemIds": [
@@ -360,6 +360,41 @@
       "status": "developing",
       "summary": "中国证监会有关部门负责人就公司治理专项行动进展答记者问",
       "latestProgress": "证监会就公司治理专项行动进展答记者问，回应市场关切"
+    },
+    {
+      "eventId": "event_ba1a57aaa304",
+      "clusterVersion": 2,
+      "title": "财联社12月8日晚间新闻精选",
+      "firstSeenAt": "2026-12-08T15:33:30.230Z",
+      "lastSeenAt": "2026-12-08T20:35:56.694Z",
+      "latestItemPublishedAt": "2026-12-08T13:58:31.000Z",
+      "primaryItemId": "news_fb17487b4d76",
+      "evidenceItemIds": [
+        "news_fb17487b4d76",
+        "news_955bcf4d00d1"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_674e7c50bdf6",
+      "clusterVersion": 2,
+      "title": "美联储决策渐近，美股半导体领涨，Anthropic跌超2%，油涨金跌",
+      "firstSeenAt": "2026-12-06T13:31:17.341Z",
+      "lastSeenAt": "2026-12-08T20:35:56.694Z",
+      "latestItemPublishedAt": "2026-12-08T14:45:15.000Z",
+      "primaryItemId": "news_96d5509cb0e6",
+      "evidenceItemIds": [
+        "news_fd510a543c8f",
+        "news_0ad7e8bcd85b",
+        "news_c5d740249253",
+        "news_96513c5f7c8b",
+        "news_96d5509cb0e6"
+      ],
+      "status": "developing",
+      "summary": "下周迎来年内最后一次超级央行周，美联储领衔，美股同步开启23小时交易。",
+      "latestProgress": "AI交易波动再起，市场担忧美联储政策或成压垮科技股稻草。"
     },
     {
       "eventId": "event_fa4984d9286d",
@@ -402,22 +437,6 @@
       "status": "developing",
       "summary": "12月6日，多只纳指相关ETF公告12月7日开市起停牌，10:30复牌且赎回业务照常办理。",
       "latestProgress": "上述ETF停复牌及赎回业务安排已正式公告，投资者可正常办理相关业务。"
-    },
-    {
-      "eventId": "event_ba1a57aaa304",
-      "clusterVersion": 2,
-      "title": "财联社12月8日晚间新闻精选",
-      "firstSeenAt": "2026-12-08T15:33:30.230Z",
-      "lastSeenAt": "2026-12-08T15:33:30.230Z",
-      "latestItemPublishedAt": "2026-12-08T13:58:31.000Z",
-      "primaryItemId": "news_fb17487b4d76",
-      "evidenceItemIds": [
-        "news_fb17487b4d76",
-        "news_955bcf4d00d1"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
     },
     {
       "eventId": "event_afd95bcad936",
@@ -593,24 +612,6 @@
       "status": "developing",
       "summary": "美公路安全监管机构驳回特斯拉220万辆车型意外加速召回申请，认定异常加速多因驾驶员操作失误。",
       "latestProgress": "2026年12月6日，美监管机构关闭特斯拉意外加速召回请愿案，驳回相关召回申请。"
-    },
-    {
-      "eventId": "event_674e7c50bdf6",
-      "clusterVersion": 2,
-      "title": "三个月连跌后，12月“圣诞行情”能否翻身？美股先过美联储这一关",
-      "firstSeenAt": "2026-12-06T13:31:17.341Z",
-      "lastSeenAt": "2026-12-08T02:14:48.648Z",
-      "latestItemPublishedAt": "2026-12-07T12:47:29.000Z",
-      "primaryItemId": "news_c5d740249253",
-      "evidenceItemIds": [
-        "news_fd510a543c8f",
-        "news_0ad7e8bcd85b",
-        "news_c5d740249253",
-        "news_96513c5f7c8b"
-      ],
-      "status": "developing",
-      "summary": "下周迎来年内最后一次超级央行周，美联储领衔，美股同步开启23小时交易。",
-      "latestProgress": "AI交易波动再起，市场担忧美联储政策或成压垮科技股稻草。"
     },
     {
       "eventId": "event_e1f3abd7bea0",

@@ -1,23 +1,18 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-08T20:35:56.694Z",
+  "generatedAt": "2026-12-08T23:38:07.173Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
     {
       "eventId": "event_f101880ef7bc",
       "clusterVersion": 2,
-      "title": "美股散户告别“逢跌就买”？11月大举卖股，英伟达仍获加仓",
+      "title": "美股抄底资金退潮：高盛称标普期货融资成本降至七个月低点，野村称市场“买家罢工”",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-12-08T20:35:56.694Z",
-      "latestItemPublishedAt": "2026-12-08T17:17:54.000Z",
-      "primaryItemId": "news_78eda862a244",
+      "lastSeenAt": "2026-12-08T23:38:07.173Z",
+      "latestItemPublishedAt": "2026-12-08T22:21:12.000Z",
+      "primaryItemId": "news_ae3f1c99aa5e",
       "evidenceItemIds": [
-        "news_611a0834fba9",
-        "news_5dcf4ec5de6e",
-        "news_f39784ca83b3",
-        "news_536093394236",
-        "news_5157a91d1eec",
         "news_c3258e4a2285",
         "news_11b09244aeb6",
         "news_da874b7b176b",
@@ -62,7 +57,12 @@
         "news_96ddf0e015ca",
         "news_57804f68c935",
         "news_78eda862a244",
-        "news_052f5a1a5e1f"
+        "news_052f5a1a5e1f",
+        "news_ae3f1c99aa5e",
+        "news_d763a018aafa",
+        "news_30c11cb621fa",
+        "news_8309756d5b08",
+        "news_c307595c6c1d"
       ],
       "status": "developing",
       "summary": "瑞银交易台警示：沃什若更鹰派，美股或回前低；不鹰则黄金胜出。",
@@ -71,14 +71,12 @@
     {
       "eventId": "event_a3c5d0364922",
       "clusterVersion": 2,
-      "title": "大摩王滢：政策托底力度前所未有，A股已完成筑底",
+      "title": "美股开启23小时交易 A股及QDII受何影响？",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-12-08T20:35:56.694Z",
-      "latestItemPublishedAt": "2026-12-08T11:38:41.000Z",
-      "primaryItemId": "news_225c485a85b2",
+      "lastSeenAt": "2026-12-08T23:38:07.173Z",
+      "latestItemPublishedAt": "2026-12-08T23:03:02.000Z",
+      "primaryItemId": "news_c14b4da130ca",
       "evidenceItemIds": [
-        "news_667da8f67480",
-        "news_af54de9ad4ef",
         "news_8a6cecd5b320",
         "news_8f8116e7b5ba",
         "news_58dd97e9dd63",
@@ -126,7 +124,9 @@
         "news_135ee9793b74",
         "news_3d67519e7bef",
         "news_225c485a85b2",
-        "news_d870affd23da"
+        "news_d870affd23da",
+        "news_c14b4da130ca",
+        "news_7d2c64535693"
       ],
       "status": "developing",
       "summary": "A股“稳市一周”多项举措落地，资金进场、监管升级，市场稳市合力正形成",
@@ -137,7 +137,7 @@
       "clusterVersion": 2,
       "title": "新“美联储通讯社”：周四加息“板上钉钉”，问题是明年还加几次？",
       "firstSeenAt": "2026-11-06T07:06:11.933Z",
-      "lastSeenAt": "2026-12-08T20:35:56.694Z",
+      "lastSeenAt": "2026-12-08T23:38:07.173Z",
       "latestItemPublishedAt": "2026-12-08T12:53:09.000Z",
       "primaryItemId": "news_dd9f48074e5f",
       "evidenceItemIds": [
@@ -201,7 +201,7 @@
       "clusterVersion": 2,
       "title": "国泰基金：11月非农意外减少，中国央行连续25个月增持黄金，黄金股迎“加息50bp风险或解除+避险资金迁移”共振",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-12-08T20:35:56.694Z",
+      "lastSeenAt": "2026-12-08T23:38:07.173Z",
       "latestItemPublishedAt": "2026-12-08T11:46:32.000Z",
       "primaryItemId": "news_e9f8015f7ecf",
       "evidenceItemIds": [
@@ -265,7 +265,7 @@
       "clusterVersion": 2,
       "title": "中国证监会就《利用未公开信息交易案件行政处罚实施规则（征求意见稿）》公开征求意见",
       "firstSeenAt": "2026-12-02T10:58:21.700Z",
-      "lastSeenAt": "2026-12-08T20:35:56.694Z",
+      "lastSeenAt": "2026-12-08T23:38:07.173Z",
       "latestItemPublishedAt": "2026-12-03T23:25:05.000Z",
       "primaryItemId": "news_fc256a552c1e",
       "evidenceItemIds": [
@@ -285,11 +285,10 @@
       "clusterVersion": 2,
       "title": "新股解读|携多家老字号保济元和敲开港股大门，政策暖风下成长势能有多大？",
       "firstSeenAt": "2026-09-30T15:04:45.414Z",
-      "lastSeenAt": "2026-12-08T20:35:56.694Z",
-      "latestItemPublishedAt": "2026-12-08T16:08:41.000Z",
+      "lastSeenAt": "2026-12-08T23:38:07.173Z",
+      "latestItemPublishedAt": "2026-12-08T23:02:04.000Z",
       "primaryItemId": "news_aa069275c50e",
       "evidenceItemIds": [
-        "news_0bc4be144079",
         "news_2334da778b2d",
         "news_def34c366eb1",
         "news_da40729263da",
@@ -338,7 +337,8 @@
         "news_f1f09fcd91ea",
         "news_6350e5716d70",
         "news_c9b326502dc6",
-        "news_df9a77dfebbb"
+        "news_df9a77dfebbb",
+        "news_336844b7c593"
       ],
       "status": "developing",
       "summary": "酷芯今日港股上市，公开发售获4515.73倍认购，暗盘收涨逾1倍。",
@@ -349,7 +349,7 @@
       "clusterVersion": 2,
       "title": "中国证监会有关部门负责人就公司治理专项行动进展情况答记者问",
       "firstSeenAt": "2026-12-06T13:31:17.341Z",
-      "lastSeenAt": "2026-12-08T20:35:56.694Z",
+      "lastSeenAt": "2026-12-08T23:38:07.173Z",
       "latestItemPublishedAt": "2026-12-06T10:26:25.000Z",
       "primaryItemId": "news_009efba1e945",
       "evidenceItemIds": [
@@ -366,7 +366,7 @@
       "clusterVersion": 2,
       "title": "财联社12月8日晚间新闻精选",
       "firstSeenAt": "2026-12-08T15:33:30.230Z",
-      "lastSeenAt": "2026-12-08T20:35:56.694Z",
+      "lastSeenAt": "2026-12-08T23:38:07.173Z",
       "latestItemPublishedAt": "2026-12-08T13:58:31.000Z",
       "primaryItemId": "news_fb17487b4d76",
       "evidenceItemIds": [
@@ -382,7 +382,7 @@
       "clusterVersion": 2,
       "title": "美联储决策渐近，美股半导体领涨，Anthropic跌超2%，油涨金跌",
       "firstSeenAt": "2026-12-06T13:31:17.341Z",
-      "lastSeenAt": "2026-12-08T20:35:56.694Z",
+      "lastSeenAt": "2026-12-08T23:38:07.173Z",
       "latestItemPublishedAt": "2026-12-08T14:45:15.000Z",
       "primaryItemId": "news_96d5509cb0e6",
       "evidenceItemIds": [
@@ -395,6 +395,39 @@
       "status": "developing",
       "summary": "下周迎来年内最后一次超级央行周，美联储领衔，美股同步开启23小时交易。",
       "latestProgress": "AI交易波动再起，市场担忧美联储政策或成压垮科技股稻草。"
+    },
+    {
+      "eventId": "event_df29d79c8308",
+      "clusterVersion": 2,
+      "title": "美股空头重新集结：标普500期货下跌，未平仓合约回升，12月反弹面临考验",
+      "firstSeenAt": "2026-12-08T02:14:48.648Z",
+      "lastSeenAt": "2026-12-08T23:38:07.173Z",
+      "latestItemPublishedAt": "2026-12-08T23:02:38.000Z",
+      "primaryItemId": "news_9221f6c7a31a",
+      "evidenceItemIds": [
+        "news_9221f6c7a31a",
+        "news_fbd49b25de9a",
+        "news_9f32bbd8c71f"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_2fa91a221c5e",
+      "clusterVersion": 2,
+      "title": "国际清算银行：低利率推动人民币债券的外资发行量迅速增长",
+      "firstSeenAt": "2026-12-08T23:38:07.173Z",
+      "lastSeenAt": "2026-12-08T23:38:07.173Z",
+      "latestItemPublishedAt": "2026-12-08T22:52:17.000Z",
+      "primaryItemId": "news_6faaf42483eb",
+      "evidenceItemIds": [
+        "news_6faaf42483eb",
+        "news_a88189bbe74f"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
     },
     {
       "eventId": "event_fa4984d9286d",
@@ -574,22 +607,6 @@
       "evidenceItemIds": [
         "news_d32837929377",
         "news_93c41692414c"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_df29d79c8308",
-      "clusterVersion": 2,
-      "title": "美股空头重新集结：标普500期货下跌，未平仓合约回升，12月反弹面临考验",
-      "firstSeenAt": "2026-12-08T02:14:48.648Z",
-      "lastSeenAt": "2026-12-08T10:56:54.899Z",
-      "latestItemPublishedAt": "2026-12-07T21:05:51.000Z",
-      "primaryItemId": "news_9221f6c7a31a",
-      "evidenceItemIds": [
-        "news_9221f6c7a31a",
-        "news_fbd49b25de9a"
       ],
       "status": "developing",
       "summary": "",

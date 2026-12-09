@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-08T23:38:07.173Z",
+  "generatedAt": "2026-12-09T11:17:01.512Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
@@ -9,11 +9,10 @@
       "clusterVersion": 2,
       "title": "美股抄底资金退潮：高盛称标普期货融资成本降至七个月低点，野村称市场“买家罢工”",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-12-08T23:38:07.173Z",
-      "latestItemPublishedAt": "2026-12-08T22:21:12.000Z",
+      "lastSeenAt": "2026-12-09T11:17:01.512Z",
+      "latestItemPublishedAt": "2026-12-08T23:00:00.000Z",
       "primaryItemId": "news_ae3f1c99aa5e",
       "evidenceItemIds": [
-        "news_c3258e4a2285",
         "news_11b09244aeb6",
         "news_da874b7b176b",
         "news_a3b8fe74abf6",
@@ -62,7 +61,8 @@
         "news_d763a018aafa",
         "news_30c11cb621fa",
         "news_8309756d5b08",
-        "news_c307595c6c1d"
+        "news_c307595c6c1d",
+        "news_cc14344b3485"
       ],
       "status": "developing",
       "summary": "瑞银交易台警示：沃什若更鹰派，美股或回前低；不鹰则黄金胜出。",
@@ -73,13 +73,10 @@
       "clusterVersion": 2,
       "title": "美股开启23小时交易 A股及QDII受何影响？",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-12-08T23:38:07.173Z",
-      "latestItemPublishedAt": "2026-12-08T23:03:02.000Z",
+      "lastSeenAt": "2026-12-09T11:17:01.512Z",
+      "latestItemPublishedAt": "2026-12-09T08:28:58.000Z",
       "primaryItemId": "news_c14b4da130ca",
       "evidenceItemIds": [
-        "news_8a6cecd5b320",
-        "news_8f8116e7b5ba",
-        "news_58dd97e9dd63",
         "news_00c474c2c8b4",
         "news_ea7eed219b06",
         "news_7f04cf0722fe",
@@ -126,7 +123,10 @@
         "news_225c485a85b2",
         "news_d870affd23da",
         "news_c14b4da130ca",
-        "news_7d2c64535693"
+        "news_7d2c64535693",
+        "news_72458309f9d7",
+        "news_49a2c9209b78",
+        "news_a9ab7f91e5f2"
       ],
       "status": "developing",
       "summary": "A股“稳市一周”多项举措落地，资金进场、监管升级，市场稳市合力正形成",
@@ -135,14 +135,12 @@
     {
       "eventId": "event_9e320dba578d",
       "clusterVersion": 2,
-      "title": "新“美联储通讯社”：周四加息“板上钉钉”，问题是明年还加几次？",
+      "title": "美银警告：美联储想要重新降息，市场可能得先经历一轮阵痛",
       "firstSeenAt": "2026-11-06T07:06:11.933Z",
-      "lastSeenAt": "2026-12-08T23:38:07.173Z",
-      "latestItemPublishedAt": "2026-12-08T12:53:09.000Z",
-      "primaryItemId": "news_dd9f48074e5f",
+      "lastSeenAt": "2026-12-09T11:17:01.512Z",
+      "latestItemPublishedAt": "2026-12-08T19:01:40.000Z",
+      "primaryItemId": "news_e515cc694ca9",
       "evidenceItemIds": [
-        "news_61e2009156c5",
-        "news_aa0f226e3bdb",
         "news_07bf181a2c3d",
         "news_baabab566390",
         "news_fd1ffa2b46ad",
@@ -190,23 +188,23 @@
         "news_631539251ed1",
         "news_96513c5f7c8b",
         "news_dd9f48074e5f",
-        "news_ce420511d9cf"
+        "news_ce420511d9cf",
+        "news_88d7a51dd241",
+        "news_3e7b46626ff2"
       ],
       "status": "developing",
-      "summary": "美银警告美联储重启降息前市场或先经历阵痛，就业疲软难挡加息趋势",
-      "latestProgress": "前美联储副主席称就业疲软难阻美联储加息，本周决议焦点为2027年加息次数"
+      "summary": "美银警告美联储若要重启降息，市场或先经历一轮阵痛，12月加息几成定局。",
+      "latestProgress": "12月9日报道称今夜加息已定，1月加息五五开，周四CPI数据成关键。"
     },
     {
       "eventId": "event_2cf716748ce1",
       "clusterVersion": 2,
-      "title": "国泰基金：11月非农意外减少，中国央行连续25个月增持黄金，黄金股迎“加息50bp风险或解除+避险资金迁移”共振",
+      "title": "缺口托底、央行加码：黄金是否会在加息尾声前抢跑？",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-12-08T23:38:07.173Z",
-      "latestItemPublishedAt": "2026-12-08T11:46:32.000Z",
-      "primaryItemId": "news_e9f8015f7ecf",
+      "lastSeenAt": "2026-12-09T11:17:01.512Z",
+      "latestItemPublishedAt": "2026-12-09T08:59:12.000Z",
+      "primaryItemId": "news_8629238a5c16",
       "evidenceItemIds": [
-        "news_00aa5eff7147",
-        "news_a439d01f205f",
         "news_4a31d65fb67f",
         "news_3a26a10b4215",
         "news_7afe5a443c46",
@@ -254,7 +252,9 @@
         "news_035a2574d4c1",
         "news_e9f8015f7ecf",
         "news_0b70011923f0",
-        "news_674f014048f4"
+        "news_674f014048f4",
+        "news_8629238a5c16",
+        "news_4ffd8c25c4c6"
       ],
       "status": "developing",
       "summary": "全球多国央行持续增持黄金，积极抄底黄金趋势显著",
@@ -263,11 +263,11 @@
     {
       "eventId": "event_4124591d8075",
       "clusterVersion": 2,
-      "title": "中国证监会就《利用未公开信息交易案件行政处罚实施规则（征求意见稿）》公开征求意见",
+      "title": "中国证监会就《证券市场内幕交易案件行政处罚实施规则（征求意见稿）》公开征求意见",
       "firstSeenAt": "2026-12-02T10:58:21.700Z",
-      "lastSeenAt": "2026-12-08T23:38:07.173Z",
+      "lastSeenAt": "2026-12-09T11:17:01.512Z",
       "latestItemPublishedAt": "2026-12-03T23:25:05.000Z",
-      "primaryItemId": "news_fc256a552c1e",
+      "primaryItemId": "news_2dabaee88b4c",
       "evidenceItemIds": [
         "news_ffa0187756eb",
         "news_c2d7df00f046",
@@ -283,13 +283,12 @@
     {
       "eventId": "event_c68d651d4ff9",
       "clusterVersion": 2,
-      "title": "新股解读|携多家老字号保济元和敲开港股大门，政策暖风下成长势能有多大？",
+      "title": "港股五问",
       "firstSeenAt": "2026-09-30T15:04:45.414Z",
-      "lastSeenAt": "2026-12-08T23:38:07.173Z",
-      "latestItemPublishedAt": "2026-12-08T23:02:04.000Z",
-      "primaryItemId": "news_aa069275c50e",
+      "lastSeenAt": "2026-12-09T11:17:01.512Z",
+      "latestItemPublishedAt": "2026-12-09T07:35:41.000Z",
+      "primaryItemId": "news_ae226fb62fb2",
       "evidenceItemIds": [
-        "news_2334da778b2d",
         "news_def34c366eb1",
         "news_da40729263da",
         "news_2632c451f39e",
@@ -338,7 +337,8 @@
         "news_6350e5716d70",
         "news_c9b326502dc6",
         "news_df9a77dfebbb",
-        "news_336844b7c593"
+        "news_336844b7c593",
+        "news_ae226fb62fb2"
       ],
       "status": "developing",
       "summary": "酷芯今日港股上市，公开发售获4515.73倍认购，暗盘收涨逾1倍。",
@@ -349,7 +349,7 @@
       "clusterVersion": 2,
       "title": "中国证监会有关部门负责人就公司治理专项行动进展情况答记者问",
       "firstSeenAt": "2026-12-06T13:31:17.341Z",
-      "lastSeenAt": "2026-12-08T23:38:07.173Z",
+      "lastSeenAt": "2026-12-09T11:17:01.512Z",
       "latestItemPublishedAt": "2026-12-06T10:26:25.000Z",
       "primaryItemId": "news_009efba1e945",
       "evidenceItemIds": [
@@ -366,7 +366,7 @@
       "clusterVersion": 2,
       "title": "财联社12月8日晚间新闻精选",
       "firstSeenAt": "2026-12-08T15:33:30.230Z",
-      "lastSeenAt": "2026-12-08T23:38:07.173Z",
+      "lastSeenAt": "2026-12-09T11:17:01.512Z",
       "latestItemPublishedAt": "2026-12-08T13:58:31.000Z",
       "primaryItemId": "news_fb17487b4d76",
       "evidenceItemIds": [
@@ -382,7 +382,7 @@
       "clusterVersion": 2,
       "title": "美联储决策渐近，美股半导体领涨，Anthropic跌超2%，油涨金跌",
       "firstSeenAt": "2026-12-06T13:31:17.341Z",
-      "lastSeenAt": "2026-12-08T23:38:07.173Z",
+      "lastSeenAt": "2026-12-09T11:17:01.512Z",
       "latestItemPublishedAt": "2026-12-08T14:45:15.000Z",
       "primaryItemId": "news_96d5509cb0e6",
       "evidenceItemIds": [
@@ -401,7 +401,7 @@
       "clusterVersion": 2,
       "title": "美股空头重新集结：标普500期货下跌，未平仓合约回升，12月反弹面临考验",
       "firstSeenAt": "2026-12-08T02:14:48.648Z",
-      "lastSeenAt": "2026-12-08T23:38:07.173Z",
+      "lastSeenAt": "2026-12-09T11:17:01.512Z",
       "latestItemPublishedAt": "2026-12-08T23:02:38.000Z",
       "primaryItemId": "news_9221f6c7a31a",
       "evidenceItemIds": [
@@ -418,7 +418,7 @@
       "clusterVersion": 2,
       "title": "国际清算银行：低利率推动人民币债券的外资发行量迅速增长",
       "firstSeenAt": "2026-12-08T23:38:07.173Z",
-      "lastSeenAt": "2026-12-08T23:38:07.173Z",
+      "lastSeenAt": "2026-12-09T11:17:01.512Z",
       "latestItemPublishedAt": "2026-12-08T22:52:17.000Z",
       "primaryItemId": "news_6faaf42483eb",
       "evidenceItemIds": [
@@ -432,15 +432,16 @@
     {
       "eventId": "event_fa4984d9286d",
       "clusterVersion": 2,
-      "title": "财联社12月8日电，日本40年期国债收益率下跌6.5个基点，至4.105%。",
+      "title": "财联社12月9日电，美国10年期国债收益率下跌5个基点至4.97%。",
       "firstSeenAt": "2026-12-07T08:08:46.194Z",
-      "lastSeenAt": "2026-12-08T15:33:30.230Z",
-      "latestItemPublishedAt": "2026-12-08T01:52:30.000Z",
-      "primaryItemId": "news_8ca285053703",
+      "lastSeenAt": "2026-12-09T11:17:01.512Z",
+      "latestItemPublishedAt": "2026-12-09T09:32:46.000Z",
+      "primaryItemId": "news_60ccc04cc01f",
       "evidenceItemIds": [
         "news_5ec063c97ad0",
         "news_e866ca758eef",
-        "news_8ca285053703"
+        "news_8ca285053703",
+        "news_60ccc04cc01f"
       ],
       "status": "developing",
       "summary": "日本40年期国债收益率下跌6.5个基点至4.105%。",
@@ -449,11 +450,11 @@
     {
       "eventId": "event_195c61e17c65",
       "clusterVersion": 2,
-      "title": "财联社12月8日电，纳斯达克100ETF招商(159659)将于2026年12月9日开市起停牌，自2026年12月9日1",
+      "title": "财联社12月9日电，纳斯达克ETF华安(159632)将于2026年12月10日开市起停牌，自2026年12月10日10",
       "firstSeenAt": "2026-12-06T13:31:17.341Z",
-      "lastSeenAt": "2026-12-08T15:33:30.230Z",
-      "latestItemPublishedAt": "2026-12-08T09:28:32.000Z",
-      "primaryItemId": "news_4be3eaf0d8f0",
+      "lastSeenAt": "2026-12-09T11:17:01.512Z",
+      "latestItemPublishedAt": "2026-12-09T10:01:44.000Z",
+      "primaryItemId": "news_007a0a45a810",
       "evidenceItemIds": [
         "news_bb3aaca65a13",
         "news_3fbcfa4d9368",
@@ -465,11 +466,49 @@
         "news_43304f0ef725",
         "news_12b7bdca63db",
         "news_4be3eaf0d8f0",
-        "news_c0dc93d0fb7a"
+        "news_c0dc93d0fb7a",
+        "news_007a0a45a810",
+        "news_9e1514e6c338",
+        "news_c6ac660e7211"
       ],
       "status": "developing",
       "summary": "12月6日，多只纳指相关ETF公告12月7日开市起停牌，10:30复牌且赎回业务照常办理。",
       "latestProgress": "上述ETF停复牌及赎回业务安排已正式公告，投资者可正常办理相关业务。"
+    },
+    {
+      "eventId": "event_9c4afb1a5f8c",
+      "clusterVersion": 2,
+      "title": "前沿AI风险引华盛顿与硅谷同步聚焦，美国AI监管有何新动向",
+      "firstSeenAt": "2026-12-06T13:31:17.341Z",
+      "lastSeenAt": "2026-12-09T11:17:01.512Z",
+      "latestItemPublishedAt": "2026-12-09T10:38:23.000Z",
+      "primaryItemId": "news_302093526cd9",
+      "evidenceItemIds": [
+        "news_bba0fd67b09c",
+        "news_8e4c2ccdc38b",
+        "news_d71912d00510",
+        "news_9acbdcea2fab",
+        "news_302093526cd9"
+      ],
+      "status": "developing",
+      "summary": "美公路安全监管机构驳回特斯拉220万辆车型意外加速召回申请，认定异常加速多因驾驶员操作失误。",
+      "latestProgress": "2026年12月6日，美监管机构关闭特斯拉意外加速召回请愿案，驳回相关召回申请。"
+    },
+    {
+      "eventId": "event_d0e87200ecf7",
+      "clusterVersion": 2,
+      "title": "真正决定黄仁勋去留的，可能是普华永道",
+      "firstSeenAt": "2026-12-09T11:17:01.512Z",
+      "lastSeenAt": "2026-12-09T11:17:01.512Z",
+      "latestItemPublishedAt": "2026-12-09T07:24:29.000Z",
+      "primaryItemId": "news_4a7d6aebb513",
+      "evidenceItemIds": [
+        "news_4a7d6aebb513",
+        "news_3ecb9b9464c9"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
     },
     {
       "eventId": "event_afd95bcad936",
@@ -611,24 +650,6 @@
       "status": "developing",
       "summary": "",
       "latestProgress": ""
-    },
-    {
-      "eventId": "event_9c4afb1a5f8c",
-      "clusterVersion": 2,
-      "title": "报道：美国拟再松绑火箭发射监管，瞄准2035年年发射1万次",
-      "firstSeenAt": "2026-12-06T13:31:17.341Z",
-      "lastSeenAt": "2026-12-08T02:14:48.648Z",
-      "latestItemPublishedAt": "2026-12-07T12:28:07.000Z",
-      "primaryItemId": "news_9acbdcea2fab",
-      "evidenceItemIds": [
-        "news_bba0fd67b09c",
-        "news_8e4c2ccdc38b",
-        "news_d71912d00510",
-        "news_9acbdcea2fab"
-      ],
-      "status": "developing",
-      "summary": "美公路安全监管机构驳回特斯拉220万辆车型意外加速召回申请，认定异常加速多因驾驶员操作失误。",
-      "latestProgress": "2026年12月6日，美监管机构关闭特斯拉意外加速召回请愿案，驳回相关召回申请。"
     },
     {
       "eventId": "event_e1f3abd7bea0",

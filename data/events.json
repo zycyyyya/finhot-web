@@ -1,21 +1,18 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-10T14:30:02.839Z",
+  "generatedAt": "2026-12-10T19:43:28.776Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
     {
       "eventId": "event_f101880ef7bc",
       "clusterVersion": 2,
-      "title": "AI笼罩下美股的定价困局：很便宜了？还是很贵！？",
+      "title": "CPI全线符合预期，美元指数创1年半新高，金银下跌，美债上涨，美股下跌",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-12-10T14:30:02.839Z",
-      "latestItemPublishedAt": "2026-12-10T12:05:03.000Z",
-      "primaryItemId": "news_0c9a4333ea69",
+      "lastSeenAt": "2026-12-10T19:43:28.776Z",
+      "latestItemPublishedAt": "2026-12-10T16:46:03.000Z",
+      "primaryItemId": "news_c924c16049b7",
       "evidenceItemIds": [
-        "news_289cc3a674b4",
-        "news_beac9de661fc",
-        "news_47586d54c171",
         "news_73092a9738ab",
         "news_74eb71930cde",
         "news_b0bf0245e16e",
@@ -62,7 +59,10 @@
         "news_d270ee35eda9",
         "news_fcc2bde2fc93",
         "news_0c9a4333ea69",
-        "news_523beed1c023"
+        "news_523beed1c023",
+        "news_c924c16049b7",
+        "news_80d4e2937b2a",
+        "news_e7ca8a374174"
       ],
       "status": "developing",
       "summary": "瑞银交易台警示：沃什若更鹰派，美股或回前低；不鹰则黄金胜出。",
@@ -71,13 +71,12 @@
     {
       "eventId": "event_9e320dba578d",
       "clusterVersion": 2,
-      "title": "招商证券：美联储加息进入下半场，最强冲击已过，明年票委轮换削弱鹰派",
+      "title": "美联储明年或再加息两次，A股趋势性修复待验证",
       "firstSeenAt": "2026-11-06T07:06:11.933Z",
-      "lastSeenAt": "2026-12-10T14:30:02.839Z",
-      "latestItemPublishedAt": "2026-12-10T12:54:28.000Z",
-      "primaryItemId": "news_9acec0f8c069",
+      "lastSeenAt": "2026-12-10T19:43:28.776Z",
+      "latestItemPublishedAt": "2026-12-10T13:02:49.000Z",
+      "primaryItemId": "news_77df3668c6a9",
       "evidenceItemIds": [
-        "news_41a32f2bdf54",
         "news_0d294410be14",
         "news_6382f6063f26",
         "news_fccd6b04a019",
@@ -126,7 +125,8 @@
         "news_85d138346d4f",
         "news_77df3668c6a9",
         "news_e1ce29ada5fe",
-        "news_3240962f9c38"
+        "news_3240962f9c38",
+        "news_9963b6a60d64"
       ],
       "status": "developing",
       "summary": "美银警告美联储若要重启降息，市场或先经历一轮阵痛，12月加息几成定局。",
@@ -137,7 +137,7 @@
       "clusterVersion": 2,
       "title": "瑞士央行行长：不支持预防性加息以为未来降息创造空间",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-12-10T14:30:02.839Z",
+      "lastSeenAt": "2026-12-10T19:43:28.776Z",
       "latestItemPublishedAt": "2026-12-10T02:05:03.000Z",
       "primaryItemId": "news_176b4bec8594",
       "evidenceItemIds": [
@@ -199,11 +199,11 @@
     {
       "eventId": "event_4124591d8075",
       "clusterVersion": 2,
-      "title": "中国证监会就《证券市场内幕交易案件行政处罚实施规则（征求意见稿）》公开征求意见",
+      "title": "中国证监会就《利用未公开信息交易案件行政处罚实施规则（征求意见稿）》公开征求意见",
       "firstSeenAt": "2026-12-02T10:58:21.700Z",
-      "lastSeenAt": "2026-12-10T14:30:02.839Z",
+      "lastSeenAt": "2026-12-10T19:43:28.776Z",
       "latestItemPublishedAt": "2026-12-03T23:25:05.000Z",
-      "primaryItemId": "news_2dabaee88b4c",
+      "primaryItemId": "news_fc256a552c1e",
       "evidenceItemIds": [
         "news_ffa0187756eb",
         "news_c2d7df00f046",
@@ -221,7 +221,7 @@
       "clusterVersion": 2,
       "title": "港股异动 | 小鹏集团-W(09868)涨超3% 两代图灵芯片均已获BIS的CCATS分类认证 公司物理AI战略加速落地",
       "firstSeenAt": "2026-09-30T15:04:45.414Z",
-      "lastSeenAt": "2026-12-10T14:30:02.839Z",
+      "lastSeenAt": "2026-12-10T19:43:28.776Z",
       "latestItemPublishedAt": "2026-12-10T02:18:14.000Z",
       "primaryItemId": "news_4b1cd117e8ca",
       "evidenceItemIds": [
@@ -283,11 +283,11 @@
     {
       "eventId": "event_674e7c50bdf6",
       "clusterVersion": 2,
-      "title": "市场聚焦美联储决议，美股期货走低，英伟达五连跌，美债走强，金油齐涨",
+      "title": "美联储决议落地美股巨震，芯片股爆发美光科技飙升11%，金银上演超级大反转",
       "firstSeenAt": "2026-12-06T13:31:17.341Z",
-      "lastSeenAt": "2026-12-10T14:30:02.839Z",
+      "lastSeenAt": "2026-12-10T19:43:28.776Z",
       "latestItemPublishedAt": "2026-12-10T02:57:35.000Z",
-      "primaryItemId": "news_824c4b4d29af",
+      "primaryItemId": "news_ff70299da105",
       "evidenceItemIds": [
         "news_fd510a543c8f",
         "news_0ad7e8bcd85b",
@@ -301,7 +301,8 @@
         "news_bd6f672dc6d8",
         "news_302595543056",
         "news_ff79b32007fb",
-        "news_270184438b2e"
+        "news_270184438b2e",
+        "news_78ed6625fd93"
       ],
       "status": "developing",
       "summary": "下周迎来年内最后一次超级央行周，美联储领衔，美股同步开启23小时交易。",
@@ -312,7 +313,7 @@
       "clusterVersion": 2,
       "title": "美国民主党拟设AI特别委员会，监管机制或升级",
       "firstSeenAt": "2026-12-06T13:31:17.341Z",
-      "lastSeenAt": "2026-12-10T14:30:02.839Z",
+      "lastSeenAt": "2026-12-10T19:43:28.776Z",
       "latestItemPublishedAt": "2026-12-10T11:54:08.000Z",
       "primaryItemId": "news_9ef6f51a67db",
       "evidenceItemIds": [
@@ -329,52 +330,14 @@
       "latestProgress": "2026年12月6日，美监管机构关闭特斯拉意外加速召回请愿案，驳回相关召回申请。"
     },
     {
-      "eventId": "event_d727ef04ff42",
-      "clusterVersion": 2,
-      "title": "华尔街见闻早餐FM-Radio | 2026年12月10日",
-      "firstSeenAt": "2026-12-02T05:57:00.774Z",
-      "lastSeenAt": "2026-12-10T14:30:02.839Z",
-      "latestItemPublishedAt": "2026-12-09T23:25:15.000Z",
-      "primaryItemId": "news_3347af0524d4",
-      "evidenceItemIds": [
-        "news_51561964635b",
-        "news_41ca2dd6aaf4",
-        "news_5c811348fb58",
-        "news_eec1a894f3da",
-        "news_1b7997019de8",
-        "news_68db5d5830a6",
-        "news_3347af0524d4"
-      ],
-      "status": "developing",
-      "summary": "华尔街见闻发布2026年12月5日早餐FM-Radio资讯内容",
-      "latestProgress": "2026年12月4日该期早餐FM广播内容已正式上线"
-    },
-    {
-      "eventId": "event_14c122a094c2",
-      "clusterVersion": 2,
-      "title": "周四（12月10日）重点关注财经事件和经济数据",
-      "firstSeenAt": "2026-12-09T23:33:04.761Z",
-      "lastSeenAt": "2026-12-10T14:30:02.839Z",
-      "latestItemPublishedAt": "2026-12-09T22:00:31.000Z",
-      "primaryItemId": "news_97e360263646",
-      "evidenceItemIds": [
-        "news_97e360263646",
-        "news_f4f274d8c2ba"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
       "eventId": "event_a3c5d0364922",
       "clusterVersion": 2,
       "title": "A股四大指数集体高开，电子元器件、半导体等板块走强",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-12-10T14:30:02.839Z",
-      "latestItemPublishedAt": "2026-12-10T01:31:46.000Z",
+      "lastSeenAt": "2026-12-10T19:43:28.776Z",
+      "latestItemPublishedAt": "2026-12-10T13:22:51.000Z",
       "primaryItemId": "news_6a507a3d6e68",
       "evidenceItemIds": [
-        "news_ea7eed219b06",
         "news_7f04cf0722fe",
         "news_8ffc8aa7ec50",
         "news_49027862e0f5",
@@ -423,34 +386,19 @@
         "news_72458309f9d7",
         "news_49a2c9209b78",
         "news_a9ab7f91e5f2",
-        "news_6a507a3d6e68"
+        "news_6a507a3d6e68",
+        "news_465eec3dfdc7"
       ],
       "status": "developing",
       "summary": "A股“稳市一周”多项举措落地，资金进场、监管升级，市场稳市合力正形成",
       "latestProgress": "12月7日A股三大指数集体收跌，沪指险守3600点，大消费等板块逆势走强"
     },
     {
-      "eventId": "event_57c80d793bab",
-      "clusterVersion": 2,
-      "title": "财联社12月10日电，比特币跌破49000美元，日内跌超3%。",
-      "firstSeenAt": "2026-12-10T03:16:05.391Z",
-      "lastSeenAt": "2026-12-10T14:30:02.839Z",
-      "latestItemPublishedAt": "2026-12-10T01:51:40.000Z",
-      "primaryItemId": "news_c707d764455b",
-      "evidenceItemIds": [
-        "news_c707d764455b",
-        "news_3dee3023d470"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
       "eventId": "event_ba1a57aaa304",
       "clusterVersion": 2,
       "title": "财联社12月10日晚间新闻精选",
       "firstSeenAt": "2026-12-08T15:33:30.230Z",
-      "lastSeenAt": "2026-12-10T14:30:02.839Z",
+      "lastSeenAt": "2026-12-10T19:43:28.776Z",
       "latestItemPublishedAt": "2026-12-10T13:54:32.000Z",
       "primaryItemId": "news_17b2df1f5984",
       "evidenceItemIds": [
@@ -467,7 +415,7 @@
       "clusterVersion": 2,
       "title": "AI融资风险有多大？欧洲央行拟全面摸查银行隐性敞口",
       "firstSeenAt": "2026-11-18T13:08:32.597Z",
-      "lastSeenAt": "2026-12-10T14:30:02.839Z",
+      "lastSeenAt": "2026-12-10T19:43:28.776Z",
       "latestItemPublishedAt": "2026-12-10T13:23:26.000Z",
       "primaryItemId": "news_e5efe8671dad",
       "evidenceItemIds": [
@@ -518,7 +466,7 @@
       "clusterVersion": 2,
       "title": "【华尔街原声】纳斯达克前CEO：美股延长交易时间需警惕交易成本",
       "firstSeenAt": "2026-12-10T14:30:02.839Z",
-      "lastSeenAt": "2026-12-10T14:30:02.839Z",
+      "lastSeenAt": "2026-12-10T19:43:28.776Z",
       "latestItemPublishedAt": "2026-12-10T14:19:37.000Z",
       "primaryItemId": "news_5537f1f749df",
       "evidenceItemIds": [
@@ -534,12 +482,13 @@
       "clusterVersion": 2,
       "title": "财联社12月10日电，美国总统特朗普表示，利率应该更低。",
       "firstSeenAt": "2026-12-10T14:30:02.839Z",
-      "lastSeenAt": "2026-12-10T14:30:02.839Z",
-      "latestItemPublishedAt": "2026-12-10T14:17:56.000Z",
+      "lastSeenAt": "2026-12-10T19:43:28.776Z",
+      "latestItemPublishedAt": "2026-12-10T17:02:23.000Z",
       "primaryItemId": "news_d2acd3d7503d",
       "evidenceItemIds": [
         "news_d2acd3d7503d",
-        "news_640a003bbe1c"
+        "news_640a003bbe1c",
+        "news_7c8a87edddad"
       ],
       "status": "developing",
       "summary": "",
@@ -550,12 +499,97 @@
       "clusterVersion": 2,
       "title": "希腊10月工业产出同比下降1.6%",
       "firstSeenAt": "2026-12-10T14:30:02.839Z",
-      "lastSeenAt": "2026-12-10T14:30:02.839Z",
+      "lastSeenAt": "2026-12-10T19:43:28.776Z",
       "latestItemPublishedAt": "2026-12-10T02:15:48.000Z",
       "primaryItemId": "news_bfeb1468efec",
       "evidenceItemIds": [
         "news_bfeb1468efec",
         "news_9456b3af3bd1"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_ca14506e6977",
+      "clusterVersion": 2,
+      "title": "美国11月CPI符合预期，1月加息势不可当？特朗普怒火撒向沃什",
+      "firstSeenAt": "2026-12-10T19:43:28.776Z",
+      "lastSeenAt": "2026-12-10T19:43:28.776Z",
+      "latestItemPublishedAt": "2026-12-10T15:07:36.000Z",
+      "primaryItemId": "news_2b987230aea9",
+      "evidenceItemIds": [
+        "news_2b987230aea9",
+        "news_5be6c2e5d8fe"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_37bc2e152d53",
+      "clusterVersion": 2,
+      "title": "财联社12月11日电，周四（12月10日），美联储隔夜逆回购协议（RRP）使用规模为26.45亿美元。",
+      "firstSeenAt": "2026-12-10T19:43:28.776Z",
+      "lastSeenAt": "2026-12-10T19:43:28.776Z",
+      "latestItemPublishedAt": "2026-12-10T18:18:38.000Z",
+      "primaryItemId": "news_8bac8b6dddd1",
+      "evidenceItemIds": [
+        "news_8bac8b6dddd1",
+        "news_329b3da47054"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_d727ef04ff42",
+      "clusterVersion": 2,
+      "title": "华尔街见闻早餐FM-Radio | 2026年12月10日",
+      "firstSeenAt": "2026-12-02T05:57:00.774Z",
+      "lastSeenAt": "2026-12-10T14:30:02.839Z",
+      "latestItemPublishedAt": "2026-12-09T23:25:15.000Z",
+      "primaryItemId": "news_3347af0524d4",
+      "evidenceItemIds": [
+        "news_51561964635b",
+        "news_41ca2dd6aaf4",
+        "news_5c811348fb58",
+        "news_eec1a894f3da",
+        "news_1b7997019de8",
+        "news_68db5d5830a6",
+        "news_3347af0524d4"
+      ],
+      "status": "developing",
+      "summary": "华尔街见闻发布2026年12月5日早餐FM-Radio资讯内容",
+      "latestProgress": "2026年12月4日该期早餐FM广播内容已正式上线"
+    },
+    {
+      "eventId": "event_14c122a094c2",
+      "clusterVersion": 2,
+      "title": "周四（12月10日）重点关注财经事件和经济数据",
+      "firstSeenAt": "2026-12-09T23:33:04.761Z",
+      "lastSeenAt": "2026-12-10T14:30:02.839Z",
+      "latestItemPublishedAt": "2026-12-09T22:00:31.000Z",
+      "primaryItemId": "news_97e360263646",
+      "evidenceItemIds": [
+        "news_97e360263646",
+        "news_f4f274d8c2ba"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_57c80d793bab",
+      "clusterVersion": 2,
+      "title": "财联社12月10日电，比特币跌破49000美元，日内跌超3%。",
+      "firstSeenAt": "2026-12-10T03:16:05.391Z",
+      "lastSeenAt": "2026-12-10T14:30:02.839Z",
+      "latestItemPublishedAt": "2026-12-10T01:51:40.000Z",
+      "primaryItemId": "news_c707d764455b",
+      "evidenceItemIds": [
+        "news_c707d764455b",
+        "news_3dee3023d470"
       ],
       "status": "developing",
       "summary": "",

@@ -63,9 +63,14 @@ jobs:
           FINHOT_SCHEDULE: ${{ github.event.schedule || '' }}
           FINHOT_RUN_ID: ${{ github.run_id }}
           FINHOT_RUN_CREATED_AT: ${{ steps.run-meta.outputs.created_at }}
-          # Run the LLM on the 08:15 primary schedule and manual runs. Safety
-          # schedules update feeds/history while reusing evidence-validated AI output.
-          FINHOT_ANALYSIS_MODE: ${{ (github.event_name == 'workflow_dispatch' || github.event.schedule == '15 0 * * *') && 'full' || 'cached' }}
+          # 本 workflow 恒定走 cached：只采集、聚类、发布，不调用任何模型。
+          # LLM 富化（打分 / 事件综述 / AI 分析）拆到 enrich.yml，每天跑一次。
+          # 理由是实测——模型单次调用 12–21 秒，一轮 full 要发上百次请求，
+          # 把采集和富化绑在一起会让「今天有没有新资讯」这件最轻的事
+          # 等上十几分钟。cached 模式会原样保留 enrich.yml 写下的模型分与
+          # aiAnalysis（restoreStoredLLMScore / normalizeAIAnalysis 复用旧值），
+          # 所以两个 workflow 谁先谁后都不会互相覆盖成果。
+          FINHOT_ANALYSIS_MODE: cached
         run: npm run fetch
 
       - name: Re-run validation after generation
@@ -84,7 +89,7 @@ jobs:
           FINHOT_SCHEDULE: ${{ github.event.schedule || '' }}
           FINHOT_RUN_ID: ${{ github.run_id }}
           FINHOT_RUN_CREATED_AT: ${{ steps.run-meta.outputs.created_at }}
-          FINHOT_ANALYSIS_MODE: ${{ (github.event_name == 'workflow_dispatch' || github.event.schedule == '15 0 * * *') && 'full' || 'cached' }}
+          FINHOT_ANALYSIS_MODE: cached
           FINHOT_WORKFLOW_FAILED: ${{ steps.fetch.outcome == 'failure' || steps.post-check.outcome == 'failure' }}
           # GitHub schedule 在本仓库实测延迟 5.3-6.7 小时。阈值设 8 小时，
           # 常态延迟不再产生噪声，只有明显异常（如调度停摆）才告警。

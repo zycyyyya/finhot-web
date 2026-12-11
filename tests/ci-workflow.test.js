@@ -85,7 +85,7 @@ assert.ok(
 // 正则永远盖不住这类错误，必须交给解析器。实测旧版解析报 (161:44)。
 const yaml = require('js-yaml');
 
-const workflows = ['update.yml', 'watchdog.yml'];
+const workflows = ['update.yml', 'enrich.yml', 'watchdog.yml'];
 workflows.forEach(name => {
   const file = path.join(root, '.github/workflows', name);
   const raw = fs.readFileSync(file, 'utf8');
@@ -159,6 +159,57 @@ assert.ok(postCheckStep, 'update.yml 必须保留 id 为 post-check 的步骤');
 assert.ok(
   typeof postCheckStep.run === 'string' && postCheckStep.run.includes('scripts/post-check.js'),
   `生成后复检必须调用 scripts/post-check.js（实际：${JSON.stringify(postCheckStep.run)}）`
+);
+
+// === 采集与富化拆分 ===
+// 采集（update.yml）必须恒定 cached：模型单次调用 12–21 秒，一轮 full 上百次请求，
+// 绑在一起会让「今天有没有新资讯」等上十几分钟。
+// 一旦有人把条件表达式写回来，拆分就失效了，而且从 workflow 表面看不出任何异常。
+const updateDoc = yaml.load(workflow);
+const updateFetchStep = (updateDoc.jobs.update.steps || []).find(step => step.id === 'fetch');
+assert.ok(updateFetchStep, 'update.yml 必须保留 id 为 fetch 的步骤');
+assert.strictEqual(
+  updateFetchStep.env.FINHOT_ANALYSIS_MODE,
+  'cached',
+  `update.yml 的采集步骤必须恒定 cached（实际：${JSON.stringify(updateFetchStep.env.FINHOT_ANALYSIS_MODE)}）`
+);
+assert.ok(
+  !/FINHOT_ANALYSIS_MODE:\s*\$\{\{/.test(workflow),
+  'update.yml 不允许把模式写回条件表达式——那等于把采集和富化重新绑在一起'
+);
+
+const enrichPath = path.join(root, '.github/workflows/enrich.yml');
+assert.ok(fs.existsSync(enrichPath), 'enrich.yml 必须存在（LLM 富化已从采集里拆出）');
+const enrichRaw = fs.readFileSync(enrichPath, 'utf8');
+const enrichDoc = yaml.load(enrichRaw);
+const enrichFetchStep = (enrichDoc.jobs.enrich.steps || []).find(step => step.id === 'fetch');
+assert.ok(enrichFetchStep, 'enrich.yml 必须有 id 为 fetch 的步骤');
+assert.strictEqual(
+  enrichFetchStep.env.FINHOT_ANALYSIS_MODE,
+  'full',
+  'enrich.yml 必须跑 full，否则模型分/综述/AI 分析永远不会刷新'
+);
+assert.ok(
+  enrichRaw.includes('bash scripts/ci-push.sh "chore: enrich finhot data with LLM"'),
+  'enrich.yml 的数据提交必须走 ci-push.sh'
+);
+assert.ok(
+  !/^\s*git push\b/m.test(enrichRaw),
+  'enrich.yml 里不能有裸 git push'
+);
+assert.ok(
+  (enrichDoc.jobs.enrich.steps || []).some(step => typeof step.run === 'string' && step.run.includes('scripts/post-check.js')),
+  'enrich.yml 生成后也要跑 post-check'
+);
+assert.strictEqual(
+  enrichDoc.concurrency.group,
+  'finhot-llm-enrich',
+  'enrich.yml 不能和采集共用 concurrency 分组，否则富化会把采集堵在队列里'
+);
+assert.notStrictEqual(
+  enrichDoc.concurrency.group,
+  updateDoc.concurrency.group,
+  '两个 workflow 的 concurrency 分组必须不同'
 );
 
 console.log('ci-workflow tests passed');

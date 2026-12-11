@@ -1,0 +1,150 @@
+name: Enrich Data with LLM
+
+# 采集与富化拆分（性能方案 P2-1）。
+#
+# update.yml 恒定 cached：只抓取、聚类、发布，一轮约 100 秒，读者很快看到新资讯。
+# 本 workflow 每天跑一次 full：模型打分、事件综述、AI 分析，写回同一份 data.js。
+#
+# 为什么不把两者合成一个 workflow：实测模型单次调用 12–21 秒，一轮 full 要发上百次
+# 请求，绑在一起会让「今天有没有新资讯」等上十几分钟。拆开后：
+#   - 资讯刷新 4 次/天，每次约 100 秒，且完全不消耗模型配额；
+#   - 模型富化 1 次/天，token 花费与拆分前持平（拆分前也只有 08:15 那一轮是 full）；
+#   - Actions 时长反而下降：4×100s + 1×330s ≈ 12 分钟/天，拆分前是 934s + 3×245s ≈ 28 分钟/天。
+#
+# 顺序无关：cached 模式会原样保留本 workflow 写下的模型分与 aiAnalysis，
+# 所以谁先跑都不会把对方的成果覆盖掉。
+
+on:
+  workflow_dispatch:
+  schedule:
+    # GitHub schedule 在本仓库实测延迟 5–7 小时，这里不假设它准点。
+    # 08:35 只是「在 08:15 采集之后」的意图表达，真正的顺序不依赖它。
+    - cron: "35 0 * * *"
+
+concurrency:
+  # 刻意与 finhot-data-update 分组：两个 workflow 同时跑不会互相排队，
+  # 推送竞态由 scripts/ci-push.sh 处理。
+  group: finhot-llm-enrich
+  cancel-in-progress: false
+
+jobs:
+  enrich:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      issues: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+
+      - name: Capture run start time
+        id: run-meta
+        shell: bash
+        run: echo "created_at=$(date -u +%Y-%m-%dT%H:%M:%SZ)" >> "$GITHUB_OUTPUT"
+
+      - name: Install locked dependencies
+        run: npm ci
+
+      - name: Run validation tests
+        run: npm run check
+
+      - name: Enrich with LLM and validate data
+        id: fetch
+        env:
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          STEPFUN_API_KEY: ${{ secrets.STEPFUN_API_KEY }}
+          FINHOT_LLM_STEPFUN_BASE_URL: ${{ secrets.STEPFUN_BASE_URL }}
+          FINHOT_LLM_STEPFUN_MODEL: ${{ secrets.STEPFUN_MODEL }}
+          ZHIHU_API_TOKEN: ${{ secrets.ZHIHU_API_TOKEN }}
+          FINHOT_ZHIHU_MAX_QUERIES: "40"
+          FINHOT_ZHIHU_DAILY_BUDGET: "800"
+          FINHOT_TRIGGER_EVENT: ${{ github.event_name }}
+          FINHOT_SCHEDULE: ${{ github.event.schedule || '' }}
+          FINHOT_RUN_ID: ${{ github.run_id }}
+          FINHOT_RUN_CREATED_AT: ${{ steps.run-meta.outputs.created_at }}
+          FINHOT_ANALYSIS_MODE: full
+        run: npm run fetch
+
+      - name: Re-run validation after generation
+        id: post-check
+        if: success()
+        run: node scripts/post-check.js
+
+      - name: Write data health summary
+        if: always()
+        run: node scripts/health-summary.js >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload failed-run diagnostics
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: finhot-enrich-health-${{ github.run_id }}
+          path: reports/source-health.json
+          if-no-files-found: ignore
+          retention-days: 14
+
+      - name: Create deduplicated alert issue
+        if: failure()
+        uses: actions/github-script@v7
+        env:
+          ISSUE_TITLE: "[finhot-alert] LLM 富化失败（enrich.yml）"
+          RUN_ID: ${{ github.run_id }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        with:
+          script: |
+            const title = process.env.ISSUE_TITLE;
+            const body = [
+              '<!-- finhot-enrich-failure -->',
+              '## finhot LLM 富化失败',
+              '',
+              '- 采集发布（update.yml）不受影响：它恒定走 cached，读者仍能看到新资讯。',
+              '- 后果只是模型分、事件综述与 AI 分析没有刷新。',
+              `- Run：${process.env.RUN_URL}`,
+              '',
+              '请查看 Actions 日志与 `finhot-enrich-health-*` 产物。',
+            ].join('\n');
+            try {
+              await github.rest.issues.getLabel({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                name: 'finhot-alert',
+              });
+            } catch (error) {
+              if (error.status !== 404) throw error;
+              await github.rest.issues.createLabel({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                name: 'finhot-alert',
+                color: 'B60205',
+                description: 'finhot 自动数据健康告警',
+              });
+            }
+            const { data: open } = await github.rest.issues.listForRepo({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              state: 'open',
+              per_page: 100,
+            });
+            const found = open.some(issue => (issue.title || '') === title);
+            if (found) {
+              core.info('已有同标题的未关闭告警，跳过。');
+              return;
+            }
+            await github.rest.issues.create({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              title,
+              body,
+              labels: ['finhot-alert'],
+            });
+
+      - name: Commit updated data when changed
+        if: success()
+        run: |
+          bash scripts/ci-push.sh "chore: enrich finhot data with LLM" \
+            data.js data/history.json data/events.json data/alert-state.json \
+            data/macro.json data/zhihu-usage.json

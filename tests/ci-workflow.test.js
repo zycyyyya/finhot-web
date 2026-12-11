@@ -127,4 +127,38 @@ workflows.forEach(name => {
   });
 });
 
+// === 生成后复检范围 ===
+// 生成后重跑整包 npm run check 是白跑（16 个测试文件全只读源码），
+// 但写死「只跑 macro.test.js」会在新增读生成物的测试时静默漏检。
+// 所以范围必须由 scripts/post-check.js 扫描得出，这里锁住它的行为。
+const postCheck = require(path.join(root, 'scripts/post-check.js'));
+
+const sensitive = postCheck.findGenerationSensitiveTests().map(f => path.basename(f));
+assert.ok(
+  sensitive.length > 0,
+  '生成后复检必须至少覆盖一个测试；扫不到说明 GENERATED_PATTERNS 漏了新路径'
+);
+assert.ok(
+  sensitive.includes('macro.test.js'),
+  `macro.test.js 读 data/macro.json，必须在生成后复检范围内（实际：${sensitive.join(', ') || '空'}）`
+);
+
+// 注释里提到 data.js 不算读生成物，否则 core/ci-workflow 这类纯源码测试会被误拉进来。
+assert.strictEqual(
+  postCheck.stripComments('const a = 1; // 真实样本（线上 data.js）\n/* data/alert-state.json */'),
+  'const a = 1; \n'
+);
+assert.ok(
+  postCheck.findGenerationSensitiveTests().every(f => path.basename(f) !== 'ci-workflow.test.js'),
+  'ci-workflow.test.js 只读 workflow 与脚本，不该被算作读生成物'
+);
+
+const postCheckStep = (yaml.load(workflow).jobs.update.steps || [])
+  .find(step => step.id === 'post-check');
+assert.ok(postCheckStep, 'update.yml 必须保留 id 为 post-check 的步骤');
+assert.ok(
+  typeof postCheckStep.run === 'string' && postCheckStep.run.includes('scripts/post-check.js'),
+  `生成后复检必须调用 scripts/post-check.js（实际：${JSON.stringify(postCheckStep.run)}）`
+);
+
 console.log('ci-workflow tests passed');

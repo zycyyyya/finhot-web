@@ -802,41 +802,65 @@ async function generateAIAnalysisWithLLM(items, apiKey, macroContext) {
     .join('\n');
 
   // === Call 1: Summary, chains, matrix, trends. Allow enough room for the nested evidence JSON. ===
-  console.error('[llm] call 1/2: summary + trends...');
   const call1Messages = [
     { role: 'system', content: '你是金融保险资讯分析师。回答必须是合法的JSON格式，不要包含markdown标记或额外文字。' },
     { role: 'user', content: `高分资讯（前20条）：\n${articlesText}\n\n=====\n近7天时间线（前30条）：\n${weeklyContext}${macroBlock}\n\n=====\n生成JSON（topic≤48字，每板块2-3项，紧凑输出）：\n{\n  "dailyTakeaway": { "text": "120-150字的今日主线", "evidenceItemIds": ["news_xxx"] },\n  "dailySummary": { "highlights": [{ "text": "核心1", "evidenceItemIds": ["news_xxx"] }] },\n  "eventChain": { "summary": "概述", "chains": [{ "title": "链标题", "nodes": ["A", "B"], "causalLink": "仅描述证据支持的关联", "evidenceItemIds": ["news_xxx"] }] },\n  "industryImpact": {\n    "quadrants": {\n      "insurance": { "level": "high|medium|low|none", "summary": "概述", "items": [{ "title": "新闻标题", "impact": "影响描述", "suggestion": "建议", "evidenceItemIds": ["news_xxx"] }] },\n      "pe": { "level": "high|medium|low|none", "summary": "概述", "items": [{ "title": "新闻标题", "impact": "影响描述", "suggestion": "建议", "evidenceItemIds": ["news_xxx"] }] },\n      "banking": { "level": "high|medium|low|none", "summary": "概述", "items": [{ "title": "新闻标题", "impact": "影响描述", "suggestion": "建议", "evidenceItemIds": ["news_xxx"] }] },\n      "trust": { "level": "high|medium|low|none", "summary": "概述", "items": [{ "title": "新闻标题", "impact": "影响描述", "suggestion": "建议", "evidenceItemIds": ["news_xxx"] }] }\n    }\n  },\n  "weeklyTrends": { "summary": "概述", "trends": [{ "topic": "主题", "direction": "上升|下降|平稳", "evidence": "证据", "evidenceItemIds": ["news_xxx"] }] }\n}\n注意：每个结论必须包含 evidenceItemIds，只能引用输入中明确提供的 news_ ID；不得虚构 ID。industryImpact 下各 quadrant 的 items 必须是对象数组，不可返回纯字符串。事件链只能表达多条原文共同支持的关联，不能把同媒体连续报道写成因果。\n\ndailyTakeaway 是整页最顶部的「今日主线」，写法要求与其它板块不同：\n1. 用一段连贯的话（120-150字），把当日最重要的 2-4 条资讯串成一条线，讲清它们如何相互推进（例如 政策定调 → 资金与资产价格反应 → 机构动作），而不是把各条分别复述一遍。\n2. 禁止套话：「值得关注」「意义重大」「影响深远」「建议持续跟踪」这类不携带信息的表达一律不用。每句话要么有具体主体，要么有具体数字。\n3. 不做点位预测、不做收益承诺、不推断未被原文支持的因果。\n4. 如果当日资讯之间确实找不到可辩护的关联，就如实写「今日主线分散」，并说明各自指向，不要为凑字数硬拉因果。\n5. evidenceItemIds 给 2-4 个，必须是你串联时真正用到的那几条。` },
   ];
-  let parsed1 = {};
-  try {
-    // max_tokens 必须给足：模型把推理量也算进配额，3000 实测会被 reasoning 吃光，
-    // 返回空 content。max_tokens 是上限、不是预生成量，调高不额外计费。
-    const raw1 = await callLLMWithRateLimitRetry(call1Messages, apiKey, 16000, 'call 1/2');
-    parsed1 = extractJSON(raw1, {});
-    if (!Object.keys(parsed1).length) {
-      console.error('[llm] call 1/2 returned unparsable JSON; those sections will use rules');
-    }
-  } catch (error) {
-    console.error(`[llm] call 1/2 failed: ${error.message}; affected sections will use rules`);
-  }
-
-  // === Call 2: Talking points — insurance, PE, market (max_tokens: 1500) ===
-  console.error('[llm] call 2/2: talking points...');
+  // === Call 2: Talking points — insurance, PE, market ===
   const call2Messages = [
     { role: 'system', content: '你是金融保险资讯分析师，擅长将新闻转化为可直接使用的客户沟通话术。回答必须是合法的JSON格式，不要包含markdown标记或额外文字。' },
     { role: 'user', content: `高分资讯：\n${articlesText}\n\n=====\n生成JSON（topic≤48字，每板块2-3条）：\n{\n  "insurancePlanner": { "summary": "概述", "talkingPoints": [{ "topic": "话题", "point": "沟通要点", "action": "建议行动", "evidenceItemIds": ["news_xxx"] }] },\n  "peOperations": { "summary": "概述", "talkingPoints": [{ "topic": "话题", "point": "运营参考", "action": "建议行动", "evidenceItemIds": ["news_xxx"] }] },\n  "marketOutlook": { "summary": "概述", "outlooks": [{ "topic": "话题", "content": "市场展望", "evidenceItemIds": ["news_xxx"] }] }\n}\n要求：每项必须包含 evidenceItemIds，只能引用输入中提供的 news_ ID，不得虚构；话术仅作为内部沟通参考，不得写收益承诺，无相关内容则数组为空。` },
   ];
-  let parsed2 = {};
-  try {
-    await new Promise(resolve => setTimeout(resolve, 5000));
-    const raw2 = await callLLMWithRateLimitRetry(call2Messages, apiKey, 8000, 'call 2/2');
-    parsed2 = extractJSON(raw2, {});
-    if (!Object.keys(parsed2).length) {
-      console.error('[llm] call 2/2 returned unparsable JSON; those sections will use rules');
+  // === 两次调用并行 ===
+  // 两次调用的输出字段完全不重叠：call1 产出 dailyTakeaway / dailySummary / eventChain /
+  // industryImpact / weeklyTrends，call2 产出 insurancePlanner / peOperations / marketOutlook，
+  // 合并方式是 {...parsed1, ...parsed2}。因此并行与串行的结果逐字节相同。
+  //
+  // 旧实现串行，中间还硬等 5 秒当"防限流"。实测限流是 TPM 口径，真正的保护在
+  // callLLMWithRateLimitRetry 的 429 退避里，那 5 秒纯属白等。
+  //
+  // 并行会把瞬时 token 速率翻倍，所以保留一条**串行补救**：某次调用最终因 429 失败时，
+  // 等另一次结束后单独再试一次（此时已无并发压力），等于退回旧行为。
+  // 非 429 的失败不重试，避免白烧配额。
+  const runSection = async (messages, maxTokens, label) => {
+    try {
+      const raw = await callLLMWithRateLimitRetry(messages, apiKey, maxTokens, label);
+      const parsed = extractJSON(raw, {});
+      if (!Object.keys(parsed).length) {
+        console.error(`[llm] ${label} returned unparsable JSON; those sections will use rules`);
+      }
+      return { parsed, rateLimited: false };
+    } catch (error) {
+      console.error(`[llm] ${label} failed: ${error.message}; affected sections will use rules`);
+      return { parsed: {}, rateLimited: /HTTP 429/i.test(error.message || '') };
     }
-  } catch (error) {
-    console.error(`[llm] call 2/2 failed: ${error.message}; affected sections will use rules`);
-  }
+  };
+  const retryAlone = async (messages, maxTokens, label) => {
+    console.error(`[llm] ${label} 并发下被限流，改为单独重试一次`);
+    try {
+      const raw = await callLLM(messages, apiKey, maxTokens);
+      const parsed = extractJSON(raw, {});
+      if (!Object.keys(parsed).length) {
+        console.error(`[llm] ${label} returned unparsable JSON; those sections will use rules`);
+      }
+      return parsed;
+    } catch (error) {
+      console.error(`[llm] ${label} 单独重试仍失败: ${error.message}; affected sections will use rules`);
+      return {};
+    }
+  };
+
+  console.error('[llm] call 1/2 + call 2/2 in parallel...');
+  const [first, second] = await Promise.all([
+    // max_tokens 必须给足：模型把推理量也算进配额，3000 实测会被 reasoning 吃光，
+    // 返回空 content。max_tokens 是上限、不是预生成量，调高不额外计费。
+    runSection(call1Messages, 16000, 'call 1/2'),
+    runSection(call2Messages, 8000, 'call 2/2'),
+  ]);
+  let parsed1 = first.parsed;
+  let parsed2 = second.parsed;
+  if (first.rateLimited) parsed1 = await retryAlone(call1Messages, 16000, 'call 1/2');
+  if (second.rateLimited) parsed2 = await retryAlone(call2Messages, 8000, 'call 2/2');
 
   return { ...parsed1, ...parsed2 };
 }
@@ -1256,19 +1280,60 @@ function latestItemPublishedAt(items) {
   return timestamps.length > 0 ? new Date(Math.max(...timestamps)).toISOString() : null;
 }
 
+// === 分阶段计时 ===
+// 没有分阶段耗时，任何优化都无法证明自己有效：整轮耗时只能看到"变快了"，
+// 看不出是哪一段变快、也没法发现"某段变快但另一段悄悄变慢"。
+// 这里按阶段累加（同一阶段可能被打断多次，例如并发抓取与串行处理交错），
+// 并写进 reports/source-health.json 与 data.js 的 sourceHealth.phaseTimings。
+function createPhaseTimer() {
+  const timings = {};
+  let mark = Date.now();
+  return {
+    timings,
+    /** 结束当前阶段并开始下一阶段。 */
+    lap(name) {
+      const now = Date.now();
+      if (name) timings[name] = (timings[name] || 0) + (now - mark);
+      mark = now;
+    },
+    /** 不切阶段，只给当前阶段额外记一笔（用于阶段内可并行的子块）。 */
+    add(name, ms) {
+      if (Number.isFinite(ms) && ms > 0) timings[name] = (timings[name] || 0) + Math.round(ms);
+    },
+  };
+}
+
 // === Main ===
 async function main() {
+  const phase = createPhaseTimer();
   const existing = loadExisting();
+  phase.lap('load');
   const cutoff = Date.now() - MAX_AGE_DAYS * 86400000;
 
   let newItems = [];
   let zhihuUsage = null;
   const sourceHealthRecords = [];
-  for (const src of SOURCES) {
+  const fetchOneSource = src => {
     console.error(`[fetching] ${src.sourceName}...`);
-    const fetchResult = src.transport === 'zhihu'
-      ? await fetchZhihu(src)
-      : (src.directUrl ? await fetchDirectRSS(src) : await fetchRSS(src));
+    return src.transport === 'zhihu'
+      ? fetchZhihu(src)
+      : (src.directUrl ? fetchDirectRSS(src) : fetchRSS(src));
+  };
+  // === 源级并行：并发抓取，按 SOURCES 原顺序串行处理 ===
+  // 不能"边取边处理"：跨源去重依赖处理顺序 —— existingUrls / titleSet 是边处理
+  // 边写的，同一条新闻被两个源同时命中时，先处理的那条进列表、后处理的被跳过。
+  // 只要"抓取全部完成"与"按原顺序处理"这两件事不变，输出就与串行版本等价。
+  // 慧保天下一并并发，但它的结果仍排在所有 SOURCES 之后处理，顺序不变。
+  console.error('[fetching] 慧保天下...');
+  const [sourceResults, hbSettled] = await Promise.all([
+    Promise.all(SOURCES.map(fetchOneSource)),
+    fetchHuibaoxian().then(result => ({ result }), error => ({ error })),
+  ]);
+  phase.lap('sources');
+
+  for (let index = 0; index < SOURCES.length; index += 1) {
+    const src = SOURCES[index];
+    const fetchResult = sourceResults[index];
     if (src.transport === 'zhihu' && fetchResult.usage) zhihuUsage = fetchResult.usage;
     const items = fetchResult.items;
     // 每个源可以有自己的时效窗口。监管类与知乎的存量内容天然更新慢，
@@ -1320,8 +1385,8 @@ async function main() {
 
   // === 慧保天下（保险垂直新媒体）===
   try {
-    console.error('[fetching] 慧保天下...');
-    const hbResult = await fetchHuibaoxian();
+    if (hbSettled.error) throw hbSettled.error;
+    const hbResult = hbSettled.result;
     const hbItems = hbResult.items;
     const hbCutoff = Date.now() - MAX_AGE_DAYS * 86400000;
     let hbAdded = 0;
@@ -1364,6 +1429,7 @@ async function main() {
     console.error(`  慧保天下抓取失败: ${hbErr.message}`);
     sourceHealthRecords.push({ sourceName: '慧保天下', ok: false, error: hbErr.message });
   }
+  phase.lap('cpu-merge');
 
   // Merge new + existing, then sort before truncating so newer cached items are never lost.
   // 缓存条目也按各自源的时效窗口判断，否则知乎这类 30 天窗口的源在 7 天后就会被清空。
@@ -1398,8 +1464,8 @@ async function main() {
     try {
       const opts = resolveLLMSelectOptions();
       const sel = await selectWithLLM(mergedItems, { ...opts, log: console.error });
-      const applied = applyLLMScores(mergedItems, sel.results, opts.gate);
-      console.error(`[llm-select] 应用模型分 ${applied} 条（双次门槛 ${opts.gate}）`);
+      const applied = applyLLMScores(mergedItems, sel.results, opts.gate, sel.promptHash);
+      console.error(`[llm-select] 应用模型分 ${applied} 条（复用 ${sel.reused} 条，双次门槛 ${opts.gate}）`);
     } catch (error) {
       console.error(`[llm-select] 失败，回退启发式：${error.message}`);
     }
@@ -1408,6 +1474,7 @@ async function main() {
     mergedItems.forEach(item => { if (restoreStoredLLMScore(item)) restored += 1; });
     if (restored > 0) console.error(`[llm-select] cached/无 key：恢复 ${restored} 条缓存模型分`);
   }
+  phase.lap('llm-select');
   // 截断到前端上限时给每个来源留底：否则 30 天窗口的知乎会被 7 天窗口的新闻源整体挤出去。
   const allItems = limitWithSourceReserve(mergedItems, MAX_ITEMS, SOURCE_RESERVE_MIN);
   applyBusinessCuration(allItems, 24);
@@ -1415,6 +1482,7 @@ async function main() {
   console.error(`[curation] featured=${curationStats.featured}, insurance=${curationStats.scenes.insurance}, privateFund=${curationStats.scenes.privateFundSales}, education=${curationStats.scenes.marketEducation}`);
 
   assertDataQuality(allItems);
+  phase.lap('cpu-curation');
 
   const now = new Date();
   const existingHistory = loadHistory();
@@ -1436,9 +1504,11 @@ async function main() {
       console.error(`[llm-events] 判定失败，回退纯启发式聚类：${error.message}`);
     }
   }
+  phase.lap('llm-events-judge');
   // Use the full valid candidate pool for archival/event matching before the
   // frontend is capped at MAX_ITEMS, otherwise low-ranked valid items vanish.
   const eventState = reconcileEvents(mergedItems, existingHistory, existingEvents, now, { pairJudge });
+  phase.lap('cpu-events');
   // === P1 事件综述 + 最新进展挂牌（方法 4 轻量版）：一句话综述 + 以最新报道为准的进展 ===
   if (llmActive) {
     try {
@@ -1465,9 +1535,11 @@ async function main() {
       console.error(`[llm-events] 综述失败，仅影响展示：${error.message}`);
     }
   }
+  phase.lap('llm-events-summary');
   const historyItems = mergeHistory(existingHistory, mergedItems, eventState.itemEventIds, now);
   const activeEventClusters = projectActiveEventClusters(eventState.events, allItems);
   allItems.forEach(item => { item.eventId = eventState.itemEventIds.get(item.id) || null; });
+  phase.lap('cpu-history');
   const sourceHealthSummary = summarizeSourceHealth(sourceHealthRecords, now.toISOString());
   const thresholds = resolveThresholds();
   const gateInput = {
@@ -1490,6 +1562,9 @@ async function main() {
     },
     thresholds,
     gateErrors,
+    // 分阶段耗时。没有它只能看到"整轮变快了"，无法判断是哪一段变快、
+    // 也发现不了"某段变快但另一段悄悄变慢"。
+    phaseTimings: phase.timings,
     // 知乎开放平台的调用用量（按北京时间自然日累计）。配额 5000/天，这里留档以便核对。
     zhihu: zhihuUsage,
     summary: sourceHealthSummary,
@@ -1517,7 +1592,10 @@ async function main() {
 
   const dateStr = beijingDateString(now);
   const macro = await loadAndRefreshMacro(now);
+  phase.lap('macro');
   const macroContext = formatMacroContext(macro);
+  const aiAnalysis = await generateAIAnalysisWithFallback(allItems, activeEventClusters, existing.aiAnalysis, macroContext);
+  phase.lap('llm-analysis');
   const output = {
     date: dateStr,
     generatedAt: now.toISOString(),
@@ -1529,14 +1607,18 @@ async function main() {
     sections: buildSections(allItems),
     flashes: buildFlashes(allItems),
     keywordIndex: buildKeywordIndex(allItems),
-    sourceHealth: publicSourceHealth(sourceHealthSummary, sourceHealthRecords),
+    sourceHealth: {
+      ...publicSourceHealth(sourceHealthSummary, sourceHealthRecords),
+      // 与 reports/source-health.json 同源，供线上直接核对各阶段耗时。
+      phaseTimings: phase.timings,
+    },
     historyStats: {
       itemCount: historyItems.length,
       eventCount: eventState.events.length,
       retentionDays: 90,
     },
     macro: publicMacro(macro),
-    aiAnalysis: await generateAIAnalysisWithFallback(allItems, activeEventClusters, existing.aiAnalysis, macroContext),
+    aiAnalysis,
   };
 
   console.error(`\n[done] +${newItems.length} new, total ${allItems.length}`);
@@ -1596,6 +1678,7 @@ async function main() {
     throw error;
   }
   fs.writeFileSync(DATA_FILE, lines.join('\n') + '\n', 'utf8');
+  phase.lap('write');
   writeHealthReport({
     ...baseHealthReport,
     published: true,
@@ -1607,6 +1690,12 @@ async function main() {
       sourceGeneratedBy: output.aiAnalysis.sourceGeneratedBy || output.aiAnalysis.generatedBy || 'unknown',
     },
   });
+  const totalMs = Object.values(phase.timings).reduce((sum, value) => sum + value, 0);
+  console.error(`[timing] total ${(totalMs / 1000).toFixed(1)}s :: `
+    + Object.entries(phase.timings)
+      .sort((a, b) => b[1] - a[1])
+      .map(([name, ms]) => `${name} ${(ms / 1000).toFixed(1)}s`)
+      .join(' | '));
   console.error(`[write] ${DATA_FILE} written (${allItems.length} items)`);
 }
 

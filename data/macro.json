@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-11-12T08:00:42.399Z",
+  "updatedAt": "2026-12-11T09:37:26.720Z",
   "note": "auto 指标由 scripts/macro.js 每日自动刷新；manual 指标为人工核实值，核实日期见 asOf。",
   "indicators": [
     {
@@ -8,28 +8,28 @@
       "name": "LPR 1年期",
       "value": "3.00%",
       "numericValue": 3,
-      "note": "较9月20日 3.00% 持平",
+      "note": "较10月20日 3.00% 持平",
       "direction": "flat",
-      "asOf": "2026-10-20",
+      "asOf": "2026-11-20",
       "source": "中国货币网",
       "mode": "auto",
       "prevValue": "3.00%",
       "prevNumericValue": 3,
-      "prevAsOf": "2026-09-20"
+      "prevAsOf": "2026-10-20"
     },
     {
       "key": "lpr5y",
       "name": "LPR 5年期以上",
       "value": "3.50%",
       "numericValue": 3.5,
-      "note": "较9月20日 3.50% 持平",
+      "note": "较10月20日 3.50% 持平",
       "direction": "flat",
-      "asOf": "2026-10-20",
+      "asOf": "2026-11-20",
       "source": "中国货币网",
       "mode": "auto",
       "prevValue": "3.50%",
       "prevNumericValue": 3.5,
-      "prevAsOf": "2026-09-20"
+      "prevAsOf": "2026-10-20"
     },
     {
       "key": "cn10y",
@@ -56,44 +56,44 @@
     {
       "key": "us10y",
       "name": "美债 10年期",
-      "value": "4.98%",
-      "numericValue": 4.98,
-      "note": "较11月9日 4.88% 上升",
+      "value": "4.93%",
+      "numericValue": 4.93,
+      "note": "较12月9日 4.92% 上升",
       "direction": "up",
-      "asOf": "2026-11-10",
+      "asOf": "2026-12-10",
       "source": "美国财政部",
       "mode": "auto",
-      "prevValue": "4.88%",
-      "prevNumericValue": 4.88,
-      "prevAsOf": "2026-11-09",
+      "prevValue": "4.92%",
+      "prevNumericValue": 4.92,
+      "prevAsOf": "2026-12-09",
       "series": [
         {
-          "date": "2026-11-02",
-          "value": 4.91
+          "date": "2026-12-02",
+          "value": 5.07
         },
         {
-          "date": "2026-11-03",
-          "value": 4.95
+          "date": "2026-12-03",
+          "value": 5.08
         },
         {
-          "date": "2026-11-04",
-          "value": 4.9
+          "date": "2026-12-04",
+          "value": 5.01
         },
         {
-          "date": "2026-11-05",
-          "value": 4.84
+          "date": "2026-12-07",
+          "value": 5.01
         },
         {
-          "date": "2026-11-06",
-          "value": 4.86
+          "date": "2026-12-08",
+          "value": 5.01
         },
         {
-          "date": "2026-11-09",
-          "value": 4.88
+          "date": "2026-12-09",
+          "value": 4.92
         },
         {
-          "date": "2026-11-10",
-          "value": 4.98
+          "date": "2026-12-10",
+          "value": 4.93
         }
       ]
     },
@@ -155,60 +155,60 @@
     {
       "key": "gold",
       "name": "现货黄金",
-      "value": "$3,963",
-      "numericValue": 3962.600098,
-      "note": "较11月11日 $3,989 下降",
+      "value": "$3,722",
+      "numericValue": 3721.719971,
+      "note": "较11月12日 $3,963 下降",
       "direction": "down",
-      "asOf": "2026-11-12",
+      "asOf": "2026-12-11",
       "source": "gold-api.com",
       "mode": "auto",
-      "prevValue": "$3,989",
-      "prevNumericValue": 3988.5,
-      "prevAsOf": "2026-11-11"
+      "prevValue": "$3,963",
+      "prevNumericValue": 3962.600098,
+      "prevAsOf": "2026-11-12"
     },
     {
       "key": "cngold",
       "name": "国内金价",
-      "value": "¥851.33",
-      "numericValue": 851.33,
-      "note": "较11月11日 ¥872.98 下降",
+      "value": "¥789.99",
+      "numericValue": 789.99,
+      "note": "较12月10日 ¥811.01 下降",
       "direction": "down",
-      "asOf": "2026-11-12",
+      "asOf": "2026-12-11",
       "source": "上海黄金交易所 Au99.99",
       "mode": "auto",
       "series": [
         {
-          "date": "2026-11-04",
-          "value": 863.79
+          "date": "2026-12-03",
+          "value": 786
         },
         {
-          "date": "2026-11-05",
-          "value": 884.09
+          "date": "2026-12-04",
+          "value": 782.49
         },
         {
-          "date": "2026-11-06",
-          "value": 868.57
+          "date": "2026-12-07",
+          "value": 807.83
         },
         {
-          "date": "2026-11-09",
-          "value": 881
+          "date": "2026-12-08",
+          "value": 812.66
         },
         {
-          "date": "2026-11-10",
-          "value": 883.42
+          "date": "2026-12-09",
+          "value": 807.4
         },
         {
-          "date": "2026-11-11",
-          "value": 872.98
+          "date": "2026-12-10",
+          "value": 811.01
         },
         {
-          "date": "2026-11-12",
-          "value": 851.33
+          "date": "2026-12-11",
+          "value": 789.99
         }
       ],
-      "prevValue": "¥872.98",
-      "prevNumericValue": 872.98,
-      "prevAsOf": "2026-11-11"
+      "prevValue": "¥811.01",
+      "prevNumericValue": 811.01,
+      "prevAsOf": "2026-12-10"
     }
   ]
 }

@@ -199,7 +199,44 @@ function buildItem(entry, parsed, cat, extraOriginal) {
   };
 }
 
-async function fetchCategory(cat, maxItems, maxPages) {
+/**
+ * 极简并发闸门：限制同时在途的请求数。
+ *
+ * 慧保天下是 5 栏目 × (1 列表页 + 最多 12 详情页) ≈ 65 次串行 HTTP。
+ * 全量并发会一次性打出 60 个请求，对一个小型站点太粗暴；限制成 8 并发
+ * 既把 65 次往返压成几轮，又不会把对方打挂。
+ */
+function createLimiter(limit) {
+  const max = Number.isInteger(limit) && limit > 0 ? limit : 8;
+  let active = 0;
+  const queue = [];
+  const next = () => {
+    if (active >= max || queue.length === 0) return;
+    active += 1;
+    const { task, resolve, reject } = queue.shift();
+    Promise.resolve()
+      .then(task)
+      .then(resolve, reject)
+      .finally(() => { active -= 1; next(); });
+  };
+  return task => new Promise((resolve, reject) => {
+    queue.push({ task, resolve, reject });
+    next();
+  });
+}
+
+const DETAIL_CONCURRENCY = 8;
+
+/**
+ * 抓一个栏目的条目。
+ *
+ * 并发化要点：**条目集合必须与串行版本完全一致**。
+ * 串行版本是"逐条取详情、够数就 break"，而 buildItem 是否返回 null 只取决于
+ * `canonicalizeUrl(entry.link)`，与详情页内容无关。因此可以先按 link 过滤掉
+ * 必然产不出条目的 entry，再一次性取够 `maxItems - results.length` 条并发抓详情，
+ * 最后按列表页原顺序组装 —— 抓到的详情页集合与串行版本逐个相同，顺序也不变。
+ */
+async function fetchCategory(cat, maxItems, maxPages, limit, getText) {
   const results = [];
   let page = 1;
   let consecutiveEmpty = 0;
@@ -210,29 +247,33 @@ async function fetchCategory(cat, maxItems, maxPages) {
       : `${BASE_URL}/htm/${cat.code}/list_6_${page}.html`;
 
     try {
-      const html = await fetchText(listUrl);
+      // 列表页也走同一个闸门：否则会出现「5 个栏目列表页 + 8 个详情页」= 13 个并发请求，
+      // 闸门名义上限 8 实际并不成立，对一个小型站点太粗暴。
+      const html = await limit(() => getText(listUrl));
       const entries = parseListPage(html, cat.code);
       if (entries.length === 0) {
         consecutiveEmpty++;
       } else {
         consecutiveEmpty = 0;
-        for (const entry of entries) {
-          if (results.length >= maxItems) break;
+        // 先剔除必然产不出条目的 entry（canonicalizeUrl 失败），再按剩余名额截断。
+        const usable = entries.filter(entry => Boolean(canonicalizeUrl(entry.link)));
+        const needed = usable.slice(0, Math.max(0, maxItems - results.length));
+        const settled = await Promise.all(needed.map(entry => limit(async () => {
           try {
-            const detail = await fetchText(entry.link);
-            const parsed = parseArticlePage(detail);
-            const item = buildItem(entry, parsed, cat);
-            if (item) results.push(item);
+            const detail = await getText(entry.link);
+            return { entry, parsed: parseArticlePage(detail) };
           } catch (detailErr) {
             // 详情页失败不阻塞，用列表页信息兜底
-            const item = buildItem(
+            return {
               entry,
-              { title: entry.title, publishedAt: entry.dateStr, summary: entry.summary, content: '' },
-              cat,
-              { detailError: sanitizeError(detailErr) }
-            );
-            if (item) results.push(item);
+              parsed: { title: entry.title, publishedAt: entry.dateStr, summary: entry.summary, content: '' },
+              detailError: sanitizeError(detailErr),
+            };
           }
+        })));
+        for (const { entry, parsed, detailError } of settled) {
+          const item = buildItem(entry, parsed, cat, detailError ? { detailError } : undefined);
+          if (item) results.push(item);
         }
       }
     } catch (err) {
@@ -262,19 +303,28 @@ function dedupeBySourceUrl(items) {
 }
 
 async function fetchHuibaoxian(options = {}) {
+  const startedAt = Date.now();
   const maxItems = options.maxItemsPerCategory || MAX_ITEMS_PER_CATEGORY;
   const maxPages = options.maxPagesPerCategory || MAX_PAGES_PER_CATEGORY;
+  const limit = createLimiter(options.concurrency || DETAIL_CONCURRENCY);
+  // 注入点：测试用它把网络换成确定性桩，从而真正比对「串行 vs 并发」的产出。
+  const getText = options.fetchText || fetchText;
   const allItems = [];
   const errors = [];
 
-  for (const cat of CATEGORIES) {
+  // 5 个栏目互相独立，并发抓；结果仍按 CATEGORIES 原顺序拼接，
+  // 因此 dedupeBySourceUrl 的"先出现者胜"与串行版本完全一致。
+  const settled = await Promise.all(CATEGORIES.map(async cat => {
     try {
-      const items = await fetchCategory(cat, maxItems, maxPages);
-      allItems.push(...items);
+      return { items: await fetchCategory(cat, maxItems, maxPages, limit, getText) };
     } catch (err) {
-      errors.push(sanitizeError(err));
+      return { items: [], error: sanitizeError(err) };
     }
-  }
+  }));
+  settled.forEach(({ items, error }) => {
+    allItems.push(...items);
+    if (error) errors.push(error);
+  });
 
   const unique = dedupeBySourceUrl(allItems);
 
@@ -286,6 +336,8 @@ async function fetchHuibaoxian(options = {}) {
       acceptedItemCount: unique.length,
       success: errors.length === 0,
       errorSummary: errors.join('; '),
+      // 之前漏传 durationMs，这个源在 sourceHealth 里一直是 0 —— 最大的观测盲区。
+      durationMs: Date.now() - startedAt,
     }
   );
   return { items: unique, health };

@@ -71,7 +71,10 @@ jobs:
       - name: Re-run validation after generation
         id: post-check
         if: success()
-        run: npm run check
+        # 只复检「会读生成物」的测试。整包 npm run check 里的 16 个测试文件全部只读源码，
+        # 生成前后结论必然相同，重跑一遍约 4 秒纯浪费；范围由 scripts/post-check.js 扫描
+        # 测试源码决定，扫不到时退化为整包重跑并告警，不会静默变成空跑。
+        run: node scripts/post-check.js
 
       - name: Evaluate data alerts
         if: always()

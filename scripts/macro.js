@@ -414,31 +414,42 @@ async function refreshMacro(macro, deps) {
   const byKey = {};
   (macro.indicators || []).forEach(ind => { byKey[ind.key] = ind; });
   const report = { refreshed: [], kept: [], errors: [] };
-  for (const refresher of AUTO_REFRESHERS) {
+  // 5 个 refresher 打的是 5 个互不相干的官方端点，并发发出；
+  // 但**落库必须按 AUTO_REFRESHERS 原顺序**—— report.refreshed/kept/errors 的
+  // 顺序是既有输出的一部分，并发后按原顺序回放才能保持逐字节一致。
+  const settled = await Promise.all(AUTO_REFRESHERS.map(async refresher => {
     try {
-      const results = await refresher.run(d);
-      for (const key of refresher.keys) {
-        const indicator = byKey[key];
-        const next = results[key];
-        if (!indicator || !next || !Number.isFinite(next.value)) {
-          report.kept.push(key);
-          continue;
-        }
-        applyRefresh(indicator, next.value, refresher.format, {
-          asOf: next.asOf,
-          tolerance: refresher.tolerance,
-          previous: next.previous,
-          series: next.series,
-          baselineWindowDays: refresher.baselineWindowDays,
-          now: d.now,
-        });
-        report.refreshed.push(key);
-      }
+      return { results: await refresher.run(d) };
     } catch (error) {
-      refresher.keys.forEach(key => report.kept.push(key));
-      report.errors.push(`${refresher.keys.join('/')}: ${error.message}`);
+      return { error };
     }
-  }
+  }));
+  AUTO_REFRESHERS.forEach((refresher, index) => {
+    const outcome = settled[index];
+    if (outcome.error) {
+      refresher.keys.forEach(key => report.kept.push(key));
+      report.errors.push(`${refresher.keys.join('/')}: ${outcome.error.message}`);
+      return;
+    }
+    const results = outcome.results;
+    for (const key of refresher.keys) {
+      const indicator = byKey[key];
+      const next = results[key];
+      if (!indicator || !next || !Number.isFinite(next.value)) {
+        report.kept.push(key);
+        continue;
+      }
+      applyRefresh(indicator, next.value, refresher.format, {
+        asOf: next.asOf,
+        tolerance: refresher.tolerance,
+        previous: next.previous,
+        series: next.series,
+        baselineWindowDays: refresher.baselineWindowDays,
+        now: d.now,
+      });
+      report.refreshed.push(key);
+    }
+  });
   macro.updatedAt = (d.now || new Date()).toISOString();
   return { macro, report };
 }

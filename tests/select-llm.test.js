@@ -8,6 +8,7 @@ const {
   buildMessages,
   loadPromptTemplate,
   parseScore,
+  promptFingerprint,
   resolveOptions,
   restoreStoredLLMScore,
   scoreItemTwice,
@@ -183,6 +184,72 @@ assert.strictEqual(parseScore('不是json'), null);
   assert.ok(mixed.results.size > 0, '中止前已成功的条目应保留模型分');
   assert.strictEqual(mixed.abortReason, 'rate-limited');
 
+  // === 模型分增量复用（promptHash 口径）===
+  // 复用是刻意的语义变更：命中缓存的条目正文本来就冻结，重采样拿不到新信息，
+  // 只会把 4000 token 的提示词按条重发、把 TPM 配额烧光。
+  // 但复用必须绑提示词版本，否则改了评分口径还在用旧分，界面看不出任何差别。
+  const reuseHash = promptFingerprint(loadPromptTemplate('finhot'));
+  assert.ok(/^[0-9a-f]{16}$/.test(reuseHash), '提示词指纹应是 16 位十六进制');
+
+  const reuseItems = [
+    // 已由当前提示词打过：应复用，零请求。
+    { id: 'r1', title: '旧条目1', summary: 's', score: 70, scoredBy: 'llm', llmScores: [66, 54], llmScorePromptHash: reuseHash },
+    // 提示词版本不同：必须重算，否则等于用旧口径冒充当前口径。
+    { id: 'r2', title: '旧条目2', summary: 's', score: 70, scoredBy: 'llm', llmScores: [66, 54], llmScorePromptHash: 'deadbeefdeadbeef' },
+    // 根本没有指纹（升级前存的老数据）：重算一次，之后就稳定了。
+    { id: 'r3', title: '旧条目3', summary: 's', score: 70, scoredBy: 'llm', llmScores: [66, 54] },
+    // 分值不全：重算。
+    { id: 'r4', title: '旧条目4', summary: 's', score: 70, scoredBy: 'llm', llmScores: [66], llmScorePromptHash: reuseHash },
+    // 全新条目：评分。
+    { id: 'r5', title: '新条目5', summary: 's', score: 70 },
+  ];
+  let reuseCalls = 0;
+  const reuse = await selectWithLLM(reuseItems, {
+    apiKey: 'k',
+    prefilterMinScore: 45,
+    maxItemsPerRun: 120,
+    concurrency: 2,
+    fetchImpl: async () => { reuseCalls += 1; return '{"attentionScore": 61}'; },
+    log: () => {},
+  });
+  assert.strictEqual(reuse.reused, 1, '只有指纹匹配的 r1 应被复用');
+  assert.strictEqual(reuse.attempted, 4, '其余 4 条必须送模型');
+  assert.strictEqual(reuseCalls, 8, '4 条 × 双次采样 = 8 次请求；复用的一条必须是零请求');
+  assert.deepStrictEqual(reuse.results.get('r1'), { a: 66, b: 54, avg: 60 }, '复用必须原样保留两次原始分');
+  assert.strictEqual(reuse.results.get('r2').avg, 61, '提示词版本不符必须重算');
+
+  // 落盘时必须把指纹一起写上，否则下一轮无法判断这份分还有没有效。
+  const stamped = [{ id: 'r5', score: 0 }];
+  applyLLMScores(stamped, new Map([['r5', { a: 61, b: 61, avg: 61 }]]), 50, reuse.promptHash);
+  assert.strictEqual(stamped[0].llmScorePromptHash, reuse.promptHash, '应用模型分时必须落提示词指纹');
+
+  // 逃生阀：forceRescore 时即使指纹匹配也全量重算。
+  let forceCalls = 0;
+  const forced = await selectWithLLM(reuseItems, {
+    apiKey: 'k',
+    prefilterMinScore: 45,
+    maxItemsPerRun: 120,
+    concurrency: 2,
+    forceRescore: true,
+    fetchImpl: async () => { forceCalls += 1; return '{"attentionScore": 61}'; },
+    log: () => {},
+  });
+  assert.strictEqual(forced.reused, 0, 'forceRescore 下不得复用');
+  assert.strictEqual(forceCalls, 10, '5 条 × 双次采样 = 10 次请求');
+
+  // 复用不得绕过门槛：门槛变了要按新门槛重判，而不是沿用旧结论。
+  const regate = [{ id: 'g1', score: 70, scoredBy: 'llm', llmScores: [66, 54], llmScorePromptHash: reuseHash }];
+  const regateResult = await selectWithLLM(regate, {
+    apiKey: 'k',
+    prefilterMinScore: 45,
+    fetchImpl: async () => { throw new Error('不应发起请求'); },
+    log: () => {},
+  });
+  applyLLMScores(regate, regateResult.results, 70, regateResult.promptHash);
+  assert.strictEqual(regate[0].passesTierGate, false, '门槛提到 70 后，66/54 应判不过');
+  applyLLMScores(regate, regateResult.results, 50, regateResult.promptHash);
+  assert.strictEqual(regate[0].passesTierGate, true, '门槛 50 时 66/54 应判过');
+
   // === resolveOptions：env 覆盖 ===
   const opts = resolveOptions({
     DEEPSEEK_API_KEY: 'sk-x',
@@ -193,6 +260,11 @@ assert.strictEqual(parseScore('不是json'), null);
   assert.strictEqual(opts.maxItemsPerRun, 9);
   assert.strictEqual(opts.apiKey, 'sk-x');
   assert.strictEqual(opts.configured, true);
+  assert.strictEqual(opts.forceRescore, false, '默认不强制重算');
+  assert.strictEqual(
+    resolveOptions({ DEEPSEEK_API_KEY: 'sk-x', FINHOT_LLM_FORCE_RESCORE: '1' }).forceRescore,
+    true
+  );
 
   const tuned = resolveOptions({
     DEEPSEEK_API_KEY: 'sk-x',

@@ -1,20 +1,18 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-11T15:02:56.446Z",
+  "generatedAt": "2026-12-11T20:52:56.681Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
     {
       "eventId": "event_f101880ef7bc",
       "clusterVersion": 2,
-      "title": "CPI全线符合预期，美元指数创1年半新高，金银下跌，美债上涨，美股下跌",
+      "title": "美股流动性亮起红灯！英伟达跌破黄仁勋复职前低点，抛售不再局限于AI板块",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-12-11T15:02:56.446Z",
-      "latestItemPublishedAt": "2026-12-10T23:00:22.000Z",
-      "primaryItemId": "news_c924c16049b7",
+      "lastSeenAt": "2026-12-11T20:52:56.681Z",
+      "latestItemPublishedAt": "2026-12-11T14:58:10.000Z",
+      "primaryItemId": "news_24466672dbc4",
       "evidenceItemIds": [
-        "news_855ba52f3af8",
-        "news_6b5734a85f8c",
         "news_79d3a3ab5466",
         "news_8c57ee77b7cf",
         "news_52c10bbb4425",
@@ -62,7 +60,9 @@
         "news_7fa74e3d9901",
         "news_0508d751e726",
         "news_c623f48c08bb",
-        "news_db25dd2c7a5f"
+        "news_db25dd2c7a5f",
+        "news_24466672dbc4",
+        "news_deff6b82dd02"
       ],
       "status": "developing",
       "summary": "瑞银交易台警示：沃什若更鹰派，美股或回前低；不鹰则黄金胜出。",
@@ -71,15 +71,12 @@
     {
       "eventId": "event_9e320dba578d",
       "clusterVersion": 2,
-      "title": "【华尔街原声】摩根大通策略师：美联储货币政策失误可能性上升",
+      "title": "美联储跟着市场实际利率“追涨杀跌”，华创：2027年下半年或需撤除今年的加息",
       "firstSeenAt": "2026-11-06T07:06:11.933Z",
-      "lastSeenAt": "2026-12-11T15:02:56.446Z",
-      "latestItemPublishedAt": "2026-12-11T02:49:54.000Z",
-      "primaryItemId": "news_c33429b8b0ad",
+      "lastSeenAt": "2026-12-11T20:52:56.681Z",
+      "latestItemPublishedAt": "2026-12-11T19:21:09.000Z",
+      "primaryItemId": "news_536fee9e6c01",
       "evidenceItemIds": [
-        "news_908eff9aaa3c",
-        "news_6f28e4d6508a",
-        "news_a785e6f491aa",
         "news_b8c09db7e6a9",
         "news_b0709e2df709",
         "news_5a0052c97445",
@@ -126,7 +123,10 @@
         "news_c33429b8b0ad",
         "news_536fee9e6c01",
         "news_621d2af54799",
-        "news_e48c90031ec8"
+        "news_e48c90031ec8",
+        "news_0e1f4c5b5b7c",
+        "news_333cde0bd5c2",
+        "news_076ca5f3f2a6"
       ],
       "status": "developing",
       "summary": "美银警告美联储若要重启降息，市场或先经历一轮阵痛，12月加息几成定局。",
@@ -137,12 +137,10 @@
       "clusterVersion": 2,
       "title": "央行：综合运用降准降息等多种货币政策工具，保持流动性充裕",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-12-11T15:02:56.446Z",
+      "lastSeenAt": "2026-12-11T20:52:56.681Z",
       "latestItemPublishedAt": "2026-12-11T11:41:49.000Z",
       "primaryItemId": "news_d83f154ebf18",
       "evidenceItemIds": [
-        "news_07632305f101",
-        "news_c2d1829c1d4a",
         "news_8bf146afaa28",
         "news_f67e844b55f6",
         "news_66e4aff7118e",
@@ -190,7 +188,9 @@
         "news_84a2e1451aa5",
         "news_78a17a0456b3",
         "news_203bbf31feca",
-        "news_80a13affb6e7"
+        "news_80a13affb6e7",
+        "news_ca8ebacf343e",
+        "news_512220ca0c8b"
       ],
       "status": "developing",
       "summary": "全球多国央行持续增持黄金，积极抄底黄金趋势显著",
@@ -199,11 +199,11 @@
     {
       "eventId": "event_4124591d8075",
       "clusterVersion": 2,
-      "title": "中国证监会就《证券市场内幕交易案件行政处罚实施规则（征求意见稿）》公开征求意见",
+      "title": "中国证监会就《利用未公开信息交易案件行政处罚实施规则（征求意见稿）》公开征求意见",
       "firstSeenAt": "2026-12-02T10:58:21.700Z",
-      "lastSeenAt": "2026-12-11T15:02:56.446Z",
+      "lastSeenAt": "2026-12-11T20:52:56.681Z",
       "latestItemPublishedAt": "2026-12-03T23:25:05.000Z",
-      "primaryItemId": "news_2dabaee88b4c",
+      "primaryItemId": "news_fc256a552c1e",
       "evidenceItemIds": [
         "news_ffa0187756eb",
         "news_c2d7df00f046",
@@ -221,7 +221,7 @@
       "clusterVersion": 2,
       "title": "瑞银：2027年港股IPO海外及非H股发行人料增多",
       "firstSeenAt": "2026-09-30T15:04:45.414Z",
-      "lastSeenAt": "2026-12-11T15:02:56.446Z",
+      "lastSeenAt": "2026-12-11T20:52:56.681Z",
       "latestItemPublishedAt": "2026-12-11T13:07:04.000Z",
       "primaryItemId": "news_a0264f469edb",
       "evidenceItemIds": [
@@ -279,6 +279,144 @@
       "status": "developing",
       "summary": "酷芯今日港股上市，公开发售获4515.73倍认购，暗盘收涨逾1倍。",
       "latestProgress": "截至最新报道，酷芯上市后暂无进一步进展披露。"
+    },
+    {
+      "eventId": "event_ba1a57aaa304",
+      "clusterVersion": 2,
+      "title": "财联社12月11日晚间新闻精选",
+      "firstSeenAt": "2026-12-08T15:33:30.230Z",
+      "lastSeenAt": "2026-12-11T20:52:56.681Z",
+      "latestItemPublishedAt": "2026-12-11T13:55:55.000Z",
+      "primaryItemId": "news_4fa498aeb5ca",
+      "evidenceItemIds": [
+        "news_fb17487b4d76",
+        "news_955bcf4d00d1",
+        "news_17b2df1f5984",
+        "news_aad588757f6f",
+        "news_4fa498aeb5ca"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_afd95bcad936",
+      "clusterVersion": 2,
+      "title": "AI融资风险有多大？欧洲央行拟全面摸查银行隐性敞口",
+      "firstSeenAt": "2026-11-18T13:08:32.597Z",
+      "lastSeenAt": "2026-12-11T20:52:56.681Z",
+      "latestItemPublishedAt": "2026-12-11T05:43:11.000Z",
+      "primaryItemId": "news_e5efe8671dad",
+      "evidenceItemIds": [
+        "news_3d2c9988f514",
+        "news_6793eb6100ef",
+        "news_cf8282c9f1c1",
+        "news_add32f1d16d6",
+        "news_0930c31f05ae",
+        "news_3b8f996961f6",
+        "news_48567d3aa7f4",
+        "news_cd26c971edc6",
+        "news_f77ff13b7518",
+        "news_e6f4d8e4e562",
+        "news_974c5715e9a3",
+        "news_c7a15a139cb2",
+        "news_c450fa57723a",
+        "news_f4a1a4fca580",
+        "news_7b49dbe25f10",
+        "news_f91d9eff1613",
+        "news_51e250b00159",
+        "news_b178dd20dc9b",
+        "news_2ed3a27b6a8e",
+        "news_2ee3c5453f4a",
+        "news_cb393ecb835e",
+        "news_6688e1666911",
+        "news_e4360e43c7f2",
+        "news_cdde821f6e3c",
+        "news_f8eff220b8ff",
+        "news_ddf4f9fdc93e",
+        "news_3f401e0b9978",
+        "news_62e7b0cd7395",
+        "news_6264fb8c6311",
+        "news_1106b9c61e24",
+        "news_03f5e3748b36",
+        "news_d28c81333880",
+        "news_da03a1b75145",
+        "news_b59ba59925a5",
+        "news_99a31318eb92",
+        "news_e5efe8671dad",
+        "news_3021e3f07c42",
+        "news_edd06f9d011a"
+      ],
+      "status": "developing",
+      "summary": "欧洲央行新掌门德科斯释放政策信号，支持渐进加息，必要时果断遏通胀。",
+      "latestProgress": "欧洲议会经济与货币事务委员会投票支持德科斯出任欧洲央行行长。"
+    },
+    {
+      "eventId": "event_a5d1811b683e",
+      "clusterVersion": 2,
+      "title": "下周前瞻：美国主办G20峰会；日本央行议息",
+      "firstSeenAt": "2026-12-11T05:58:56.288Z",
+      "lastSeenAt": "2026-12-11T20:52:56.681Z",
+      "latestItemPublishedAt": "2026-12-11T11:30:35.000Z",
+      "primaryItemId": "news_254465810edf",
+      "evidenceItemIds": [
+        "news_f4bf1e7f8c5f",
+        "news_a8a4ec29d79c",
+        "news_254465810edf",
+        "news_dabc46001cc4"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_8b558806ea68",
+      "clusterVersion": 2,
+      "title": "《上海国际金融中心建设“十五五”规划》发布",
+      "firstSeenAt": "2026-12-11T15:02:56.446Z",
+      "lastSeenAt": "2026-12-11T20:52:56.681Z",
+      "latestItemPublishedAt": "2026-12-11T08:56:46.000Z",
+      "primaryItemId": "news_3aba5ff7ad29",
+      "evidenceItemIds": [
+        "news_3aba5ff7ad29",
+        "news_5e6a52d24dd4"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_42c19f4f1b63",
+      "clusterVersion": 2,
+      "title": "利弗莫尔中概股龙头指数盘初上涨1.2%",
+      "firstSeenAt": "2026-12-11T15:02:56.446Z",
+      "lastSeenAt": "2026-12-11T20:52:56.681Z",
+      "latestItemPublishedAt": "2026-12-11T14:32:06.000Z",
+      "primaryItemId": "news_c9efaea77461",
+      "evidenceItemIds": [
+        "news_c9efaea77461",
+        "news_bc00bf72e7bd"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_37bc2e152d53",
+      "clusterVersion": 2,
+      "title": "财联社12月12日电，周五（12月11日），美联储隔夜逆回购协议（RRP）使用规模为3.76亿美元。",
+      "firstSeenAt": "2026-12-10T19:43:28.776Z",
+      "lastSeenAt": "2026-12-11T20:52:56.681Z",
+      "latestItemPublishedAt": "2026-12-11T18:21:22.000Z",
+      "primaryItemId": "news_2edf53c7d2b5",
+      "evidenceItemIds": [
+        "news_8bac8b6dddd1",
+        "news_329b3da47054",
+        "news_2edf53c7d2b5"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
     },
     {
       "eventId": "event_674e7c50bdf6",
@@ -375,77 +513,6 @@
       "latestProgress": "12月7日A股三大指数集体收跌，沪指险守3600点，大消费等板块逆势走强"
     },
     {
-      "eventId": "event_ba1a57aaa304",
-      "clusterVersion": 2,
-      "title": "财联社12月11日午间新闻精选",
-      "firstSeenAt": "2026-12-08T15:33:30.230Z",
-      "lastSeenAt": "2026-12-11T15:02:56.446Z",
-      "latestItemPublishedAt": "2026-12-11T13:55:55.000Z",
-      "primaryItemId": "news_aad588757f6f",
-      "evidenceItemIds": [
-        "news_fb17487b4d76",
-        "news_955bcf4d00d1",
-        "news_17b2df1f5984",
-        "news_aad588757f6f",
-        "news_4fa498aeb5ca"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_afd95bcad936",
-      "clusterVersion": 2,
-      "title": "AI融资风险有多大？欧洲央行拟全面摸查银行隐性敞口",
-      "firstSeenAt": "2026-11-18T13:08:32.597Z",
-      "lastSeenAt": "2026-12-11T15:02:56.446Z",
-      "latestItemPublishedAt": "2026-12-11T05:43:11.000Z",
-      "primaryItemId": "news_e5efe8671dad",
-      "evidenceItemIds": [
-        "news_3d2c9988f514",
-        "news_6793eb6100ef",
-        "news_cf8282c9f1c1",
-        "news_add32f1d16d6",
-        "news_0930c31f05ae",
-        "news_3b8f996961f6",
-        "news_48567d3aa7f4",
-        "news_cd26c971edc6",
-        "news_f77ff13b7518",
-        "news_e6f4d8e4e562",
-        "news_974c5715e9a3",
-        "news_c7a15a139cb2",
-        "news_c450fa57723a",
-        "news_f4a1a4fca580",
-        "news_7b49dbe25f10",
-        "news_f91d9eff1613",
-        "news_51e250b00159",
-        "news_b178dd20dc9b",
-        "news_2ed3a27b6a8e",
-        "news_2ee3c5453f4a",
-        "news_cb393ecb835e",
-        "news_6688e1666911",
-        "news_e4360e43c7f2",
-        "news_cdde821f6e3c",
-        "news_f8eff220b8ff",
-        "news_ddf4f9fdc93e",
-        "news_3f401e0b9978",
-        "news_62e7b0cd7395",
-        "news_6264fb8c6311",
-        "news_1106b9c61e24",
-        "news_03f5e3748b36",
-        "news_d28c81333880",
-        "news_da03a1b75145",
-        "news_b59ba59925a5",
-        "news_99a31318eb92",
-        "news_e5efe8671dad",
-        "news_3021e3f07c42",
-        "news_edd06f9d011a"
-      ],
-      "status": "developing",
-      "summary": "欧洲央行新掌门德科斯释放政策信号，支持渐进加息，必要时果断遏通胀。",
-      "latestProgress": "欧洲议会经济与货币事务委员会投票支持德科斯出任欧洲央行行长。"
-    },
-    {
       "eventId": "event_d727ef04ff42",
       "clusterVersion": 2,
       "title": "华尔街见闻早餐FM-Radio | 2026年12月11日",
@@ -532,24 +599,6 @@
       "latestProgress": ""
     },
     {
-      "eventId": "event_a5d1811b683e",
-      "clusterVersion": 2,
-      "title": "下周前瞻：美国主办G20峰会；日本央行议息",
-      "firstSeenAt": "2026-12-11T05:58:56.288Z",
-      "lastSeenAt": "2026-12-11T15:02:56.446Z",
-      "latestItemPublishedAt": "2026-12-11T11:30:35.000Z",
-      "primaryItemId": "news_254465810edf",
-      "evidenceItemIds": [
-        "news_f4bf1e7f8c5f",
-        "news_a8a4ec29d79c",
-        "news_254465810edf",
-        "news_dabc46001cc4"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
       "eventId": "event_bb9c04f500d6",
       "clusterVersion": 2,
       "title": "财联社12月11日电，30年期日本国债收益率下跌5个基点至3.840%，20年期日本国债收益率下跌5.5个基点至3.49",
@@ -578,38 +627,6 @@
         "news_fbd49b25de9a",
         "news_9f32bbd8c71f",
         "news_ae734cec1600"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_8b558806ea68",
-      "clusterVersion": 2,
-      "title": "《上海国际金融中心建设“十五五”规划》发布",
-      "firstSeenAt": "2026-12-11T15:02:56.446Z",
-      "lastSeenAt": "2026-12-11T15:02:56.446Z",
-      "latestItemPublishedAt": "2026-12-11T08:56:46.000Z",
-      "primaryItemId": "news_3aba5ff7ad29",
-      "evidenceItemIds": [
-        "news_3aba5ff7ad29",
-        "news_5e6a52d24dd4"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_42c19f4f1b63",
-      "clusterVersion": 2,
-      "title": "利弗莫尔中概股龙头指数盘初上涨1.2%",
-      "firstSeenAt": "2026-12-11T15:02:56.446Z",
-      "lastSeenAt": "2026-12-11T15:02:56.446Z",
-      "latestItemPublishedAt": "2026-12-11T14:32:06.000Z",
-      "primaryItemId": "news_c9efaea77461",
-      "evidenceItemIds": [
-        "news_c9efaea77461",
-        "news_bc00bf72e7bd"
       ],
       "status": "developing",
       "summary": "",
@@ -680,22 +697,6 @@
       "evidenceItemIds": [
         "news_2b987230aea9",
         "news_5be6c2e5d8fe"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_37bc2e152d53",
-      "clusterVersion": 2,
-      "title": "财联社12月11日电，周四（12月10日），美联储隔夜逆回购协议（RRP）使用规模为26.45亿美元。",
-      "firstSeenAt": "2026-12-10T19:43:28.776Z",
-      "lastSeenAt": "2026-12-11T05:58:56.288Z",
-      "latestItemPublishedAt": "2026-12-10T18:18:38.000Z",
-      "primaryItemId": "news_8bac8b6dddd1",
-      "evidenceItemIds": [
-        "news_8bac8b6dddd1",
-        "news_329b3da47054"
       ],
       "status": "developing",
       "summary": "",

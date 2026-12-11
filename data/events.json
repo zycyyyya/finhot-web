@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-11T01:43:35.274Z",
+  "generatedAt": "2026-12-11T05:58:56.288Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
@@ -9,7 +9,7 @@
       "clusterVersion": 2,
       "title": "CPI全线符合预期，美元指数创1年半新高，金银下跌，美债上涨，美股下跌",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-12-11T01:43:35.274Z",
+      "lastSeenAt": "2026-12-11T05:58:56.288Z",
       "latestItemPublishedAt": "2026-12-11T01:10:11.000Z",
       "primaryItemId": "news_c924c16049b7",
       "evidenceItemIds": [
@@ -71,15 +71,12 @@
     {
       "eventId": "event_9e320dba578d",
       "clusterVersion": 2,
-      "title": "美联储明年或再加息两次，A股趋势性修复待验证",
+      "title": "美联储跟着市场实际利率“追涨杀跌”，华创：2027年下半年或需撤除今年的加息",
       "firstSeenAt": "2026-11-06T07:06:11.933Z",
-      "lastSeenAt": "2026-12-11T01:43:35.274Z",
-      "latestItemPublishedAt": "2026-12-10T23:04:49.000Z",
-      "primaryItemId": "news_77df3668c6a9",
+      "lastSeenAt": "2026-12-11T05:58:56.288Z",
+      "latestItemPublishedAt": "2026-12-11T05:26:19.000Z",
+      "primaryItemId": "news_536fee9e6c01",
       "evidenceItemIds": [
-        "news_68886379ce8d",
-        "news_f303dc4cb0f6",
-        "news_caf82832bbbb",
         "news_c55cbc0a4ec0",
         "news_908eff9aaa3c",
         "news_6f28e4d6508a",
@@ -126,7 +123,10 @@
         "news_ac3fb1b9963e",
         "news_42c028f03ba2",
         "news_ecb60025e999",
-        "news_f00cc2db2341"
+        "news_f00cc2db2341",
+        "news_c33429b8b0ad",
+        "news_536fee9e6c01",
+        "news_621d2af54799"
       ],
       "status": "developing",
       "summary": "美银警告美联储若要重启降息，市场或先经历一轮阵痛，12月加息几成定局。",
@@ -137,11 +137,10 @@
       "clusterVersion": 2,
       "title": "瑞士央行行长：不支持预防性加息以为未来降息创造空间",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-12-11T01:43:35.274Z",
-      "latestItemPublishedAt": "2026-12-11T01:24:12.000Z",
+      "lastSeenAt": "2026-12-11T05:58:56.288Z",
+      "latestItemPublishedAt": "2026-12-11T03:52:33.000Z",
       "primaryItemId": "news_176b4bec8594",
       "evidenceItemIds": [
-        "news_ad44d21a8cd9",
         "news_8dac09d00af1",
         "news_63dbd032f9f8",
         "news_0f68521fd728",
@@ -190,7 +189,8 @@
         "news_cce7ed5c2b85",
         "news_176b4bec8594",
         "news_f59fb4192f5e",
-        "news_e97bb0027484"
+        "news_e97bb0027484",
+        "news_54d6f4be1119"
       ],
       "status": "developing",
       "summary": "全球多国央行持续增持黄金，积极抄底黄金趋势显著",
@@ -201,7 +201,7 @@
       "clusterVersion": 2,
       "title": "中国证监会就《利用未公开信息交易案件行政处罚实施规则（征求意见稿）》公开征求意见",
       "firstSeenAt": "2026-12-02T10:58:21.700Z",
-      "lastSeenAt": "2026-12-11T01:43:35.274Z",
+      "lastSeenAt": "2026-12-11T05:58:56.288Z",
       "latestItemPublishedAt": "2026-12-03T23:25:05.000Z",
       "primaryItemId": "news_fc256a552c1e",
       "evidenceItemIds": [
@@ -221,7 +221,7 @@
       "clusterVersion": 2,
       "title": "智通港股沽空统计|12月11日",
       "firstSeenAt": "2026-09-30T15:04:45.414Z",
-      "lastSeenAt": "2026-12-11T01:43:35.274Z",
+      "lastSeenAt": "2026-12-11T05:58:56.288Z",
       "latestItemPublishedAt": "2026-12-11T01:25:42.000Z",
       "primaryItemId": "news_b51c0170a2df",
       "evidenceItemIds": [
@@ -285,7 +285,7 @@
       "clusterVersion": 2,
       "title": "全线重挫，美股“这一次跌得不一样”！华尔街担心“美联储终结牛市”",
       "firstSeenAt": "2026-12-06T13:31:17.341Z",
-      "lastSeenAt": "2026-12-11T01:43:35.274Z",
+      "lastSeenAt": "2026-12-11T05:58:56.288Z",
       "latestItemPublishedAt": "2026-12-11T00:23:14.000Z",
       "primaryItemId": "news_927416bfd4fd",
       "evidenceItemIds": [
@@ -315,7 +315,7 @@
       "clusterVersion": 2,
       "title": "美国民主党拟设AI特别委员会，监管机制或升级",
       "firstSeenAt": "2026-12-06T13:31:17.341Z",
-      "lastSeenAt": "2026-12-11T01:43:35.274Z",
+      "lastSeenAt": "2026-12-11T05:58:56.288Z",
       "latestItemPublishedAt": "2026-12-10T11:54:08.000Z",
       "primaryItemId": "news_9ef6f51a67db",
       "evidenceItemIds": [
@@ -334,13 +334,12 @@
     {
       "eventId": "event_a3c5d0364922",
       "clusterVersion": 2,
-      "title": "A股四大指数集体低开，旅游及酒店板块表现活跃",
+      "title": "A股三大指数集体低开",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-12-11T01:43:35.274Z",
-      "latestItemPublishedAt": "2026-12-11T01:31:52.000Z",
-      "primaryItemId": "news_5e7018deeb5b",
+      "lastSeenAt": "2026-12-11T05:58:56.288Z",
+      "latestItemPublishedAt": "2026-12-11T04:03:47.000Z",
+      "primaryItemId": "news_3de131ac75b8",
       "evidenceItemIds": [
-        "news_49027862e0f5",
         "news_91c77e9bb3e6",
         "news_ec9258d67dd0",
         "news_35a7241f2e8c",
@@ -389,7 +388,8 @@
         "news_6a507a3d6e68",
         "news_465eec3dfdc7",
         "news_5e7018deeb5b",
-        "news_8632fb9b3c0d"
+        "news_8632fb9b3c0d",
+        "news_3de131ac75b8"
       ],
       "status": "developing",
       "summary": "A股“稳市一周”多项举措落地，资金进场、监管升级，市场稳市合力正形成",
@@ -398,15 +398,16 @@
     {
       "eventId": "event_ba1a57aaa304",
       "clusterVersion": 2,
-      "title": "财联社12月10日晚间新闻精选",
+      "title": "财联社12月11日午间新闻精选",
       "firstSeenAt": "2026-12-08T15:33:30.230Z",
-      "lastSeenAt": "2026-12-11T01:43:35.274Z",
-      "latestItemPublishedAt": "2026-12-10T13:54:32.000Z",
-      "primaryItemId": "news_17b2df1f5984",
+      "lastSeenAt": "2026-12-11T05:58:56.288Z",
+      "latestItemPublishedAt": "2026-12-11T04:01:43.000Z",
+      "primaryItemId": "news_aad588757f6f",
       "evidenceItemIds": [
         "news_fb17487b4d76",
         "news_955bcf4d00d1",
-        "news_17b2df1f5984"
+        "news_17b2df1f5984",
+        "news_aad588757f6f"
       ],
       "status": "developing",
       "summary": "",
@@ -417,8 +418,8 @@
       "clusterVersion": 2,
       "title": "AI融资风险有多大？欧洲央行拟全面摸查银行隐性敞口",
       "firstSeenAt": "2026-11-18T13:08:32.597Z",
-      "lastSeenAt": "2026-12-11T01:43:35.274Z",
-      "latestItemPublishedAt": "2026-12-10T13:23:26.000Z",
+      "lastSeenAt": "2026-12-11T05:58:56.288Z",
+      "latestItemPublishedAt": "2026-12-11T05:43:11.000Z",
       "primaryItemId": "news_e5efe8671dad",
       "evidenceItemIds": [
         "news_3d2c9988f514",
@@ -457,7 +458,8 @@
         "news_b59ba59925a5",
         "news_99a31318eb92",
         "news_e5efe8671dad",
-        "news_3021e3f07c42"
+        "news_3021e3f07c42",
+        "news_edd06f9d011a"
       ],
       "status": "developing",
       "summary": "欧洲央行新掌门德科斯释放政策信号，支持渐进加息，必要时果断遏通胀。",
@@ -468,7 +470,7 @@
       "clusterVersion": 2,
       "title": "财联社12月10日电，美国总统特朗普表示，利率应该更低。",
       "firstSeenAt": "2026-12-10T14:30:02.839Z",
-      "lastSeenAt": "2026-12-11T01:43:35.274Z",
+      "lastSeenAt": "2026-12-11T05:58:56.288Z",
       "latestItemPublishedAt": "2026-12-10T17:02:23.000Z",
       "primaryItemId": "news_d2acd3d7503d",
       "evidenceItemIds": [
@@ -485,7 +487,7 @@
       "clusterVersion": 2,
       "title": "希腊10月工业产出同比下降1.6%",
       "firstSeenAt": "2026-12-10T14:30:02.839Z",
-      "lastSeenAt": "2026-12-11T01:43:35.274Z",
+      "lastSeenAt": "2026-12-11T05:58:56.288Z",
       "latestItemPublishedAt": "2026-12-10T02:15:48.000Z",
       "primaryItemId": "news_bfeb1468efec",
       "evidenceItemIds": [
@@ -501,7 +503,7 @@
       "clusterVersion": 2,
       "title": "美国11月CPI符合预期，1月加息势不可当？特朗普怒火撒向沃什",
       "firstSeenAt": "2026-12-10T19:43:28.776Z",
-      "lastSeenAt": "2026-12-11T01:43:35.274Z",
+      "lastSeenAt": "2026-12-11T05:58:56.288Z",
       "latestItemPublishedAt": "2026-12-10T15:07:36.000Z",
       "primaryItemId": "news_2b987230aea9",
       "evidenceItemIds": [
@@ -517,7 +519,7 @@
       "clusterVersion": 2,
       "title": "财联社12月11日电，周四（12月10日），美联储隔夜逆回购协议（RRP）使用规模为26.45亿美元。",
       "firstSeenAt": "2026-12-10T19:43:28.776Z",
-      "lastSeenAt": "2026-12-11T01:43:35.274Z",
+      "lastSeenAt": "2026-12-11T05:58:56.288Z",
       "latestItemPublishedAt": "2026-12-10T18:18:38.000Z",
       "primaryItemId": "news_8bac8b6dddd1",
       "evidenceItemIds": [
@@ -533,7 +535,7 @@
       "clusterVersion": 2,
       "title": "华尔街见闻早餐FM-Radio | 2026年12月11日",
       "firstSeenAt": "2026-12-02T05:57:00.774Z",
-      "lastSeenAt": "2026-12-11T01:43:35.274Z",
+      "lastSeenAt": "2026-12-11T05:58:56.288Z",
       "latestItemPublishedAt": "2026-12-10T23:04:03.000Z",
       "primaryItemId": "news_c598f268210d",
       "evidenceItemIds": [
@@ -555,7 +557,7 @@
       "clusterVersion": 2,
       "title": "香港恒生指数开盘跌1.7% 恒生科技指数跌2.34%",
       "firstSeenAt": "2026-12-11T01:43:35.274Z",
-      "lastSeenAt": "2026-12-11T01:43:35.274Z",
+      "lastSeenAt": "2026-12-11T05:58:56.288Z",
       "latestItemPublishedAt": "2026-12-11T01:23:49.000Z",
       "primaryItemId": "news_a9a21e333d1b",
       "evidenceItemIds": [
@@ -571,7 +573,7 @@
       "clusterVersion": 2,
       "title": "财联社12月11日电，人民币兑美元中间价报6.7088，下调35点。",
       "firstSeenAt": "2026-12-11T01:43:35.274Z",
-      "lastSeenAt": "2026-12-11T01:43:35.274Z",
+      "lastSeenAt": "2026-12-11T05:58:56.288Z",
       "latestItemPublishedAt": "2026-12-11T01:16:05.000Z",
       "primaryItemId": "news_e27d61ba178c",
       "evidenceItemIds": [
@@ -587,12 +589,60 @@
       "clusterVersion": 2,
       "title": "中信证券：预计2027年政策利率降息1次",
       "firstSeenAt": "2026-12-11T01:43:35.274Z",
-      "lastSeenAt": "2026-12-11T01:43:35.274Z",
+      "lastSeenAt": "2026-12-11T05:58:56.288Z",
       "latestItemPublishedAt": "2026-12-11T01:31:21.000Z",
       "primaryItemId": "news_8f16c37f70b6",
       "evidenceItemIds": [
         "news_8f16c37f70b6",
         "news_a5c6e834d989"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_ab80254d5f0f",
+      "clusterVersion": 2,
+      "title": "能源内参｜光伏行业深度调整延续 各环节成本亏损仍未修复；国际航协预测2027年航空业利润率低至1.1% 亚太跌至盈利边缘",
+      "firstSeenAt": "2026-12-11T05:58:56.288Z",
+      "lastSeenAt": "2026-12-11T05:58:56.288Z",
+      "latestItemPublishedAt": "2026-12-11T04:33:13.000Z",
+      "primaryItemId": "news_c25468b78d29",
+      "evidenceItemIds": [
+        "news_c25468b78d29",
+        "news_164569ee7c35"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_a5d1811b683e",
+      "clusterVersion": 2,
+      "title": "加息已被定价！日本央行下周的议息会议该看什么?",
+      "firstSeenAt": "2026-12-11T05:58:56.288Z",
+      "lastSeenAt": "2026-12-11T05:58:56.288Z",
+      "latestItemPublishedAt": "2026-12-11T03:59:42.000Z",
+      "primaryItemId": "news_f4bf1e7f8c5f",
+      "evidenceItemIds": [
+        "news_f4bf1e7f8c5f",
+        "news_a8a4ec29d79c"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_bb9c04f500d6",
+      "clusterVersion": 2,
+      "title": "财联社12月11日电，30年期日本国债收益率下跌5个基点至3.840%，20年期日本国债收益率下跌5.5个基点至3.49",
+      "firstSeenAt": "2026-12-11T05:58:56.288Z",
+      "lastSeenAt": "2026-12-11T05:58:56.288Z",
+      "latestItemPublishedAt": "2026-12-11T04:12:15.000Z",
+      "primaryItemId": "news_b2f49622ccec",
+      "evidenceItemIds": [
+        "news_b2f49622ccec",
+        "news_cc2d66de9b8a"
       ],
       "status": "developing",
       "summary": "",

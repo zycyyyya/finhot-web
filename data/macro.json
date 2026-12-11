@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-11T05:58:56.288Z",
+  "updatedAt": "2026-12-11T15:02:56.446Z",
   "note": "auto 指标由 scripts/macro.js 每日自动刷新；manual 指标为人工核实值，核实日期见 asOf。",
   "indicators": [
     {
@@ -111,21 +111,17 @@
     {
       "key": "usdcny",
       "name": "美元兑人民币",
-      "value": "6.6722",
-      "numericValue": 6.6722,
-      "note": "较12月9日 6.6744 下降",
-      "direction": "down",
-      "asOf": "2026-12-10",
+      "value": "6.6806",
+      "numericValue": 6.6806,
+      "note": "较12月10日 6.6722 上升",
+      "direction": "up",
+      "asOf": "2026-12-11",
       "source": "Frankfurter/ECB",
       "mode": "auto",
-      "prevValue": "6.6744",
-      "prevNumericValue": 6.6744,
-      "prevAsOf": "2026-12-09",
+      "prevValue": "6.6722",
+      "prevNumericValue": 6.6722,
+      "prevAsOf": "2026-12-10",
       "series": [
-        {
-          "date": "2026-12-02",
-          "value": 6.6605
-        },
         {
           "date": "2026-12-03",
           "value": 6.6587
@@ -149,14 +145,18 @@
         {
           "date": "2026-12-10",
           "value": 6.6722
+        },
+        {
+          "date": "2026-12-11",
+          "value": 6.6806
         }
       ]
     },
     {
       "key": "gold",
       "name": "现货黄金",
-      "value": "$3,654",
-      "numericValue": 3653.820068,
+      "value": "$3,689",
+      "numericValue": 3689.090088,
       "note": "较12月10日 $3,699 下降",
       "direction": "down",
       "asOf": "2026-12-11",
@@ -169,18 +169,14 @@
     {
       "key": "cngold",
       "name": "国内金价",
-      "value": "¥811.01",
-      "numericValue": 811.01,
-      "note": "较12月9日 ¥807.40 上升",
-      "direction": "up",
-      "asOf": "2026-12-10",
+      "value": "¥789.99",
+      "numericValue": 789.99,
+      "note": "较12月10日 ¥811.01 下降",
+      "direction": "down",
+      "asOf": "2026-12-11",
       "source": "上海黄金交易所 Au99.99",
       "mode": "auto",
       "series": [
-        {
-          "date": "2026-12-02",
-          "value": 773.8
-        },
         {
           "date": "2026-12-03",
           "value": 786
@@ -204,11 +200,15 @@
         {
           "date": "2026-12-10",
           "value": 811.01
+        },
+        {
+          "date": "2026-12-11",
+          "value": 789.99
         }
       ],
-      "prevValue": "¥807.40",
-      "prevNumericValue": 807.4,
-      "prevAsOf": "2026-12-09"
+      "prevValue": "¥811.01",
+      "prevNumericValue": 811.01,
+      "prevAsOf": "2026-12-10"
     }
   ]
 }

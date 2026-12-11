@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-10T19:43:28.776Z",
+  "generatedAt": "2026-12-11T01:43:35.274Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
@@ -9,14 +9,10 @@
       "clusterVersion": 2,
       "title": "CPI全线符合预期，美元指数创1年半新高，金银下跌，美债上涨，美股下跌",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-12-10T19:43:28.776Z",
-      "latestItemPublishedAt": "2026-12-10T16:46:03.000Z",
+      "lastSeenAt": "2026-12-11T01:43:35.274Z",
+      "latestItemPublishedAt": "2026-12-11T01:10:11.000Z",
       "primaryItemId": "news_c924c16049b7",
       "evidenceItemIds": [
-        "news_73092a9738ab",
-        "news_74eb71930cde",
-        "news_b0bf0245e16e",
-        "news_a7ea14ffb410",
         "news_bff86977d33f",
         "news_a06f9a7feab4",
         "news_69176bbe7fca",
@@ -62,7 +58,11 @@
         "news_523beed1c023",
         "news_c924c16049b7",
         "news_80d4e2937b2a",
-        "news_e7ca8a374174"
+        "news_e7ca8a374174",
+        "news_283c7a021b2d",
+        "news_08f9089753d5",
+        "news_19921dc0130c",
+        "news_b20f58403030"
       ],
       "status": "developing",
       "summary": "瑞银交易台警示：沃什若更鹰派，美股或回前低；不鹰则黄金胜出。",
@@ -73,14 +73,10 @@
       "clusterVersion": 2,
       "title": "美联储明年或再加息两次，A股趋势性修复待验证",
       "firstSeenAt": "2026-11-06T07:06:11.933Z",
-      "lastSeenAt": "2026-12-10T19:43:28.776Z",
-      "latestItemPublishedAt": "2026-12-10T13:02:49.000Z",
+      "lastSeenAt": "2026-12-11T01:43:35.274Z",
+      "latestItemPublishedAt": "2026-12-10T23:04:49.000Z",
       "primaryItemId": "news_77df3668c6a9",
       "evidenceItemIds": [
-        "news_0d294410be14",
-        "news_6382f6063f26",
-        "news_fccd6b04a019",
-        "news_e8ef9223a8be",
         "news_68886379ce8d",
         "news_f303dc4cb0f6",
         "news_caf82832bbbb",
@@ -126,7 +122,11 @@
         "news_77df3668c6a9",
         "news_e1ce29ada5fe",
         "news_3240962f9c38",
-        "news_9963b6a60d64"
+        "news_9963b6a60d64",
+        "news_ac3fb1b9963e",
+        "news_42c028f03ba2",
+        "news_ecb60025e999",
+        "news_f00cc2db2341"
       ],
       "status": "developing",
       "summary": "美银警告美联储若要重启降息，市场或先经历一轮阵痛，12月加息几成定局。",
@@ -137,12 +137,10 @@
       "clusterVersion": 2,
       "title": "瑞士央行行长：不支持预防性加息以为未来降息创造空间",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-12-10T19:43:28.776Z",
-      "latestItemPublishedAt": "2026-12-10T02:05:03.000Z",
+      "lastSeenAt": "2026-12-11T01:43:35.274Z",
+      "latestItemPublishedAt": "2026-12-11T01:24:12.000Z",
       "primaryItemId": "news_176b4bec8594",
       "evidenceItemIds": [
-        "news_84a81cdbfbe6",
-        "news_be8925f85840",
         "news_ad44d21a8cd9",
         "news_8dac09d00af1",
         "news_63dbd032f9f8",
@@ -190,7 +188,9 @@
         "news_3b22cc3e4d84",
         "news_96aee9f1718f",
         "news_cce7ed5c2b85",
-        "news_176b4bec8594"
+        "news_176b4bec8594",
+        "news_f59fb4192f5e",
+        "news_e97bb0027484"
       ],
       "status": "developing",
       "summary": "全球多国央行持续增持黄金，积极抄底黄金趋势显著",
@@ -201,7 +201,7 @@
       "clusterVersion": 2,
       "title": "中国证监会就《利用未公开信息交易案件行政处罚实施规则（征求意见稿）》公开征求意见",
       "firstSeenAt": "2026-12-02T10:58:21.700Z",
-      "lastSeenAt": "2026-12-10T19:43:28.776Z",
+      "lastSeenAt": "2026-12-11T01:43:35.274Z",
       "latestItemPublishedAt": "2026-12-03T23:25:05.000Z",
       "primaryItemId": "news_fc256a552c1e",
       "evidenceItemIds": [
@@ -219,15 +219,12 @@
     {
       "eventId": "event_c68d651d4ff9",
       "clusterVersion": 2,
-      "title": "港股异动 | 小鹏集团-W(09868)涨超3% 两代图灵芯片均已获BIS的CCATS分类认证 公司物理AI战略加速落地",
+      "title": "智通港股沽空统计|12月11日",
       "firstSeenAt": "2026-09-30T15:04:45.414Z",
-      "lastSeenAt": "2026-12-10T19:43:28.776Z",
-      "latestItemPublishedAt": "2026-12-10T02:18:14.000Z",
-      "primaryItemId": "news_4b1cd117e8ca",
+      "lastSeenAt": "2026-12-11T01:43:35.274Z",
+      "latestItemPublishedAt": "2026-12-11T01:25:42.000Z",
+      "primaryItemId": "news_b51c0170a2df",
       "evidenceItemIds": [
-        "news_e5b86ab8d720",
-        "news_88c348843e75",
-        "news_c9e89fcf4759",
         "news_8a18af1dc7ff",
         "news_79a49c4321db",
         "news_c0133c34a696",
@@ -274,7 +271,10 @@
         "news_e9ba6a706c3d",
         "news_45d872e125d8",
         "news_2852346312fe",
-        "news_3b2299f0eb9f"
+        "news_3b2299f0eb9f",
+        "news_b51c0170a2df",
+        "news_aba860a28c33",
+        "news_3e078fa2e1dc"
       ],
       "status": "developing",
       "summary": "酷芯今日港股上市，公开发售获4515.73倍认购，暗盘收涨逾1倍。",
@@ -283,11 +283,11 @@
     {
       "eventId": "event_674e7c50bdf6",
       "clusterVersion": 2,
-      "title": "美联储决议落地美股巨震，芯片股爆发美光科技飙升11%，金银上演超级大反转",
+      "title": "全线重挫，美股“这一次跌得不一样”！华尔街担心“美联储终结牛市”",
       "firstSeenAt": "2026-12-06T13:31:17.341Z",
-      "lastSeenAt": "2026-12-10T19:43:28.776Z",
-      "latestItemPublishedAt": "2026-12-10T02:57:35.000Z",
-      "primaryItemId": "news_ff70299da105",
+      "lastSeenAt": "2026-12-11T01:43:35.274Z",
+      "latestItemPublishedAt": "2026-12-11T00:23:14.000Z",
+      "primaryItemId": "news_927416bfd4fd",
       "evidenceItemIds": [
         "news_fd510a543c8f",
         "news_0ad7e8bcd85b",
@@ -302,7 +302,9 @@
         "news_302595543056",
         "news_ff79b32007fb",
         "news_270184438b2e",
-        "news_78ed6625fd93"
+        "news_78ed6625fd93",
+        "news_927416bfd4fd",
+        "news_abd1a0ca86a6"
       ],
       "status": "developing",
       "summary": "下周迎来年内最后一次超级央行周，美联储领衔，美股同步开启23小时交易。",
@@ -313,7 +315,7 @@
       "clusterVersion": 2,
       "title": "美国民主党拟设AI特别委员会，监管机制或升级",
       "firstSeenAt": "2026-12-06T13:31:17.341Z",
-      "lastSeenAt": "2026-12-10T19:43:28.776Z",
+      "lastSeenAt": "2026-12-11T01:43:35.274Z",
       "latestItemPublishedAt": "2026-12-10T11:54:08.000Z",
       "primaryItemId": "news_9ef6f51a67db",
       "evidenceItemIds": [
@@ -332,14 +334,12 @@
     {
       "eventId": "event_a3c5d0364922",
       "clusterVersion": 2,
-      "title": "A股四大指数集体高开，电子元器件、半导体等板块走强",
+      "title": "A股四大指数集体低开，旅游及酒店板块表现活跃",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-12-10T19:43:28.776Z",
-      "latestItemPublishedAt": "2026-12-10T13:22:51.000Z",
-      "primaryItemId": "news_6a507a3d6e68",
+      "lastSeenAt": "2026-12-11T01:43:35.274Z",
+      "latestItemPublishedAt": "2026-12-11T01:31:52.000Z",
+      "primaryItemId": "news_5e7018deeb5b",
       "evidenceItemIds": [
-        "news_7f04cf0722fe",
-        "news_8ffc8aa7ec50",
         "news_49027862e0f5",
         "news_91c77e9bb3e6",
         "news_ec9258d67dd0",
@@ -387,7 +387,9 @@
         "news_49a2c9209b78",
         "news_a9ab7f91e5f2",
         "news_6a507a3d6e68",
-        "news_465eec3dfdc7"
+        "news_465eec3dfdc7",
+        "news_5e7018deeb5b",
+        "news_8632fb9b3c0d"
       ],
       "status": "developing",
       "summary": "A股“稳市一周”多项举措落地，资金进场、监管升级，市场稳市合力正形成",
@@ -398,7 +400,7 @@
       "clusterVersion": 2,
       "title": "财联社12月10日晚间新闻精选",
       "firstSeenAt": "2026-12-08T15:33:30.230Z",
-      "lastSeenAt": "2026-12-10T19:43:28.776Z",
+      "lastSeenAt": "2026-12-11T01:43:35.274Z",
       "latestItemPublishedAt": "2026-12-10T13:54:32.000Z",
       "primaryItemId": "news_17b2df1f5984",
       "evidenceItemIds": [
@@ -415,7 +417,7 @@
       "clusterVersion": 2,
       "title": "AI融资风险有多大？欧洲央行拟全面摸查银行隐性敞口",
       "firstSeenAt": "2026-11-18T13:08:32.597Z",
-      "lastSeenAt": "2026-12-10T19:43:28.776Z",
+      "lastSeenAt": "2026-12-11T01:43:35.274Z",
       "latestItemPublishedAt": "2026-12-10T13:23:26.000Z",
       "primaryItemId": "news_e5efe8671dad",
       "evidenceItemIds": [
@@ -462,27 +464,11 @@
       "latestProgress": "欧洲议会经济与货币事务委员会投票支持德科斯出任欧洲央行行长。"
     },
     {
-      "eventId": "event_9d32aecdf4d7",
-      "clusterVersion": 2,
-      "title": "【华尔街原声】纳斯达克前CEO：美股延长交易时间需警惕交易成本",
-      "firstSeenAt": "2026-12-10T14:30:02.839Z",
-      "lastSeenAt": "2026-12-10T19:43:28.776Z",
-      "latestItemPublishedAt": "2026-12-10T14:19:37.000Z",
-      "primaryItemId": "news_5537f1f749df",
-      "evidenceItemIds": [
-        "news_5537f1f749df",
-        "news_2cb402e07318"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
       "eventId": "event_4fcb5410128c",
       "clusterVersion": 2,
       "title": "财联社12月10日电，美国总统特朗普表示，利率应该更低。",
       "firstSeenAt": "2026-12-10T14:30:02.839Z",
-      "lastSeenAt": "2026-12-10T19:43:28.776Z",
+      "lastSeenAt": "2026-12-11T01:43:35.274Z",
       "latestItemPublishedAt": "2026-12-10T17:02:23.000Z",
       "primaryItemId": "news_d2acd3d7503d",
       "evidenceItemIds": [
@@ -499,7 +485,7 @@
       "clusterVersion": 2,
       "title": "希腊10月工业产出同比下降1.6%",
       "firstSeenAt": "2026-12-10T14:30:02.839Z",
-      "lastSeenAt": "2026-12-10T19:43:28.776Z",
+      "lastSeenAt": "2026-12-11T01:43:35.274Z",
       "latestItemPublishedAt": "2026-12-10T02:15:48.000Z",
       "primaryItemId": "news_bfeb1468efec",
       "evidenceItemIds": [
@@ -515,7 +501,7 @@
       "clusterVersion": 2,
       "title": "美国11月CPI符合预期，1月加息势不可当？特朗普怒火撒向沃什",
       "firstSeenAt": "2026-12-10T19:43:28.776Z",
-      "lastSeenAt": "2026-12-10T19:43:28.776Z",
+      "lastSeenAt": "2026-12-11T01:43:35.274Z",
       "latestItemPublishedAt": "2026-12-10T15:07:36.000Z",
       "primaryItemId": "news_2b987230aea9",
       "evidenceItemIds": [
@@ -531,7 +517,7 @@
       "clusterVersion": 2,
       "title": "财联社12月11日电，周四（12月10日），美联储隔夜逆回购协议（RRP）使用规模为26.45亿美元。",
       "firstSeenAt": "2026-12-10T19:43:28.776Z",
-      "lastSeenAt": "2026-12-10T19:43:28.776Z",
+      "lastSeenAt": "2026-12-11T01:43:35.274Z",
       "latestItemPublishedAt": "2026-12-10T18:18:38.000Z",
       "primaryItemId": "news_8bac8b6dddd1",
       "evidenceItemIds": [
@@ -545,11 +531,11 @@
     {
       "eventId": "event_d727ef04ff42",
       "clusterVersion": 2,
-      "title": "华尔街见闻早餐FM-Radio | 2026年12月10日",
+      "title": "华尔街见闻早餐FM-Radio | 2026年12月11日",
       "firstSeenAt": "2026-12-02T05:57:00.774Z",
-      "lastSeenAt": "2026-12-10T14:30:02.839Z",
-      "latestItemPublishedAt": "2026-12-09T23:25:15.000Z",
-      "primaryItemId": "news_3347af0524d4",
+      "lastSeenAt": "2026-12-11T01:43:35.274Z",
+      "latestItemPublishedAt": "2026-12-10T23:04:03.000Z",
+      "primaryItemId": "news_c598f268210d",
       "evidenceItemIds": [
         "news_51561964635b",
         "news_41ca2dd6aaf4",
@@ -557,11 +543,76 @@
         "news_eec1a894f3da",
         "news_1b7997019de8",
         "news_68db5d5830a6",
-        "news_3347af0524d4"
+        "news_3347af0524d4",
+        "news_c598f268210d"
       ],
       "status": "developing",
       "summary": "华尔街见闻发布2026年12月5日早餐FM-Radio资讯内容",
       "latestProgress": "2026年12月4日该期早餐FM广播内容已正式上线"
+    },
+    {
+      "eventId": "event_92b596ead0bd",
+      "clusterVersion": 2,
+      "title": "香港恒生指数开盘跌1.7% 恒生科技指数跌2.34%",
+      "firstSeenAt": "2026-12-11T01:43:35.274Z",
+      "lastSeenAt": "2026-12-11T01:43:35.274Z",
+      "latestItemPublishedAt": "2026-12-11T01:23:49.000Z",
+      "primaryItemId": "news_a9a21e333d1b",
+      "evidenceItemIds": [
+        "news_a9a21e333d1b",
+        "news_303a0823bb95"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_80c3fa4cce0a",
+      "clusterVersion": 2,
+      "title": "财联社12月11日电，人民币兑美元中间价报6.7088，下调35点。",
+      "firstSeenAt": "2026-12-11T01:43:35.274Z",
+      "lastSeenAt": "2026-12-11T01:43:35.274Z",
+      "latestItemPublishedAt": "2026-12-11T01:16:05.000Z",
+      "primaryItemId": "news_e27d61ba178c",
+      "evidenceItemIds": [
+        "news_e27d61ba178c",
+        "news_5a9a3bd72911"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_bbda1e3be65d",
+      "clusterVersion": 2,
+      "title": "中信证券：预计2027年政策利率降息1次",
+      "firstSeenAt": "2026-12-11T01:43:35.274Z",
+      "lastSeenAt": "2026-12-11T01:43:35.274Z",
+      "latestItemPublishedAt": "2026-12-11T01:31:21.000Z",
+      "primaryItemId": "news_8f16c37f70b6",
+      "evidenceItemIds": [
+        "news_8f16c37f70b6",
+        "news_a5c6e834d989"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_9d32aecdf4d7",
+      "clusterVersion": 2,
+      "title": "【华尔街原声】纳斯达克前CEO：美股延长交易时间需警惕交易成本",
+      "firstSeenAt": "2026-12-10T14:30:02.839Z",
+      "lastSeenAt": "2026-12-10T19:43:28.776Z",
+      "latestItemPublishedAt": "2026-12-10T14:19:37.000Z",
+      "primaryItemId": "news_5537f1f749df",
+      "evidenceItemIds": [
+        "news_5537f1f749df",
+        "news_2cb402e07318"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
     },
     {
       "eventId": "event_14c122a094c2",

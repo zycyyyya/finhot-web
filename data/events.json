@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-13T04:36:41.953Z",
+  "generatedAt": "2026-12-13T13:21:48.562Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
@@ -9,13 +9,10 @@
       "clusterVersion": 2,
       "title": "“23*5”交易第一周，美股有哪些特点？",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-12-13T04:36:41.953Z",
-      "latestItemPublishedAt": "2026-12-12T10:27:50.000Z",
+      "lastSeenAt": "2026-12-13T13:21:48.562Z",
+      "latestItemPublishedAt": "2026-12-13T09:38:15.000Z",
       "primaryItemId": "news_65bba97c1fc7",
       "evidenceItemIds": [
-        "news_59d4393362e2",
-        "news_b52ca49a9828",
-        "news_b308ea658c74",
         "news_0d687b624398",
         "news_b2f75a7fbcf2",
         "news_0b325736ff99",
@@ -62,7 +59,10 @@
         "news_71ada3d96fb2",
         "news_5d5fce4c7078",
         "news_ef8960a276e0",
-        "news_6abb8b5549b1"
+        "news_6abb8b5549b1",
+        "news_bd6933ddbcf9",
+        "news_5fea31081e51",
+        "news_4d3611b6d6e8"
       ],
       "status": "developing",
       "summary": "23×5交易首周美股流动性承压，科技股交易活跃但机构多观望，抛售扩散。",
@@ -71,15 +71,12 @@
     {
       "eventId": "event_9e320dba578d",
       "clusterVersion": 2,
-      "title": "特朗普要求降息的邮件“读完就删了”，美联储理事Waller：由于鹰派点阵图才同意仅加息25基点",
+      "title": "加息与扩表并行：美联储在改写货币规则",
       "firstSeenAt": "2026-11-06T07:06:11.933Z",
-      "lastSeenAt": "2026-12-13T04:36:41.953Z",
-      "latestItemPublishedAt": "2026-12-13T04:30:03.000Z",
-      "primaryItemId": "news_319db4df821a",
+      "lastSeenAt": "2026-12-13T13:21:48.562Z",
+      "latestItemPublishedAt": "2026-12-13T13:09:21.000Z",
+      "primaryItemId": "news_a78dc8a0ace2",
       "evidenceItemIds": [
-        "news_4b29ac130c9b",
-        "news_9f341d95e33c",
-        "news_e515cc694ca9",
         "news_721ec90041cc",
         "news_7d1dc309d60c",
         "news_a00c02da7be5",
@@ -126,7 +123,10 @@
         "news_5a750b160e82",
         "news_2c30ff4918f3",
         "news_319db4df821a",
-        "news_a8cf448709f3"
+        "news_a8cf448709f3",
+        "news_640ec242c895",
+        "news_a78dc8a0ace2",
+        "news_4ff366f3ee1d"
       ],
       "status": "developing",
       "summary": "美银警告美联储若要重启降息，市场或先经历一轮阵痛，12月加息几成定局。",
@@ -137,11 +137,10 @@
       "clusterVersion": 2,
       "title": "下周外盘看点丨欧英日央行年终决议或集体加息，G20峰会在美国召开",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-12-13T04:36:41.953Z",
-      "latestItemPublishedAt": "2026-12-13T03:49:45.000Z",
+      "lastSeenAt": "2026-12-13T13:21:48.562Z",
+      "latestItemPublishedAt": "2026-12-13T07:15:14.000Z",
       "primaryItemId": "news_d15becc7feb5",
       "evidenceItemIds": [
-        "news_a20e43527d60",
         "news_f56de5dc3b01",
         "news_78857759f909",
         "news_2bb9eb774d67",
@@ -190,7 +189,8 @@
         "news_512220ca0c8b",
         "news_02e4c38dec13",
         "news_a97d9380df6c",
-        "news_d15becc7feb5"
+        "news_d15becc7feb5",
+        "news_e0d0de34d1ee"
       ],
       "status": "developing",
       "summary": "全球多国央行持续增持黄金，积极抄底黄金趋势显著",
@@ -199,11 +199,11 @@
     {
       "eventId": "event_4124591d8075",
       "clusterVersion": 2,
-      "title": "中国证监会就《利用未公开信息交易案件行政处罚实施规则（征求意见稿）》公开征求意见",
+      "title": "中国证监会就《证券市场内幕交易案件行政处罚实施规则（征求意见稿）》公开征求意见",
       "firstSeenAt": "2026-12-02T10:58:21.700Z",
-      "lastSeenAt": "2026-12-13T04:36:41.953Z",
+      "lastSeenAt": "2026-12-13T13:21:48.562Z",
       "latestItemPublishedAt": "2026-12-03T23:25:05.000Z",
-      "primaryItemId": "news_fc256a552c1e",
+      "primaryItemId": "news_2dabaee88b4c",
       "evidenceItemIds": [
         "news_ffa0187756eb",
         "news_c2d7df00f046",
@@ -221,7 +221,7 @@
       "clusterVersion": 2,
       "title": "瑞银：2027年港股IPO海外及非H股发行人料增多",
       "firstSeenAt": "2026-09-30T15:04:45.414Z",
-      "lastSeenAt": "2026-12-13T04:36:41.953Z",
+      "lastSeenAt": "2026-12-13T13:21:48.562Z",
       "latestItemPublishedAt": "2026-12-12T09:08:13.000Z",
       "primaryItemId": "news_a0264f469edb",
       "evidenceItemIds": [
@@ -283,11 +283,11 @@
     {
       "eventId": "event_674e7c50bdf6",
       "clusterVersion": 2,
-      "title": "【市场洞察】彭博：2027年美股AI抛售或加剧 美联储下半年或重启降息",
+      "title": "懂王发邮件要求降息？美联储理事“看到了，然后删了”",
       "firstSeenAt": "2026-12-06T13:31:17.341Z",
-      "lastSeenAt": "2026-12-13T04:36:41.953Z",
+      "lastSeenAt": "2026-12-13T13:21:48.562Z",
       "latestItemPublishedAt": "2026-12-12T06:12:17.000Z",
-      "primaryItemId": "news_19ba5dae233d",
+      "primaryItemId": "news_4726e3c57c0c",
       "evidenceItemIds": [
         "news_fd510a543c8f",
         "news_0ad7e8bcd85b",
@@ -312,41 +312,19 @@
         "news_308efcf6ce51",
         "news_4726e3c57c0c",
         "news_348b75e3b5f4",
-        "news_8d5e5644be24"
+        "news_8d5e5644be24",
+        "news_ddc0848f68d2"
       ],
       "status": "developing",
       "summary": "下周迎来年内最后一次超级央行周，美联储领衔，美股同步开启23小时交易。",
       "latestProgress": "AI交易波动再起，市场担忧美联储政策或成压垮科技股稻草。"
     },
     {
-      "eventId": "event_d727ef04ff42",
-      "clusterVersion": 2,
-      "title": "华尔街见闻早餐FM-Radio | 2026年12月12日",
-      "firstSeenAt": "2026-12-02T05:57:00.774Z",
-      "lastSeenAt": "2026-12-13T04:36:41.953Z",
-      "latestItemPublishedAt": "2026-12-11T23:39:00.000Z",
-      "primaryItemId": "news_733477585282",
-      "evidenceItemIds": [
-        "news_51561964635b",
-        "news_41ca2dd6aaf4",
-        "news_5c811348fb58",
-        "news_eec1a894f3da",
-        "news_1b7997019de8",
-        "news_68db5d5830a6",
-        "news_3347af0524d4",
-        "news_c598f268210d",
-        "news_733477585282"
-      ],
-      "status": "developing",
-      "summary": "华尔街见闻发布2026年12月5日早餐FM-Radio资讯内容",
-      "latestProgress": "2026年12月4日该期早餐FM广播内容已正式上线"
-    },
-    {
       "eventId": "event_bbda1e3be65d",
       "clusterVersion": 2,
       "title": "中信证券首席经济学家明明：未来或通过多种货币政策工具配合 降低社会融资成本",
       "firstSeenAt": "2026-12-11T01:43:35.274Z",
-      "lastSeenAt": "2026-12-13T04:36:41.953Z",
+      "lastSeenAt": "2026-12-13T13:21:48.562Z",
       "latestItemPublishedAt": "2026-12-12T02:54:39.000Z",
       "primaryItemId": "news_2900e33d3b92",
       "evidenceItemIds": [
@@ -356,20 +334,18 @@
         "news_811f1c5f3a01"
       ],
       "status": "developing",
-      "summary": "",
-      "latestProgress": ""
+      "summary": "明明预计未来将搭配使用多种货币政策工具，以降低社会融资成本。",
+      "latestProgress": "明明最新表态：或通过多种货币政策工具配合，降低社会融资成本。"
     },
     {
       "eventId": "event_a3c5d0364922",
       "clusterVersion": 2,
       "title": "A股重要调整，明起实施",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-12-13T04:36:41.953Z",
-      "latestItemPublishedAt": "2026-12-13T02:14:22.000Z",
+      "lastSeenAt": "2026-12-13T13:21:48.562Z",
+      "latestItemPublishedAt": "2026-12-13T12:09:45.000Z",
       "primaryItemId": "news_779a18ac03d3",
       "evidenceItemIds": [
-        "news_348b5baa92a1",
-        "news_16947a6875ac",
         "news_9a9d5563e13c",
         "news_260ce475dea8",
         "news_fc617e2ca19a",
@@ -417,18 +393,20 @@
         "news_3de131ac75b8",
         "news_578ba8060e8e",
         "news_779a18ac03d3",
-        "news_02d629f122dc"
+        "news_02d629f122dc",
+        "news_e281e49e1ef9",
+        "news_2b6987165066"
       ],
       "status": "developing",
-      "summary": "A股“稳市一周”多项举措落地，资金进场、监管升级，市场稳市合力正形成",
-      "latestProgress": "12月7日A股三大指数集体收跌，沪指险守3600点，大消费等板块逆势走强"
+      "summary": "A股多只重要指数样本股调整，将于12月14日起实施。",
+      "latestProgress": "本次调整明日（12月14日）正式生效，涉及多只重要指数。"
     },
     {
       "eventId": "event_5261842415ba",
       "clusterVersion": 2,
       "title": "中国证监会严肃查处晶华微财务造假案件",
       "firstSeenAt": "2026-12-12T14:50:37.089Z",
-      "lastSeenAt": "2026-12-13T04:36:41.953Z",
+      "lastSeenAt": "2026-12-13T13:21:48.562Z",
       "latestItemPublishedAt": "2026-12-11T12:26:43.000Z",
       "primaryItemId": "news_334b3afbb478",
       "evidenceItemIds": [
@@ -444,7 +422,7 @@
       "clusterVersion": 2,
       "title": "香港基金及家办税收优惠扩围落地！国泰海通：有望提升港股ADT中枢，利好中资券商与港交所(00388)",
       "firstSeenAt": "2026-12-13T00:18:42.492Z",
-      "lastSeenAt": "2026-12-13T04:36:41.953Z",
+      "lastSeenAt": "2026-12-13T13:21:48.562Z",
       "latestItemPublishedAt": "2026-12-12T15:37:03.000Z",
       "primaryItemId": "news_3af7fb3137ba",
       "evidenceItemIds": [
@@ -460,7 +438,7 @@
       "clusterVersion": 2,
       "title": "财新闻｜特朗普：必须尽快修改有关未成年人犯罪的法律规定",
       "firstSeenAt": "2026-12-13T04:36:41.953Z",
-      "lastSeenAt": "2026-12-13T04:36:41.953Z",
+      "lastSeenAt": "2026-12-13T13:21:48.562Z",
       "latestItemPublishedAt": "2026-12-13T01:14:17.000Z",
       "primaryItemId": "news_1b65c4eef1b5",
       "evidenceItemIds": [
@@ -470,6 +448,77 @@
       "status": "developing",
       "summary": "",
       "latestProgress": ""
+    },
+    {
+      "eventId": "event_f643127b73ff",
+      "clusterVersion": 2,
+      "title": "寻找AI监管最大公约数，英国拟借G20说服特朗普接受“嵌入式”评估",
+      "firstSeenAt": "2026-12-13T13:21:48.562Z",
+      "lastSeenAt": "2026-12-13T13:21:48.562Z",
+      "latestItemPublishedAt": "2026-12-13T08:31:32.000Z",
+      "primaryItemId": "news_aa93651a037f",
+      "evidenceItemIds": [
+        "news_aa93651a037f",
+        "news_6eca420ac3ae"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_e8969908dc1b",
+      "clusterVersion": 2,
+      "title": "12月13日周日《新闻联播》要闻17条",
+      "firstSeenAt": "2026-12-13T13:21:48.562Z",
+      "lastSeenAt": "2026-12-13T13:21:48.562Z",
+      "latestItemPublishedAt": "2026-12-13T12:12:10.000Z",
+      "primaryItemId": "news_164b553bac08",
+      "evidenceItemIds": [
+        "news_164b553bac08",
+        "news_d118f182d4a3"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_64cfc7dc4950",
+      "clusterVersion": 2,
+      "title": "美政府暂避停摆危机！特朗普签署短期拨款法案“续命”至明年3月",
+      "firstSeenAt": "2026-12-13T13:21:48.562Z",
+      "lastSeenAt": "2026-12-13T13:21:48.562Z",
+      "latestItemPublishedAt": "2026-12-13T00:21:35.000Z",
+      "primaryItemId": "news_4b29fbbd46c9",
+      "evidenceItemIds": [
+        "news_4b29fbbd46c9",
+        "news_374492a61492"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_d727ef04ff42",
+      "clusterVersion": 2,
+      "title": "华尔街见闻早餐FM-Radio | 2026年12月12日",
+      "firstSeenAt": "2026-12-02T05:57:00.774Z",
+      "lastSeenAt": "2026-12-13T04:36:41.953Z",
+      "latestItemPublishedAt": "2026-12-11T23:39:00.000Z",
+      "primaryItemId": "news_733477585282",
+      "evidenceItemIds": [
+        "news_51561964635b",
+        "news_41ca2dd6aaf4",
+        "news_5c811348fb58",
+        "news_eec1a894f3da",
+        "news_1b7997019de8",
+        "news_68db5d5830a6",
+        "news_3347af0524d4",
+        "news_c598f268210d",
+        "news_733477585282"
+      ],
+      "status": "developing",
+      "summary": "华尔街见闻发布2026年12月5日早餐FM-Radio资讯内容",
+      "latestProgress": "2026年12月4日该期早餐FM广播内容已正式上线"
     },
     {
       "eventId": "event_b0ec8032fa27",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-12T19:40:50.217Z",
+  "generatedAt": "2026-12-13T00:18:42.492Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
@@ -9,7 +9,7 @@
       "clusterVersion": 2,
       "title": "“23*5”交易第一周，美股有哪些特点？",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-12-12T19:40:50.217Z",
+      "lastSeenAt": "2026-12-13T00:18:42.492Z",
       "latestItemPublishedAt": "2026-12-12T10:27:50.000Z",
       "primaryItemId": "news_65bba97c1fc7",
       "evidenceItemIds": [
@@ -71,11 +71,11 @@
     {
       "eventId": "event_9e320dba578d",
       "clusterVersion": 2,
-      "title": "特朗普要求降息的邮件“读完就删了”，美联储理事Waller：由于鹰派点阵图才同意仅加息25基点",
+      "title": "周三加息，周五印钞？美联储重启100亿美元短债购买，华尔街认为明年将大幅加码",
       "firstSeenAt": "2026-11-06T07:06:11.933Z",
-      "lastSeenAt": "2026-12-12T19:40:50.217Z",
-      "latestItemPublishedAt": "2026-12-12T01:45:19.000Z",
-      "primaryItemId": "news_319db4df821a",
+      "lastSeenAt": "2026-12-13T00:18:42.492Z",
+      "latestItemPublishedAt": "2026-12-12T00:51:59.000Z",
+      "primaryItemId": "news_613ef5a3f70b",
       "evidenceItemIds": [
         "news_db54956081f9",
         "news_4b29ac130c9b",
@@ -137,11 +137,10 @@
       "clusterVersion": 2,
       "title": "央行：综合运用降准降息等多种货币政策工具，保持流动性充裕",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-12-12T19:40:50.217Z",
-      "latestItemPublishedAt": "2026-12-12T09:45:48.000Z",
+      "lastSeenAt": "2026-12-13T00:18:42.492Z",
+      "latestItemPublishedAt": "2026-12-12T23:11:37.000Z",
       "primaryItemId": "news_d83f154ebf18",
       "evidenceItemIds": [
-        "news_f67e844b55f6",
         "news_66e4aff7118e",
         "news_a20e43527d60",
         "news_f56de5dc3b01",
@@ -190,7 +189,8 @@
         "news_80a13affb6e7",
         "news_ca8ebacf343e",
         "news_512220ca0c8b",
-        "news_02e4c38dec13"
+        "news_02e4c38dec13",
+        "news_a97d9380df6c"
       ],
       "status": "developing",
       "summary": "全球多国央行持续增持黄金，积极抄底黄金趋势显著",
@@ -201,7 +201,7 @@
       "clusterVersion": 2,
       "title": "中国证监会就《利用未公开信息交易案件行政处罚实施规则（征求意见稿）》公开征求意见",
       "firstSeenAt": "2026-12-02T10:58:21.700Z",
-      "lastSeenAt": "2026-12-12T19:40:50.217Z",
+      "lastSeenAt": "2026-12-13T00:18:42.492Z",
       "latestItemPublishedAt": "2026-12-03T23:25:05.000Z",
       "primaryItemId": "news_fc256a552c1e",
       "evidenceItemIds": [
@@ -221,7 +221,7 @@
       "clusterVersion": 2,
       "title": "瑞银：2027年港股IPO海外及非H股发行人料增多",
       "firstSeenAt": "2026-09-30T15:04:45.414Z",
-      "lastSeenAt": "2026-12-12T19:40:50.217Z",
+      "lastSeenAt": "2026-12-13T00:18:42.492Z",
       "latestItemPublishedAt": "2026-12-12T09:08:13.000Z",
       "primaryItemId": "news_a0264f469edb",
       "evidenceItemIds": [
@@ -285,7 +285,7 @@
       "clusterVersion": 2,
       "title": "【市场洞察】彭博：2027年美股AI抛售或加剧 美联储下半年或重启降息",
       "firstSeenAt": "2026-12-06T13:31:17.341Z",
-      "lastSeenAt": "2026-12-12T19:40:50.217Z",
+      "lastSeenAt": "2026-12-13T00:18:42.492Z",
       "latestItemPublishedAt": "2026-12-12T06:12:17.000Z",
       "primaryItemId": "news_19ba5dae233d",
       "evidenceItemIds": [
@@ -323,7 +323,7 @@
       "clusterVersion": 2,
       "title": "华尔街见闻早餐FM-Radio | 2026年12月12日",
       "firstSeenAt": "2026-12-02T05:57:00.774Z",
-      "lastSeenAt": "2026-12-12T19:40:50.217Z",
+      "lastSeenAt": "2026-12-13T00:18:42.492Z",
       "latestItemPublishedAt": "2026-12-11T23:39:00.000Z",
       "primaryItemId": "news_733477585282",
       "evidenceItemIds": [
@@ -346,7 +346,7 @@
       "clusterVersion": 2,
       "title": "报道：美国参议员霍利将提议禁止新建人工智能数据中心，为期一年",
       "firstSeenAt": "2026-12-12T01:39:44.247Z",
-      "lastSeenAt": "2026-12-12T19:40:50.217Z",
+      "lastSeenAt": "2026-12-13T00:18:42.492Z",
       "latestItemPublishedAt": "2026-12-11T22:33:30.000Z",
       "primaryItemId": "news_f14d8baf1245",
       "evidenceItemIds": [
@@ -362,7 +362,7 @@
       "clusterVersion": 2,
       "title": "中信证券首席经济学家明明：未来或通过多种货币政策工具配合 降低社会融资成本",
       "firstSeenAt": "2026-12-11T01:43:35.274Z",
-      "lastSeenAt": "2026-12-12T19:40:50.217Z",
+      "lastSeenAt": "2026-12-13T00:18:42.492Z",
       "latestItemPublishedAt": "2026-12-12T02:54:39.000Z",
       "primaryItemId": "news_2900e33d3b92",
       "evidenceItemIds": [
@@ -380,7 +380,7 @@
       "clusterVersion": 2,
       "title": "A股三大指数集体低开",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-12-12T19:40:50.217Z",
+      "lastSeenAt": "2026-12-13T00:18:42.492Z",
       "latestItemPublishedAt": "2026-12-12T03:14:02.000Z",
       "primaryItemId": "news_3de131ac75b8",
       "evidenceItemIds": [
@@ -444,12 +444,28 @@
       "clusterVersion": 2,
       "title": "中国证监会严肃查处晶华微财务造假案件",
       "firstSeenAt": "2026-12-12T14:50:37.089Z",
-      "lastSeenAt": "2026-12-12T19:40:50.217Z",
+      "lastSeenAt": "2026-12-13T00:18:42.492Z",
       "latestItemPublishedAt": "2026-12-11T12:26:43.000Z",
       "primaryItemId": "news_334b3afbb478",
       "evidenceItemIds": [
         "news_334b3afbb478",
         "news_096a5703919a"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_d0e506966f45",
+      "clusterVersion": 2,
+      "title": "香港基金及家办税收优惠扩围落地！国泰海通：有望提升港股ADT中枢，利好中资券商与港交所(00388)",
+      "firstSeenAt": "2026-12-13T00:18:42.492Z",
+      "lastSeenAt": "2026-12-13T00:18:42.492Z",
+      "latestItemPublishedAt": "2026-12-12T15:37:03.000Z",
+      "primaryItemId": "news_3af7fb3137ba",
+      "evidenceItemIds": [
+        "news_3af7fb3137ba",
+        "news_b577177d494c"
       ],
       "status": "developing",
       "summary": "",

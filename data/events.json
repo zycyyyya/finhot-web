@@ -1,22 +1,18 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-14T03:53:07.936Z",
+  "generatedAt": "2026-12-14T14:04:24.829Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
     {
       "eventId": "event_f101880ef7bc",
       "clusterVersion": 2,
-      "title": "美股何时可以抄底？美银Hartnett给出11项指标",
+      "title": "上周美股遭遇一年多来最广泛抛售，高盛交易台的电话却没响：客户累了，没人愿意下场",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-12-14T03:53:07.936Z",
-      "latestItemPublishedAt": "2026-12-13T19:10:22.000Z",
-      "primaryItemId": "news_bd6933ddbcf9",
+      "lastSeenAt": "2026-12-14T14:04:24.829Z",
+      "latestItemPublishedAt": "2026-12-14T13:23:28.000Z",
+      "primaryItemId": "news_2e82d8f065ed",
       "evidenceItemIds": [
-        "news_179f7d351405",
-        "news_a45af68f6c5c",
-        "news_893edf2586a1",
-        "news_aa6065ca584c",
         "news_a2f2023cd29b",
         "news_365e3ed65d64",
         "news_dea37ade6d24",
@@ -62,7 +58,11 @@
         "news_4d3611b6d6e8",
         "news_6c96747ce900",
         "news_7238b20bc4f4",
-        "news_b503c2ec7dfe"
+        "news_b503c2ec7dfe",
+        "news_2e82d8f065ed",
+        "news_6e365e095cc5",
+        "news_5924e8ba287d",
+        "news_65fa39e60940"
       ],
       "status": "developing",
       "summary": "23×5交易首周美股流动性承压，科技股交易活跃但机构多观望，抛售扩散。",
@@ -73,12 +73,10 @@
       "clusterVersion": 2,
       "title": "资深央行记者：压不住通胀，美联储可能扼杀美国经济",
       "firstSeenAt": "2026-11-06T07:06:11.933Z",
-      "lastSeenAt": "2026-12-14T03:53:07.936Z",
+      "lastSeenAt": "2026-12-14T14:04:24.829Z",
       "latestItemPublishedAt": "2026-12-13T17:34:40.000Z",
       "primaryItemId": "news_640ec242c895",
       "evidenceItemIds": [
-        "news_f05e84d45fd6",
-        "news_177cf7e9777d",
         "news_631539251ed1",
         "news_96513c5f7c8b",
         "news_dd9f48074e5f",
@@ -126,7 +124,9 @@
         "news_dfe8390bedea",
         "news_e14dbd248107",
         "news_1b2e55430136",
-        "news_02b17456afaf"
+        "news_02b17456afaf",
+        "news_1043d4b1816d",
+        "news_7b5bc9b3da43"
       ],
       "status": "developing",
       "summary": "美银警告美联储若要重启降息，市场或先经历一轮阵痛，12月加息几成定局。",
@@ -135,14 +135,12 @@
     {
       "eventId": "event_2cf716748ce1",
       "clusterVersion": 2,
-      "title": "瑞典11月通胀率升至1.9%，接近央行目标",
+      "title": "英国央行下周会加息吗？美国银行这样预测",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-12-14T03:53:07.936Z",
-      "latestItemPublishedAt": "2026-12-11T02:24:11.000Z",
-      "primaryItemId": "news_512220ca0c8b",
+      "lastSeenAt": "2026-12-14T14:04:24.829Z",
+      "latestItemPublishedAt": "2026-12-11T03:52:33.000Z",
+      "primaryItemId": "news_ca8ebacf343e",
       "evidenceItemIds": [
-        "news_af96fbe7fbbd",
-        "news_bafb0dd24eb6",
         "news_dc2eda87746c",
         "news_570c2bc358a1",
         "news_cbcb28f9c320",
@@ -190,7 +188,9 @@
         "news_e0d0de34d1ee",
         "news_7c7616472665",
         "news_f12359a5a002",
-        "news_9094e238e01e"
+        "news_9094e238e01e",
+        "news_76db98ddba12",
+        "news_7498a97d7c5a"
       ],
       "status": "developing",
       "summary": "全球多国央行持续增持黄金，积极抄底黄金趋势显著",
@@ -199,11 +199,11 @@
     {
       "eventId": "event_4124591d8075",
       "clusterVersion": 2,
-      "title": "中国证监会就《利用未公开信息交易案件行政处罚实施规则（征求意见稿）》公开征求意见",
+      "title": "中国证监会就《证券市场内幕交易案件行政处罚实施规则（征求意见稿）》公开征求意见",
       "firstSeenAt": "2026-12-02T10:58:21.700Z",
-      "lastSeenAt": "2026-12-14T03:53:07.936Z",
+      "lastSeenAt": "2026-12-14T14:04:24.829Z",
       "latestItemPublishedAt": "2026-12-03T23:25:05.000Z",
-      "primaryItemId": "news_fc256a552c1e",
+      "primaryItemId": "news_2dabaee88b4c",
       "evidenceItemIds": [
         "news_ffa0187756eb",
         "news_c2d7df00f046",
@@ -219,16 +219,12 @@
     {
       "eventId": "event_c68d651d4ff9",
       "clusterVersion": 2,
-      "title": "港股异动 | 东岳集团(00189)涨超5% 国内制冷剂主流品种集体上行 配额份额居前企业有望受益",
+      "title": "港股成交不足2000亿，都怪美股“加时”？",
       "firstSeenAt": "2026-09-30T15:04:45.414Z",
-      "lastSeenAt": "2026-12-14T03:53:07.936Z",
-      "latestItemPublishedAt": "2026-12-14T01:43:41.000Z",
-      "primaryItemId": "news_dd376dda1abe",
+      "lastSeenAt": "2026-12-14T14:04:24.829Z",
+      "latestItemPublishedAt": "2026-12-14T13:32:12.000Z",
+      "primaryItemId": "news_28c2f8b4e57c",
       "evidenceItemIds": [
-        "news_ec52ede10493",
-        "news_e2a815940e4a",
-        "news_f9c1546af43d",
-        "news_1797d3b0f040",
         "news_a45ced61574b",
         "news_a21f75361dac",
         "news_3c8f42459413",
@@ -274,7 +270,11 @@
         "news_2bb143b2c9e5",
         "news_7e1d93fa778f",
         "news_79093faff742",
-        "news_43fc94e2f430"
+        "news_43fc94e2f430",
+        "news_28c2f8b4e57c",
+        "news_e660b67e28cc",
+        "news_fd3b816060a3",
+        "news_563438e6dcf4"
       ],
       "status": "developing",
       "summary": "酷芯今日港股上市，公开发售获4515.73倍认购，暗盘收涨逾1倍。",
@@ -283,15 +283,12 @@
     {
       "eventId": "event_a3c5d0364922",
       "clusterVersion": 2,
-      "title": "A股三大股指震荡上涨，创业板盘初涨超1%，物理AI、算力硬件活跃，恒科指涨超2%，科网股大涨",
+      "title": "【量化观察】十一月A股先抑后扬，成长因子反弹领涨",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-12-14T03:53:07.936Z",
-      "latestItemPublishedAt": "2026-12-14T02:23:12.000Z",
-      "primaryItemId": "news_508c14e4acc4",
+      "lastSeenAt": "2026-12-14T14:04:24.829Z",
+      "latestItemPublishedAt": "2026-12-14T12:16:07.000Z",
+      "primaryItemId": "news_630c7306a654",
       "evidenceItemIds": [
-        "news_33d260e264d9",
-        "news_e50ef53469da",
-        "news_18e84413a7b9",
         "news_934be8b63a12",
         "news_2469a3adb655",
         "news_52a676d2005c",
@@ -338,7 +335,10 @@
         "news_c86d4f1adfdf",
         "news_508c14e4acc4",
         "news_e83c48a99772",
-        "news_29b702d48ae2"
+        "news_29b702d48ae2",
+        "news_630c7306a654",
+        "news_96df039dd5f7",
+        "news_d37a90e357c3"
       ],
       "status": "developing",
       "summary": "A股多只重要指数样本股调整，将于12月14日起实施。",
@@ -349,7 +349,7 @@
       "clusterVersion": 2,
       "title": "中国证监会严肃查处晶华微财务造假案件",
       "firstSeenAt": "2026-12-12T14:50:37.089Z",
-      "lastSeenAt": "2026-12-14T03:53:07.936Z",
+      "lastSeenAt": "2026-12-14T14:04:24.829Z",
       "latestItemPublishedAt": "2026-12-11T12:26:43.000Z",
       "primaryItemId": "news_334b3afbb478",
       "evidenceItemIds": [
@@ -361,27 +361,11 @@
       "latestProgress": ""
     },
     {
-      "eventId": "event_f643127b73ff",
-      "clusterVersion": 2,
-      "title": "寻找AI监管最大公约数，英国拟借G20说服特朗普接受“嵌入式”评估",
-      "firstSeenAt": "2026-12-13T13:21:48.562Z",
-      "lastSeenAt": "2026-12-14T03:53:07.936Z",
-      "latestItemPublishedAt": "2026-12-13T08:31:32.000Z",
-      "primaryItemId": "news_aa93651a037f",
-      "evidenceItemIds": [
-        "news_aa93651a037f",
-        "news_6eca420ac3ae"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
       "eventId": "event_e8969908dc1b",
       "clusterVersion": 2,
       "title": "12月13日周日《新闻联播》要闻17条",
       "firstSeenAt": "2026-12-13T13:21:48.562Z",
-      "lastSeenAt": "2026-12-14T03:53:07.936Z",
+      "lastSeenAt": "2026-12-14T14:04:24.829Z",
       "latestItemPublishedAt": "2026-12-13T12:12:10.000Z",
       "primaryItemId": "news_164b553bac08",
       "evidenceItemIds": [
@@ -397,7 +381,7 @@
       "clusterVersion": 2,
       "title": "华尔街见闻早餐FM-Radio | 2026年12月14日",
       "firstSeenAt": "2026-12-02T05:57:00.774Z",
-      "lastSeenAt": "2026-12-14T03:53:07.936Z",
+      "lastSeenAt": "2026-12-14T14:04:24.829Z",
       "latestItemPublishedAt": "2026-12-13T23:07:30.000Z",
       "primaryItemId": "news_32925b8f28ea",
       "evidenceItemIds": [
@@ -421,7 +405,7 @@
       "clusterVersion": 2,
       "title": "财经早知道｜财政部：将适当提高养老金",
       "firstSeenAt": "2026-12-13T23:59:18.913Z",
-      "lastSeenAt": "2026-12-14T03:53:07.936Z",
+      "lastSeenAt": "2026-12-14T14:04:24.829Z",
       "latestItemPublishedAt": "2026-12-13T22:56:16.000Z",
       "primaryItemId": "news_772bb6cfc040",
       "evidenceItemIds": [
@@ -437,7 +421,7 @@
       "clusterVersion": 2,
       "title": "财联社12月14日电，据报道，日本最高金融监管机构将启用\"AI检查员”，预计AI技术将有助于监测机构和市场。",
       "firstSeenAt": "2026-12-13T23:59:18.913Z",
-      "lastSeenAt": "2026-12-14T03:53:07.936Z",
+      "lastSeenAt": "2026-12-14T14:04:24.829Z",
       "latestItemPublishedAt": "2026-12-13T23:25:41.000Z",
       "primaryItemId": "news_72670e3db905",
       "evidenceItemIds": [
@@ -451,11 +435,11 @@
     {
       "eventId": "event_3cd42689442b",
       "clusterVersion": 2,
-      "title": "国产滑雪手套订单已排至2027年",
+      "title": "冰雪热带火“冷装备”，国产滑雪手套订单已排至2027年",
       "firstSeenAt": "2026-12-13T23:59:18.913Z",
-      "lastSeenAt": "2026-12-14T03:53:07.936Z",
+      "lastSeenAt": "2026-12-14T14:04:24.829Z",
       "latestItemPublishedAt": "2026-12-13T23:52:15.000Z",
-      "primaryItemId": "news_4fc5aeff74db",
+      "primaryItemId": "news_a60324aeed4c",
       "evidenceItemIds": [
         "news_4fc5aeff74db",
         "news_a60324aeed4c"
@@ -469,7 +453,7 @@
       "clusterVersion": 2,
       "title": "能源内参｜全国首个民资入股核电项目2号机组并网发电；《售电公司管理办法》即将实施 首例电网企业退出售电业务落地",
       "firstSeenAt": "2026-12-14T03:53:07.936Z",
-      "lastSeenAt": "2026-12-14T03:53:07.936Z",
+      "lastSeenAt": "2026-12-14T14:04:24.829Z",
       "latestItemPublishedAt": "2026-12-14T02:50:23.000Z",
       "primaryItemId": "news_5d907203dc71",
       "evidenceItemIds": [
@@ -485,7 +469,7 @@
       "clusterVersion": 2,
       "title": "【市场动态】美国的银行股重挫并跌入熊市 为金融市场和经济释放出危险信号",
       "firstSeenAt": "2026-12-14T03:53:07.936Z",
-      "lastSeenAt": "2026-12-14T03:53:07.936Z",
+      "lastSeenAt": "2026-12-14T14:04:24.829Z",
       "latestItemPublishedAt": "2026-12-14T02:01:16.000Z",
       "primaryItemId": "news_063a73dd6872",
       "evidenceItemIds": [
@@ -499,14 +483,62 @@
     {
       "eventId": "event_344d2f50d055",
       "clusterVersion": 2,
-      "title": "“绞杀”开源模型？微软总裁呼吁美国新一届国会“加速AI监管立法”",
+      "title": "巨头妥协，创业公司买单？白宫AI前掌门人：未来三个月，美国将迎AI监管大决战！",
       "firstSeenAt": "2026-12-14T03:53:07.936Z",
-      "lastSeenAt": "2026-12-14T03:53:07.936Z",
+      "lastSeenAt": "2026-12-14T14:04:24.829Z",
       "latestItemPublishedAt": "2026-12-14T01:35:58.000Z",
-      "primaryItemId": "news_5d76a74c73d9",
+      "primaryItemId": "news_2dc66afbe5ab",
       "evidenceItemIds": [
         "news_5d76a74c73d9",
         "news_2dc66afbe5ab"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_e9da5acdf5f3",
+      "clusterVersion": 2,
+      "title": "商务部：将德国辛德豪瑟材料有限公司移出出口管制管控名单",
+      "firstSeenAt": "2026-12-14T03:53:07.936Z",
+      "lastSeenAt": "2026-12-14T14:04:24.829Z",
+      "latestItemPublishedAt": "2026-12-14T02:02:49.000Z",
+      "primaryItemId": "news_07251eac7dcd",
+      "evidenceItemIds": [
+        "news_07251eac7dcd",
+        "news_5579e875268a"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_1d328a9e83eb",
+      "clusterVersion": 2,
+      "title": "金融监管总局：督促金融机构有序做好融资平台存量债务重组和置换，优化完善相关金融支持政策",
+      "firstSeenAt": "2026-12-14T14:04:24.829Z",
+      "lastSeenAt": "2026-12-14T14:04:24.829Z",
+      "latestItemPublishedAt": "2026-12-14T11:56:32.000Z",
+      "primaryItemId": "news_1f94c9035f00",
+      "evidenceItemIds": [
+        "news_1f94c9035f00",
+        "news_504efe3adfab"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_f643127b73ff",
+      "clusterVersion": 2,
+      "title": "寻找AI监管最大公约数，英国拟借G20说服特朗普接受“嵌入式”评估",
+      "firstSeenAt": "2026-12-13T13:21:48.562Z",
+      "lastSeenAt": "2026-12-14T03:53:07.936Z",
+      "latestItemPublishedAt": "2026-12-13T08:31:32.000Z",
+      "primaryItemId": "news_aa93651a037f",
+      "evidenceItemIds": [
+        "news_aa93651a037f",
+        "news_6eca420ac3ae"
       ],
       "status": "developing",
       "summary": "",
@@ -523,22 +555,6 @@
       "evidenceItemIds": [
         "news_3ae1ed4cc918",
         "news_8103440b2238"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_e9da5acdf5f3",
-      "clusterVersion": 2,
-      "title": "商务部：将德国辛德豪瑟材料有限公司移出出口管制管控名单",
-      "firstSeenAt": "2026-12-14T03:53:07.936Z",
-      "lastSeenAt": "2026-12-14T03:53:07.936Z",
-      "latestItemPublishedAt": "2026-12-14T02:02:49.000Z",
-      "primaryItemId": "news_07251eac7dcd",
-      "evidenceItemIds": [
-        "news_07251eac7dcd",
-        "news_5579e875268a"
       ],
       "status": "developing",
       "summary": "",

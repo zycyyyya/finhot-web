@@ -1,20 +1,18 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-14T14:04:24.829Z",
+  "generatedAt": "2026-12-14T20:53:44.401Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
     {
       "eventId": "event_f101880ef7bc",
       "clusterVersion": 2,
-      "title": "上周美股遭遇一年多来最广泛抛售，高盛交易台的电话却没响：客户累了，没人愿意下场",
+      "title": "美股重演2018年圣诞崩盘？这次市场手里却多了一张反弹底牌",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-12-14T14:04:24.829Z",
-      "latestItemPublishedAt": "2026-12-14T13:23:28.000Z",
-      "primaryItemId": "news_2e82d8f065ed",
+      "lastSeenAt": "2026-12-14T20:53:44.401Z",
+      "latestItemPublishedAt": "2026-12-14T16:36:15.000Z",
+      "primaryItemId": "news_720a9d6f6804",
       "evidenceItemIds": [
-        "news_a2f2023cd29b",
-        "news_365e3ed65d64",
         "news_dea37ade6d24",
         "news_22eff3a988a7",
         "news_96ddf0e015ca",
@@ -62,7 +60,9 @@
         "news_2e82d8f065ed",
         "news_6e365e095cc5",
         "news_5924e8ba287d",
-        "news_65fa39e60940"
+        "news_65fa39e60940",
+        "news_720a9d6f6804",
+        "news_4457e146bb2b"
       ],
       "status": "developing",
       "summary": "23×5交易首周美股流动性承压，科技股交易活跃但机构多观望，抛售扩散。",
@@ -71,11 +71,11 @@
     {
       "eventId": "event_9e320dba578d",
       "clusterVersion": 2,
-      "title": "资深央行记者：压不住通胀，美联储可能扼杀美国经济",
+      "title": "美联储加息落地，高利率开始向实体经济传导",
       "firstSeenAt": "2026-11-06T07:06:11.933Z",
-      "lastSeenAt": "2026-12-14T14:04:24.829Z",
-      "latestItemPublishedAt": "2026-12-13T17:34:40.000Z",
-      "primaryItemId": "news_640ec242c895",
+      "lastSeenAt": "2026-12-14T20:53:44.401Z",
+      "latestItemPublishedAt": "2026-12-14T13:27:00.000Z",
+      "primaryItemId": "news_e14dbd248107",
       "evidenceItemIds": [
         "news_631539251ed1",
         "news_96513c5f7c8b",
@@ -137,11 +137,10 @@
       "clusterVersion": 2,
       "title": "英国央行下周会加息吗？美国银行这样预测",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-12-14T14:04:24.829Z",
-      "latestItemPublishedAt": "2026-12-11T03:52:33.000Z",
+      "lastSeenAt": "2026-12-14T20:53:44.401Z",
+      "latestItemPublishedAt": "2026-12-11T11:41:49.000Z",
       "primaryItemId": "news_ca8ebacf343e",
       "evidenceItemIds": [
-        "news_dc2eda87746c",
         "news_570c2bc358a1",
         "news_cbcb28f9c320",
         "news_23a42a6f0b7a",
@@ -190,7 +189,8 @@
         "news_f12359a5a002",
         "news_9094e238e01e",
         "news_76db98ddba12",
-        "news_7498a97d7c5a"
+        "news_7498a97d7c5a",
+        "news_a964d498cd6b"
       ],
       "status": "developing",
       "summary": "全球多国央行持续增持黄金，积极抄底黄金趋势显著",
@@ -199,11 +199,11 @@
     {
       "eventId": "event_4124591d8075",
       "clusterVersion": 2,
-      "title": "中国证监会就《证券市场内幕交易案件行政处罚实施规则（征求意见稿）》公开征求意见",
+      "title": "中国证监会就《利用未公开信息交易案件行政处罚实施规则（征求意见稿）》公开征求意见",
       "firstSeenAt": "2026-12-02T10:58:21.700Z",
-      "lastSeenAt": "2026-12-14T14:04:24.829Z",
+      "lastSeenAt": "2026-12-14T20:53:44.401Z",
       "latestItemPublishedAt": "2026-12-03T23:25:05.000Z",
-      "primaryItemId": "news_2dabaee88b4c",
+      "primaryItemId": "news_fc256a552c1e",
       "evidenceItemIds": [
         "news_ffa0187756eb",
         "news_c2d7df00f046",
@@ -221,7 +221,7 @@
       "clusterVersion": 2,
       "title": "港股成交不足2000亿，都怪美股“加时”？",
       "firstSeenAt": "2026-09-30T15:04:45.414Z",
-      "lastSeenAt": "2026-12-14T14:04:24.829Z",
+      "lastSeenAt": "2026-12-14T20:53:44.401Z",
       "latestItemPublishedAt": "2026-12-14T13:32:12.000Z",
       "primaryItemId": "news_28c2f8b4e57c",
       "evidenceItemIds": [
@@ -285,7 +285,7 @@
       "clusterVersion": 2,
       "title": "【量化观察】十一月A股先抑后扬，成长因子反弹领涨",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-12-14T14:04:24.829Z",
+      "lastSeenAt": "2026-12-14T20:53:44.401Z",
       "latestItemPublishedAt": "2026-12-14T12:16:07.000Z",
       "primaryItemId": "news_630c7306a654",
       "evidenceItemIds": [
@@ -349,12 +349,117 @@
       "clusterVersion": 2,
       "title": "中国证监会严肃查处晶华微财务造假案件",
       "firstSeenAt": "2026-12-12T14:50:37.089Z",
-      "lastSeenAt": "2026-12-14T14:04:24.829Z",
+      "lastSeenAt": "2026-12-14T20:53:44.401Z",
       "latestItemPublishedAt": "2026-12-11T12:26:43.000Z",
       "primaryItemId": "news_334b3afbb478",
       "evidenceItemIds": [
         "news_334b3afbb478",
         "news_096a5703919a"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_d84bdd48b45a",
+      "clusterVersion": 2,
+      "title": "【市场动态】美国的银行股重挫并跌入熊市 为金融市场和经济释放出危险信号",
+      "firstSeenAt": "2026-12-14T03:53:07.936Z",
+      "lastSeenAt": "2026-12-14T20:53:44.401Z",
+      "latestItemPublishedAt": "2026-12-14T14:41:44.000Z",
+      "primaryItemId": "news_063a73dd6872",
+      "evidenceItemIds": [
+        "news_063a73dd6872",
+        "news_1a516c22156e",
+        "news_de33bb9f3cfa"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_1d328a9e83eb",
+      "clusterVersion": 2,
+      "title": "金融监管总局：督促金融机构有序做好融资平台存量债务重组和置换，优化完善相关金融支持政策",
+      "firstSeenAt": "2026-12-14T14:04:24.829Z",
+      "lastSeenAt": "2026-12-14T20:53:44.401Z",
+      "latestItemPublishedAt": "2026-12-14T11:56:32.000Z",
+      "primaryItemId": "news_1f94c9035f00",
+      "evidenceItemIds": [
+        "news_1f94c9035f00",
+        "news_504efe3adfab"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_674e7c50bdf6",
+      "clusterVersion": 2,
+      "title": "特朗普G20峰会再次施压美联储降息，预告峰会主题：贸易、和平、AI",
+      "firstSeenAt": "2026-12-06T13:31:17.341Z",
+      "lastSeenAt": "2026-12-14T20:53:44.401Z",
+      "latestItemPublishedAt": "2026-12-14T17:44:54.000Z",
+      "primaryItemId": "news_3dc3d8ecb94f",
+      "evidenceItemIds": [
+        "news_fd510a543c8f",
+        "news_0ad7e8bcd85b",
+        "news_c5d740249253",
+        "news_96513c5f7c8b",
+        "news_96d5509cb0e6",
+        "news_5e30a0992e3c",
+        "news_44467a4fca19",
+        "news_824c4b4d29af",
+        "news_ff70299da105",
+        "news_bd6f672dc6d8",
+        "news_302595543056",
+        "news_ff79b32007fb",
+        "news_270184438b2e",
+        "news_78ed6625fd93",
+        "news_927416bfd4fd",
+        "news_abd1a0ca86a6",
+        "news_19ba5dae233d",
+        "news_319db4df821a",
+        "news_753300e8b39f",
+        "news_d335ef050d47",
+        "news_308efcf6ce51",
+        "news_4726e3c57c0c",
+        "news_348b75e3b5f4",
+        "news_8d5e5644be24",
+        "news_ddc0848f68d2",
+        "news_3dc3d8ecb94f"
+      ],
+      "status": "developing",
+      "summary": "下周迎来年内最后一次超级央行周，美联储领衔，美股同步开启23小时交易。",
+      "latestProgress": "AI交易波动再起，市场担忧美联储政策或成压垮科技股稻草。"
+    },
+    {
+      "eventId": "event_9f0ca5afd627",
+      "clusterVersion": 2,
+      "title": "习近平出席二十国集团领导人第二十一次峰会并发表重要讲话（含全文）",
+      "firstSeenAt": "2026-12-14T20:53:44.401Z",
+      "lastSeenAt": "2026-12-14T20:53:44.401Z",
+      "latestItemPublishedAt": "2026-12-14T16:37:16.000Z",
+      "primaryItemId": "news_ea9d9db9dd64",
+      "evidenceItemIds": [
+        "news_ea9d9db9dd64",
+        "news_eb94498c0a03"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_b9a5f834a125",
+      "clusterVersion": 2,
+      "title": "中央财办有关负责同志详解2026年中央经济工作会议精神",
+      "firstSeenAt": "2026-12-14T20:53:44.401Z",
+      "lastSeenAt": "2026-12-14T20:53:44.401Z",
+      "latestItemPublishedAt": "2026-12-14T09:24:36.000Z",
+      "primaryItemId": "news_4c461c2fb340",
+      "evidenceItemIds": [
+        "news_4c461c2fb340",
+        "news_a864eb33b3c0"
       ],
       "status": "developing",
       "summary": "",
@@ -465,22 +570,6 @@
       "latestProgress": ""
     },
     {
-      "eventId": "event_d84bdd48b45a",
-      "clusterVersion": 2,
-      "title": "【市场动态】美国的银行股重挫并跌入熊市 为金融市场和经济释放出危险信号",
-      "firstSeenAt": "2026-12-14T03:53:07.936Z",
-      "lastSeenAt": "2026-12-14T14:04:24.829Z",
-      "latestItemPublishedAt": "2026-12-14T02:01:16.000Z",
-      "primaryItemId": "news_063a73dd6872",
-      "evidenceItemIds": [
-        "news_063a73dd6872",
-        "news_1a516c22156e"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
       "eventId": "event_344d2f50d055",
       "clusterVersion": 2,
       "title": "巨头妥协，创业公司买单？白宫AI前掌门人：未来三个月，美国将迎AI监管大决战！",
@@ -507,22 +596,6 @@
       "evidenceItemIds": [
         "news_07251eac7dcd",
         "news_5579e875268a"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_1d328a9e83eb",
-      "clusterVersion": 2,
-      "title": "金融监管总局：督促金融机构有序做好融资平台存量债务重组和置换，优化完善相关金融支持政策",
-      "firstSeenAt": "2026-12-14T14:04:24.829Z",
-      "lastSeenAt": "2026-12-14T14:04:24.829Z",
-      "latestItemPublishedAt": "2026-12-14T11:56:32.000Z",
-      "primaryItemId": "news_1f94c9035f00",
-      "evidenceItemIds": [
-        "news_1f94c9035f00",
-        "news_504efe3adfab"
       ],
       "status": "developing",
       "summary": "",
@@ -575,45 +648,6 @@
       "status": "developing",
       "summary": "",
       "latestProgress": ""
-    },
-    {
-      "eventId": "event_674e7c50bdf6",
-      "clusterVersion": 2,
-      "title": "零度解读12月10日美联储利率决议发布会",
-      "firstSeenAt": "2026-12-06T13:31:17.341Z",
-      "lastSeenAt": "2026-12-13T23:59:18.913Z",
-      "latestItemPublishedAt": "2026-12-13T05:00:02.000Z",
-      "primaryItemId": "news_ddc0848f68d2",
-      "evidenceItemIds": [
-        "news_fd510a543c8f",
-        "news_0ad7e8bcd85b",
-        "news_c5d740249253",
-        "news_96513c5f7c8b",
-        "news_96d5509cb0e6",
-        "news_5e30a0992e3c",
-        "news_44467a4fca19",
-        "news_824c4b4d29af",
-        "news_ff70299da105",
-        "news_bd6f672dc6d8",
-        "news_302595543056",
-        "news_ff79b32007fb",
-        "news_270184438b2e",
-        "news_78ed6625fd93",
-        "news_927416bfd4fd",
-        "news_abd1a0ca86a6",
-        "news_19ba5dae233d",
-        "news_319db4df821a",
-        "news_753300e8b39f",
-        "news_d335ef050d47",
-        "news_308efcf6ce51",
-        "news_4726e3c57c0c",
-        "news_348b75e3b5f4",
-        "news_8d5e5644be24",
-        "news_ddc0848f68d2"
-      ],
-      "status": "developing",
-      "summary": "下周迎来年内最后一次超级央行周，美联储领衔，美股同步开启23小时交易。",
-      "latestProgress": "AI交易波动再起，市场担忧美联储政策或成压垮科技股稻草。"
     },
     {
       "eventId": "event_2985a3d0892a",

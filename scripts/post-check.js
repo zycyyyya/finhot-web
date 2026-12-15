@@ -28,9 +28,17 @@ const GENERATED_PATTERNS = [
   /reports\//,
 ];
 
-/** 去掉行注释与块注释，避免把「注释里提到 data.js」当成真的读了生成物。 */
+/**
+ * 去掉行注释与块注释，避免把「注释里提到 data.js」当成真的读了生成物。
+ *
+ * 必须先归一换行：本机 core.autocrlf=true 会把仓库里的 LF 检出成 CRLF，
+ * 而 `.` 不匹配 \r，行注释正则 /(^|[^:])\/\/.*$/ 在行尾有 CR 时整体失配，
+ * 注释就剥不掉了 —— 结果是「注释里提到生成物」的纯源码测试被误判成读生成物。
+ * CI（Linux，LF）不会暴露这个问题，只有 Windows 检出才会。
+ */
 function stripComments(source) {
-  return source
+  return String(source)
+    .replace(/\r\n?/g, '\n')
     .replace(/\/\*[\s\S]*?\*\//g, '')
     .split('\n')
     .map(line => line.replace(/(^|[^:])\/\/.*$/, '$1'))

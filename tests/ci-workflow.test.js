@@ -148,6 +148,13 @@ assert.strictEqual(
   postCheck.stripComments('const a = 1; // 真实样本（线上 data.js）\n/* data/alert-state.json */'),
   'const a = 1; \n'
 );
+// 同一件事在 CRLF 下也必须成立：本机 core.autocrlf=true 会把 LF 检出成 CRLF，
+// 而 `.` 不匹配 \r，行注释正则会整体失配 → 注释剥不掉 → 纯源码测试被误判。
+// CI 是 Linux（LF），这条只有 Windows 检出才会暴露，所以必须显式锁住。
+assert.strictEqual(
+  postCheck.stripComments('const a = 1; // 线上 data.js\r\nconst b = 2;\r\n'),
+  'const a = 1; \nconst b = 2;\n'
+);
 assert.ok(
   postCheck.findGenerationSensitiveTests().every(f => path.basename(f) !== 'ci-workflow.test.js'),
   'ci-workflow.test.js 只读 workflow 与脚本，不该被算作读生成物'

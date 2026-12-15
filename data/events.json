@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-15T10:05:32.191Z",
+  "generatedAt": "2026-12-15T10:08:54.008Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
@@ -9,7 +9,7 @@
       "clusterVersion": 2,
       "title": "中国证监会就《证券市场内幕交易案件行政处罚实施规则（征求意见稿）》公开征求意见",
       "firstSeenAt": "2026-12-11T09:37:26.720Z",
-      "lastSeenAt": "2026-12-15T10:05:32.191Z",
+      "lastSeenAt": "2026-12-15T10:08:54.008Z",
       "latestItemPublishedAt": "2026-12-03T23:25:05.000Z",
       "primaryItemId": "news_2dabaee88b4c",
       "evidenceItemIds": [
@@ -25,7 +25,7 @@
       "clusterVersion": 2,
       "title": "A股三大股指早盘齐跌，红利股活跃，科创50逆势拉升，机器人爆发，恒指、恒科指均跌超1%，科网股普跌",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-15T10:05:32.191Z",
+      "lastSeenAt": "2026-12-15T10:08:54.008Z",
       "latestItemPublishedAt": "2026-12-15T08:34:28.000Z",
       "primaryItemId": "news_8ce608438e99",
       "evidenceItemIds": [
@@ -43,15 +43,16 @@
       "clusterVersion": 2,
       "title": "美元站上106关口创21个月新高！市场观望欧日英央行决议",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-15T10:05:32.191Z",
-      "latestItemPublishedAt": "2026-12-15T07:11:51.000Z",
+      "lastSeenAt": "2026-12-15T10:08:54.008Z",
+      "latestItemPublishedAt": "2026-12-15T09:46:04.000Z",
       "primaryItemId": "news_76d461424627",
       "evidenceItemIds": [
         "news_76d461424627",
         "news_699756bafa17",
         "news_3ec0c84e3b33",
         "news_a964d498cd6b",
-        "news_7498a97d7c5a"
+        "news_7498a97d7c5a",
+        "news_4ce638eca17d"
       ],
       "status": "developing",
       "summary": "",
@@ -62,7 +63,7 @@
       "clusterVersion": 2,
       "title": "近8万亿美元将交割！美股迎年内最后一个“四巫日”",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-15T10:05:32.191Z",
+      "lastSeenAt": "2026-12-15T10:08:54.008Z",
       "latestItemPublishedAt": "2026-12-15T08:35:07.000Z",
       "primaryItemId": "news_a2404c8c4355",
       "evidenceItemIds": [
@@ -81,15 +82,33 @@
     {
       "eventId": "event_e18d06af4d92",
       "clusterVersion": 2,
-      "title": "私募现身251只ETF前十大持有人名单，港股主题为何更受欢迎？",
+      "title": "港股收盘 | 三大指数集体调整 兆科眼科单日下挫近40%",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-15T10:05:32.191Z",
-      "latestItemPublishedAt": "2026-12-14T13:32:12.000Z",
-      "primaryItemId": "news_563438e6dcf4",
+      "lastSeenAt": "2026-12-15T10:08:54.008Z",
+      "latestItemPublishedAt": "2026-12-15T08:43:53.000Z",
+      "primaryItemId": "news_fbe9907ed300",
       "evidenceItemIds": [
         "news_563438e6dcf4",
         "news_e660b67e28cc",
-        "news_fd3b816060a3"
+        "news_fd3b816060a3",
+        "news_fbe9907ed300",
+        "news_14fee67d0ea8"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_4f1fc562e89b",
+      "clusterVersion": 2,
+      "title": "开山股份：拟8000万元—1.2亿元回购股份",
+      "firstSeenAt": "2026-12-15T10:08:54.008Z",
+      "lastSeenAt": "2026-12-15T10:08:54.008Z",
+      "latestItemPublishedAt": "2026-12-15T10:06:26.000Z",
+      "primaryItemId": "news_1b5c0f1f39ee",
+      "evidenceItemIds": [
+        "news_1b5c0f1f39ee",
+        "news_b203caecf9fd"
       ],
       "status": "developing",
       "summary": "",

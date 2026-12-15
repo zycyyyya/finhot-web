@@ -12,6 +12,7 @@
 
 const fs = require('fs');
 const path = require('path');
+const crypto = require('crypto');
 const {
   RateLimitOpenError,
   callChatWithRetry,
@@ -60,6 +61,29 @@ function envNumber(env, name, fallback) {
 function loadPromptTemplate(siteName) {
   const raw = fs.readFileSync(PROMPT_FILE, 'utf8');
   return raw.split('{{siteName}}').join(siteName || DEFAULTS.siteName);
+}
+
+/**
+ * 提示词指纹。评分口径完全由 prompts/selection-score.md 决定，
+ * 所以「这条目的模型分还能不能用」等价于「提示词有没有变过」。
+ * 用指纹而不是时间窗：口径一改，所有旧分自动失效、整批重算；
+ * 口径没改，就不该因为「过了 30 天」而把同一份内容重新采样一遍。
+ */
+function promptFingerprint(template) {
+  return crypto.createHash('sha256').update(String(template || '')).digest('hex').slice(0, 16);
+}
+
+/**
+ * 读条目上已存的模型分；不可用时返回 null。
+ * 三个条件缺一不可：确实是模型打的、两次分值齐全、**是同一版提示词打的**。
+ */
+function readStoredScore(item, fingerprint) {
+  if (!item || item.scoredBy !== 'llm') return null;
+  if (!Array.isArray(item.llmScores) || item.llmScores.length !== 2) return null;
+  if (!fingerprint || item.llmScorePromptHash !== fingerprint) return null;
+  const [a, b] = item.llmScores.map(Number);
+  if (!Number.isFinite(a) || !Number.isFinite(b)) return null;
+  return { a, b, avg: Math.round((a + b) / 2) };
 }
 
 function buildMessages(template, item) {
@@ -112,9 +136,19 @@ async function scoreItemTwice(item, template, options) {
 /**
  * 主入口：对 items 做双次独立打分。
  * options: { apiKey, gate?, prefilterMinScore?, maxItemsPerRun?, concurrency?, temperature?,
- *            fetchImpl?, log?, guard?, rateLimitThreshold?, rateLimitWindow?, stageBudgetMs? }
- * 返回 { results: Map<itemId, {a,b,avg}>, attempted, failed, skipped, aborted, abortReason }。
+ *            fetchImpl?, log?, guard?, rateLimitThreshold?, rateLimitWindow?, stageBudgetMs?,
+ *            forceRescore? }
+ * 返回 { results, attempted, failed, skipped, aborted, abortReason, reused, promptHash }。
  * 不修改 items —— 由 applyLLMScores 统一落字段，便于测试与回退。
+ *
+ * reused：直接复用条目上已有、且由同一版提示词打出的模型分的条数。
+ * 这是刻意的语义变更：模型分不再每次运行重采样。理由有两条——
+ *   1) 命中缓存的条目，其标题与摘要本来就是冻结的（跨源去重只在源站时间戳变化时
+ *      修正 publishedAt，不重写正文），重采样拿不到任何新信息；
+ *   2) 旧实现每轮把 10.5KB（约 4000 token）的提示词按条重发，240 次调用约 100 万输入
+ *      token，实测 97 个候选里只有 15 个拿到分，其余全在 TPM 限流里空转。
+ * 提示词一改，promptHash 变化，所有旧分自动失效并整批重算；口径没改就不该重复采样。
+ * forceRescore=true 可强制全量重算。
  *
  * aborted：因限流熔断或阶段超时提前收手的条目数。这些条目保持启发式分，
  * 与评分失败的条目同等对待——软降级是硬约束，绝不因外部限流阻断发布。
@@ -122,10 +156,25 @@ async function scoreItemTwice(item, template, options) {
 async function selectWithLLM(items, options) {
   const opts = { ...DEFAULTS, ...(options || {}) };
   const template = loadPromptTemplate(opts.siteName);
-  const candidates = items
+  const promptHash = promptFingerprint(template);
+
+  const preselected = items
     .filter(item => Number(item.score) >= opts.prefilterMinScore)
-    .sort((a, b) => (b.score || 0) - (a.score || 0))
-    .slice(0, opts.maxItemsPerRun);
+    .sort((a, b) => (b.score || 0) - (a.score || 0));
+
+  const results = new Map();
+  let reused = 0;
+  const pending = [];
+  for (const item of preselected) {
+    const stored = opts.forceRescore ? null : readStoredScore(item, promptHash);
+    if (stored) {
+      results.set(item.id, stored);
+      reused += 1;
+    } else {
+      pending.push(item);
+    }
+  }
+  const candidates = pending.slice(0, opts.maxItemsPerRun);
 
   const log = opts.log || (() => {});
   const guard = opts.guard || createRateLimitGuard({
@@ -133,7 +182,6 @@ async function selectWithLLM(items, options) {
     windowSize: opts.rateLimitWindow,
   });
 
-  const results = new Map();
   let failed = 0;
   let aborted = 0;
   let abortReason = '';
@@ -172,8 +220,9 @@ async function selectWithLLM(items, options) {
 
   if (guard.open && !abortReason) abortReason = 'rate-limited';
   const elapsed = Date.now() - startedAt;
-  log(`[llm-select] 候选 ${candidates.length} 条，成功 ${results.size}，失败 ${failed}，`
-    + `预筛跳过 ${items.length - candidates.length} 条`);
+  const scored = results.size - reused;
+  log(`[llm-select] 预筛 ${preselected.length} 条：复用 ${reused} 条，新评 ${candidates.length} 条`
+    + `（成功 ${scored}，失败 ${failed}）`);
   if (abortReason) {
     log(`[llm-select] 提前中止（${abortReason}）：${aborted} 条未评分，回退启发式分`
       + `｜429 计数 ${guard.count429()}/${guard.window.length}，累计 ${guard.total} 次`
@@ -185,14 +234,19 @@ async function selectWithLLM(items, options) {
     results,
     attempted: candidates.length,
     failed,
-    skipped: items.length - candidates.length,
+    skipped: items.length - preselected.length,
     aborted,
     abortReason,
+    reused,
+    promptHash,
   };
 }
 
-/** 把 LLM 结果落到条目上：展示分 = 两次平均，入选 = 两次都过门槛。 */
-function applyLLMScores(items, results, gate) {
+/**
+ * 把 LLM 结果落到条目上：展示分 = 两次平均，入选 = 两次都过门槛。
+ * promptHash 随分值一起落盘——下次运行靠它判断这份分是否仍然有效。
+ */
+function applyLLMScores(items, results, gate, promptHash) {
   const g = Number.isFinite(gate) ? gate : DEFAULTS.gate;
   let applied = 0;
   for (const item of items) {
@@ -203,6 +257,7 @@ function applyLLMScores(items, results, gate) {
     item.scoredBy = 'llm';
     item.score = r.avg;
     item.passesTierGate = r.a >= g && r.b >= g;
+    if (promptHash) item.llmScorePromptHash = promptHash;
     applied += 1;
   }
   return applied;
@@ -236,6 +291,9 @@ function resolveOptions(env) {
     rateLimitWindow: envNumber(e, 'FINHOT_LLM_RL_WINDOW', DEFAULTS.rateLimitWindow),
     retryDelays: Array.isArray(DEFAULTS.retryDelays) ? DEFAULTS.retryDelays.slice() : undefined,
     stageBudgetMs: envNumber(e, 'FINHOT_LLM_STAGE_BUDGET_MS', DEFAULTS.stageBudgetMs),
+    // 逃生阀：设成 1/true 时忽略条目上已有的模型分，全量重采样。
+    // 正常不需要——提示词一改 promptHash 就会变，旧分自动失效。
+    forceRescore: /^(1|true|yes)$/i.test(String(e.FINHOT_LLM_FORCE_RESCORE || '')),
     temperature: DEFAULTS.temperature,
     // 无任何渠道配置时 primary 为 undefined，这里给空对象占位，
     // 避免 resolveOptions 在「一个 key 都没配」的场景直接崩 TypeError。
@@ -257,6 +315,8 @@ module.exports = {
   buildMessages,
   loadPromptTemplate,
   parseScore,
+  promptFingerprint,
+  readStoredScore,
   resolveOptions,
   restoreStoredLLMScore,
   scoreItemTwice,

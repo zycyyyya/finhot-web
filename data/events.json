@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-14T20:53:44.401Z",
+  "generatedAt": "2026-12-15T05:24:45.463Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
@@ -9,12 +9,10 @@
       "clusterVersion": 2,
       "title": "美股重演2018年圣诞崩盘？这次市场手里却多了一张反弹底牌",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-12-14T20:53:44.401Z",
-      "latestItemPublishedAt": "2026-12-14T16:36:15.000Z",
+      "lastSeenAt": "2026-12-15T05:24:45.463Z",
+      "latestItemPublishedAt": "2026-12-15T00:25:33.000Z",
       "primaryItemId": "news_720a9d6f6804",
       "evidenceItemIds": [
-        "news_dea37ade6d24",
-        "news_22eff3a988a7",
         "news_96ddf0e015ca",
         "news_57804f68c935",
         "news_78eda862a244",
@@ -62,7 +60,9 @@
         "news_5924e8ba287d",
         "news_65fa39e60940",
         "news_720a9d6f6804",
-        "news_4457e146bb2b"
+        "news_4457e146bb2b",
+        "news_a2404c8c4355",
+        "news_d8d1487c2f07"
       ],
       "status": "developing",
       "summary": "23×5交易首周美股流动性承压，科技股交易活跃但机构多观望，抛售扩散。",
@@ -73,7 +73,7 @@
       "clusterVersion": 2,
       "title": "美联储加息落地，高利率开始向实体经济传导",
       "firstSeenAt": "2026-11-06T07:06:11.933Z",
-      "lastSeenAt": "2026-12-14T20:53:44.401Z",
+      "lastSeenAt": "2026-12-15T05:24:45.463Z",
       "latestItemPublishedAt": "2026-12-14T13:27:00.000Z",
       "primaryItemId": "news_e14dbd248107",
       "evidenceItemIds": [
@@ -135,11 +135,11 @@
     {
       "eventId": "event_2cf716748ce1",
       "clusterVersion": 2,
-      "title": "英国央行下周会加息吗？美国银行这样预测",
+      "title": "印度11月零售通胀率升至6.17%，超出印度央行上限",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-12-14T20:53:44.401Z",
-      "latestItemPublishedAt": "2026-12-11T11:41:49.000Z",
-      "primaryItemId": "news_ca8ebacf343e",
+      "lastSeenAt": "2026-12-15T05:24:45.463Z",
+      "latestItemPublishedAt": "2026-12-14T14:10:15.000Z",
+      "primaryItemId": "news_76db98ddba12",
       "evidenceItemIds": [
         "news_570c2bc358a1",
         "news_cbcb28f9c320",
@@ -201,7 +201,7 @@
       "clusterVersion": 2,
       "title": "中国证监会就《利用未公开信息交易案件行政处罚实施规则（征求意见稿）》公开征求意见",
       "firstSeenAt": "2026-12-02T10:58:21.700Z",
-      "lastSeenAt": "2026-12-14T20:53:44.401Z",
+      "lastSeenAt": "2026-12-15T05:24:45.463Z",
       "latestItemPublishedAt": "2026-12-03T23:25:05.000Z",
       "primaryItemId": "news_fc256a552c1e",
       "evidenceItemIds": [
@@ -221,11 +221,10 @@
       "clusterVersion": 2,
       "title": "港股成交不足2000亿，都怪美股“加时”？",
       "firstSeenAt": "2026-09-30T15:04:45.414Z",
-      "lastSeenAt": "2026-12-14T20:53:44.401Z",
-      "latestItemPublishedAt": "2026-12-14T13:32:12.000Z",
+      "lastSeenAt": "2026-12-15T05:24:45.463Z",
+      "latestItemPublishedAt": "2026-12-15T02:51:59.000Z",
       "primaryItemId": "news_28c2f8b4e57c",
       "evidenceItemIds": [
-        "news_a45ced61574b",
         "news_a21f75361dac",
         "news_3c8f42459413",
         "news_ff5701a10a49",
@@ -274,7 +273,8 @@
         "news_28c2f8b4e57c",
         "news_e660b67e28cc",
         "news_fd3b816060a3",
-        "news_563438e6dcf4"
+        "news_563438e6dcf4",
+        "news_3c754308a34d"
       ],
       "status": "developing",
       "summary": "酷芯今日港股上市，公开发售获4515.73倍认购，暗盘收涨逾1倍。",
@@ -283,14 +283,12 @@
     {
       "eventId": "event_a3c5d0364922",
       "clusterVersion": 2,
-      "title": "【量化观察】十一月A股先抑后扬，成长因子反弹领涨",
+      "title": "A股四大指数集体低开，电力、零售板块逆势活跃",
       "firstSeenAt": "2026-09-30T13:30:13.189Z",
-      "lastSeenAt": "2026-12-14T20:53:44.401Z",
-      "latestItemPublishedAt": "2026-12-14T12:16:07.000Z",
-      "primaryItemId": "news_630c7306a654",
+      "lastSeenAt": "2026-12-15T05:24:45.463Z",
+      "latestItemPublishedAt": "2026-12-15T05:10:54.000Z",
+      "primaryItemId": "news_141a37541ace",
       "evidenceItemIds": [
-        "news_934be8b63a12",
-        "news_2469a3adb655",
         "news_52a676d2005c",
         "news_f31187864ff1",
         "news_6680a283cfc8",
@@ -338,7 +336,9 @@
         "news_29b702d48ae2",
         "news_630c7306a654",
         "news_96df039dd5f7",
-        "news_d37a90e357c3"
+        "news_d37a90e357c3",
+        "news_141a37541ace",
+        "news_db3dd3cefec7"
       ],
       "status": "developing",
       "summary": "A股多只重要指数样本股调整，将于12月14日起实施。",
@@ -349,7 +349,7 @@
       "clusterVersion": 2,
       "title": "中国证监会严肃查处晶华微财务造假案件",
       "firstSeenAt": "2026-12-12T14:50:37.089Z",
-      "lastSeenAt": "2026-12-14T20:53:44.401Z",
+      "lastSeenAt": "2026-12-15T05:24:45.463Z",
       "latestItemPublishedAt": "2026-12-11T12:26:43.000Z",
       "primaryItemId": "news_334b3afbb478",
       "evidenceItemIds": [
@@ -365,7 +365,7 @@
       "clusterVersion": 2,
       "title": "【市场动态】美国的银行股重挫并跌入熊市 为金融市场和经济释放出危险信号",
       "firstSeenAt": "2026-12-14T03:53:07.936Z",
-      "lastSeenAt": "2026-12-14T20:53:44.401Z",
+      "lastSeenAt": "2026-12-15T05:24:45.463Z",
       "latestItemPublishedAt": "2026-12-14T14:41:44.000Z",
       "primaryItemId": "news_063a73dd6872",
       "evidenceItemIds": [
@@ -382,7 +382,7 @@
       "clusterVersion": 2,
       "title": "金融监管总局：督促金融机构有序做好融资平台存量债务重组和置换，优化完善相关金融支持政策",
       "firstSeenAt": "2026-12-14T14:04:24.829Z",
-      "lastSeenAt": "2026-12-14T20:53:44.401Z",
+      "lastSeenAt": "2026-12-15T05:24:45.463Z",
       "latestItemPublishedAt": "2026-12-14T11:56:32.000Z",
       "primaryItemId": "news_1f94c9035f00",
       "evidenceItemIds": [
@@ -398,7 +398,7 @@
       "clusterVersion": 2,
       "title": "特朗普G20峰会再次施压美联储降息，预告峰会主题：贸易、和平、AI",
       "firstSeenAt": "2026-12-06T13:31:17.341Z",
-      "lastSeenAt": "2026-12-14T20:53:44.401Z",
+      "lastSeenAt": "2026-12-15T05:24:45.463Z",
       "latestItemPublishedAt": "2026-12-14T17:44:54.000Z",
       "primaryItemId": "news_3dc3d8ecb94f",
       "evidenceItemIds": [
@@ -438,7 +438,7 @@
       "clusterVersion": 2,
       "title": "习近平出席二十国集团领导人第二十一次峰会并发表重要讲话（含全文）",
       "firstSeenAt": "2026-12-14T20:53:44.401Z",
-      "lastSeenAt": "2026-12-14T20:53:44.401Z",
+      "lastSeenAt": "2026-12-15T05:24:45.463Z",
       "latestItemPublishedAt": "2026-12-14T16:37:16.000Z",
       "primaryItemId": "news_ea9d9db9dd64",
       "evidenceItemIds": [
@@ -454,12 +454,70 @@
       "clusterVersion": 2,
       "title": "中央财办有关负责同志详解2026年中央经济工作会议精神",
       "firstSeenAt": "2026-12-14T20:53:44.401Z",
-      "lastSeenAt": "2026-12-14T20:53:44.401Z",
+      "lastSeenAt": "2026-12-15T05:24:45.463Z",
       "latestItemPublishedAt": "2026-12-14T09:24:36.000Z",
       "primaryItemId": "news_4c461c2fb340",
       "evidenceItemIds": [
         "news_4c461c2fb340",
         "news_a864eb33b3c0"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_d727ef04ff42",
+      "clusterVersion": 2,
+      "title": "华尔街见闻早餐FM-Radio | 2026年12月15日",
+      "firstSeenAt": "2026-12-02T05:57:00.774Z",
+      "lastSeenAt": "2026-12-15T05:24:45.463Z",
+      "latestItemPublishedAt": "2026-12-14T23:19:12.000Z",
+      "primaryItemId": "news_3b8a27416f56",
+      "evidenceItemIds": [
+        "news_51561964635b",
+        "news_41ca2dd6aaf4",
+        "news_5c811348fb58",
+        "news_eec1a894f3da",
+        "news_1b7997019de8",
+        "news_68db5d5830a6",
+        "news_3347af0524d4",
+        "news_c598f268210d",
+        "news_733477585282",
+        "news_32925b8f28ea",
+        "news_3b8a27416f56"
+      ],
+      "status": "developing",
+      "summary": "华尔街见闻发布2026年12月5日早餐FM-Radio资讯内容",
+      "latestProgress": "2026年12月4日该期早餐FM广播内容已正式上线"
+    },
+    {
+      "eventId": "event_344d2f50d055",
+      "clusterVersion": 2,
+      "title": "“绞杀”开源模型？微软总裁呼吁美国新一届国会“加速AI监管立法”",
+      "firstSeenAt": "2026-12-14T03:53:07.936Z",
+      "lastSeenAt": "2026-12-15T05:24:45.463Z",
+      "latestItemPublishedAt": "2026-12-15T03:44:01.000Z",
+      "primaryItemId": "news_5d76a74c73d9",
+      "evidenceItemIds": [
+        "news_5d76a74c73d9",
+        "news_2dc66afbe5ab",
+        "news_c96cddb60161"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_682b62d826bc",
+      "clusterVersion": 2,
+      "title": "中国稀土集团增资至约94.7亿",
+      "firstSeenAt": "2026-12-15T05:24:45.463Z",
+      "lastSeenAt": "2026-12-15T05:24:45.463Z",
+      "latestItemPublishedAt": "2026-12-15T04:56:14.000Z",
+      "primaryItemId": "news_728518ad55f3",
+      "evidenceItemIds": [
+        "news_728518ad55f3",
+        "news_0b25962a3c26"
       ],
       "status": "developing",
       "summary": "",
@@ -480,30 +538,6 @@
       "status": "developing",
       "summary": "",
       "latestProgress": ""
-    },
-    {
-      "eventId": "event_d727ef04ff42",
-      "clusterVersion": 2,
-      "title": "华尔街见闻早餐FM-Radio | 2026年12月14日",
-      "firstSeenAt": "2026-12-02T05:57:00.774Z",
-      "lastSeenAt": "2026-12-14T14:04:24.829Z",
-      "latestItemPublishedAt": "2026-12-13T23:07:30.000Z",
-      "primaryItemId": "news_32925b8f28ea",
-      "evidenceItemIds": [
-        "news_51561964635b",
-        "news_41ca2dd6aaf4",
-        "news_5c811348fb58",
-        "news_eec1a894f3da",
-        "news_1b7997019de8",
-        "news_68db5d5830a6",
-        "news_3347af0524d4",
-        "news_c598f268210d",
-        "news_733477585282",
-        "news_32925b8f28ea"
-      ],
-      "status": "developing",
-      "summary": "华尔街见闻发布2026年12月5日早餐FM-Radio资讯内容",
-      "latestProgress": "2026年12月4日该期早餐FM广播内容已正式上线"
     },
     {
       "eventId": "event_cc05a822c836",
@@ -564,22 +598,6 @@
       "evidenceItemIds": [
         "news_5d907203dc71",
         "news_36d8f7d6e3d3"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_344d2f50d055",
-      "clusterVersion": 2,
-      "title": "巨头妥协，创业公司买单？白宫AI前掌门人：未来三个月，美国将迎AI监管大决战！",
-      "firstSeenAt": "2026-12-14T03:53:07.936Z",
-      "lastSeenAt": "2026-12-14T14:04:24.829Z",
-      "latestItemPublishedAt": "2026-12-14T01:35:58.000Z",
-      "primaryItemId": "news_2dc66afbe5ab",
-      "evidenceItemIds": [
-        "news_5d76a74c73d9",
-        "news_2dc66afbe5ab"
       ],
       "status": "developing",
       "summary": "",

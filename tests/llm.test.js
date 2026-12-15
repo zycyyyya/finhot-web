@@ -6,10 +6,10 @@ const {
   callChat,
   callChatWithRetry,
   coerceScore,
+  createDispatcher,
   createRateLimitGuard,
   extractJSON,
   isRateLimitError,
-  parseCombinedSecret,
   parseEndpoint,
   resolveLLMConfig,
   runPool,
@@ -81,23 +81,23 @@ assert.deepStrictEqual(parseEndpoint('https://api.longcat.chat/openai/v1/chat/co
 
 // 只给到版本段（文档里推荐的写法）时必须补全末段，否则会 POST 到 `/v1` 直接 404。
 // 工作流注释明确写着「baseUrl 需显式给全（含 /v1）」，实测按注释填就会挂。
-assert.deepStrictEqual(parseEndpoint('https://api.stepfun.com/v1'),
-  { host: 'api.stepfun.com', path: '/v1/chat/completions' },
+assert.deepStrictEqual(parseEndpoint('https://api.example.com/v1'),
+  { host: 'api.example.com', path: '/v1/chat/completions' },
   '只给版本段时需补全 /chat/completions');
-assert.deepStrictEqual(parseEndpoint('https://api.stepfun.com/step_plan/v1'),
-  { host: 'api.stepfun.com', path: '/step_plan/v1/chat/completions' },
-  'Step Plan 端点同样要补全末段');
+assert.deepStrictEqual(parseEndpoint('https://api.example.com/plan/v1'),
+  { host: 'api.example.com', path: '/plan/v1/chat/completions' },
+  '带子路径的版本段同样要补全末段');
 // 尾部斜杠不能拼出 `//chat/completions`
-assert.deepStrictEqual(parseEndpoint('https://api.stepfun.com/v1/'),
-  { host: 'api.stepfun.com', path: '/v1/chat/completions' },
+assert.deepStrictEqual(parseEndpoint('https://api.example.com/v1/'),
+  { host: 'api.example.com', path: '/v1/chat/completions' },
   '尾部斜杠需被归一化');
 // 已经写全的不能重复追加
-assert.deepStrictEqual(parseEndpoint('https://api.stepfun.com/v1/chat/completions'),
-  { host: 'api.stepfun.com', path: '/v1/chat/completions' },
+assert.deepStrictEqual(parseEndpoint('https://api.example.com/v1/chat/completions'),
+  { host: 'api.example.com', path: '/v1/chat/completions' },
   '已含 chat/completions 时不得重复追加');
 // 不带版本段的也要能用
-assert.deepStrictEqual(parseEndpoint('https://api.stepfun.com'),
-  { host: 'api.stepfun.com', path: '/chat/completions' });
+assert.deepStrictEqual(parseEndpoint('https://api.example.com'),
+  { host: 'api.example.com', path: '/chat/completions' });
 
 // === extractJSON ===
 assert.deepStrictEqual(extractJSON('```json\n{"a":1}\n```', null), { a: 1 });
@@ -117,7 +117,7 @@ assert.strictEqual(coerceScore('abc'), null);
   const r1 = await callChat([{ role: 'user', content: 'hi' }], {
     apiKey: 'k',
     fetchImpl: async (messages, opts) => {
-      assert.strictEqual(opts.model, 'deepseek-flash', '默认模型（V4.1，旧 ID 于 2026-11-24 下线）');
+      assert.strictEqual(opts.model, 'sensenova-6.9-flash', '默认模型（2026-12-15 实测 deepseek-flash 持续 429，换成 6.9）');
       return '{"attentionScore": 60}';
     },
   });
@@ -263,14 +263,14 @@ assert.strictEqual(coerceScore('abc'), null);
     apiKey: 'k1',
     channels: [
       { name: 'primary-c', apiKey: 'k1', baseUrl: '', model: 'm1' },
-      { name: 'stepfun', apiKey: 'k2', baseUrl: '', model: 'm2' },
+      { name: 'second-c', apiKey: 'k2', baseUrl: '', model: 'm2' },
       { name: 'sensenova', apiKey: 'k3', baseUrl: '', model: 'm3' },
     ],
     guard: createRateLimitGuard({ threshold: 2, windowSize: 4 }),
     retryDelays: [1, 1],
     fetchImpl: async (messages, o) => {
       if (o.model === 'm1') throw new Error('HTTP 429: primary limited');
-      if (o.model === 'm2') throw new Error('HTTP 429: stepfun limited');
+      if (o.model === 'm2') throw new Error('HTTP 429: second limited');
       return 'THIRD_OK';
     },
   }, 'test');
@@ -282,12 +282,12 @@ assert.strictEqual(coerceScore('abc'), null);
       apiKey: 'k1',
       channels: [
         { name: 'primary-c', apiKey: 'k1', model: 'm1' },
-        { name: 'stepfun', apiKey: 'k2', model: 'm2' },
+        { name: 'second-c', apiKey: 'k2', model: 'm2' },
       ],
       retryDelays: [1, 1],
       fetchImpl: async () => { throw new Error('HTTP 429: all limited'); },
     }, 'test'),
-    /stepfun: HTTP 429/,
+    /second-c: HTTP 429/,
     '错误信息应标明每级渠道',
   );
 
@@ -314,74 +314,20 @@ assert.strictEqual(coerceScore('abc'), null);
   const results = await runPool(tasks, 3);
   assert.deepStrictEqual(results.map(r => (r.ok ? r.value : 'ERR')), [10, 20, 'ERR', 40, 50]);
 
-  // === parseCombinedSecret：单个 secret 里塞多项配置 ===
-  // 真实场景：用户把三行一起填进 STEPFUN_API_KEY（截图实测）。
-  // 若原样当 key 用，整个多行串会变成 Authorization → 必然 401 且报错难定位。
-  assert.deepStrictEqual(
-    parseCombinedSecret('sk-abc123\nhttps://api.stepfun.com/step_plan/v1/chat/completions\nstep-3.7-flash'),
-    { apiKey: 'sk-abc123', baseUrl: 'https://api.stepfun.com/step_plan/v1/chat/completions', model: 'step-3.7-flash', malformed: false },
-    '三行纯分行写法（截图里的实际填法）',
-  );
-  assert.deepStrictEqual(
-    parseCombinedSecret('  sk-abc123  \r\n  https://api.stepfun.com/v1/chat/completions  \r\n  step-3.5-flash  '),
-    { apiKey: 'sk-abc123', baseUrl: 'https://api.stepfun.com/v1/chat/completions', model: 'step-3.5-flash', malformed: false },
-    'CRLF + 首尾空格应被清理',
-  );
-  assert.deepStrictEqual(
-    parseCombinedSecret('STEPFUN_API_KEY=sk-abc\nSTEPFUN_BASE_URL=https://api.stepfun.com/v1/chat/completions\nSTEPFUN_MODEL=step-3.7-flash'),
-    { apiKey: 'sk-abc', baseUrl: 'https://api.stepfun.com/v1/chat/completions', model: 'step-3.7-flash', malformed: false },
-    '带大写标签的 KEY=VALUE 写法',
-  );
-  assert.deepStrictEqual(
-    parseCombinedSecret('api_key: sk-abc\nbase_url: https://api.stepfun.com/v1/chat/completions\nmodel: step-3.7-flash'),
-    { apiKey: 'sk-abc', baseUrl: 'https://api.stepfun.com/v1/chat/completions', model: 'step-3.7-flash', malformed: false },
-    '小写标签 + 冒号写法',
-  );
-  assert.deepStrictEqual(
-    parseCombinedSecret('sk-only-one-line'),
-    { apiKey: 'sk-only-one-line', baseUrl: '', model: '', malformed: false },
-    '单行纯 key 应原样返回',
-  );
-  const tooMany = parseCombinedSecret('sk-abc\nhttps://api.stepfun.com/v1/chat/completions\nstep-3.7-flash\n多出来的一行');
-  assert.strictEqual(tooMany.malformed, true, '超过三行必须告警，不能静默丢配置');
-  assert.deepStrictEqual(
-    parseCombinedSecret(''),
-    { apiKey: '', baseUrl: '', model: '', malformed: false },
-    '空串应安全返回',
-  );
-  assert.deepStrictEqual(
-    parseCombinedSecret(undefined),
-    { apiKey: '', baseUrl: '', model: '', malformed: false },
-    'undefined 应安全返回',
-  );
+  // === createDispatcher：相邻取号至少间隔 staggerMs（压瞬时 RPS）===
+  // 6 路齐发在 SenseNova 上实测 1/6 直接 429，派发错开 300ms 后全通过。
+  // 阈值取 staggerMs 的一半：定时器抖动只会让间隔变大，不会让它变小。
+  const waitSlot = createDispatcher(120);
+  const stamps = [];
+  await Promise.all([0, 1, 2].map(async () => { await waitSlot(); stamps.push(Date.now()); }));
+  const gaps = stamps.slice(1).map((t, i) => t - stamps[i]);
+  assert.ok(gaps.every(g => g >= 60), `取号间隔应接近 staggerMs（实际 ${gaps.join(',')}ms）`);
 
-  // === resolveLLMConfig 读取组合 secret ===
-  const fromCombined = resolveLLMConfig({
-    STEPFUN_API_KEY: 'sk-combined\nhttps://api.stepfun.com/step_plan/v1/chat/completions\nstep-3.7-flash',
-    DEEPSEEK_API_KEY: 'sk-sensenova',
-  });
-  assert.strictEqual(fromCombined.channels[0].name, 'stepfun', '组合 secret 应被解析成 stepfun 渠道');
-  assert.strictEqual(fromCombined.channels[0].apiKey, 'sk-combined', '不能把整段多行当 key');
-  assert.strictEqual(fromCombined.channels[0].baseUrl, 'https://api.stepfun.com/step_plan/v1/chat/completions');
-  assert.strictEqual(fromCombined.channels[0].model, 'step-3.7-flash');
-  assert.strictEqual(fromCombined.maxTokens, 16000, 'StepFun 主渠道仍需放大 maxTokens');
-
-  // 独立变量优先于组合 secret
-  const split = resolveLLMConfig({
-    STEPFUN_API_KEY: 'sk-combined\nhttps://ignored.example/v1\nignored-model',
-    FINHOT_LLM_STEPFUN_BASE_URL: 'https://explicit.example/v1/chat/completions',
-    FINHOT_LLM_STEPFUN_MODEL: 'explicit-model',
-    DEEPSEEK_API_KEY: 'sk-sensenova',
-  });
-  assert.strictEqual(split.channels[0].baseUrl, 'https://explicit.example/v1/chat/completions', '显式 baseUrl 优先');
-  assert.strictEqual(split.channels[0].model, 'explicit-model', '显式 model 优先');
-  assert.strictEqual(split.channels[0].apiKey, 'sk-combined', 'key 仍来自组合 secret 第一行');
-
-  // 渠道没给 model 时必须回落到本渠道默认模型，不能跨渠道复用 deepseek 名
-  const noModel = resolveLLMConfig({ STEPFUN_API_KEY: 'sk-x', DEEPSEEK_API_KEY: 'sk-sensenova' });
-  assert.strictEqual(noModel.channels[0].model, 'step-3.7-flash',
-    'StepFun 未给 model 时应用 StepFun 默认模型，不能是 deepseek-flash');
-  assert.strictEqual(noModel.channels[1].model, 'deepseek-flash', 'SenseNova 用自己的默认模型');
+  // 关闭错峰时必须是空操作，不能凭空引入延迟。
+  const noStaggerStart = Date.now();
+  await createDispatcher(0)();
+  await createDispatcher(undefined)();
+  assert.ok(Date.now() - noStaggerStart < 50, 'staggerMs <= 0 时不应等待');
 
   // === resolveLLMConfig ===
   const custom = resolveLLMConfig({
@@ -399,52 +345,79 @@ assert.strictEqual(coerceScore('abc'), null);
   assert.strictEqual(def.primary.apiKey, 'sk-sensenova');
   assert.strictEqual(def.primary.baseUrl, '');
   assert.strictEqual(def.primary.name, 'sensenova', '未配自定义端点时 SenseNova 是主渠道');
-  assert.strictEqual(def.fallback, undefined);
-  assert.strictEqual(def.channels.length, 1, '单渠道');
-  assert.strictEqual(def.maxTokens, undefined, '非推理渠道不特殊放大 maxTokens');
+  assert.strictEqual(def.primary.model, 'sensenova-6.9-flash', '主模型默认 6.9');
+  assert.strictEqual(def.fallback.name, 'sensenova:deepseek-flash', '第二个渠道是第一个备选模型');
+  assert.deepStrictEqual(
+    def.channels.map(c => c.name),
+    ['sensenova', 'sensenova:deepseek-flash', 'sensenova:sensenova-6.8-flash'],
+    '同一把 key 的每个模型各占一个渠道（限流按模型资源池算）'
+  );
+  assert.ok(def.channels.every(c => c.apiKey === 'sk-sensenova'), '备选模型共用同一把 key');
 
   const none = resolveLLMConfig({});
   assert.strictEqual(none.configured, false);
   assert.strictEqual(none.channels.length, 0);
 
-  // === 渠道链：配了就用，按custom → stepfun → sensenova 排序 ===
+  // === 渠道链：配了就用，按 custom → sensenova（+备选模型）排序 ===
   const chain = resolveLLMConfig({
     FINHOT_LLM_API_KEY: 'ak-custom',
     FINHOT_LLM_BASE_URL: 'https://api.longcat.chat/openai/v1/chat/completions',
     FINHOT_LLM_MODEL: 'LongCat-2.5-Preview',
-    STEPFUN_API_KEY: 'sk-stepfun',
-    FINHOT_LLM_STEPFUN_BASE_URL: 'https://api.stepfun.com/v1/chat/completions',
-    FINHOT_LLM_STEPFUN_MODEL: 'step-3.7-flash',
     DEEPSEEK_API_KEY: 'sk-sensenova',
   });
-  assert.deepStrictEqual(chain.channels.map(c => c.name), ['custom', 'stepfun', 'sensenova']);
+  assert.deepStrictEqual(chain.channels.map(c => c.name), [
+    'custom', 'sensenova', 'sensenova:deepseek-flash', 'sensenova:sensenova-6.8-flash',
+  ]);
   assert.strictEqual(chain.primary.name, 'custom', '链首=显式指定的 custom');
-  assert.strictEqual(chain.fallback.name, 'stepfun', '保留旧字段：第二个渠道当 fallback');
-  assert.strictEqual(chain.channels[1].baseUrl, 'https://api.stepfun.com/v1/chat/completions');
-  assert.strictEqual(chain.channels[1].model, 'step-3.7-flash');
-  assert.strictEqual(chain.channels[2].apiKey, 'sk-sensenova', 'SenseNova 垫底');
+  assert.strictEqual(chain.fallback.name, 'sensenova', '保留旧字段：第二个渠道当 fallback');
+  assert.strictEqual(chain.channels[1].apiKey, 'sk-sensenova', 'SenseNova 垫底');
 
-  // StepFun 作为主渠道时必须放大 maxTokens（推理模型会吃光 800/4000）
-  const stepFirst = resolveLLMConfig({
-    STEPFUN_API_KEY: 'sk-stepfun',
-    FINHOT_LLM_STEPFUN_BASE_URL: 'https://api.stepfun.com/step_plan/v1/chat/completions',
-    FINHOT_LLM_STEPFUN_MODEL: 'step-3.7-flash',
+  // 只配自定义端点、没给 baseUrl/model 时不该凭空造端点
+  const bareCustom = resolveLLMConfig({ FINHOT_LLM_API_KEY: 'ak-custom' });
+  assert.strictEqual(bareCustom.channels[0].baseUrl, '', '未给 baseUrl 就留空，由 DEFAULT 兜底');
+  assert.strictEqual(bareCustom.channels[0].model, 'sensenova-6.9-flash', '未给 model 时回落到渠道默认模型');
+
+  // === FINHOT_LLM_SENSENOVA_MODEL 覆盖主模型 ===
+  const overridden = resolveLLMConfig({
     DEEPSEEK_API_KEY: 'sk-sensenova',
+    FINHOT_LLM_SENSENOVA_MODEL: 'sensenova-6.8-flash',
   });
-  assert.strictEqual(stepFirst.primary.name, 'stepfun');
-  assert.strictEqual(stepFirst.maxTokens, 16000, 'StepFun 主渠道 maxTokens 应为 16000');
-
-  // Step Plan 端点与按量端点路径不同，必须由env 整串传入，代码不猜
-  assert.strictEqual(
-    stepFirst.channels[0].baseUrl,
-    'https://api.stepfun.com/step_plan/v1/chat/completions',
-    '端点原样保留，不做拼接',
+  assert.strictEqual(overridden.primary.model, 'sensenova-6.8-flash', '显式指定的模型优先于默认值');
+  assert.deepStrictEqual(
+    overridden.channels.map(c => c.model),
+    ['sensenova-6.8-flash', 'deepseek-flash'],
+    '主模型与备选重名时必须去重，不能自己兜底自己'
   );
 
-  // 只配 StepFun 没有 baseUrl 时不该凭空造端点
-  const bareStep = resolveLLMConfig({ STEPFUN_API_KEY: 'sk-stepfun' });
-  assert.strictEqual(bareStep.channels[0].baseUrl, '', '未给baseUrl 就留空，由 DEFAULT 兜底');
-  assert.strictEqual(bareStep.maxTokens, 16000, '按渠道名判断而非 baseUrl');
+  // 备选模型可用 FINHOT_LLM_SENSENOVA_FALLBACK_MODELS 改顺序/内容；空串=不要备选
+  const reordered = resolveLLMConfig({
+    DEEPSEEK_API_KEY: 'sk-sensenova',
+    FINHOT_LLM_SENSENOVA_FALLBACK_MODELS: 'sensenova-6.8-flash, deepseek-flash',
+  });
+  assert.deepStrictEqual(
+    reordered.channels.map(c => c.model),
+    ['sensenova-6.9-flash', 'sensenova-6.8-flash', 'deepseek-flash'],
+    '备选顺序按给定的来，逗号/空格分隔都认'
+  );
+  const noFallback = resolveLLMConfig({
+    DEEPSEEK_API_KEY: 'sk-sensenova',
+    FINHOT_LLM_SENSENOVA_FALLBACK_MODELS: '',
+  });
+  assert.strictEqual(noFallback.channels.length, 1, '显式设成空串表示不要备选模型');
+  assert.strictEqual(noFallback.fallback, undefined);
+
+  // 已下线的渠道不得再被启用：即使仓库里还留着旧 secret，也不该进渠道链。
+  // （这条是给「token 过期后删渠道」兜底，避免有人把渠道加回来时静默恢复。）
+  const legacy = resolveLLMConfig({
+    STEPFUN_API_KEY: 'sk-legacy',
+    FINHOT_LLM_STEPFUN_BASE_URL: 'https://api.stepfun.com/v1',
+    FINHOT_LLM_STEPFUN_MODEL: 'step-3.7-flash',
+    DEEPSEEK_API_KEY: 'sk-sensenova',
+  });
+  assert.ok(
+    legacy.channels.every(c => !/stepfun/i.test(c.name)),
+    '已下线的渠道不得再进渠道链'
+  );
 
   console.log('llm tests passed');
 })().catch(error => { console.error(error); process.exit(1); });

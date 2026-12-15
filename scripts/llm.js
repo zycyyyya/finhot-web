@@ -3,30 +3,37 @@
  * 共享 LLM 客户端（OpenAI 兼容 /v1/chat/completions）。
  *
  * 多提供方可配置：
- * - 默认 SenseNova（token.sensenova.cn，deepseek-flash 即 DeepSeek V4.1 Flash），沿用 DEEPSEEK_API_KEY；
- *   v4 旧 ID `deepseek-v4-flash` 于 2026-11-24 下线，已切换。
+ * - 默认 SenseNova（token.sensenova.cn），沿用 DEEPSEEK_API_KEY；
+ *   主模型 sensenova-6.9-flash，可用 FINHOT_LLM_SENSENOVA_MODEL 覆盖。
+ * - SenseNova 侧还有备选模型链（FINHOT_LLM_SENSENOVA_FALLBACK_MODELS）：
+ *   主模型限流/不可用时按顺序换模型。同一个 key、同一个账号，
+ *   但**每个模型有独立的资源池**——实测 deepseek-flash 报
+ *   `resource pool instance rpm exhausted` 时，6.8/6.9 仍可正常调用。
  * - 可用 FINHOT_LLM_BASE_URL + FINHOT_LLM_API_KEY + FINHOT_LLM_MODEL 切到任意兼容端点
  *   （实测过 LongCat：https://api.longcat.chat/openai/v1/chat/completions，
  *    模型 LongCat-2.5-Preview，额度到 2026-10-25）。
- * - callChatWithRetry 支持 fallback 配置：主渠道最终失败后用兜底渠道重试一次
- *   （LongCat 过期后自动回落 SenseNova，前提是 DEEPSEEK_API_KEY 还在）。
+ * - callChatWithRetry 支持渠道链：主渠道最终失败后按顺序试后面的渠道。
  *
  * 设计约束：LLM 任何失败都不允许中断主流程——调用方负责 try/catch 后回退启发式。
- * 注意推理类模型（LongCat）会把 token 花在 reasoning 上，maxTokens 要给足余量。
+ * 注意推理类模型会把 token 花在 reasoning 上，maxTokens 要给足余量。
  */
 
 const https = require('https');
 
 const DEFAULT_HOST = 'token.sensenova.cn';
 const DEFAULT_PATH = '/v1/chat/completions';
-const DEFAULT_MODEL = 'deepseek-flash';
+// 2026-12-15 实测（同一把 key）：deepseek-flash 连续 429 `resource pool instance rpm exhausted`，
+// sensenova-6.9-flash 正常且并发 4 全通过，故主模型换成 6.9；deepseek-flash 降为备选。
+const DEFAULT_MODEL = 'sensenova-6.9-flash';
 // 各渠道的默认模型。不能统一回落到 DEFAULT_MODEL——那是 SenseNova 的模型名，
-// 发给 StepFun 会直接「模型不存在」。渠道没给 model 时用这里对应的值。
+// 发给别的供应商会直接「模型不存在」。渠道没给 model 时用这里对应的值。
 const CHANNEL_DEFAULT_MODELS = {
   custom: DEFAULT_MODEL,
-  stepfun: 'step-3.7-flash',
   sensenova: DEFAULT_MODEL,
 };
+// SenseNova 备选模型（按顺序尝试）。可用 FINHOT_LLM_SENSENOVA_FALLBACK_MODELS 覆盖：
+// 不设=用这份默认；设成空串=不要备选；设成逗号分隔=用给定顺序。
+const SENSENOVA_FALLBACK_MODELS = ['deepseek-flash', 'sensenova-6.8-flash'];
 const DEFAULT_TIMEOUT_MS = 90000;
 const MAX_RESPONSE_BYTES = 200 * 1024;
 
@@ -106,7 +113,7 @@ function createRateLimitGuard(options) {
 function parseEndpoint(baseUrl) {
   if (!baseUrl) return { host: DEFAULT_HOST, path: DEFAULT_PATH };
   const url = new URL(baseUrl);
-  // 只给到版本段（如 https://api.stepfun.com/v1）时，pathname 就是 `/v1`，
+  // 只给到版本段（如 https://api.example.com/v1）时，pathname 就是 `/v1`，
   // 直接拿去 POST 必然 404 —— 因为 OpenAI 兼容端点的完整路径是 `/v1/chat/completions`。
   // 所以这里补全末段；已经写全的（`/v1/chat/completions`）保持原样，不重复追加。
   const path = url.pathname + url.search;
@@ -285,89 +292,21 @@ async function callChatWithRetry(messages, options, label) {
 }
 
 /**
- * 解析单个 secret 里可能塞的多项配置。
- *
- * 背景：GitHub 的 secret 只能一个一格，但 StepFun 需要 key + baseUrl + model 三个值。
- * 用户很容易把三行一起塞进 `STEPFUN_API_KEY`（实测真这么填过）。若原样拿去当
- * Authorization，整个多行串会被当成 key →必然 401，且报错极难定位。
- *
- * 支持两种写法，大小写不敏感，按 `=` 或 `:` 或纯分行分隔：
- *   多行：
- *     sk-xxxx
- *     https://api.stepfun.com/v1/chat/completions
- *     step-3.7-flash
- *   带标签：
- *     STEPFUN_API_KEY=sk-xxxx
- *     STEPFUN_BASE_URL=https://...
- *     STEPFUN_MODEL=step-3.7-flash
- *   带标签+冒号：
- *     api_key: sk-xxxx
- *     base_url: https://...
- *     model: step-3.7-flash
- *
- * 返回 { apiKey, baseUrl, model, malformed }。单行纯 key 时 malformed=false，
- * 原样返回 apiKey（不猜后面还有没有别的值）。
- */
-function parseCombinedSecret(raw) {
-  const out = { apiKey: '', baseUrl: '', model: '', malformed: false };
-  if (typeof raw !== 'string') return out;
-  const text = raw.trim();
-  if (!text) return out;
-
-  const lines = text.split(/\r?\n/).map(l => l.trim()).filter(Boolean);
-
-  // 带标签的写法：任一行含分隔符且左侧是已知键名。
-  // 标签允许带前缀（STEPFUN_API_KEY / FINHOT_LLM_STEPFUN_BASE_URL），
-  // 所以先剥掉所有已知渠道前缀再比对，否则大写全名匹配不上会静默退化成「整行当 key」。
-  const LABEL_RE = /^(?:stepfun_|finhot_llm_stepfun_|_)?(api[_-]?key|key|base[_-]?url|url|model|name)\s*[=:]\s*(.+)$/i;
-  const labelled = [];
-  for (const line of lines) {
-    const m = line.match(LABEL_RE);
-    if (m) labelled.push([m[1].toLowerCase().replace(/[_-]/g, ''), m[2].trim()]);
-  }
-  if (labelled.length > 0) {
-    for (const [k, v] of labelled) {
-      if (k === 'apikey' || k === 'key') out.apiKey = v;
-      else if (k === 'baseurl' || k === 'url') out.baseUrl = v;
-      else if (k === 'model' || k === 'name') out.model = v;
-    }
-    return out;
-  }
-
-  // 分行写法：key / baseUrl / model各占一行
-  if (lines.length === 1) {
-    // 单行：可能整串就是 key；若长得像 URL 也不动（避免误判撕掉后缀）
-    out.apiKey = lines[0];
-    return out;
-  }
-  if (lines.length === 2) {
-    out.apiKey = lines[0];
-    out.baseUrl = lines[1];
-    return out;
-  }
-  out.apiKey = lines[0];
-  out.baseUrl = lines[1];
-  out.model = lines[2];
-  // 三行以上：后面还有内容但我们只认前三个，必须告警，否则静默丢配置
-  if (lines.length > 3) out.malformed = true;
-  return out;
-}
-
-/**
  * 从环境解析模型配置，构建**有序渠道链**。
  *
- * 为什么是链而不是「主 + fallback」两个槽：真实可用的小模型端点有多个
- * （SenseNova / StepFun / LongCat），任一家限流或欠费都不该让整轮停摆。
- * 单fallback 槽在 StepFun 过期时会直接退化成单点依赖。
+ * 为什么是链而不是「主 + fallback」两个槽：真实可用的小模型端点可能有多个
+ * （SenseNova / 自定义端点如 LongCat），任一家限流或欠费都不该让整轮停摆。
  *
- * 渠道顺序 = 配了就用的优先， SenseNova 垫底（免费、额度小但一直可用）。
+ * 渠道顺序 = 配了就用的优先，SenseNova 垫底（免费、额度小但一直可用）。
  * 每家的配额独立，所以熔断只管当前渠道，换渠道时不携带 guard。
  *
  * 渠道字段：{ name, apiKey, baseUrl, model }
- * StepFun 注意有两个端点，走哪个取决于 Key 的类型：
- *   - 按量付费 Key → https://api.stepfun.com/v1
- *   - Step Plan订阅 Key → https://api.stepfun.com/step_plan/v1
- * 端点整串由FINHOT_LLM_STEPFUN_BASE_URL 指定，不要在代码里猜。
+ * 自定义端点的 baseUrl 整串由 FINHOT_LLM_BASE_URL 指定，不要在代码里猜。
+ *
+ * SenseNova 侧会把**每个模型注册成独立渠道**（name = `sensenova` / `sensenova:<模型>`），
+ * 因为实测限流是按模型资源池算的：deepseek-flash 报 rpm exhausted 时 6.8/6.9 照常可用。
+ * 注意它们共用同一把 key 和同一个账号——账号级配额打满时换模型救不了，
+ * 那种情况只能靠熔断早停，别指望备选模型兜底。
  */
 function resolveLLMConfig(env) {
   const e = env || process.env;
@@ -385,48 +324,39 @@ function resolveLLMConfig(env) {
     }
   };
 
-  // 独立环境变量（推荐，语义最清晰）
-  let stepfunKey = e.STEPFUN_API_KEY || '';
-  let stepfunBase = e.FINHOT_LLM_STEPFUN_BASE_URL || '';
-  let stepfunModel = e.FINHOT_LLM_STEPFUN_MODEL || '';
-
-  // 组合 secret 兜底：GitHub 一格secret 里塞了 key/baseUrl/model 多行时也能识别。
-  // 注意不能写成 `if (!stepfunKey)`——组合 secret 本身就存在 STEPFUN_API_KEY 里，
-  // 那个条件永远不成立，解析器形同虚设。判据是「含换行或带标签」而非「是否为空」。
-  const combined = parseCombinedSecret(e.STEPFUN_API_KEY);
-  const looksCombined = combined.baseUrl || combined.model
-    || (combined.apiKey !== (e.STEPFUN_API_KEY || '').trim());
-  if (combined.apiKey && looksCombined) {
-    stepfunKey = combined.apiKey;
-    stepfunBase = stepfunBase || combined.baseUrl;
-    stepfunModel = stepfunModel || combined.model;
-    if (combined.malformed && typeof console !== 'undefined') {
-      console.error('[llm] STEPFUN_API_KEY 含 4 行以上，只识别前 3 行（key/baseUrl/model），建议拆成独立 secret');
-    }
-  }
-
   // 自定义通用端点（保留旧语义，作为显式指定的首选渠道）
   push('custom', e.FINHOT_LLM_API_KEY, e.FINHOT_LLM_BASE_URL, e.FINHOT_LLM_MODEL);
-  // StepFun 阶跃星辰：baseUrl 需显式给全（含/v1 或 /step_plan/v1）
-  push('stepfun', stepfunKey, stepfunBase, stepfunModel);
-  // SenseNova 免费端点兜底：模型固定，不需baseUrl
-  push('sensenova', e.DEEPSEEK_API_KEY, '', '');
+
+  // SenseNova：主模型可用 FINHOT_LLM_SENSENOVA_MODEL 覆盖，其后挂备选模型链。
+  const sensenovaKey = e.DEEPSEEK_API_KEY;
+  if (sensenovaKey) {
+    const primaryModel = String(e.FINHOT_LLM_SENSENOVA_MODEL || '').trim() || DEFAULT_MODEL;
+    push('sensenova', sensenovaKey, '', primaryModel);
+
+    const rawFallbacks = e.FINHOT_LLM_SENSENOVA_FALLBACK_MODELS;
+    const fallbackModels = rawFallbacks === undefined
+      ? SENSENOVA_FALLBACK_MODELS
+      : String(rawFallbacks).split(/[,\s]+/).map(m => m.trim()).filter(Boolean);
+    const seen = new Set([primaryModel]);
+    for (const model of fallbackModels) {
+      // 主模型已经用掉的名字不再重复注册，否则失败时会自己兜底自己。
+      if (seen.has(model)) continue;
+      seen.add(model);
+      push(`sensenova:${model}`, sensenovaKey, '', model);
+    }
+  }
 
   if (channels.length === 0) {
     return { channels: [], primary: undefined, fallback: undefined, configured: false };
   }
 
   // primary = 链首；fallback = 链中第二个（保留旧字段名，向后兼容既有调用方与测试）
-  const [primary, fallback] = channels;
-  const maxTokens = primary.name === 'stepfun' ? 16000 : undefined;
+  const [primary] = channels;
   return {
     channels,
     primary,
     fallback: channels.length > 1 ? channels[1] : undefined,
     configured: true,
-    // StepFun 的推理模型会把 token 花在 reasoning 上，max_tokens 必须给足，
-    // 否则 content 为空 / finish_reason=length（实测 8000 会截断，16000 才稳）。
-    maxTokens,
   };
 }
 
@@ -470,7 +400,9 @@ function coerceScore(value) {
   return Math.max(0, Math.min(100, n));
 }
 
-/** 简单并发池：tasks 是返回 Promise 的函数数组，limit 为并发上限。单个任务失败不中断其他任务。 */
+/**
+ * 简单并发池：tasks 是返回 Promise 的函数数组，limit 为并发上限。单个任务失败不中断其他任务。
+ */
 async function runPool(tasks, limit) {
   const results = new Array(tasks.length);
   let cursor = 0;
@@ -490,16 +422,44 @@ async function runPool(tasks, limit) {
   return results;
 }
 
+/**
+ * 请求派发错峰器：返回 waitSlot()，保证相邻两次取号至少间隔 staggerMs。
+ *
+ * 为什么需要：SenseNova 的限流按瞬时 RPS 算，6 路齐发实测 1/6 直接 429
+ * （8 路 3/8），派发错开 300ms 后 6 路全通过。并发上限管「同时在途多少」，
+ * 错峰管「同一秒发出去几个」，两者不是一回事。
+ *
+ * 为什么必须由调用方在任务内部取号，而不是塞进 runPool：
+ * 熔断/超时后剩下的任务本来什么都不做，若排队发生在任务之外，
+ * 120 条 × 300ms 就是白等 36 秒（实测 29.7s）。放在任务里，
+ * 先判「这条还要不要发」再排队，跳过的条目零成本。
+ *
+ * staggerMs <= 0 时 waitSlot() 是空操作。
+ */
+function createDispatcher(staggerMs) {
+  const ms = Number.isFinite(staggerMs) && staggerMs > 0 ? staggerMs : 0;
+  let nextAt = 0;
+  return async function waitSlot() {
+    if (ms <= 0) return;
+    // 先同步占住号再 await，避免多个 worker 抢到同一个时刻。
+    const now = Date.now();
+    const wait = Math.max(0, nextAt - now);
+    nextAt = Math.max(nextAt, now) + ms;
+    if (wait > 0) await new Promise(resolve => setTimeout(resolve, wait));
+  };
+}
+
 module.exports = {
   DEFAULT_MODEL,
+  SENSENOVA_FALLBACK_MODELS,
   RateLimitOpenError,
   callChat,
   callChatWithRetry,
   coerceScore,
+  createDispatcher,
   createRateLimitGuard,
   extractJSON,
   isRateLimitError,
-  parseCombinedSecret,
   parseEndpoint,
   resolveLLMConfig,
   runPool,

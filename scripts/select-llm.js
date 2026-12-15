@@ -17,6 +17,7 @@ const {
   RateLimitOpenError,
   callChatWithRetry,
   coerceScore,
+  createDispatcher,
   createRateLimitGuard,
   extractJSON,
   resolveLLMConfig,
@@ -35,8 +36,13 @@ const DEFAULTS = {
   gate: 50,
   // 单次运行最多送模型评分的条目数（×2 次调用）。
   maxItemsPerRun: 120,
-  // LLM 并发上限。
-  concurrency: 4,
+  // LLM 并发上限。实测（2026-12-15，sensenova-6.9-flash + 真实 10.5KB 提示词）：
+  // 6 路齐发 1/6 报 429 `rps exhausted`、8 路 3/8 失败，但**错开 300ms 起步后 6 路全通过**。
+  // 所以并发给 6、必须配 staggerMs，否则等于把并发提到限流线上。
+  concurrency: 6,
+  // 每个 worker 延迟 i * staggerMs 起步，把瞬时 RPS 压在限流线以下。
+  // 设成 0 可关闭（并发 1 时本来就无意义）。
+  staggerMs: 300,
   // 独立性来源：同一提示词高温采样两次。
   temperature: 0.8,
   // 限流熔断：滑动窗口 30 次调用里 429 达到 12 次就中止整个 LLM 阶段。
@@ -50,7 +56,9 @@ const DEFAULTS = {
   retryDelays: [1500, 3000],
   // 阶段总时限（毫秒）。即使没触发熔断（比如模型慢但没限流），
   // 也不允许单项评分阶段无限占用CI 运行时长，超时后剩余条目回退启发式。
-  stageBudgetMs: 8 * 60 * 1000,
+  // 15 分钟的依据：120 条 × 2 次调用 = 240 次，单次实测 7–29s，
+  // 并发 6 约需 13 分钟；原来的 8 分钟会让后半部分条目静默回退启发式分。
+  stageBudgetMs: 15 * 60 * 1000,
 };
 
 function envNumber(env, name, fallback) {
@@ -117,7 +125,7 @@ async function scoreItemTwice(item, template, options) {
     channels: options.channels,
     temperature: options.temperature,
     // 推理模型会消耗大量 reasoning token（实测 800 会被思考吃光导致 content 为空），
-    // 给足余量；StepFun 的 16000 由 resolveLLMConfig 按渠道名给出。
+    // 给足余量；调用方没指定就用 4000。
     maxTokens: options.maxTokens || 4000,
     fetchImpl: options.fetchImpl,
     // 阶段共享的熔断器：限流时让整个阶段一起停下，而不是这条继续空转重试。
@@ -187,6 +195,8 @@ async function selectWithLLM(items, options) {
   let abortReason = '';
   const startedAt = Date.now();
   const budgetMs = Number.isFinite(opts.stageBudgetMs) ? opts.stageBudgetMs : 0;
+  // 派发错峰：并发 > 1 才有瞬时 RPS 问题，串行时不需要（加了只是白等）。
+  const waitSlot = createDispatcher(opts.concurrency > 1 ? opts.staggerMs : 0);
 
   const tasks = candidates.map(item => async () => {
     if (guard.open) {
@@ -200,6 +210,9 @@ async function selectWithLLM(items, options) {
       if (!abortReason) abortReason = 'stage-budget-exceeded';
       return;
     }
+    // 排队必须放在「这条还要不要发」之后：熔断/超时后剩下的条目直接返回，
+    // 若先排队，120 条 × 300ms 就是白等半分钟。
+    await waitSlot();
     let r;
     try {
       r = await scoreItemTwice(item, template, { ...opts, guard });
@@ -287,6 +300,10 @@ function resolveOptions(env) {
     prefilterMinScore: envNumber(e, 'FINHOT_LLM_PREFILTER_MIN', DEFAULTS.prefilterMinScore),
     maxItemsPerRun: envNumber(e, 'FINHOT_LLM_MAX_ITEMS', DEFAULTS.maxItemsPerRun),
     concurrency: envNumber(e, 'FINHOT_LLM_CONCURRENCY', DEFAULTS.concurrency),
+    // 错峰起步不能用 envNumber：它只接受正数，而「设成 0 关闭错峰」是合法诉求。
+    staggerMs: e.FINHOT_LLM_STAGGER_MS === undefined || e.FINHOT_LLM_STAGGER_MS === ''
+      ? DEFAULTS.staggerMs
+      : Math.max(0, Number(e.FINHOT_LLM_STAGGER_MS) || 0),
     rateLimitThreshold: envNumber(e, 'FINHOT_LLM_RL_THRESHOLD', DEFAULTS.rateLimitThreshold),
     rateLimitWindow: envNumber(e, 'FINHOT_LLM_RL_WINDOW', DEFAULTS.rateLimitWindow),
     retryDelays: Array.isArray(DEFAULTS.retryDelays) ? DEFAULTS.retryDelays.slice() : undefined,
@@ -301,9 +318,8 @@ function resolveOptions(env) {
     baseUrl: primary.baseUrl,
     model: primary.model,
     fallback: config.fallback,
-    // 完整渠道链 + 按渠道校准过的 maxTokens。
+    // 完整渠道链：换供应商限流时整条链一起换。
     channels: config.channels,
-    maxTokens: config.maxTokens,
     configured: config.configured,
   };
 }

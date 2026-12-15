@@ -1522,7 +1522,6 @@ async function main() {
         fallback: llmConfig.fallback,
         // 与评分路径共用同一份渠道链：换供应商限流时两边一起换。
         channels: llmConfig.channels,
-        maxTokens: llmConfig.maxTokens,
         log: console.error,
       });
       let attached = 0;

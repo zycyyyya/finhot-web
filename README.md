@@ -57,7 +57,7 @@ finhot-web 是集自动采集、AI 分析、数据质量控制与静态页面展
 
 ## LLM 评分层（可选增强）
 
-在启发式评分之上，可启用 **LLM 双次独立打分** 作为增强层。默认关闭，配置 `DEEPSEEK_API_KEY` / `LONGCAT_API_KEY` / `SENSENOVA_API_KEY` 任一即开启。
+在启发式评分之上，可启用 **LLM 双次独立打分** 作为增强层。默认关闭，配置 `DEEPSEEK_API_KEY`（SenseNova）或 `FINHOT_LLM_API_KEY`（自定义端点）任一即开启。
 
 - **预筛控成本**：启发式分 ≥ 45 才送模型，每轮上限 15 条
 - **双次独立采样**：同一提示词两次调用（`temperature: 0.8`），两次都 ≥ `FINHOT_LLM_GATE`（默认 50）才入选；最终 `item.score = 平均分`，并保留两次原始分 `llmScores`
@@ -98,9 +98,20 @@ finhot-web 是集自动采集、AI 分析、数据质量控制与静态页面展
 |---|---|---|
 | `FINHOT_LLM_RL_THRESHOLD` | 12 | 窗口内429 次数达此值即熔断 |
 | `FINHOT_LLM_RL_WINDOW` | 30 | 滑动窗口容量 |
-| `FINHOT_LLM_STAGE_BUDGET_MS` | 480000 | 阶段总时限 |
+| `FINHOT_LLM_STAGE_BUDGET_MS` | 900000 | 阶段总时限（15 分钟） |
 | `FINHOT_LLM_MAX_ITEMS` | 120 | 单轮送模型上限 |
-| `FINHOT_LLM_CONCURRENCY` | 4 | 并发上限 |
+| `FINHOT_LLM_CONCURRENCY` | 6 | 并发上限 |
+| `FINHOT_LLM_STAGGER_MS` | 300 | 相邻两次请求派发的最小间隔，设 0 关闭错峰 |
+| `FINHOT_LLM_SENSENOVA_MODEL` | `sensenova-6.9-flash` | SenseNova 主模型 |
+| `FINHOT_LLM_SENSENOVA_FALLBACK_MODELS` | `deepseek-flash,sensenova-6.8-flash` | 备选模型，逗号分隔；设成空串=不要备选 |
+
+**为什么并发 6 必须配错峰。** 实测（2026-12-15，真实 10.5KB 打分提示词）：6 路齐发 1/6 直接 429
+`rps exhausted`，8 路 3/8 失败；派发错开 300ms 后 6 路全通过。并发上限管「同时在途多少」，
+错峰管「同一秒发出去几个」，两件事不能互相替代。错峰必须卡在**任务内部**——熔断或超时后
+剩下的条目直接返回，若先排队，120 条 × 300ms 就是白等半分钟。
+
+**为什么阶段时限从 8 分钟提到 15 分钟。** 120 条 × 2 次调用 = 240 次，单次实测 7–29s，
+并发 6 约需 13 分钟；8 分钟会让后半部分条目静默回退启发式分（表现为「模型分莫名变少」）。
 
 ### 备用渠道（多渠道链）
 
@@ -109,70 +120,29 @@ finhot-web 是集自动采集、AI 分析、数据质量控制与静态页面展
 | 顺序 | 渠道名 | 触发的环境变量 | 备注 |
 |---|---|---|---|
 | 1 | `custom` | `FINHOT_LLM_API_KEY` + `_BASE_URL` + `_MODEL` | 通用自定义端点（LongCat 等） |
-| 2 | `stepfun` | `STEPFUN_API_KEY` + `FINHOT_LLM_STEPFUN_BASE_URL` + `_MODEL` | 阶跃星辰 |
-| 3 | `sensenova` | `DEEPSEEK_API_KEY` | 免费端点，永远垫底 |
+| 2 | `sensenova` | `DEEPSEEK_API_KEY` | 主模型 `sensenova-6.9-flash` |
+| 3 | `sensenova:deepseek-flash` | 同上 | 备选模型，共用同一把 key |
+| 4 | `sensenova:sensenova-6.8-flash` | 同上 | 备选模型，共用同一把 key |
 
 未配置对应变量则该级自动跳过。全部为空时 `configured: false`，整个 LLM 阶段不运行。
 
-**熔断与渠道切换的语义边界**：熔断只管**当前渠道**。每家配额独立，
-换到下一级时必须清掉 guard，否则上一家的限流会把有独立额度的下一家一起误杀。
+**熔断与渠道切换的语义边界**：熔断只管**当前渠道**。换到下一级时必须清掉 guard，
+否则上一家的限流会把有独立额度的下一家一起误杀。
 
-#### StepFun 接入注意
+**SenseNova 的备选模型是按模型资源池算的**：实测 `deepseek-flash` 连续 429
+`resource pool instance rpm exhausted` 时，6.8 / 6.9 仍可正常调用，所以换模型有效。
+但它们共用同一个账号——账号级配额打满时换模型救不了，只能靠熔断早停。
+主模型与备选重名会自动去重，不会自己兜底自己。
 
-StepFun 有**两个端点，取决于 Key 类型**，代码不猜，整串由 `FINHOT_LLM_STEPFUN_BASE_URL` 提供：
-
-| Key 类型 | base_url |
-|---|---|
-| 按量付费 Key | `https://api.stepfun.com/v1` |
-| Step Plan 订阅 Key | `https://api.stepfun.com/step_plan/v1` |
+#### 自定义端点接入注意
 
 末段 `/chat/completions` **可以不写**，`parseEndpoint` 会自动补全（已写全的也不会重复追加）。
-只填到版本段即可，这是更不容易出错的写法。
+只填到版本段（如 `https://api.longcat.chat/openai/v1`）即可，这是更不容易出错的写法。
 
-推荐模型：`step-3.7-flash`（旗舰多模态推理）、`step-3.5-flash`（高速）。
-
-⚠️ **StepFun 主渠道时 `maxTokens` 自动放大到 16000**：step 系列会把 token 花在
-`reasoning_content` 上，`max_tokens` 给 800 会返回空 content、`finish_reason: length`。
-实测 16000 才稳且耗时反而更短。这是 `resolveLLMConfig` 按**渠道名**判定的（不按 baseUrl），
-避免没配 baseUrl 时判断失效。
-
-#### GitHub Actions 配置
-
-**推荐：一格一个 secret**（语义清晰，出错好定位）
-
-| Secret | 必填 | 示例 |
-|---|---|---|
-| `STEPFUN_API_KEY` | 是 | `sk-...` |
-| `STEPFUN_BASE_URL` | 是 | `https://api.stepfun.com/v1` |
-| `STEPFUN_MODEL` | 否 | `step-3.7-flash` |
-
-三个都是可选的：不配就退化成单渠道 SenseNova，管线照常跑。
-
-**也支持：一格塞三项**（`parseCombinedSecret` 会自动拆）
-
-GitHub secret 一格只能一个值，但 StepFun 要三项，很容易顺手全填进`STEPFUN_API_KEY`。
-代码会识别以下写法（大小写不敏感，`=`/`:`/纯分行均可）：
-
-```
-sk-xxxxx
-https://api.stepfun.com/step_plan/v1/chat/completions
-step-3.7-flash
-```
-
-```
-STEPFUN_API_KEY=sk-xxxxx
-STEPFUN_BASE_URL=https://api.stepfun.com/step_plan/v1/chat/completions
-STEPFUN_MODEL=step-3.7-flash
-```
-
-```
-api_key: sk-xxxxx
-base_url: https://api.stepfun.com/step_plan/v1/chat/completions
-model: step-3.7-flash
-```
-
-优先读独立 secret；两者都存在时独立 secret 覆盖组合值。超过三行会打告警
-（只识别前三行，不静默丢配置）。
+**StepFun（阶跃星辰）渠道已于 2026-12-15 移除。** 订阅到期后它仍会被排进渠道链首位，
+而 baseUrl / model 缺失时请求会打到 SenseNova 默认端点却带着 step 的模型名——
+实测让一轮 `full` 的 120 条打分全部失败。仓库里残留的 `STEPFUN_*` secret 不会再被读取
+（`tests/llm.test.js` 有断言锁住）。要恢复需同时补齐三项配置并在 `resolveLLMConfig` 里重新注册渠道。
 
 ### 校准与门槛
 
@@ -365,8 +335,9 @@ model: step-3.7-flash
 1. **不用 merge / rebase 处理竞态。** merge 需要共同祖先，而 `actions/checkout` 默认 `depth=1`，浅克隆下直接报 unrelated histories；rebase 遇到 `data.js` 这种整文件重写的产物，冲突只会更难收拾。我们提交的是「完整重新生成的数据」，不需要和上一版合并，所以正确做法是把提交挪到远端最新之上重新落一次。
 2. **挪提交必须用 `git reset --mixed`，不能用 `--soft`。** `--soft` 只移动 HEAD，index 还停在旧提交的树里——那棵树里没有「这轮运行期间别人新推的文件」，提交时就等于把它们删掉。本地复现时输出里明晃晃一行 `delete mode 100644 app.js`。
 3. **只对竞态重试。** 权限、仓库不存在、hook 拒绝这类失败重试没有意义，命中 `rejected|fetch first|non-fast-forward` 之外的关键词就立即报错退出，不把配置问题拖成 4 次无意义的重试。
+4. **推送目标是本次运行所在的分支，不是写死的 `main`。** 目标按 `CI_PUSH_BRANCH` > 当前分支 > `GITHUB_REF_NAME` 解析；`refs/pull/*` 与 `refs/tags/*` 直接拒绝。旧实现写死 `git push origin HEAD:main`，只要 workflow 跑在分支上（手动 dispatch 到实验分支等），这轮生成的数据就会直接盖到线上 `main`，分支隔离形同虚设。
 
-这些约束都有契约测试（`tests/ci-workflow.test.js`）锁着，包括「workflow 里不允许出现裸 `git push`」和「脚本必须是 LF 换行」。
+这些约束都有契约测试（`tests/ci-workflow.test.js`）锁着，包括「workflow 里不允许出现裸 `git push`」「脚本必须是 LF 换行」，以及一个真建裸远端跑一遍脚本的行为测试——在分支上运行时 `main` 的 sha 必须保持不变。
 
 > **改了 `update.yml` 之后，别只看 Actions 页面。** workflow 文件解析失败时**不会产生任何运行记录**，页面上一切照旧，但定时任务其实已经全停。唯一快的判据是调一次 `workflow_dispatch` 接口，返回 `204` 才算文件仍被 GitHub 正确解析；返回 `422`（`Workflow does not have 'workflow_dispatch' trigger`）就是文件坏了。2026-11-12 踩过一次：把某 step 的 `run` 从 block scalar 改成单行，值里带着 `chore: persist ...`，而 YAML 的 plain scalar 里「冒号 + 空格」是禁止的，整行被解析成映射，文件当场作废。这类错误正则抓不住，所以测试直接交给解析器。
 

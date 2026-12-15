@@ -75,6 +75,126 @@ assert.ok(
   'ci-push.sh 必须是 LF 换行，否则 CI 上 bash 无法执行'
 );
 
+// === 分支隔离 ===
+// 旧实现写死 `git push origin HEAD:main`：只要 workflow 跑在分支上（手动 dispatch
+// 到实验分支、往分支推代码触发的构建），这轮生成的数据就会被直接盖到 main，
+// 分支隔离形同虚设。目标分支必须来自「显式指定 > 当前分支」，绝不默认 main。
+// 判据只看可执行行：注释里要允许写明旧实现长什么样，否则注释一改就被迫改断言。
+const scriptCode = script
+  .split('\n')
+  .filter(line => !/^\s*#/.test(line))
+  .join('\n');
+
+assert.ok(
+  !/git push origin HEAD:main/.test(scriptCode),
+  '推送目标不能写死 main，否则分支上跑的 workflow 会覆盖线上数据'
+);
+assert.ok(
+  !/git fetch --depth=1 origin main\b/.test(scriptCode),
+  '竞态重试也必须 fetch 同一个目标分支，不能固定拉 main'
+);
+assert.ok(
+  /CI_PUSH_BRANCH/.test(scriptCode) && /git rev-parse --abbrev-ref HEAD/.test(scriptCode),
+  '目标分支必须支持显式指定（CI_PUSH_BRANCH），并默认取当前分支'
+);
+assert.ok(
+  /git push origin "HEAD:\$\{TARGET\}"/.test(scriptCode),
+  '推送必须指向解析出来的 TARGET'
+);
+assert.ok(
+  /git fetch --depth=1 origin "\$\{TARGET\}"/.test(scriptCode),
+  '重试必须 fetch 同一个 TARGET，否则会把提交挪到别的分支上'
+);
+assert.ok(
+  /refs\/pull\/\*/.test(scriptCode),
+  'PR / tag 引用不可写，必须直接拒绝而不是猜一个分支'
+);
+
+// 行为级回归：真的建一个裸远端跑一遍。只做静态断言挡不住「注释改了、命令没改」。
+const { spawnSync } = require('child_process');
+const os = require('os');
+
+function toolAvailable(cmd, args) {
+  const r = spawnSync(cmd, args, { encoding: 'utf8' });
+  return !r.error && r.status === 0;
+}
+
+if (toolAvailable('bash', ['-c', 'exit 0']) && toolAvailable('git', ['--version'])) {
+  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'finhot-ci-push-'));
+  const remote = path.join(tmp, 'remote.git');
+  const work = path.join(tmp, 'work');
+  const run = (cmd, args, cwd) => {
+    const r = spawnSync(cmd, args, { cwd, encoding: 'utf8' });
+    if (r.error) assert.fail(`${cmd} 无法执行：${r.error.message}`);
+    if (r.status !== 0) {
+      assert.fail(`${cmd} ${args.join(' ')} 失败：${(r.stderr || r.stdout || '').trim()}`);
+    }
+    return (r.stdout || '').trim();
+  };
+
+  try {
+    run('git', ['init', '--bare', '-b', 'main', remote], tmp);
+    run('git', ['init', '-b', 'main', work], tmp);
+    run('git', ['remote', 'add', 'origin', remote], work);
+    // 脚本自己会写 user.name/email，但签名与换行策略得先在仓库里关掉，
+    // 否则本机全局配置会让这次提交直接失败，测的就不是脚本本身了。
+    run('git', ['config', 'commit.gpgsign', 'false'], work);
+    run('git', ['config', 'core.autocrlf', 'false'], work);
+
+    // 夹具文件名刻意不用 data.js：post-check.js 靠扫描测试源码里的生成物特征
+    // 决定生成后复检范围，写了 data.js 会把本文件误判成「读生成物」，
+    // 连带把纯源码测试拉进每轮生成后的复检里。脚本对文件名没有任何假设。
+    fs.writeFileSync(path.join(work, 'payload.txt'), 'v1\n');
+    run('git', ['add', 'payload.txt'], work);
+    run('git', ['-c', 'user.name=t', '-c', 'user.email=t@example.com', 'commit', '-m', 'init'], work);
+    run('git', ['push', 'origin', 'main'], work);
+    const mainSha = run('git', ['rev-parse', 'HEAD'], work);
+
+    run('git', ['checkout', '-b', 'feature-x'], work);
+    fs.writeFileSync(path.join(work, 'payload.txt'), 'v2\n');
+
+    // 用仓库里的真实内容落一份 LF 副本再执行：本机 autocrlf 可能把工作区脚本
+    // 变成 CRLF，喂给 bash 会直接 `\r: command not found`，那是环境问题不是回归。
+    const scriptCopy = path.join(tmp, 'ci-push.sh');
+    fs.writeFileSync(scriptCopy, scriptBuf.toString('utf8').replace(/\r\n/g, '\n'));
+
+    const env = { ...process.env };
+    delete env.CI_PUSH_BRANCH;
+    delete env.GITHUB_REF;
+    delete env.GITHUB_REF_NAME;
+    const pushed = spawnSync('bash', [scriptCopy.replace(/\\/g, '/'), 'chore: test', 'payload.txt'], {
+      cwd: work,
+      encoding: 'utf8',
+      env,
+    });
+    assert.strictEqual(
+      pushed.status,
+      0,
+      `ci-push.sh 应推送成功：\n${pushed.stdout || ''}\n${pushed.stderr || ''}`
+    );
+
+    const refs = Object.fromEntries(
+      run('git', ['ls-remote', '--heads', 'origin'], work)
+        .split('\n')
+        .filter(Boolean)
+        .map(line => {
+          const [sha, ref] = line.split('\t');
+          return [ref.replace('refs/heads/', ''), sha];
+        })
+    );
+    assert.ok(refs['feature-x'], '生成数据必须推回当前分支 feature-x');
+    assert.strictEqual(
+      refs.main,
+      mainSha,
+      '分支上的运行绝不能改动 main（旧实现会把数据直接盖到 main）'
+    );
+  } finally {
+    fs.rmSync(tmp, { recursive: true, force: true });
+  }
+} else {
+  console.warn('跳过 ci-push.sh 行为测试：本机缺少 bash 或 git');
+}
+
 // 必须真解析 YAML，不能只看字符串。
 // 2026-11-12 把一处 run 从 block scalar 改成单行时写了
 //   run: bash scripts/ci-push.sh "chore: persist ..." data/alert-state.json

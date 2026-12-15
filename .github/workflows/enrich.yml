@@ -56,9 +56,9 @@ jobs:
         id: fetch
         env:
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
-          STEPFUN_API_KEY: ${{ secrets.STEPFUN_API_KEY }}
-          FINHOT_LLM_STEPFUN_BASE_URL: ${{ secrets.STEPFUN_BASE_URL }}
-          FINHOT_LLM_STEPFUN_MODEL: ${{ secrets.STEPFUN_MODEL }}
+          # 主模型显式写出来：模型名换过好几轮（deepseek-v4-flash 下线、deepseek-flash 持续 429），
+          # 藏在代码默认值里出问题最难查。备选模型链见 scripts/llm.js 的 SENSENOVA_FALLBACK_MODELS。
+          FINHOT_LLM_SENSENOVA_MODEL: sensenova-6.9-flash
           ZHIHU_API_TOKEN: ${{ secrets.ZHIHU_API_TOKEN }}
           FINHOT_ZHIHU_MAX_QUERIES: "40"
           FINHOT_ZHIHU_DAILY_BUDGET: "800"

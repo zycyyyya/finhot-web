@@ -1,9 +1,100 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-15T09:51:44.409Z",
+  "generatedAt": "2026-12-15T10:05:32.191Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
+    {
+      "eventId": "event_7a7892c47e84",
+      "clusterVersion": 2,
+      "title": "中国证监会就《证券市场内幕交易案件行政处罚实施规则（征求意见稿）》公开征求意见",
+      "firstSeenAt": "2026-12-11T09:37:26.720Z",
+      "lastSeenAt": "2026-12-15T10:05:32.191Z",
+      "latestItemPublishedAt": "2026-12-03T23:25:05.000Z",
+      "primaryItemId": "news_2dabaee88b4c",
+      "evidenceItemIds": [
+        "news_2dabaee88b4c",
+        "news_fc256a552c1e"
+      ],
+      "status": "developing",
+      "summary": "证监会就证券市场内幕交易案件行政处罚实施规则公开征求意见。",
+      "latestProgress": "同日证监会还就利用未公开信息交易案件行政处罚实施规则征求意见。"
+    },
+    {
+      "eventId": "event_296acd2143ce",
+      "clusterVersion": 2,
+      "title": "A股三大股指早盘齐跌，红利股活跃，科创50逆势拉升，机器人爆发，恒指、恒科指均跌超1%，科网股普跌",
+      "firstSeenAt": "2026-12-15T09:51:44.409Z",
+      "lastSeenAt": "2026-12-15T10:05:32.191Z",
+      "latestItemPublishedAt": "2026-12-15T08:34:28.000Z",
+      "primaryItemId": "news_8ce608438e99",
+      "evidenceItemIds": [
+        "news_8ce608438e99",
+        "news_15d1f71a9283",
+        "news_141a37541ace",
+        "news_96df039dd5f7"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_5dfc6f5d2bdd",
+      "clusterVersion": 2,
+      "title": "美元站上106关口创21个月新高！市场观望欧日英央行决议",
+      "firstSeenAt": "2026-12-15T09:51:44.409Z",
+      "lastSeenAt": "2026-12-15T10:05:32.191Z",
+      "latestItemPublishedAt": "2026-12-15T07:11:51.000Z",
+      "primaryItemId": "news_76d461424627",
+      "evidenceItemIds": [
+        "news_76d461424627",
+        "news_699756bafa17",
+        "news_3ec0c84e3b33",
+        "news_a964d498cd6b",
+        "news_7498a97d7c5a"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_b08feee93501",
+      "clusterVersion": 2,
+      "title": "近8万亿美元将交割！美股迎年内最后一个“四巫日”",
+      "firstSeenAt": "2026-12-15T09:51:44.409Z",
+      "lastSeenAt": "2026-12-15T10:05:32.191Z",
+      "latestItemPublishedAt": "2026-12-15T08:35:07.000Z",
+      "primaryItemId": "news_a2404c8c4355",
+      "evidenceItemIds": [
+        "news_818870baea32",
+        "news_dd2a77d76af7",
+        "news_4457e146bb2b",
+        "news_5924e8ba287d",
+        "news_65fa39e60940",
+        "news_a2404c8c4355",
+        "news_d8d1487c2f07"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_e18d06af4d92",
+      "clusterVersion": 2,
+      "title": "私募现身251只ETF前十大持有人名单，港股主题为何更受欢迎？",
+      "firstSeenAt": "2026-12-15T09:51:44.409Z",
+      "lastSeenAt": "2026-12-15T10:05:32.191Z",
+      "latestItemPublishedAt": "2026-12-14T13:32:12.000Z",
+      "primaryItemId": "news_563438e6dcf4",
+      "evidenceItemIds": [
+        "news_563438e6dcf4",
+        "news_e660b67e28cc",
+        "news_fd3b816060a3"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
     {
       "eventId": "event_f6ac94f0cb28",
       "clusterVersion": 2,
@@ -98,95 +189,6 @@
         "news_1d27331b2f95",
         "news_5d7fdce3467e",
         "news_686706a3b39d"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_7a7892c47e84",
-      "clusterVersion": 2,
-      "title": "中国证监会就《证券市场内幕交易案件行政处罚实施规则（征求意见稿）》公开征求意见",
-      "firstSeenAt": "2026-12-11T09:37:26.720Z",
-      "lastSeenAt": "2026-12-15T09:51:44.409Z",
-      "latestItemPublishedAt": "2026-12-03T23:25:05.000Z",
-      "primaryItemId": "news_2dabaee88b4c",
-      "evidenceItemIds": [
-        "news_2dabaee88b4c",
-        "news_fc256a552c1e"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_296acd2143ce",
-      "clusterVersion": 2,
-      "title": "A股三大股指早盘齐跌，红利股活跃，科创50逆势拉升，机器人爆发，恒指、恒科指均跌超1%，科网股普跌",
-      "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-15T09:51:44.409Z",
-      "latestItemPublishedAt": "2026-12-15T08:34:28.000Z",
-      "primaryItemId": "news_8ce608438e99",
-      "evidenceItemIds": [
-        "news_8ce608438e99",
-        "news_15d1f71a9283",
-        "news_141a37541ace",
-        "news_96df039dd5f7"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_5dfc6f5d2bdd",
-      "clusterVersion": 2,
-      "title": "美元站上106关口创21个月新高！市场观望欧日英央行决议",
-      "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-15T09:51:44.409Z",
-      "latestItemPublishedAt": "2026-12-15T07:11:51.000Z",
-      "primaryItemId": "news_76d461424627",
-      "evidenceItemIds": [
-        "news_76d461424627",
-        "news_699756bafa17",
-        "news_3ec0c84e3b33",
-        "news_a964d498cd6b",
-        "news_7498a97d7c5a"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_b08feee93501",
-      "clusterVersion": 2,
-      "title": "甲骨文财报提振，美股期指集体拉升，金银油价上涨，美元指数站上106关口，比特币击穿4.5万美元",
-      "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-15T09:51:44.409Z",
-      "latestItemPublishedAt": "2026-12-15T08:35:07.000Z",
-      "primaryItemId": "news_818870baea32",
-      "evidenceItemIds": [
-        "news_818870baea32",
-        "news_dd2a77d76af7",
-        "news_4457e146bb2b",
-        "news_5924e8ba287d",
-        "news_65fa39e60940"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_e18d06af4d92",
-      "clusterVersion": 2,
-      "title": "私募现身251只ETF前十大持有人名单，港股主题为何更受欢迎？",
-      "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-15T09:51:44.409Z",
-      "latestItemPublishedAt": "2026-12-14T13:32:12.000Z",
-      "primaryItemId": "news_563438e6dcf4",
-      "evidenceItemIds": [
-        "news_563438e6dcf4",
-        "news_e660b67e28cc",
-        "news_fd3b816060a3"
       ],
       "status": "developing",
       "summary": "",

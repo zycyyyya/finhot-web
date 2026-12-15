@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-15T10:08:54.008Z",
+  "generatedAt": "2026-12-15T19:30:45.152Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
@@ -9,7 +9,7 @@
       "clusterVersion": 2,
       "title": "中国证监会就《证券市场内幕交易案件行政处罚实施规则（征求意见稿）》公开征求意见",
       "firstSeenAt": "2026-12-11T09:37:26.720Z",
-      "lastSeenAt": "2026-12-15T10:08:54.008Z",
+      "lastSeenAt": "2026-12-15T19:30:45.152Z",
       "latestItemPublishedAt": "2026-12-03T23:25:05.000Z",
       "primaryItemId": "news_2dabaee88b4c",
       "evidenceItemIds": [
@@ -23,16 +23,17 @@
     {
       "eventId": "event_296acd2143ce",
       "clusterVersion": 2,
-      "title": "A股三大股指早盘齐跌，红利股活跃，科创50逆势拉升，机器人爆发，恒指、恒科指均跌超1%，科网股普跌",
+      "title": "大摩看A股：本轮低点或已过去，更可持续上涨需满足这两大条件",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-15T10:08:54.008Z",
-      "latestItemPublishedAt": "2026-12-15T08:34:28.000Z",
-      "primaryItemId": "news_8ce608438e99",
+      "lastSeenAt": "2026-12-15T19:30:45.152Z",
+      "latestItemPublishedAt": "2026-12-15T13:08:39.000Z",
+      "primaryItemId": "news_1f1541868e28",
       "evidenceItemIds": [
         "news_8ce608438e99",
         "news_15d1f71a9283",
         "news_141a37541ace",
-        "news_96df039dd5f7"
+        "news_96df039dd5f7",
+        "news_1f1541868e28"
       ],
       "status": "developing",
       "summary": "",
@@ -43,8 +44,8 @@
       "clusterVersion": 2,
       "title": "美元站上106关口创21个月新高！市场观望欧日英央行决议",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-15T10:08:54.008Z",
-      "latestItemPublishedAt": "2026-12-15T09:46:04.000Z",
+      "lastSeenAt": "2026-12-15T19:30:45.152Z",
+      "latestItemPublishedAt": "2026-12-15T13:07:43.000Z",
       "primaryItemId": "news_76d461424627",
       "evidenceItemIds": [
         "news_76d461424627",
@@ -52,7 +53,9 @@
         "news_3ec0c84e3b33",
         "news_a964d498cd6b",
         "news_7498a97d7c5a",
-        "news_4ce638eca17d"
+        "news_4ce638eca17d",
+        "news_05977c9c85da",
+        "news_48da08751832"
       ],
       "status": "developing",
       "summary": "",
@@ -63,8 +66,8 @@
       "clusterVersion": 2,
       "title": "近8万亿美元将交割！美股迎年内最后一个“四巫日”",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-15T10:08:54.008Z",
-      "latestItemPublishedAt": "2026-12-15T08:35:07.000Z",
+      "lastSeenAt": "2026-12-15T19:30:45.152Z",
+      "latestItemPublishedAt": "2026-12-15T18:17:09.000Z",
       "primaryItemId": "news_a2404c8c4355",
       "evidenceItemIds": [
         "news_818870baea32",
@@ -73,7 +76,10 @@
         "news_5924e8ba287d",
         "news_65fa39e60940",
         "news_a2404c8c4355",
-        "news_d8d1487c2f07"
+        "news_d8d1487c2f07",
+        "news_a62bb22cea06",
+        "news_e244ac3f3690",
+        "news_2584b992fe93"
       ],
       "status": "developing",
       "summary": "",
@@ -82,17 +88,20 @@
     {
       "eventId": "event_e18d06af4d92",
       "clusterVersion": 2,
-      "title": "港股收盘 | 三大指数集体调整 兆科眼科单日下挫近40%",
+      "title": "“趁市场恐慌抄底”！大空头Burry再度看多港股",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-15T10:08:54.008Z",
-      "latestItemPublishedAt": "2026-12-15T08:43:53.000Z",
-      "primaryItemId": "news_fbe9907ed300",
+      "lastSeenAt": "2026-12-15T19:30:45.152Z",
+      "latestItemPublishedAt": "2026-12-15T13:14:11.000Z",
+      "primaryItemId": "news_45ce7b5f5cfe",
       "evidenceItemIds": [
         "news_563438e6dcf4",
         "news_e660b67e28cc",
         "news_fd3b816060a3",
         "news_fbe9907ed300",
-        "news_14fee67d0ea8"
+        "news_14fee67d0ea8",
+        "news_45ce7b5f5cfe",
+        "news_d537856f5ddd",
+        "news_98ce6b3bc8aa"
       ],
       "status": "developing",
       "summary": "",
@@ -101,14 +110,79 @@
     {
       "eventId": "event_4f1fc562e89b",
       "clusterVersion": 2,
-      "title": "开山股份：拟8000万元—1.2亿元回购股份",
+      "title": "广田集团：拟6000万元—1.2亿元回购股份",
       "firstSeenAt": "2026-12-15T10:08:54.008Z",
-      "lastSeenAt": "2026-12-15T10:08:54.008Z",
-      "latestItemPublishedAt": "2026-12-15T10:06:26.000Z",
-      "primaryItemId": "news_1b5c0f1f39ee",
+      "lastSeenAt": "2026-12-15T19:30:45.152Z",
+      "latestItemPublishedAt": "2026-12-15T11:19:31.000Z",
+      "primaryItemId": "news_9ff347a777ef",
       "evidenceItemIds": [
         "news_1b5c0f1f39ee",
-        "news_b203caecf9fd"
+        "news_b203caecf9fd",
+        "news_9ff347a777ef"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_af14954dba79",
+      "clusterVersion": 2,
+      "title": "美联储威廉姆斯：需要通过继续加息来遏制通胀",
+      "firstSeenAt": "2026-12-15T19:30:45.152Z",
+      "lastSeenAt": "2026-12-15T19:30:45.152Z",
+      "latestItemPublishedAt": "2026-12-15T18:16:36.000Z",
+      "primaryItemId": "news_94c0a769282a",
+      "evidenceItemIds": [
+        "news_94c0a769282a",
+        "news_d6d23da9c872"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_e4d32cc9e77c",
+      "clusterVersion": 2,
+      "title": "OpenAI提议美国设联邦监管机构 最强AI系统须过“安全检查点”才能升级",
+      "firstSeenAt": "2026-12-15T19:30:45.152Z",
+      "lastSeenAt": "2026-12-15T19:30:45.152Z",
+      "latestItemPublishedAt": "2026-12-15T15:01:46.000Z",
+      "primaryItemId": "news_92dad7bdf2ad",
+      "evidenceItemIds": [
+        "news_92dad7bdf2ad",
+        "news_c35bdf09d4d3"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_7f8ff5c11f30",
+      "clusterVersion": 2,
+      "title": "大摩Wilson：美联储鹰派立场见顶，美股第二次抄底机会来了",
+      "firstSeenAt": "2026-12-15T19:30:45.152Z",
+      "lastSeenAt": "2026-12-15T19:30:45.152Z",
+      "latestItemPublishedAt": "2026-12-15T13:29:38.000Z",
+      "primaryItemId": "news_7ada683856da",
+      "evidenceItemIds": [
+        "news_7ada683856da",
+        "news_be3db164abc2"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_a5f7fa63f996",
+      "clusterVersion": 2,
+      "title": "沪市中期分红已派发超6380亿 四季度独揽超4100亿 还有超千亿元红包在路上",
+      "firstSeenAt": "2026-12-15T19:30:45.152Z",
+      "lastSeenAt": "2026-12-15T19:30:45.152Z",
+      "latestItemPublishedAt": "2026-12-15T12:20:09.000Z",
+      "primaryItemId": "news_e0d54d7cdf02",
+      "evidenceItemIds": [
+        "news_e0d54d7cdf02",
+        "news_447021a35212"
       ],
       "status": "developing",
       "summary": "",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-16T03:48:38.423Z",
+  "generatedAt": "2026-12-16T05:59:46.651Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
@@ -9,7 +9,7 @@
       "clusterVersion": 2,
       "title": "中国证监会就《证券市场内幕交易案件行政处罚实施规则（征求意见稿）》公开征求意见",
       "firstSeenAt": "2026-12-11T09:37:26.720Z",
-      "lastSeenAt": "2026-12-16T03:48:38.423Z",
+      "lastSeenAt": "2026-12-16T05:59:46.651Z",
       "latestItemPublishedAt": "2026-12-03T23:25:05.000Z",
       "primaryItemId": "news_2dabaee88b4c",
       "evidenceItemIds": [
@@ -25,8 +25,8 @@
       "clusterVersion": 2,
       "title": "大摩看A股：本轮低点或已过去，更可持续上涨需满足这两大条件",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-16T03:48:38.423Z",
-      "latestItemPublishedAt": "2026-12-15T23:33:38.000Z",
+      "lastSeenAt": "2026-12-16T05:59:46.651Z",
+      "latestItemPublishedAt": "2026-12-16T01:12:36.000Z",
       "primaryItemId": "news_1f1541868e28",
       "evidenceItemIds": [
         "news_8ce608438e99",
@@ -34,7 +34,8 @@
         "news_141a37541ace",
         "news_96df039dd5f7",
         "news_1f1541868e28",
-        "news_286aac5c8d7b"
+        "news_286aac5c8d7b",
+        "news_99e0a604b8b2"
       ],
       "status": "developing",
       "summary": "",
@@ -43,11 +44,11 @@
     {
       "eventId": "event_5dfc6f5d2bdd",
       "clusterVersion": 2,
-      "title": "全球央行黄金操作分化，谁还买，谁在卖？",
+      "title": "14天逆回购时隔3个月重启，央行跨年流动性“一放一收”如何理解？",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-16T03:48:38.423Z",
+      "lastSeenAt": "2026-12-16T05:59:46.651Z",
       "latestItemPublishedAt": "2026-12-15T15:45:11.000Z",
-      "primaryItemId": "news_05977c9c85da",
+      "primaryItemId": "news_48da08751832",
       "evidenceItemIds": [
         "news_76d461424627",
         "news_699756bafa17",
@@ -66,11 +67,11 @@
     {
       "eventId": "event_b08feee93501",
       "clusterVersion": 2,
-      "title": "近8万亿美元将交割！美股迎年内最后一个“四巫日”",
+      "title": "美股“全线溃败”：银行接棒科技下跌，道指跟着纳指转负",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-16T03:48:38.423Z",
-      "latestItemPublishedAt": "2026-12-16T00:38:19.000Z",
-      "primaryItemId": "news_a2404c8c4355",
+      "lastSeenAt": "2026-12-16T05:59:46.651Z",
+      "latestItemPublishedAt": "2026-12-16T03:03:53.000Z",
+      "primaryItemId": "news_f35375a0f1a1",
       "evidenceItemIds": [
         "news_818870baea32",
         "news_dd2a77d76af7",
@@ -86,7 +87,10 @@
         "news_e991d1ce879a",
         "news_94064aef5569",
         "news_f35375a0f1a1",
-        "news_c47139657451"
+        "news_c47139657451",
+        "news_5bf5a1981c33",
+        "news_42d49976679e",
+        "news_bbe29ea8ecf2"
       ],
       "status": "developing",
       "summary": "",
@@ -95,11 +99,11 @@
     {
       "eventId": "event_e18d06af4d92",
       "clusterVersion": 2,
-      "title": "港股异动 | 百威亚太(01876)跌近3% 大摩料公司中国市场销量持续受压 销量预测下调3%",
+      "title": "港股异动 | 中国神华(01088)再涨超2% 11月商品煤产量同比增长5.5% 机构指公司分红展望稳定",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-16T03:48:38.423Z",
+      "lastSeenAt": "2026-12-16T05:59:46.651Z",
       "latestItemPublishedAt": "2026-12-16T02:36:40.000Z",
-      "primaryItemId": "news_8dc3a73148b0",
+      "primaryItemId": "news_6c7531b6a3a4",
       "evidenceItemIds": [
         "news_563438e6dcf4",
         "news_e660b67e28cc",
@@ -114,7 +118,8 @@
         "news_8dc3a73148b0",
         "news_bbe6766c4cd9",
         "news_cc157d7d9af8",
-        "news_7eef866802e7"
+        "news_7eef866802e7",
+        "news_6c7531b6a3a4"
       ],
       "status": "developing",
       "summary": "",
@@ -125,14 +130,15 @@
       "clusterVersion": 2,
       "title": "明年连续加息只是基线，剩下的美联储只能祈祷",
       "firstSeenAt": "2026-12-15T19:30:45.152Z",
-      "lastSeenAt": "2026-12-16T03:48:38.423Z",
-      "latestItemPublishedAt": "2026-12-16T01:17:54.000Z",
+      "lastSeenAt": "2026-12-16T05:59:46.651Z",
+      "latestItemPublishedAt": "2026-12-16T04:03:36.000Z",
       "primaryItemId": "news_9d0898aac181",
       "evidenceItemIds": [
         "news_94c0a769282a",
         "news_d6d23da9c872",
         "news_3ca1db121ea3",
-        "news_9d0898aac181"
+        "news_9d0898aac181",
+        "news_56a3c7f2a31a"
       ],
       "status": "developing",
       "summary": "",
@@ -141,15 +147,79 @@
     {
       "eventId": "event_e4d32cc9e77c",
       "clusterVersion": 2,
-      "title": "OpenAI提议美国设联邦监管机构 最强AI系统须过“安全检查点”才能升级",
+      "title": "OpenAI奥特曼呼吁美国出台联邦层面AI监管",
       "firstSeenAt": "2026-12-15T19:30:45.152Z",
-      "lastSeenAt": "2026-12-16T03:48:38.423Z",
+      "lastSeenAt": "2026-12-16T05:59:46.651Z",
       "latestItemPublishedAt": "2026-12-15T23:52:42.000Z",
-      "primaryItemId": "news_92dad7bdf2ad",
+      "primaryItemId": "news_a13327f0de97",
       "evidenceItemIds": [
         "news_92dad7bdf2ad",
         "news_c35bdf09d4d3",
         "news_a13327f0de97"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_a5f7fa63f996",
+      "clusterVersion": 2,
+      "title": "沪市中期分红已派发超6380亿 四季度独揽超4100亿 还有超千亿元红包在路上",
+      "firstSeenAt": "2026-12-15T19:30:45.152Z",
+      "lastSeenAt": "2026-12-16T05:59:46.651Z",
+      "latestItemPublishedAt": "2026-12-15T12:20:09.000Z",
+      "primaryItemId": "news_e0d54d7cdf02",
+      "evidenceItemIds": [
+        "news_e0d54d7cdf02",
+        "news_447021a35212"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_92913443a7a5",
+      "clusterVersion": 2,
+      "title": "苹果首次在美国组装Mac mini，休斯敦工厂正式投产",
+      "firstSeenAt": "2026-12-16T00:22:35.621Z",
+      "lastSeenAt": "2026-12-16T05:59:46.651Z",
+      "latestItemPublishedAt": "2026-12-15T21:17:36.000Z",
+      "primaryItemId": "news_a8425e036680",
+      "evidenceItemIds": [
+        "news_a8425e036680",
+        "news_d3c9e76693a7"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_caa7693ceae7",
+      "clusterVersion": 2,
+      "title": "部分宽基ETF显著放量 中证500ETF嘉实（159922）成交额较上一日此时增近6倍",
+      "firstSeenAt": "2026-12-16T03:48:38.423Z",
+      "lastSeenAt": "2026-12-16T05:59:46.651Z",
+      "latestItemPublishedAt": "2026-12-16T02:36:09.000Z",
+      "primaryItemId": "news_0e57bc3b0352",
+      "evidenceItemIds": [
+        "news_0e57bc3b0352",
+        "news_10ae1c9f4aed"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_356b12e883d4",
+      "clusterVersion": 2,
+      "title": "郑栅洁：滚动实施制造业重点产业链高质量发展行动",
+      "firstSeenAt": "2026-12-16T05:59:46.651Z",
+      "lastSeenAt": "2026-12-16T05:59:46.651Z",
+      "latestItemPublishedAt": "2026-12-16T02:46:30.000Z",
+      "primaryItemId": "news_0fed52b09962",
+      "evidenceItemIds": [
+        "news_0fed52b09962",
+        "news_a5761ad15c87"
       ],
       "status": "developing",
       "summary": "",
@@ -166,54 +236,6 @@
       "evidenceItemIds": [
         "news_7ada683856da",
         "news_be3db164abc2"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_a5f7fa63f996",
-      "clusterVersion": 2,
-      "title": "沪市中期分红已派发超6380亿 四季度独揽超4100亿 还有超千亿元红包在路上",
-      "firstSeenAt": "2026-12-15T19:30:45.152Z",
-      "lastSeenAt": "2026-12-16T03:48:38.423Z",
-      "latestItemPublishedAt": "2026-12-15T12:20:09.000Z",
-      "primaryItemId": "news_e0d54d7cdf02",
-      "evidenceItemIds": [
-        "news_e0d54d7cdf02",
-        "news_447021a35212"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_92913443a7a5",
-      "clusterVersion": 2,
-      "title": "苹果首次在美国组装Mac mini，休斯敦工厂正式投产",
-      "firstSeenAt": "2026-12-16T00:22:35.621Z",
-      "lastSeenAt": "2026-12-16T03:48:38.423Z",
-      "latestItemPublishedAt": "2026-12-15T21:17:36.000Z",
-      "primaryItemId": "news_a8425e036680",
-      "evidenceItemIds": [
-        "news_a8425e036680",
-        "news_d3c9e76693a7"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_caa7693ceae7",
-      "clusterVersion": 2,
-      "title": "部分宽基ETF显著放量 中证500ETF嘉实（159922）成交额较上一日此时增近6倍",
-      "firstSeenAt": "2026-12-16T03:48:38.423Z",
-      "lastSeenAt": "2026-12-16T03:48:38.423Z",
-      "latestItemPublishedAt": "2026-12-16T02:36:09.000Z",
-      "primaryItemId": "news_0e57bc3b0352",
-      "evidenceItemIds": [
-        "news_0e57bc3b0352",
-        "news_10ae1c9f4aed"
       ],
       "status": "developing",
       "summary": "",

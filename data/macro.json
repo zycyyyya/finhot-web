@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-16T19:00:26.624Z",
+  "updatedAt": "2026-12-16T21:09:55.267Z",
   "note": "auto 指标由 scripts/macro.js 每日自动刷新；manual 指标为人工核实值，核实日期见 asOf。",
   "indicators": [
     {
@@ -56,21 +56,17 @@
     {
       "key": "us10y",
       "name": "美债 10年期",
-      "value": "4.84%",
-      "numericValue": 4.84,
-      "note": "较12月14日 4.86% 下降",
-      "direction": "down",
-      "asOf": "2026-12-15",
+      "value": "4.90%",
+      "numericValue": 4.9,
+      "note": "较12月15日 4.84% 上升",
+      "direction": "up",
+      "asOf": "2026-12-16",
       "source": "美国财政部",
       "mode": "auto",
-      "prevValue": "4.86%",
-      "prevNumericValue": 4.86,
-      "prevAsOf": "2026-12-14",
+      "prevValue": "4.84%",
+      "prevNumericValue": 4.84,
+      "prevAsOf": "2026-12-15",
       "series": [
-        {
-          "date": "2026-12-07",
-          "value": 5.01
-        },
         {
           "date": "2026-12-08",
           "value": 5.01
@@ -94,6 +90,10 @@
         {
           "date": "2026-12-15",
           "value": 4.84
+        },
+        {
+          "date": "2026-12-16",
+          "value": 4.9
         }
       ]
     },
@@ -155,8 +155,8 @@
     {
       "key": "gold",
       "name": "现货黄金",
-      "value": "$3,634",
-      "numericValue": 3634.050049,
+      "value": "$3,655",
+      "numericValue": 3654.669922,
       "note": "较12月15日 $3,713 下降",
       "direction": "down",
       "asOf": "2026-12-16",

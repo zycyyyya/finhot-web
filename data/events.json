@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-16T19:00:26.624Z",
+  "generatedAt": "2026-12-16T21:09:55.267Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
@@ -9,7 +9,7 @@
       "clusterVersion": 2,
       "title": "中国证监会就《证券市场内幕交易案件行政处罚实施规则（征求意见稿）》公开征求意见",
       "firstSeenAt": "2026-12-11T09:37:26.720Z",
-      "lastSeenAt": "2026-12-16T19:00:26.624Z",
+      "lastSeenAt": "2026-12-16T21:09:55.267Z",
       "latestItemPublishedAt": "2026-12-03T23:25:05.000Z",
       "primaryItemId": "news_2dabaee88b4c",
       "evidenceItemIds": [
@@ -25,7 +25,7 @@
       "clusterVersion": 2,
       "title": "大摩看A股：本轮低点或已过去，更可持续上涨需满足这两大条件",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-16T19:00:26.624Z",
+      "lastSeenAt": "2026-12-16T21:09:55.267Z",
       "latestItemPublishedAt": "2026-12-16T14:19:29.000Z",
       "primaryItemId": "news_1f1541868e28",
       "evidenceItemIds": [
@@ -50,7 +50,7 @@
       "clusterVersion": 2,
       "title": "格鲁吉亚央行将基准利率上调至8.5%",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-16T19:00:26.624Z",
+      "lastSeenAt": "2026-12-16T21:09:55.267Z",
       "latestItemPublishedAt": "2026-12-16T17:37:14.000Z",
       "primaryItemId": "news_dffe9d7d60a1",
       "evidenceItemIds": [
@@ -78,7 +78,7 @@
       "clusterVersion": 2,
       "title": "美股回调何时会演变成大跌？德银列出三种可能的导火索",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-16T19:00:26.624Z",
+      "lastSeenAt": "2026-12-16T21:09:55.267Z",
       "latestItemPublishedAt": "2026-12-16T13:23:05.000Z",
       "primaryItemId": "news_014113eae1bf",
       "evidenceItemIds": [
@@ -117,7 +117,7 @@
       "clusterVersion": 2,
       "title": "港股异动 | 中国神华(01088)再涨超2% 11月商品煤产量同比增长5.5% 机构指公司分红展望稳定",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-16T19:00:26.624Z",
+      "lastSeenAt": "2026-12-16T21:09:55.267Z",
       "latestItemPublishedAt": "2026-12-16T13:14:35.000Z",
       "primaryItemId": "news_6c7531b6a3a4",
       "evidenceItemIds": [
@@ -149,7 +149,7 @@
       "clusterVersion": 2,
       "title": "上交所最新发声：全力维护市场稳定运行，聚焦资本市场严监严管",
       "firstSeenAt": "2026-12-16T11:44:38.983Z",
-      "lastSeenAt": "2026-12-16T19:00:26.624Z",
+      "lastSeenAt": "2026-12-16T21:09:55.267Z",
       "latestItemPublishedAt": "2026-12-16T07:37:18.000Z",
       "primaryItemId": "news_d11f6b7118ce",
       "evidenceItemIds": [
@@ -159,6 +159,182 @@
       "status": "developing",
       "summary": "上交所发声，全力维护市场稳定运行，聚焦资本市场严监严管",
       "latestProgress": "最新报道显示，上交所强调严监严管，全力维护市场稳定运行"
+    },
+    {
+      "eventId": "event_45c74b5e77c1",
+      "clusterVersion": 2,
+      "title": "财联社12月16日电，现货黄金日内跌幅扩大至2%，报3629.32美元/盎司。",
+      "firstSeenAt": "2026-12-16T11:59:56.511Z",
+      "lastSeenAt": "2026-12-16T21:09:55.267Z",
+      "latestItemPublishedAt": "2026-12-16T13:31:53.000Z",
+      "primaryItemId": "news_125b75cfe90c",
+      "evidenceItemIds": [
+        "news_4c8d07b8d9b7",
+        "news_3942ff3746ca",
+        "news_5fb97d2ed0c0",
+        "news_125b75cfe90c"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_8d08f5ed07d5",
+      "clusterVersion": 2,
+      "title": "WTO审议美国贸易政策：关税成为核心工具，贸易逆差扩大",
+      "firstSeenAt": "2026-12-16T15:24:54.845Z",
+      "lastSeenAt": "2026-12-16T21:09:55.267Z",
+      "latestItemPublishedAt": "2026-12-16T19:22:54.000Z",
+      "primaryItemId": "news_8e5f61788300",
+      "evidenceItemIds": [
+        "news_8e5f61788300",
+        "news_a81843e03740",
+        "news_473ac341f4e1"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_2cf05b913cd5",
+      "clusterVersion": 2,
+      "title": "美国杠杆贷款市场分化：弱资质企业折价融资，热门并购贷却能压低利率",
+      "firstSeenAt": "2026-12-16T15:24:54.845Z",
+      "lastSeenAt": "2026-12-16T21:09:55.267Z",
+      "latestItemPublishedAt": "2026-12-16T15:50:39.000Z",
+      "primaryItemId": "news_5337486d9b5a",
+      "evidenceItemIds": [
+        "news_1f0380d956d4",
+        "news_79b6023a56da",
+        "news_5337486d9b5a"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_77e9d2b2f280",
+      "clusterVersion": 2,
+      "title": "水滴保独家上线全家保一张保单最多保9人",
+      "firstSeenAt": "2026-12-16T15:24:54.845Z",
+      "lastSeenAt": "2026-12-16T21:09:55.267Z",
+      "latestItemPublishedAt": "2026-12-16T13:42:00.000Z",
+      "primaryItemId": "news_dc153f27d2c8",
+      "evidenceItemIds": [
+        "news_dc153f27d2c8",
+        "news_4caf273cf191"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_e4d32cc9e77c",
+      "clusterVersion": 2,
+      "title": "财联社12月17日电，法院文件显示，谷歌将支付10亿美元罚款，并在与美国联邦贸易委员会的和解中向学校和家长提供人工智能控",
+      "firstSeenAt": "2026-12-15T19:30:45.152Z",
+      "lastSeenAt": "2026-12-16T21:09:55.267Z",
+      "latestItemPublishedAt": "2026-12-16T17:33:41.000Z",
+      "primaryItemId": "news_26586e11ef30",
+      "evidenceItemIds": [
+        "news_92dad7bdf2ad",
+        "news_c35bdf09d4d3",
+        "news_a13327f0de97",
+        "news_26586e11ef30",
+        "news_8496edddd65f",
+        "news_62c2bc7da5e3"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_174bb43fbe45",
+      "clusterVersion": 2,
+      "title": "谷歌推出网络安全模型Gemini Titanium",
+      "firstSeenAt": "2026-12-16T19:00:26.624Z",
+      "lastSeenAt": "2026-12-16T21:09:55.267Z",
+      "latestItemPublishedAt": "2026-12-16T18:34:22.000Z",
+      "primaryItemId": "news_3058be78c502",
+      "evidenceItemIds": [
+        "news_3058be78c502",
+        "news_019d75c00458"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_f4a0fed00f7d",
+      "clusterVersion": 2,
+      "title": "据悉摩根大通、美国银行将为日本出资的纽约芯片工厂提供合计210亿美元融资",
+      "firstSeenAt": "2026-12-16T19:00:26.624Z",
+      "lastSeenAt": "2026-12-16T21:09:55.267Z",
+      "latestItemPublishedAt": "2026-12-16T17:12:17.000Z",
+      "primaryItemId": "news_2f095b426cc7",
+      "evidenceItemIds": [
+        "news_2f095b426cc7",
+        "news_6e4cc8d30349",
+        "news_de33bb9f3cfa"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_9f0bb4e8b318",
+      "clusterVersion": 2,
+      "title": "欧洲主要股指集体收跌 德国DAX30指数跌1.28%",
+      "firstSeenAt": "2026-12-16T19:00:26.624Z",
+      "lastSeenAt": "2026-12-16T21:09:55.267Z",
+      "latestItemPublishedAt": "2026-12-16T16:45:26.000Z",
+      "primaryItemId": "news_3d9717322c20",
+      "evidenceItemIds": [
+        "news_3d9717322c20",
+        "news_414e46ca15e0"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_af14954dba79",
+      "clusterVersion": 2,
+      "title": "加拿大国债收益率上涨，美联储加息预期升温，资金流入股市",
+      "firstSeenAt": "2026-12-15T19:30:45.152Z",
+      "lastSeenAt": "2026-12-16T21:09:55.267Z",
+      "latestItemPublishedAt": "2026-12-16T11:37:03.000Z",
+      "primaryItemId": "news_dbf36da4d8c5",
+      "evidenceItemIds": [
+        "news_94c0a769282a",
+        "news_d6d23da9c872",
+        "news_3ca1db121ea3",
+        "news_9d0898aac181",
+        "news_56a3c7f2a31a",
+        "news_64dc5e573917",
+        "news_88f61ce158af",
+        "news_be3db164abc2",
+        "news_dbf36da4d8c5"
+      ],
+      "status": "developing",
+      "summary": "美联储三把手转鹰，高盛将本轮最后一次加息预期提前至明年1月",
+      "latestProgress": "高盛预计美联储将于2027年1月加息25个基点"
+    },
+    {
+      "eventId": "event_da63b387034a",
+      "clusterVersion": 2,
+      "title": "财联社12月17日电，周三（12月16日），美联储隔夜逆回购协议（RRP）使用规模为98.71亿美元。",
+      "firstSeenAt": "2026-12-16T21:09:55.267Z",
+      "lastSeenAt": "2026-12-16T21:09:55.267Z",
+      "latestItemPublishedAt": "2026-12-16T18:16:43.000Z",
+      "primaryItemId": "news_693c4ddcb333",
+      "evidenceItemIds": [
+        "news_693c4ddcb333",
+        "news_a57611bcbb2f"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
     },
     {
       "eventId": "event_1ec65bae940a",
@@ -209,162 +385,6 @@
       "status": "developing",
       "summary": "",
       "latestProgress": ""
-    },
-    {
-      "eventId": "event_45c74b5e77c1",
-      "clusterVersion": 2,
-      "title": "财联社12月16日电，纽约期银跌破42美元/盎司，日内跌3.09%。",
-      "firstSeenAt": "2026-12-16T11:59:56.511Z",
-      "lastSeenAt": "2026-12-16T19:00:26.624Z",
-      "latestItemPublishedAt": "2026-12-16T10:29:32.000Z",
-      "primaryItemId": "news_4c8d07b8d9b7",
-      "evidenceItemIds": [
-        "news_4c8d07b8d9b7",
-        "news_3942ff3746ca",
-        "news_5fb97d2ed0c0",
-        "news_125b75cfe90c"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_8d08f5ed07d5",
-      "clusterVersion": 2,
-      "title": "WTO审议美国贸易政策：关税成为核心工具，贸易逆差扩大",
-      "firstSeenAt": "2026-12-16T15:24:54.845Z",
-      "lastSeenAt": "2026-12-16T19:00:26.624Z",
-      "latestItemPublishedAt": "2026-12-16T11:39:02.000Z",
-      "primaryItemId": "news_8e5f61788300",
-      "evidenceItemIds": [
-        "news_8e5f61788300",
-        "news_a81843e03740"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_2cf05b913cd5",
-      "clusterVersion": 2,
-      "title": "美国杠杆贷款市场分化：弱资质企业折价融资，热门并购贷却能压低利率",
-      "firstSeenAt": "2026-12-16T15:24:54.845Z",
-      "lastSeenAt": "2026-12-16T19:00:26.624Z",
-      "latestItemPublishedAt": "2026-12-16T15:50:39.000Z",
-      "primaryItemId": "news_5337486d9b5a",
-      "evidenceItemIds": [
-        "news_1f0380d956d4",
-        "news_79b6023a56da",
-        "news_5337486d9b5a"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_77e9d2b2f280",
-      "clusterVersion": 2,
-      "title": "水滴保独家上线全家保一张保单最多保9人",
-      "firstSeenAt": "2026-12-16T15:24:54.845Z",
-      "lastSeenAt": "2026-12-16T19:00:26.624Z",
-      "latestItemPublishedAt": "2026-12-16T13:42:00.000Z",
-      "primaryItemId": "news_dc153f27d2c8",
-      "evidenceItemIds": [
-        "news_dc153f27d2c8",
-        "news_4caf273cf191"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_e4d32cc9e77c",
-      "clusterVersion": 2,
-      "title": "财联社12月17日电，法院文件显示，谷歌将支付10亿美元罚款，并在与美国联邦贸易委员会的和解中向学校和家长提供人工智能控",
-      "firstSeenAt": "2026-12-15T19:30:45.152Z",
-      "lastSeenAt": "2026-12-16T19:00:26.624Z",
-      "latestItemPublishedAt": "2026-12-16T17:33:41.000Z",
-      "primaryItemId": "news_26586e11ef30",
-      "evidenceItemIds": [
-        "news_92dad7bdf2ad",
-        "news_c35bdf09d4d3",
-        "news_a13327f0de97",
-        "news_26586e11ef30",
-        "news_8496edddd65f",
-        "news_62c2bc7da5e3"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_174bb43fbe45",
-      "clusterVersion": 2,
-      "title": "谷歌推出网络安全模型Gemini Titanium",
-      "firstSeenAt": "2026-12-16T19:00:26.624Z",
-      "lastSeenAt": "2026-12-16T19:00:26.624Z",
-      "latestItemPublishedAt": "2026-12-16T16:03:24.000Z",
-      "primaryItemId": "news_3058be78c502",
-      "evidenceItemIds": [
-        "news_3058be78c502",
-        "news_019d75c00458"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_f4a0fed00f7d",
-      "clusterVersion": 2,
-      "title": "据悉摩根大通、美国银行将为日本出资的纽约芯片工厂提供合计210亿美元融资",
-      "firstSeenAt": "2026-12-16T19:00:26.624Z",
-      "lastSeenAt": "2026-12-16T19:00:26.624Z",
-      "latestItemPublishedAt": "2026-12-16T17:12:17.000Z",
-      "primaryItemId": "news_2f095b426cc7",
-      "evidenceItemIds": [
-        "news_2f095b426cc7",
-        "news_6e4cc8d30349",
-        "news_de33bb9f3cfa"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_9f0bb4e8b318",
-      "clusterVersion": 2,
-      "title": "欧洲主要股指集体收跌 德国DAX30指数跌1.28%",
-      "firstSeenAt": "2026-12-16T19:00:26.624Z",
-      "lastSeenAt": "2026-12-16T19:00:26.624Z",
-      "latestItemPublishedAt": "2026-12-16T16:45:26.000Z",
-      "primaryItemId": "news_3d9717322c20",
-      "evidenceItemIds": [
-        "news_3d9717322c20",
-        "news_414e46ca15e0"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_af14954dba79",
-      "clusterVersion": 2,
-      "title": "美联储“三把手”转鹰后，高盛把本轮最后一次加息预期提前至明年1月",
-      "firstSeenAt": "2026-12-15T19:30:45.152Z",
-      "lastSeenAt": "2026-12-16T15:24:54.845Z",
-      "latestItemPublishedAt": "2026-12-16T09:24:17.000Z",
-      "primaryItemId": "news_64dc5e573917",
-      "evidenceItemIds": [
-        "news_94c0a769282a",
-        "news_d6d23da9c872",
-        "news_3ca1db121ea3",
-        "news_9d0898aac181",
-        "news_56a3c7f2a31a",
-        "news_64dc5e573917"
-      ],
-      "status": "developing",
-      "summary": "美联储三把手转鹰，高盛将本轮最后一次加息预期提前至明年1月",
-      "latestProgress": "高盛预计美联储将于2027年1月加息25个基点"
     },
     {
       "eventId": "event_356b12e883d4",

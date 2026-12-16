@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-16T11:59:56.511Z",
+  "generatedAt": "2026-12-16T15:24:54.845Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
@@ -9,7 +9,7 @@
       "clusterVersion": 2,
       "title": "中国证监会就《证券市场内幕交易案件行政处罚实施规则（征求意见稿）》公开征求意见",
       "firstSeenAt": "2026-12-11T09:37:26.720Z",
-      "lastSeenAt": "2026-12-16T11:59:56.511Z",
+      "lastSeenAt": "2026-12-16T15:24:54.845Z",
       "latestItemPublishedAt": "2026-12-03T23:25:05.000Z",
       "primaryItemId": "news_2dabaee88b4c",
       "evidenceItemIds": [
@@ -25,8 +25,8 @@
       "clusterVersion": 2,
       "title": "大摩看A股：本轮低点或已过去，更可持续上涨需满足这两大条件",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-16T11:59:56.511Z",
-      "latestItemPublishedAt": "2026-12-16T08:16:34.000Z",
+      "lastSeenAt": "2026-12-16T15:24:54.845Z",
+      "latestItemPublishedAt": "2026-12-16T14:19:29.000Z",
       "primaryItemId": "news_1f1541868e28",
       "evidenceItemIds": [
         "news_8ce608438e99",
@@ -36,7 +36,10 @@
         "news_1f1541868e28",
         "news_286aac5c8d7b",
         "news_99e0a604b8b2",
-        "news_d0a120b7095e"
+        "news_d0a120b7095e",
+        "news_255e4374a861",
+        "news_5ceebe5e225f",
+        "news_d1470ec62489"
       ],
       "status": "developing",
       "summary": "大摩认为A股本轮低点或已过去，但更可持续的上涨需满足两大条件。",
@@ -47,7 +50,7 @@
       "clusterVersion": 2,
       "title": "格鲁吉亚央行将基准利率上调至8.5%",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-16T11:59:56.511Z",
+      "lastSeenAt": "2026-12-16T15:24:54.845Z",
       "latestItemPublishedAt": "2026-12-16T00:44:47.000Z",
       "primaryItemId": "news_dffe9d7d60a1",
       "evidenceItemIds": [
@@ -71,11 +74,11 @@
     {
       "eventId": "event_b08feee93501",
       "clusterVersion": 2,
-      "title": "Anthropic美股夜盘领涨AI股票，社媒热议潜在新模型Fable Next",
+      "title": "流动性收缩向全球传导，美股AI信仰遭遇加息现实",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-16T11:59:56.511Z",
-      "latestItemPublishedAt": "2026-12-16T06:02:24.000Z",
-      "primaryItemId": "news_0cbae8767ae1",
+      "lastSeenAt": "2026-12-16T15:24:54.845Z",
+      "latestItemPublishedAt": "2026-12-16T13:23:05.000Z",
+      "primaryItemId": "news_ce29fcd7f310",
       "evidenceItemIds": [
         "news_818870baea32",
         "news_dd2a77d76af7",
@@ -98,7 +101,9 @@
         "news_e3c751e75350",
         "news_0cbae8767ae1",
         "news_4b771970e9ef",
-        "news_251bc60e39a5"
+        "news_251bc60e39a5",
+        "news_ce29fcd7f310",
+        "news_dbfe973ae515"
       ],
       "status": "developing",
       "summary": "Anthropic夜盘领涨AI股，社媒热议潜在新模型Fable Next",
@@ -109,8 +114,8 @@
       "clusterVersion": 2,
       "title": "港股异动 | 中国神华(01088)再涨超2% 11月商品煤产量同比增长5.5% 机构指公司分红展望稳定",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-16T11:59:56.511Z",
-      "latestItemPublishedAt": "2026-12-16T08:44:45.000Z",
+      "lastSeenAt": "2026-12-16T15:24:54.845Z",
+      "latestItemPublishedAt": "2026-12-16T13:14:35.000Z",
       "primaryItemId": "news_6c7531b6a3a4",
       "evidenceItemIds": [
         "news_563438e6dcf4",
@@ -128,7 +133,9 @@
         "news_cc157d7d9af8",
         "news_7eef866802e7",
         "news_6c7531b6a3a4",
-        "news_7e5bc1c647fd"
+        "news_7e5bc1c647fd",
+        "news_4ea0b7e30244",
+        "news_c882c15fe8a0"
       ],
       "status": "developing",
       "summary": "中国神华再涨超2%，11月商品煤产量同比增长5.5%，机构指其分红展望稳定。",
@@ -139,7 +146,7 @@
       "clusterVersion": 2,
       "title": "美联储“三把手”转鹰后，高盛把本轮最后一次加息预期提前至明年1月",
       "firstSeenAt": "2026-12-15T19:30:45.152Z",
-      "lastSeenAt": "2026-12-16T11:59:56.511Z",
+      "lastSeenAt": "2026-12-16T15:24:54.845Z",
       "latestItemPublishedAt": "2026-12-16T09:24:17.000Z",
       "primaryItemId": "news_64dc5e573917",
       "evidenceItemIds": [
@@ -159,7 +166,7 @@
       "clusterVersion": 2,
       "title": "郑栅洁：滚动实施制造业重点产业链高质量发展行动 补强产业链薄弱环节",
       "firstSeenAt": "2026-12-16T05:59:46.651Z",
-      "lastSeenAt": "2026-12-16T11:59:56.511Z",
+      "lastSeenAt": "2026-12-16T15:24:54.845Z",
       "latestItemPublishedAt": "2026-12-16T02:46:30.000Z",
       "primaryItemId": "news_0fed52b09962",
       "evidenceItemIds": [
@@ -175,7 +182,7 @@
       "clusterVersion": 2,
       "title": "美股重演2018年圣诞暴跌？摩根大通警告：美联储“救市底线”抬高 ，坚定做多美元",
       "firstSeenAt": "2026-12-15T19:30:45.152Z",
-      "lastSeenAt": "2026-12-16T11:59:56.511Z",
+      "lastSeenAt": "2026-12-16T15:24:54.845Z",
       "latestItemPublishedAt": "2026-12-16T08:04:39.000Z",
       "primaryItemId": "news_2337fc35fea3",
       "evidenceItemIds": [
@@ -192,7 +199,7 @@
       "clusterVersion": 2,
       "title": "上交所最新发声：全力维护市场稳定运行，聚焦资本市场严监严管",
       "firstSeenAt": "2026-12-16T11:44:38.983Z",
-      "lastSeenAt": "2026-12-16T11:59:56.511Z",
+      "lastSeenAt": "2026-12-16T15:24:54.845Z",
       "latestItemPublishedAt": "2026-12-16T07:37:18.000Z",
       "primaryItemId": "news_d11f6b7118ce",
       "evidenceItemIds": [
@@ -208,7 +215,7 @@
       "clusterVersion": 2,
       "title": "特朗普：美国愿向中国出口更多芯片",
       "firstSeenAt": "2026-12-16T11:44:38.983Z",
-      "lastSeenAt": "2026-12-16T11:59:56.511Z",
+      "lastSeenAt": "2026-12-16T15:24:54.845Z",
       "latestItemPublishedAt": "2026-12-16T06:08:53.000Z",
       "primaryItemId": "news_d891fecb9330",
       "evidenceItemIds": [
@@ -224,7 +231,7 @@
       "clusterVersion": 2,
       "title": "南向资金今日净买入约65亿港元 盈富基金获买入居前",
       "firstSeenAt": "2026-12-16T11:44:38.983Z",
-      "lastSeenAt": "2026-12-16T11:59:56.511Z",
+      "lastSeenAt": "2026-12-16T15:24:54.845Z",
       "latestItemPublishedAt": "2026-12-16T09:40:19.000Z",
       "primaryItemId": "news_3d8ade16d028",
       "evidenceItemIds": [
@@ -240,7 +247,7 @@
       "clusterVersion": 2,
       "title": "财联社12月16日电，纳斯达克100ETF大成(159513)将于2026年12月17日开市起停牌，自2026年12月1",
       "firstSeenAt": "2026-12-16T11:44:38.983Z",
-      "lastSeenAt": "2026-12-16T11:59:56.511Z",
+      "lastSeenAt": "2026-12-16T15:24:54.845Z",
       "latestItemPublishedAt": "2026-12-16T09:18:37.000Z",
       "primaryItemId": "news_86badb1c1e16",
       "evidenceItemIds": [
@@ -257,7 +264,7 @@
       "clusterVersion": 2,
       "title": "京仪装备(688652.SH)：科创半导体ETF华夏持股比例增至5%",
       "firstSeenAt": "2026-12-16T11:44:38.983Z",
-      "lastSeenAt": "2026-12-16T11:59:56.511Z",
+      "lastSeenAt": "2026-12-16T15:24:54.845Z",
       "latestItemPublishedAt": "2026-12-16T10:41:37.000Z",
       "primaryItemId": "news_34e4a2748744",
       "evidenceItemIds": [
@@ -274,7 +281,7 @@
       "clusterVersion": 2,
       "title": "财政部：2026年贴现（八十期）国债实际发行550亿元 发行收益率1.02%",
       "firstSeenAt": "2026-12-16T11:59:56.511Z",
-      "lastSeenAt": "2026-12-16T11:59:56.511Z",
+      "lastSeenAt": "2026-12-16T15:24:54.845Z",
       "latestItemPublishedAt": "2026-12-16T10:45:12.000Z",
       "primaryItemId": "news_e1dc223f4fc2",
       "evidenceItemIds": [
@@ -291,13 +298,62 @@
       "clusterVersion": 2,
       "title": "财联社12月16日电，纽约期银跌破42美元/盎司，日内跌3.09%。",
       "firstSeenAt": "2026-12-16T11:59:56.511Z",
-      "lastSeenAt": "2026-12-16T11:59:56.511Z",
+      "lastSeenAt": "2026-12-16T15:24:54.845Z",
       "latestItemPublishedAt": "2026-12-16T10:29:32.000Z",
       "primaryItemId": "news_4c8d07b8d9b7",
       "evidenceItemIds": [
         "news_4c8d07b8d9b7",
         "news_3942ff3746ca",
-        "news_5fb97d2ed0c0"
+        "news_5fb97d2ed0c0",
+        "news_125b75cfe90c"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_8d08f5ed07d5",
+      "clusterVersion": 2,
+      "title": "WTO审议美国贸易政策：关税成为核心工具，贸易逆差扩大",
+      "firstSeenAt": "2026-12-16T15:24:54.845Z",
+      "lastSeenAt": "2026-12-16T15:24:54.845Z",
+      "latestItemPublishedAt": "2026-12-16T11:39:02.000Z",
+      "primaryItemId": "news_8e5f61788300",
+      "evidenceItemIds": [
+        "news_8e5f61788300",
+        "news_a81843e03740"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_2cf05b913cd5",
+      "clusterVersion": 2,
+      "title": "7%利率冰封美国楼市：美地产市场是否已摇摇欲坠？",
+      "firstSeenAt": "2026-12-16T15:24:54.845Z",
+      "lastSeenAt": "2026-12-16T15:24:54.845Z",
+      "latestItemPublishedAt": "2026-12-16T13:40:22.000Z",
+      "primaryItemId": "news_1f0380d956d4",
+      "evidenceItemIds": [
+        "news_1f0380d956d4",
+        "news_79b6023a56da"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_77e9d2b2f280",
+      "clusterVersion": 2,
+      "title": "水滴保独家上线全家保一张保单最多保9人",
+      "firstSeenAt": "2026-12-16T15:24:54.845Z",
+      "lastSeenAt": "2026-12-16T15:24:54.845Z",
+      "latestItemPublishedAt": "2026-12-16T13:42:00.000Z",
+      "primaryItemId": "news_dc153f27d2c8",
+      "evidenceItemIds": [
+        "news_dc153f27d2c8",
+        "news_4caf273cf191"
       ],
       "status": "developing",
       "summary": "",

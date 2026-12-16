@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-16T15:24:54.845Z",
+  "generatedAt": "2026-12-16T19:00:26.624Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
@@ -9,7 +9,7 @@
       "clusterVersion": 2,
       "title": "中国证监会就《证券市场内幕交易案件行政处罚实施规则（征求意见稿）》公开征求意见",
       "firstSeenAt": "2026-12-11T09:37:26.720Z",
-      "lastSeenAt": "2026-12-16T15:24:54.845Z",
+      "lastSeenAt": "2026-12-16T19:00:26.624Z",
       "latestItemPublishedAt": "2026-12-03T23:25:05.000Z",
       "primaryItemId": "news_2dabaee88b4c",
       "evidenceItemIds": [
@@ -25,7 +25,7 @@
       "clusterVersion": 2,
       "title": "大摩看A股：本轮低点或已过去，更可持续上涨需满足这两大条件",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-16T15:24:54.845Z",
+      "lastSeenAt": "2026-12-16T19:00:26.624Z",
       "latestItemPublishedAt": "2026-12-16T14:19:29.000Z",
       "primaryItemId": "news_1f1541868e28",
       "evidenceItemIds": [
@@ -50,8 +50,8 @@
       "clusterVersion": 2,
       "title": "格鲁吉亚央行将基准利率上调至8.5%",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-16T15:24:54.845Z",
-      "latestItemPublishedAt": "2026-12-16T00:44:47.000Z",
+      "lastSeenAt": "2026-12-16T19:00:26.624Z",
+      "latestItemPublishedAt": "2026-12-16T17:37:14.000Z",
       "primaryItemId": "news_dffe9d7d60a1",
       "evidenceItemIds": [
         "news_76d461424627",
@@ -65,7 +65,9 @@
         "news_a25b65d6c884",
         "news_dffe9d7d60a1",
         "news_a79adc3607a8",
-        "news_89dabc9aaa3e"
+        "news_89dabc9aaa3e",
+        "news_ad2c48381fda",
+        "news_2511398f9e89"
       ],
       "status": "developing",
       "summary": "格鲁吉亚央行宣布将基准利率上调至8.5%，以应对通胀压力。",
@@ -74,11 +76,11 @@
     {
       "eventId": "event_b08feee93501",
       "clusterVersion": 2,
-      "title": "流动性收缩向全球传导，美股AI信仰遭遇加息现实",
+      "title": "美股回调何时会演变成大跌？德银列出三种可能的导火索",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-16T15:24:54.845Z",
+      "lastSeenAt": "2026-12-16T19:00:26.624Z",
       "latestItemPublishedAt": "2026-12-16T13:23:05.000Z",
-      "primaryItemId": "news_ce29fcd7f310",
+      "primaryItemId": "news_014113eae1bf",
       "evidenceItemIds": [
         "news_818870baea32",
         "news_dd2a77d76af7",
@@ -103,7 +105,8 @@
         "news_4b771970e9ef",
         "news_251bc60e39a5",
         "news_ce29fcd7f310",
-        "news_dbfe973ae515"
+        "news_dbfe973ae515",
+        "news_014113eae1bf"
       ],
       "status": "developing",
       "summary": "Anthropic夜盘领涨AI股，社媒热议潜在新模型Fable Next",
@@ -114,7 +117,7 @@
       "clusterVersion": 2,
       "title": "港股异动 | 中国神华(01088)再涨超2% 11月商品煤产量同比增长5.5% 机构指公司分红展望稳定",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-16T15:24:54.845Z",
+      "lastSeenAt": "2026-12-16T19:00:26.624Z",
       "latestItemPublishedAt": "2026-12-16T13:14:35.000Z",
       "primaryItemId": "news_6c7531b6a3a4",
       "evidenceItemIds": [
@@ -140,6 +143,208 @@
       "status": "developing",
       "summary": "中国神华再涨超2%，11月商品煤产量同比增长5.5%，机构指其分红展望稳定。",
       "latestProgress": "港股三大指数集体调整，光通信与医药股逆势走强。"
+    },
+    {
+      "eventId": "event_96b887277a26",
+      "clusterVersion": 2,
+      "title": "上交所最新发声：全力维护市场稳定运行，聚焦资本市场严监严管",
+      "firstSeenAt": "2026-12-16T11:44:38.983Z",
+      "lastSeenAt": "2026-12-16T19:00:26.624Z",
+      "latestItemPublishedAt": "2026-12-16T07:37:18.000Z",
+      "primaryItemId": "news_d11f6b7118ce",
+      "evidenceItemIds": [
+        "news_d11f6b7118ce",
+        "news_cad305906ddf"
+      ],
+      "status": "developing",
+      "summary": "上交所发声，全力维护市场稳定运行，聚焦资本市场严监严管",
+      "latestProgress": "最新报道显示，上交所强调严监严管，全力维护市场稳定运行"
+    },
+    {
+      "eventId": "event_1ec65bae940a",
+      "clusterVersion": 2,
+      "title": "南向资金今日净买入约65亿港元 盈富基金获买入居前",
+      "firstSeenAt": "2026-12-16T11:44:38.983Z",
+      "lastSeenAt": "2026-12-16T19:00:26.624Z",
+      "latestItemPublishedAt": "2026-12-16T09:40:19.000Z",
+      "primaryItemId": "news_3d8ade16d028",
+      "evidenceItemIds": [
+        "news_3d8ade16d028",
+        "news_89003ec7e4ee"
+      ],
+      "status": "developing",
+      "summary": "南向资金今日净买入约65亿港元，盈富基金获买入居前。",
+      "latestProgress": "当日南向资金净买入约65亿港元，盈富基金买入居前。"
+    },
+    {
+      "eventId": "event_0ab7a289a081",
+      "clusterVersion": 2,
+      "title": "京仪装备(688652.SH)：科创半导体ETF华夏持股比例增至5%",
+      "firstSeenAt": "2026-12-16T11:44:38.983Z",
+      "lastSeenAt": "2026-12-16T19:00:26.624Z",
+      "latestItemPublishedAt": "2026-12-16T10:41:37.000Z",
+      "primaryItemId": "news_34e4a2748744",
+      "evidenceItemIds": [
+        "news_34e4a2748744",
+        "news_964f03ac392a",
+        "news_1d9b683933f8"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_16be179a3f56",
+      "clusterVersion": 2,
+      "title": "财政部：2026年贴现（八十期）国债实际发行550亿元 发行收益率1.02%",
+      "firstSeenAt": "2026-12-16T11:59:56.511Z",
+      "lastSeenAt": "2026-12-16T19:00:26.624Z",
+      "latestItemPublishedAt": "2026-12-16T10:45:12.000Z",
+      "primaryItemId": "news_e1dc223f4fc2",
+      "evidenceItemIds": [
+        "news_e1dc223f4fc2",
+        "news_d92683f2b348",
+        "news_d4ddf9b048c8"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_45c74b5e77c1",
+      "clusterVersion": 2,
+      "title": "财联社12月16日电，纽约期银跌破42美元/盎司，日内跌3.09%。",
+      "firstSeenAt": "2026-12-16T11:59:56.511Z",
+      "lastSeenAt": "2026-12-16T19:00:26.624Z",
+      "latestItemPublishedAt": "2026-12-16T10:29:32.000Z",
+      "primaryItemId": "news_4c8d07b8d9b7",
+      "evidenceItemIds": [
+        "news_4c8d07b8d9b7",
+        "news_3942ff3746ca",
+        "news_5fb97d2ed0c0",
+        "news_125b75cfe90c"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_8d08f5ed07d5",
+      "clusterVersion": 2,
+      "title": "WTO审议美国贸易政策：关税成为核心工具，贸易逆差扩大",
+      "firstSeenAt": "2026-12-16T15:24:54.845Z",
+      "lastSeenAt": "2026-12-16T19:00:26.624Z",
+      "latestItemPublishedAt": "2026-12-16T11:39:02.000Z",
+      "primaryItemId": "news_8e5f61788300",
+      "evidenceItemIds": [
+        "news_8e5f61788300",
+        "news_a81843e03740"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_2cf05b913cd5",
+      "clusterVersion": 2,
+      "title": "美国杠杆贷款市场分化：弱资质企业折价融资，热门并购贷却能压低利率",
+      "firstSeenAt": "2026-12-16T15:24:54.845Z",
+      "lastSeenAt": "2026-12-16T19:00:26.624Z",
+      "latestItemPublishedAt": "2026-12-16T15:50:39.000Z",
+      "primaryItemId": "news_5337486d9b5a",
+      "evidenceItemIds": [
+        "news_1f0380d956d4",
+        "news_79b6023a56da",
+        "news_5337486d9b5a"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_77e9d2b2f280",
+      "clusterVersion": 2,
+      "title": "水滴保独家上线全家保一张保单最多保9人",
+      "firstSeenAt": "2026-12-16T15:24:54.845Z",
+      "lastSeenAt": "2026-12-16T19:00:26.624Z",
+      "latestItemPublishedAt": "2026-12-16T13:42:00.000Z",
+      "primaryItemId": "news_dc153f27d2c8",
+      "evidenceItemIds": [
+        "news_dc153f27d2c8",
+        "news_4caf273cf191"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_e4d32cc9e77c",
+      "clusterVersion": 2,
+      "title": "财联社12月17日电，法院文件显示，谷歌将支付10亿美元罚款，并在与美国联邦贸易委员会的和解中向学校和家长提供人工智能控",
+      "firstSeenAt": "2026-12-15T19:30:45.152Z",
+      "lastSeenAt": "2026-12-16T19:00:26.624Z",
+      "latestItemPublishedAt": "2026-12-16T17:33:41.000Z",
+      "primaryItemId": "news_26586e11ef30",
+      "evidenceItemIds": [
+        "news_92dad7bdf2ad",
+        "news_c35bdf09d4d3",
+        "news_a13327f0de97",
+        "news_26586e11ef30",
+        "news_8496edddd65f",
+        "news_62c2bc7da5e3"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_174bb43fbe45",
+      "clusterVersion": 2,
+      "title": "谷歌推出网络安全模型Gemini Titanium",
+      "firstSeenAt": "2026-12-16T19:00:26.624Z",
+      "lastSeenAt": "2026-12-16T19:00:26.624Z",
+      "latestItemPublishedAt": "2026-12-16T16:03:24.000Z",
+      "primaryItemId": "news_3058be78c502",
+      "evidenceItemIds": [
+        "news_3058be78c502",
+        "news_019d75c00458"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_f4a0fed00f7d",
+      "clusterVersion": 2,
+      "title": "据悉摩根大通、美国银行将为日本出资的纽约芯片工厂提供合计210亿美元融资",
+      "firstSeenAt": "2026-12-16T19:00:26.624Z",
+      "lastSeenAt": "2026-12-16T19:00:26.624Z",
+      "latestItemPublishedAt": "2026-12-16T17:12:17.000Z",
+      "primaryItemId": "news_2f095b426cc7",
+      "evidenceItemIds": [
+        "news_2f095b426cc7",
+        "news_6e4cc8d30349",
+        "news_de33bb9f3cfa"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_9f0bb4e8b318",
+      "clusterVersion": 2,
+      "title": "欧洲主要股指集体收跌 德国DAX30指数跌1.28%",
+      "firstSeenAt": "2026-12-16T19:00:26.624Z",
+      "lastSeenAt": "2026-12-16T19:00:26.624Z",
+      "latestItemPublishedAt": "2026-12-16T16:45:26.000Z",
+      "primaryItemId": "news_3d9717322c20",
+      "evidenceItemIds": [
+        "news_3d9717322c20",
+        "news_414e46ca15e0"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
     },
     {
       "eventId": "event_af14954dba79",
@@ -195,22 +400,6 @@
       "latestProgress": "摩根大通坚定做多美元，警示美联储救市底线抬高"
     },
     {
-      "eventId": "event_96b887277a26",
-      "clusterVersion": 2,
-      "title": "上交所最新发声：全力维护市场稳定运行，聚焦资本市场严监严管",
-      "firstSeenAt": "2026-12-16T11:44:38.983Z",
-      "lastSeenAt": "2026-12-16T15:24:54.845Z",
-      "latestItemPublishedAt": "2026-12-16T07:37:18.000Z",
-      "primaryItemId": "news_d11f6b7118ce",
-      "evidenceItemIds": [
-        "news_d11f6b7118ce",
-        "news_cad305906ddf"
-      ],
-      "status": "developing",
-      "summary": "上交所发声，全力维护市场稳定运行，聚焦资本市场严监严管",
-      "latestProgress": "最新报道显示，上交所强调严监严管，全力维护市场稳定运行"
-    },
-    {
       "eventId": "event_1c0563a5448c",
       "clusterVersion": 2,
       "title": "特朗普：美国愿向中国出口更多芯片",
@@ -225,22 +414,6 @@
       "status": "developing",
       "summary": "特朗普表示美国愿向中国出口更多芯片。",
       "latestProgress": "特朗普称美国愿向中国出口更多芯片，释放缓和信号。"
-    },
-    {
-      "eventId": "event_1ec65bae940a",
-      "clusterVersion": 2,
-      "title": "南向资金今日净买入约65亿港元 盈富基金获买入居前",
-      "firstSeenAt": "2026-12-16T11:44:38.983Z",
-      "lastSeenAt": "2026-12-16T15:24:54.845Z",
-      "latestItemPublishedAt": "2026-12-16T09:40:19.000Z",
-      "primaryItemId": "news_3d8ade16d028",
-      "evidenceItemIds": [
-        "news_3d8ade16d028",
-        "news_89003ec7e4ee"
-      ],
-      "status": "developing",
-      "summary": "南向资金今日净买入约65亿港元，盈富基金获买入居前。",
-      "latestProgress": "当日南向资金净买入约65亿港元，盈富基金买入居前。"
     },
     {
       "eventId": "event_ac5ef279d0cc",
@@ -258,106 +431,6 @@
       "status": "developing",
       "summary": "多只纳指ETF将于12月17日开市停牌，10:30复牌，赎回照常。",
       "latestProgress": "纳斯达克100ETF大成12月17日开市停牌，10:30复牌，赎回照常。"
-    },
-    {
-      "eventId": "event_0ab7a289a081",
-      "clusterVersion": 2,
-      "title": "京仪装备(688652.SH)：科创半导体ETF华夏持股比例增至5%",
-      "firstSeenAt": "2026-12-16T11:44:38.983Z",
-      "lastSeenAt": "2026-12-16T15:24:54.845Z",
-      "latestItemPublishedAt": "2026-12-16T10:41:37.000Z",
-      "primaryItemId": "news_34e4a2748744",
-      "evidenceItemIds": [
-        "news_34e4a2748744",
-        "news_964f03ac392a",
-        "news_1d9b683933f8"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_16be179a3f56",
-      "clusterVersion": 2,
-      "title": "财政部：2026年贴现（八十期）国债实际发行550亿元 发行收益率1.02%",
-      "firstSeenAt": "2026-12-16T11:59:56.511Z",
-      "lastSeenAt": "2026-12-16T15:24:54.845Z",
-      "latestItemPublishedAt": "2026-12-16T10:45:12.000Z",
-      "primaryItemId": "news_e1dc223f4fc2",
-      "evidenceItemIds": [
-        "news_e1dc223f4fc2",
-        "news_d92683f2b348",
-        "news_d4ddf9b048c8"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_45c74b5e77c1",
-      "clusterVersion": 2,
-      "title": "财联社12月16日电，纽约期银跌破42美元/盎司，日内跌3.09%。",
-      "firstSeenAt": "2026-12-16T11:59:56.511Z",
-      "lastSeenAt": "2026-12-16T15:24:54.845Z",
-      "latestItemPublishedAt": "2026-12-16T10:29:32.000Z",
-      "primaryItemId": "news_4c8d07b8d9b7",
-      "evidenceItemIds": [
-        "news_4c8d07b8d9b7",
-        "news_3942ff3746ca",
-        "news_5fb97d2ed0c0",
-        "news_125b75cfe90c"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_8d08f5ed07d5",
-      "clusterVersion": 2,
-      "title": "WTO审议美国贸易政策：关税成为核心工具，贸易逆差扩大",
-      "firstSeenAt": "2026-12-16T15:24:54.845Z",
-      "lastSeenAt": "2026-12-16T15:24:54.845Z",
-      "latestItemPublishedAt": "2026-12-16T11:39:02.000Z",
-      "primaryItemId": "news_8e5f61788300",
-      "evidenceItemIds": [
-        "news_8e5f61788300",
-        "news_a81843e03740"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_2cf05b913cd5",
-      "clusterVersion": 2,
-      "title": "7%利率冰封美国楼市：美地产市场是否已摇摇欲坠？",
-      "firstSeenAt": "2026-12-16T15:24:54.845Z",
-      "lastSeenAt": "2026-12-16T15:24:54.845Z",
-      "latestItemPublishedAt": "2026-12-16T13:40:22.000Z",
-      "primaryItemId": "news_1f0380d956d4",
-      "evidenceItemIds": [
-        "news_1f0380d956d4",
-        "news_79b6023a56da"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_77e9d2b2f280",
-      "clusterVersion": 2,
-      "title": "水滴保独家上线全家保一张保单最多保9人",
-      "firstSeenAt": "2026-12-16T15:24:54.845Z",
-      "lastSeenAt": "2026-12-16T15:24:54.845Z",
-      "latestItemPublishedAt": "2026-12-16T13:42:00.000Z",
-      "primaryItemId": "news_dc153f27d2c8",
-      "evidenceItemIds": [
-        "news_dc153f27d2c8",
-        "news_4caf273cf191"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
     },
     {
       "eventId": "event_46f3c19690d1",
@@ -402,23 +475,6 @@
       "evidenceItemIds": [
         "news_08a5e417b98a",
         "news_a7be95968c63"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_e4d32cc9e77c",
-      "clusterVersion": 2,
-      "title": "OpenAI奥特曼呼吁美国出台联邦层面AI监管",
-      "firstSeenAt": "2026-12-15T19:30:45.152Z",
-      "lastSeenAt": "2026-12-16T11:44:38.983Z",
-      "latestItemPublishedAt": "2026-12-15T23:52:42.000Z",
-      "primaryItemId": "news_a13327f0de97",
-      "evidenceItemIds": [
-        "news_92dad7bdf2ad",
-        "news_c35bdf09d4d3",
-        "news_a13327f0de97"
       ],
       "status": "developing",
       "summary": "",

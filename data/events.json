@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-16T21:09:55.267Z",
+  "generatedAt": "2026-12-17T05:44:01.385Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
@@ -9,7 +9,7 @@
       "clusterVersion": 2,
       "title": "中国证监会就《证券市场内幕交易案件行政处罚实施规则（征求意见稿）》公开征求意见",
       "firstSeenAt": "2026-12-11T09:37:26.720Z",
-      "lastSeenAt": "2026-12-16T21:09:55.267Z",
+      "lastSeenAt": "2026-12-17T05:44:01.385Z",
       "latestItemPublishedAt": "2026-12-03T23:25:05.000Z",
       "primaryItemId": "news_2dabaee88b4c",
       "evidenceItemIds": [
@@ -23,11 +23,11 @@
     {
       "eventId": "event_296acd2143ce",
       "clusterVersion": 2,
-      "title": "大摩看A股：本轮低点或已过去，更可持续上涨需满足这两大条件",
+      "title": "A股四大指数集体高开，光刻机、存储芯片等板块走强",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-16T21:09:55.267Z",
-      "latestItemPublishedAt": "2026-12-16T14:19:29.000Z",
-      "primaryItemId": "news_1f1541868e28",
+      "lastSeenAt": "2026-12-17T05:44:01.385Z",
+      "latestItemPublishedAt": "2026-12-17T01:32:29.000Z",
+      "primaryItemId": "news_f257a5838c9f",
       "evidenceItemIds": [
         "news_8ce608438e99",
         "news_15d1f71a9283",
@@ -39,7 +39,9 @@
         "news_d0a120b7095e",
         "news_255e4374a861",
         "news_5ceebe5e225f",
-        "news_d1470ec62489"
+        "news_d1470ec62489",
+        "news_f257a5838c9f",
+        "news_30d0b7e34873"
       ],
       "status": "developing",
       "summary": "大摩认为A股本轮低点或已过去，但更可持续的上涨需满足两大条件。",
@@ -50,8 +52,8 @@
       "clusterVersion": 2,
       "title": "格鲁吉亚央行将基准利率上调至8.5%",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-16T21:09:55.267Z",
-      "latestItemPublishedAt": "2026-12-16T17:37:14.000Z",
+      "lastSeenAt": "2026-12-17T05:44:01.385Z",
+      "latestItemPublishedAt": "2026-12-17T03:24:17.000Z",
       "primaryItemId": "news_dffe9d7d60a1",
       "evidenceItemIds": [
         "news_76d461424627",
@@ -67,7 +69,8 @@
         "news_a79adc3607a8",
         "news_89dabc9aaa3e",
         "news_ad2c48381fda",
-        "news_2511398f9e89"
+        "news_2511398f9e89",
+        "news_3cb2e658dd97"
       ],
       "status": "developing",
       "summary": "格鲁吉亚央行宣布将基准利率上调至8.5%，以应对通胀压力。",
@@ -78,7 +81,7 @@
       "clusterVersion": 2,
       "title": "美股回调何时会演变成大跌？德银列出三种可能的导火索",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-16T21:09:55.267Z",
+      "lastSeenAt": "2026-12-17T05:44:01.385Z",
       "latestItemPublishedAt": "2026-12-16T13:23:05.000Z",
       "primaryItemId": "news_014113eae1bf",
       "evidenceItemIds": [
@@ -117,7 +120,7 @@
       "clusterVersion": 2,
       "title": "港股异动 | 中国神华(01088)再涨超2% 11月商品煤产量同比增长5.5% 机构指公司分红展望稳定",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-16T21:09:55.267Z",
+      "lastSeenAt": "2026-12-17T05:44:01.385Z",
       "latestItemPublishedAt": "2026-12-16T13:14:35.000Z",
       "primaryItemId": "news_6c7531b6a3a4",
       "evidenceItemIds": [
@@ -149,7 +152,7 @@
       "clusterVersion": 2,
       "title": "上交所最新发声：全力维护市场稳定运行，聚焦资本市场严监严管",
       "firstSeenAt": "2026-12-16T11:44:38.983Z",
-      "lastSeenAt": "2026-12-16T21:09:55.267Z",
+      "lastSeenAt": "2026-12-17T05:44:01.385Z",
       "latestItemPublishedAt": "2026-12-16T07:37:18.000Z",
       "primaryItemId": "news_d11f6b7118ce",
       "evidenceItemIds": [
@@ -165,7 +168,7 @@
       "clusterVersion": 2,
       "title": "财联社12月16日电，现货黄金日内跌幅扩大至2%，报3629.32美元/盎司。",
       "firstSeenAt": "2026-12-16T11:59:56.511Z",
-      "lastSeenAt": "2026-12-16T21:09:55.267Z",
+      "lastSeenAt": "2026-12-17T05:44:01.385Z",
       "latestItemPublishedAt": "2026-12-16T13:31:53.000Z",
       "primaryItemId": "news_125b75cfe90c",
       "evidenceItemIds": [
@@ -183,7 +186,7 @@
       "clusterVersion": 2,
       "title": "WTO审议美国贸易政策：关税成为核心工具，贸易逆差扩大",
       "firstSeenAt": "2026-12-16T15:24:54.845Z",
-      "lastSeenAt": "2026-12-16T21:09:55.267Z",
+      "lastSeenAt": "2026-12-17T05:44:01.385Z",
       "latestItemPublishedAt": "2026-12-16T19:22:54.000Z",
       "primaryItemId": "news_8e5f61788300",
       "evidenceItemIds": [
@@ -200,7 +203,7 @@
       "clusterVersion": 2,
       "title": "美国杠杆贷款市场分化：弱资质企业折价融资，热门并购贷却能压低利率",
       "firstSeenAt": "2026-12-16T15:24:54.845Z",
-      "lastSeenAt": "2026-12-16T21:09:55.267Z",
+      "lastSeenAt": "2026-12-17T05:44:01.385Z",
       "latestItemPublishedAt": "2026-12-16T15:50:39.000Z",
       "primaryItemId": "news_5337486d9b5a",
       "evidenceItemIds": [
@@ -217,7 +220,7 @@
       "clusterVersion": 2,
       "title": "水滴保独家上线全家保一张保单最多保9人",
       "firstSeenAt": "2026-12-16T15:24:54.845Z",
-      "lastSeenAt": "2026-12-16T21:09:55.267Z",
+      "lastSeenAt": "2026-12-17T05:44:01.385Z",
       "latestItemPublishedAt": "2026-12-16T13:42:00.000Z",
       "primaryItemId": "news_dc153f27d2c8",
       "evidenceItemIds": [
@@ -233,7 +236,7 @@
       "clusterVersion": 2,
       "title": "财联社12月17日电，法院文件显示，谷歌将支付10亿美元罚款，并在与美国联邦贸易委员会的和解中向学校和家长提供人工智能控",
       "firstSeenAt": "2026-12-15T19:30:45.152Z",
-      "lastSeenAt": "2026-12-16T21:09:55.267Z",
+      "lastSeenAt": "2026-12-17T05:44:01.385Z",
       "latestItemPublishedAt": "2026-12-16T17:33:41.000Z",
       "primaryItemId": "news_26586e11ef30",
       "evidenceItemIds": [
@@ -253,7 +256,7 @@
       "clusterVersion": 2,
       "title": "谷歌推出网络安全模型Gemini Titanium",
       "firstSeenAt": "2026-12-16T19:00:26.624Z",
-      "lastSeenAt": "2026-12-16T21:09:55.267Z",
+      "lastSeenAt": "2026-12-17T05:44:01.385Z",
       "latestItemPublishedAt": "2026-12-16T18:34:22.000Z",
       "primaryItemId": "news_3058be78c502",
       "evidenceItemIds": [
@@ -269,7 +272,7 @@
       "clusterVersion": 2,
       "title": "据悉摩根大通、美国银行将为日本出资的纽约芯片工厂提供合计210亿美元融资",
       "firstSeenAt": "2026-12-16T19:00:26.624Z",
-      "lastSeenAt": "2026-12-16T21:09:55.267Z",
+      "lastSeenAt": "2026-12-17T05:44:01.385Z",
       "latestItemPublishedAt": "2026-12-16T17:12:17.000Z",
       "primaryItemId": "news_2f095b426cc7",
       "evidenceItemIds": [
@@ -286,7 +289,7 @@
       "clusterVersion": 2,
       "title": "欧洲主要股指集体收跌 德国DAX30指数跌1.28%",
       "firstSeenAt": "2026-12-16T19:00:26.624Z",
-      "lastSeenAt": "2026-12-16T21:09:55.267Z",
+      "lastSeenAt": "2026-12-17T05:44:01.385Z",
       "latestItemPublishedAt": "2026-12-16T16:45:26.000Z",
       "primaryItemId": "news_3d9717322c20",
       "evidenceItemIds": [
@@ -302,7 +305,7 @@
       "clusterVersion": 2,
       "title": "加拿大国债收益率上涨，美联储加息预期升温，资金流入股市",
       "firstSeenAt": "2026-12-15T19:30:45.152Z",
-      "lastSeenAt": "2026-12-16T21:09:55.267Z",
+      "lastSeenAt": "2026-12-17T05:44:01.385Z",
       "latestItemPublishedAt": "2026-12-16T11:37:03.000Z",
       "primaryItemId": "news_dbf36da4d8c5",
       "evidenceItemIds": [
@@ -325,12 +328,44 @@
       "clusterVersion": 2,
       "title": "财联社12月17日电，周三（12月16日），美联储隔夜逆回购协议（RRP）使用规模为98.71亿美元。",
       "firstSeenAt": "2026-12-16T21:09:55.267Z",
-      "lastSeenAt": "2026-12-16T21:09:55.267Z",
+      "lastSeenAt": "2026-12-17T05:44:01.385Z",
       "latestItemPublishedAt": "2026-12-16T18:16:43.000Z",
       "primaryItemId": "news_693c4ddcb333",
       "evidenceItemIds": [
         "news_693c4ddcb333",
         "news_a57611bcbb2f"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_d9441da0123b",
+      "clusterVersion": 2,
+      "title": "乡村儿童财商教育的云南样本｜亲历（中）",
+      "firstSeenAt": "2026-12-17T05:44:01.385Z",
+      "lastSeenAt": "2026-12-17T05:44:01.385Z",
+      "latestItemPublishedAt": "2026-12-17T04:20:47.000Z",
+      "primaryItemId": "news_cb482617544a",
+      "evidenceItemIds": [
+        "news_cb482617544a",
+        "news_557307ae1a46"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_085838f6e81b",
+      "clusterVersion": 2,
+      "title": "机构展望2027年美国经济：AI动力降温？高盛上调衰退概率，美股能否重启升势",
+      "firstSeenAt": "2026-12-17T05:44:01.385Z",
+      "lastSeenAt": "2026-12-17T05:44:01.385Z",
+      "latestItemPublishedAt": "2026-12-16T23:36:44.000Z",
+      "primaryItemId": "news_81676855c6e8",
+      "evidenceItemIds": [
+        "news_81676855c6e8",
+        "news_1fca3bfe0cdc"
       ],
       "status": "developing",
       "summary": "",

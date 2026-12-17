@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-17T06:39:38.959Z",
+  "generatedAt": "2026-12-17T10:58:45.848Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
@@ -9,7 +9,7 @@
       "clusterVersion": 2,
       "title": "中国证监会就《证券市场内幕交易案件行政处罚实施规则（征求意见稿）》公开征求意见",
       "firstSeenAt": "2026-12-11T09:37:26.720Z",
-      "lastSeenAt": "2026-12-17T06:39:38.959Z",
+      "lastSeenAt": "2026-12-17T10:58:45.848Z",
       "latestItemPublishedAt": "2026-12-03T23:25:05.000Z",
       "primaryItemId": "news_2dabaee88b4c",
       "evidenceItemIds": [
@@ -23,11 +23,11 @@
     {
       "eventId": "event_296acd2143ce",
       "clusterVersion": 2,
-      "title": "大摩看A股：本轮低点或已过去，更可持续上涨需满足这两大条件",
+      "title": "【今日盘面】美股芯片股掀起反弹 A股科技硬件今日走强",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-17T06:39:38.959Z",
-      "latestItemPublishedAt": "2026-12-16T12:27:08.000Z",
-      "primaryItemId": "news_1f1541868e28",
+      "lastSeenAt": "2026-12-17T10:58:45.848Z",
+      "latestItemPublishedAt": "2026-12-17T08:07:55.000Z",
+      "primaryItemId": "news_9cd16a7f0d18",
       "evidenceItemIds": [
         "news_8ce608438e99",
         "news_15d1f71a9283",
@@ -41,7 +41,10 @@
         "news_5ceebe5e225f",
         "news_d1470ec62489",
         "news_f257a5838c9f",
-        "news_30d0b7e34873"
+        "news_30d0b7e34873",
+        "news_9cd16a7f0d18",
+        "news_e258090d78ad",
+        "news_f716e609b90f"
       ],
       "status": "developing",
       "summary": "大摩认为A股本轮低点或已过去，更可持续上涨需满足两大条件。",
@@ -50,11 +53,11 @@
     {
       "eventId": "event_5dfc6f5d2bdd",
       "clusterVersion": 2,
-      "title": "格鲁吉亚央行将基准利率上调至8.5%",
+      "title": "英伟达还能当多久的“AI央行”？",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-17T06:39:38.959Z",
-      "latestItemPublishedAt": "2026-12-16T00:44:47.000Z",
-      "primaryItemId": "news_dffe9d7d60a1",
+      "lastSeenAt": "2026-12-17T10:58:45.848Z",
+      "latestItemPublishedAt": "2026-12-17T10:26:07.000Z",
+      "primaryItemId": "news_123050f86603",
       "evidenceItemIds": [
         "news_76d461424627",
         "news_699756bafa17",
@@ -70,7 +73,12 @@
         "news_89dabc9aaa3e",
         "news_ad2c48381fda",
         "news_2511398f9e89",
-        "news_3cb2e658dd97"
+        "news_3cb2e658dd97",
+        "news_123050f86603",
+        "news_ca15606d721e",
+        "news_442d151c4aca",
+        "news_1499de679db3",
+        "news_ce85cf1d72a9"
       ],
       "status": "developing",
       "summary": "格鲁吉亚央行宣布将基准利率上调至8.5%。",
@@ -81,8 +89,8 @@
       "clusterVersion": 2,
       "title": "流动性收缩向全球传导，美股AI信仰遭遇加息现实",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-17T06:39:38.959Z",
-      "latestItemPublishedAt": "2026-12-16T13:23:05.000Z",
+      "lastSeenAt": "2026-12-17T10:58:45.848Z",
+      "latestItemPublishedAt": "2026-12-17T05:06:38.000Z",
       "primaryItemId": "news_ce29fcd7f310",
       "evidenceItemIds": [
         "news_818870baea32",
@@ -110,7 +118,8 @@
         "news_ce29fcd7f310",
         "news_dbfe973ae515",
         "news_014113eae1bf",
-        "news_83b4fe42903d"
+        "news_83b4fe42903d",
+        "news_4e17949eaa28"
       ],
       "status": "developing",
       "summary": "流动性收缩全球传导，美股AI信仰遭遇加息现实",
@@ -119,11 +128,11 @@
     {
       "eventId": "event_e18d06af4d92",
       "clusterVersion": 2,
-      "title": "港股异动 | 中国神华(01088)再涨超2% 11月商品煤产量同比增长5.5% 机构指公司分红展望稳定",
+      "title": "港股异动 | 云迹(02670)午后涨超11% 泊寓云城店日单量破1200单 规模化落地迎来重要进展",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-17T06:39:38.959Z",
-      "latestItemPublishedAt": "2026-12-16T13:14:35.000Z",
-      "primaryItemId": "news_6c7531b6a3a4",
+      "lastSeenAt": "2026-12-17T10:58:45.848Z",
+      "latestItemPublishedAt": "2026-12-17T08:42:09.000Z",
+      "primaryItemId": "news_0e993f3588e6",
       "evidenceItemIds": [
         "news_563438e6dcf4",
         "news_e660b67e28cc",
@@ -142,34 +151,21 @@
         "news_6c7531b6a3a4",
         "news_7e5bc1c647fd",
         "news_4ea0b7e30244",
-        "news_c882c15fe8a0"
+        "news_c882c15fe8a0",
+        "news_0e993f3588e6",
+        "news_25f9bae1a7ec",
+        "news_28b1ab442740"
       ],
       "status": "developing",
       "summary": "中国神华港股再涨超2%，11月商品煤产量同比增5.5%，机构看好其分红展望稳定",
       "latestProgress": "同日恒指失守22000点，交投萎靡，机构预计短线反弹动能有限"
     },
     {
-      "eventId": "event_96b887277a26",
-      "clusterVersion": 2,
-      "title": "上交所最新发声：全力维护市场稳定运行，聚焦资本市场严监严管",
-      "firstSeenAt": "2026-12-16T11:44:38.983Z",
-      "lastSeenAt": "2026-12-17T06:39:38.959Z",
-      "latestItemPublishedAt": "2026-12-16T07:37:18.000Z",
-      "primaryItemId": "news_d11f6b7118ce",
-      "evidenceItemIds": [
-        "news_d11f6b7118ce",
-        "news_cad305906ddf"
-      ],
-      "status": "developing",
-      "summary": "上交所发声，全力维护市场稳定运行，聚焦资本市场严监严管",
-      "latestProgress": "上交所表示将全力维护市场稳定运行，强化严监严管"
-    },
-    {
       "eventId": "event_8d08f5ed07d5",
       "clusterVersion": 2,
       "title": "WTO审议美国贸易政策：关税成为核心工具，贸易逆差扩大",
       "firstSeenAt": "2026-12-16T15:24:54.845Z",
-      "lastSeenAt": "2026-12-17T06:39:38.959Z",
+      "lastSeenAt": "2026-12-17T10:58:45.848Z",
       "latestItemPublishedAt": "2026-12-16T19:22:54.000Z",
       "primaryItemId": "news_8e5f61788300",
       "evidenceItemIds": [
@@ -184,11 +180,11 @@
     {
       "eventId": "event_2cf05b913cd5",
       "clusterVersion": 2,
-      "title": "美国杠杆贷款市场分化：弱资质企业折价融资，热门并购贷却能压低利率",
+      "title": "7%利率冰封美国楼市：美地产市场是否已摇摇欲坠？",
       "firstSeenAt": "2026-12-16T15:24:54.845Z",
-      "lastSeenAt": "2026-12-17T06:39:38.959Z",
-      "latestItemPublishedAt": "2026-12-16T15:50:39.000Z",
-      "primaryItemId": "news_5337486d9b5a",
+      "lastSeenAt": "2026-12-17T10:58:45.848Z",
+      "latestItemPublishedAt": "2026-12-17T08:23:14.000Z",
+      "primaryItemId": "news_1f0380d956d4",
       "evidenceItemIds": [
         "news_1f0380d956d4",
         "news_79b6023a56da",
@@ -203,7 +199,7 @@
       "clusterVersion": 2,
       "title": "水滴保上线全家保结节复查也能保一张保单最多保9人",
       "firstSeenAt": "2026-12-16T15:24:54.845Z",
-      "lastSeenAt": "2026-12-17T06:39:38.959Z",
+      "lastSeenAt": "2026-12-17T10:58:45.848Z",
       "latestItemPublishedAt": "2026-12-16T13:42:00.000Z",
       "primaryItemId": "news_4caf273cf191",
       "evidenceItemIds": [
@@ -217,11 +213,11 @@
     {
       "eventId": "event_e4d32cc9e77c",
       "clusterVersion": 2,
-      "title": "美国众议院少数党领袖杰弗瑞斯发布《人工智能权利法案",
+      "title": "财联社12月17日电，法院文件显示，谷歌将支付10亿美元罚款，并在与美国联邦贸易委员会的和解中向学校和家长提供人工智能控",
       "firstSeenAt": "2026-12-15T19:30:45.152Z",
-      "lastSeenAt": "2026-12-17T06:39:38.959Z",
+      "lastSeenAt": "2026-12-17T10:58:45.848Z",
       "latestItemPublishedAt": "2026-12-16T17:33:41.000Z",
-      "primaryItemId": "news_8496edddd65f",
+      "primaryItemId": "news_26586e11ef30",
       "evidenceItemIds": [
         "news_92dad7bdf2ad",
         "news_c35bdf09d4d3",
@@ -239,7 +235,7 @@
       "clusterVersion": 2,
       "title": "谷歌推出网络安全模型Gemini Titanium",
       "firstSeenAt": "2026-12-16T19:00:26.624Z",
-      "lastSeenAt": "2026-12-17T06:39:38.959Z",
+      "lastSeenAt": "2026-12-17T10:58:45.848Z",
       "latestItemPublishedAt": "2026-12-16T18:34:22.000Z",
       "primaryItemId": "news_3058be78c502",
       "evidenceItemIds": [
@@ -255,7 +251,7 @@
       "clusterVersion": 2,
       "title": "欧洲主要股指集体收跌 德国DAX30指数跌1.28%",
       "firstSeenAt": "2026-12-16T19:00:26.624Z",
-      "lastSeenAt": "2026-12-17T06:39:38.959Z",
+      "lastSeenAt": "2026-12-17T10:58:45.848Z",
       "latestItemPublishedAt": "2026-12-16T16:45:26.000Z",
       "primaryItemId": "news_3d9717322c20",
       "evidenceItemIds": [
@@ -271,7 +267,7 @@
       "clusterVersion": 2,
       "title": "贝森特：美国股市大跌是民主党政策和对美联储的担忧两个因素共同作用的结果",
       "firstSeenAt": "2026-12-15T19:30:45.152Z",
-      "lastSeenAt": "2026-12-17T06:39:38.959Z",
+      "lastSeenAt": "2026-12-17T10:58:45.848Z",
       "latestItemPublishedAt": "2026-12-16T19:35:45.000Z",
       "primaryItemId": "news_88f61ce158af",
       "evidenceItemIds": [
@@ -294,7 +290,7 @@
       "clusterVersion": 2,
       "title": "财联社12月17日电，周三（12月16日），美联储隔夜逆回购协议（RRP）使用规模为98.71亿美元。",
       "firstSeenAt": "2026-12-16T21:09:55.267Z",
-      "lastSeenAt": "2026-12-17T06:39:38.959Z",
+      "lastSeenAt": "2026-12-17T10:58:45.848Z",
       "latestItemPublishedAt": "2026-12-16T18:16:43.000Z",
       "primaryItemId": "news_693c4ddcb333",
       "evidenceItemIds": [
@@ -310,7 +306,7 @@
       "clusterVersion": 2,
       "title": "乡村儿童财商教育的云南样本｜亲历（中）",
       "firstSeenAt": "2026-12-17T05:44:01.385Z",
-      "lastSeenAt": "2026-12-17T06:39:38.959Z",
+      "lastSeenAt": "2026-12-17T10:58:45.848Z",
       "latestItemPublishedAt": "2026-12-17T04:20:47.000Z",
       "primaryItemId": "news_cb482617544a",
       "evidenceItemIds": [
@@ -326,7 +322,7 @@
       "clusterVersion": 2,
       "title": "机构展望2027年美国经济：AI动力降温？高盛上调衰退概率，美股能否重启升势",
       "firstSeenAt": "2026-12-17T05:44:01.385Z",
-      "lastSeenAt": "2026-12-17T06:39:38.959Z",
+      "lastSeenAt": "2026-12-17T10:58:45.848Z",
       "latestItemPublishedAt": "2026-12-16T23:36:44.000Z",
       "primaryItemId": "news_81676855c6e8",
       "evidenceItemIds": [
@@ -342,7 +338,7 @@
       "clusterVersion": 2,
       "title": "上海：鼓励金融机构围绕消费者购买人工智能产品的金融需求开发相关金融产品和服务",
       "firstSeenAt": "2026-12-17T06:39:38.959Z",
-      "lastSeenAt": "2026-12-17T06:39:38.959Z",
+      "lastSeenAt": "2026-12-17T10:58:45.848Z",
       "latestItemPublishedAt": "2026-12-17T05:59:44.000Z",
       "primaryItemId": "news_48b879788e9a",
       "evidenceItemIds": [
@@ -352,6 +348,94 @@
       "status": "developing",
       "summary": "",
       "latestProgress": ""
+    },
+    {
+      "eventId": "event_f4a0fed00f7d",
+      "clusterVersion": 2,
+      "title": "据悉摩根大通、美国银行将为日本出资的纽约芯片工厂提供合计210亿美元融资",
+      "firstSeenAt": "2026-12-16T19:00:26.624Z",
+      "lastSeenAt": "2026-12-17T10:58:45.848Z",
+      "latestItemPublishedAt": "2026-12-16T17:12:17.000Z",
+      "primaryItemId": "news_2f095b426cc7",
+      "evidenceItemIds": [
+        "news_2f095b426cc7",
+        "news_6e4cc8d30349",
+        "news_de33bb9f3cfa"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_1ec65bae940a",
+      "clusterVersion": 2,
+      "title": "盈富基金逆势遭南向资金净卖出17.72亿港元",
+      "firstSeenAt": "2026-12-16T11:44:38.983Z",
+      "lastSeenAt": "2026-12-17T10:58:45.848Z",
+      "latestItemPublishedAt": "2026-12-17T09:52:43.000Z",
+      "primaryItemId": "news_cb65c945fe14",
+      "evidenceItemIds": [
+        "news_3d8ade16d028",
+        "news_89003ec7e4ee",
+        "news_cb65c945fe14"
+      ],
+      "status": "developing",
+      "summary": "南向资金今日净买入约65亿港元，盈富基金获买入居前。",
+      "latestProgress": "当日南向资金净买入约65亿港元，盈富基金买入居前。"
+    },
+    {
+      "eventId": "event_ac5ef279d0cc",
+      "clusterVersion": 2,
+      "title": "财联社12月17日电，纳斯达克ETF华安(159632)将于2026年12月18日开市起停牌，自2026年12月18日1",
+      "firstSeenAt": "2026-12-16T11:44:38.983Z",
+      "lastSeenAt": "2026-12-17T10:58:45.848Z",
+      "latestItemPublishedAt": "2026-12-17T10:18:42.000Z",
+      "primaryItemId": "news_ba83251bd61a",
+      "evidenceItemIds": [
+        "news_86badb1c1e16",
+        "news_8bb745404717",
+        "news_45c3131127a2",
+        "news_ba83251bd61a",
+        "news_79e6ffdcd1aa",
+        "news_0d64c5ee4d82",
+        "news_af219b154dc0",
+        "news_7b01ae708d74"
+      ],
+      "status": "developing",
+      "summary": "多只纳指ETF将于12月17日开市停牌，10:30复牌，赎回照常。",
+      "latestProgress": "纳斯达克100ETF大成12月17日开市停牌，10:30复牌，赎回照常。"
+    },
+    {
+      "eventId": "event_02a7f8b70035",
+      "clusterVersion": 2,
+      "title": "【市场动态】2027年投资布局料不再局限于AI 日本股市渐受全球基金青睐",
+      "firstSeenAt": "2026-12-17T10:58:45.848Z",
+      "lastSeenAt": "2026-12-17T10:58:45.848Z",
+      "latestItemPublishedAt": "2026-12-17T08:06:45.000Z",
+      "primaryItemId": "news_97a90ce2a240",
+      "evidenceItemIds": [
+        "news_97a90ce2a240",
+        "news_4c96287c4150"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_96b887277a26",
+      "clusterVersion": 2,
+      "title": "上交所最新发声：全力维护市场稳定运行，聚焦资本市场严监严管",
+      "firstSeenAt": "2026-12-16T11:44:38.983Z",
+      "lastSeenAt": "2026-12-17T06:39:38.959Z",
+      "latestItemPublishedAt": "2026-12-16T07:37:18.000Z",
+      "primaryItemId": "news_d11f6b7118ce",
+      "evidenceItemIds": [
+        "news_d11f6b7118ce",
+        "news_cad305906ddf"
+      ],
+      "status": "developing",
+      "summary": "上交所发声，全力维护市场稳定运行，聚焦资本市场严监严管",
+      "latestProgress": "上交所表示将全力维护市场稳定运行，强化严监严管"
     },
     {
       "eventId": "event_20728335027f",
@@ -453,39 +537,6 @@
       "latestProgress": ""
     },
     {
-      "eventId": "event_f4a0fed00f7d",
-      "clusterVersion": 2,
-      "title": "据悉摩根大通、美国银行将为日本出资的纽约芯片工厂提供合计210亿美元融资",
-      "firstSeenAt": "2026-12-16T19:00:26.624Z",
-      "lastSeenAt": "2026-12-17T05:44:01.385Z",
-      "latestItemPublishedAt": "2026-12-16T17:12:17.000Z",
-      "primaryItemId": "news_2f095b426cc7",
-      "evidenceItemIds": [
-        "news_2f095b426cc7",
-        "news_6e4cc8d30349",
-        "news_de33bb9f3cfa"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_1ec65bae940a",
-      "clusterVersion": 2,
-      "title": "南向资金今日净买入约65亿港元 盈富基金获买入居前",
-      "firstSeenAt": "2026-12-16T11:44:38.983Z",
-      "lastSeenAt": "2026-12-16T19:00:26.624Z",
-      "latestItemPublishedAt": "2026-12-16T09:40:19.000Z",
-      "primaryItemId": "news_3d8ade16d028",
-      "evidenceItemIds": [
-        "news_3d8ade16d028",
-        "news_89003ec7e4ee"
-      ],
-      "status": "developing",
-      "summary": "南向资金今日净买入约65亿港元，盈富基金获买入居前。",
-      "latestProgress": "当日南向资金净买入约65亿港元，盈富基金买入居前。"
-    },
-    {
       "eventId": "event_0ab7a289a081",
       "clusterVersion": 2,
       "title": "京仪装备(688652.SH)：科创半导体ETF华夏持股比例增至5%",
@@ -567,23 +618,6 @@
       "status": "developing",
       "summary": "特朗普表示美国愿向中国出口更多芯片。",
       "latestProgress": "特朗普称美国愿向中国出口更多芯片，释放缓和信号。"
-    },
-    {
-      "eventId": "event_ac5ef279d0cc",
-      "clusterVersion": 2,
-      "title": "财联社12月16日电，纳斯达克100ETF大成(159513)将于2026年12月17日开市起停牌，自2026年12月1",
-      "firstSeenAt": "2026-12-16T11:44:38.983Z",
-      "lastSeenAt": "2026-12-16T15:24:54.845Z",
-      "latestItemPublishedAt": "2026-12-16T09:18:37.000Z",
-      "primaryItemId": "news_86badb1c1e16",
-      "evidenceItemIds": [
-        "news_86badb1c1e16",
-        "news_8bb745404717",
-        "news_45c3131127a2"
-      ],
-      "status": "developing",
-      "summary": "多只纳指ETF将于12月17日开市停牌，10:30复牌，赎回照常。",
-      "latestProgress": "纳斯达克100ETF大成12月17日开市停牌，10:30复牌，赎回照常。"
     },
     {
       "eventId": "event_46f3c19690d1",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-18T05:54:28.934Z",
+  "generatedAt": "2026-12-18T10:33:57.526Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
@@ -9,7 +9,7 @@
       "clusterVersion": 2,
       "title": "A股四大指数集体高开，市场逾4600股上涨",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-18T05:54:28.934Z",
+      "lastSeenAt": "2026-12-18T10:33:57.526Z",
       "latestItemPublishedAt": "2026-12-18T01:32:26.000Z",
       "primaryItemId": "news_8e5d20a5a40b",
       "evidenceItemIds": [
@@ -42,11 +42,11 @@
     {
       "eventId": "event_5dfc6f5d2bdd",
       "clusterVersion": 2,
-      "title": "财联社12月18日电，交易员增加英国央行加息押注，预计明年加息三次，每次25个基点。",
+      "title": "年末“超级央行周”再临 欧日央行同步加息英国维持利率不变",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-18T05:54:28.934Z",
-      "latestItemPublishedAt": "2026-12-17T16:34:01.000Z",
-      "primaryItemId": "news_e5b9c8483928",
+      "lastSeenAt": "2026-12-18T10:33:57.526Z",
+      "latestItemPublishedAt": "2026-12-18T05:09:14.000Z",
+      "primaryItemId": "news_e1bf47b5e7d9",
       "evidenceItemIds": [
         "news_76d461424627",
         "news_699756bafa17",
@@ -80,6 +80,278 @@
       "status": "developing",
       "summary": "交易员加码英国央行加息押注，预计明年三次各25基点。",
       "latestProgress": "超级央行周欧日同步加息，英国维持利率不变。"
+    },
+    {
+      "eventId": "event_e18d06af4d92",
+      "clusterVersion": 2,
+      "title": "港股异动 | 中广核电力(01816)涨逾3% 核电零碳电力证书明年起全国核发 短期增强核电议价能力",
+      "firstSeenAt": "2026-12-15T09:51:44.409Z",
+      "lastSeenAt": "2026-12-18T10:33:57.526Z",
+      "latestItemPublishedAt": "2026-12-18T03:20:05.000Z",
+      "primaryItemId": "news_ea83f1e20f03",
+      "evidenceItemIds": [
+        "news_563438e6dcf4",
+        "news_e660b67e28cc",
+        "news_fd3b816060a3",
+        "news_fbe9907ed300",
+        "news_14fee67d0ea8",
+        "news_45ce7b5f5cfe",
+        "news_d537856f5ddd",
+        "news_98ce6b3bc8aa",
+        "news_e798e573f835",
+        "news_459ebc089397",
+        "news_8dc3a73148b0",
+        "news_bbe6766c4cd9",
+        "news_cc157d7d9af8",
+        "news_7eef866802e7",
+        "news_6c7531b6a3a4",
+        "news_7e5bc1c647fd",
+        "news_4ea0b7e30244",
+        "news_c882c15fe8a0",
+        "news_0e993f3588e6",
+        "news_25f9bae1a7ec",
+        "news_28b1ab442740",
+        "news_d1c156487693",
+        "news_ad806db12550",
+        "news_ea83f1e20f03",
+        "news_a331ba8e834c",
+        "news_22c82fba2bf0",
+        "news_711b498c8f04"
+      ],
+      "status": "developing",
+      "summary": "云迹午后涨超11%，泊寓云城店日单量突破1200单",
+      "latestProgress": "规模化落地迎来重要进展"
+    },
+    {
+      "eventId": "event_77e9d2b2f280",
+      "clusterVersion": 2,
+      "title": "水滴保上线全家保结节复查也能保一张保单最多保9人",
+      "firstSeenAt": "2026-12-16T15:24:54.845Z",
+      "lastSeenAt": "2026-12-18T10:33:57.526Z",
+      "latestItemPublishedAt": "2026-12-16T13:42:00.000Z",
+      "primaryItemId": "news_4caf273cf191",
+      "evidenceItemIds": [
+        "news_dc153f27d2c8",
+        "news_4caf273cf191"
+      ],
+      "status": "developing",
+      "summary": "水滴保上线全家保，结节复查可保，一张保单最多保9人。",
+      "latestProgress": "12月16日，水滴保独家上线全家保，一张保单最多保9人。"
+    },
+    {
+      "eventId": "event_cef048a890cf",
+      "clusterVersion": 2,
+      "title": "年内第三次加息！日本央行利率创30多年新高，股债汇市场有何影响？",
+      "firstSeenAt": "2026-12-17T15:11:59.946Z",
+      "lastSeenAt": "2026-12-18T10:33:57.526Z",
+      "latestItemPublishedAt": "2026-12-18T05:49:49.000Z",
+      "primaryItemId": "news_44497c39dda5",
+      "evidenceItemIds": [
+        "news_a23e18759c00",
+        "news_1534fa1797d6",
+        "news_ed4bdc4111f6",
+        "news_ec01ecac9cf6",
+        "news_37d638a0dc46",
+        "news_44497c39dda5",
+        "news_43308d0913b0"
+      ],
+      "status": "developing",
+      "summary": "日本央行年内第三次加息25个基点至1.5%，利率创30多年新高。",
+      "latestProgress": "12月18日日本央行以7比2投票加息25基点至1.5%，股债汇市场影响受关注。"
+    },
+    {
+      "eventId": "event_af14954dba79",
+      "clusterVersion": 2,
+      "title": "加拿大国债收益率上涨，美联储加息预期升温，资金流入股市",
+      "firstSeenAt": "2026-12-15T19:30:45.152Z",
+      "lastSeenAt": "2026-12-18T10:33:57.526Z",
+      "latestItemPublishedAt": "2026-12-18T01:42:34.000Z",
+      "primaryItemId": "news_dbf36da4d8c5",
+      "evidenceItemIds": [
+        "news_94c0a769282a",
+        "news_d6d23da9c872",
+        "news_3ca1db121ea3",
+        "news_9d0898aac181",
+        "news_56a3c7f2a31a",
+        "news_64dc5e573917",
+        "news_88f61ce158af",
+        "news_be3db164abc2",
+        "news_dbf36da4d8c5",
+        "news_555441ba4b82",
+        "news_7f69fa9fbac1"
+      ],
+      "status": "developing",
+      "summary": "加拿大国债收益率上涨，美联储加息预期升温，资金流入股市",
+      "latestProgress": "机构研判美联储加息空间几乎耗尽，黄金明年有望重返5000美元"
+    },
+    {
+      "eventId": "event_fa946dfa8e8a",
+      "clusterVersion": 2,
+      "title": "WTI原油期货价格涨超4%",
+      "firstSeenAt": "2026-12-17T17:57:41.013Z",
+      "lastSeenAt": "2026-12-18T10:33:57.526Z",
+      "latestItemPublishedAt": "2026-12-17T16:31:45.000Z",
+      "primaryItemId": "news_b560352929cd",
+      "evidenceItemIds": [
+        "news_b560352929cd",
+        "news_35e07b81b0af"
+      ],
+      "status": "developing",
+      "summary": "WTI原油期货价格涨超4%，国际油价显著上行",
+      "latestProgress": "截至2026年12月17日，WTI原油期货涨幅仍超4%"
+    },
+    {
+      "eventId": "event_43afb19a6576",
+      "clusterVersion": 2,
+      "title": "ETF午盘：纳指生物科技ETF汇添富领涨2.97% 科创200ETF富国领跌1.58%",
+      "firstSeenAt": "2026-12-18T05:13:08.180Z",
+      "lastSeenAt": "2026-12-18T10:33:57.526Z",
+      "latestItemPublishedAt": "2026-12-18T03:34:52.000Z",
+      "primaryItemId": "news_7e5ab90416d9",
+      "evidenceItemIds": [
+        "news_7e5ab90416d9",
+        "news_3b95029b66ee"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_dd74830bcba6",
+      "clusterVersion": 2,
+      "title": "资深央行记者：特朗普政府多路施压美联储降息，美联储反而可能越加越猛、来彰显独立性",
+      "firstSeenAt": "2026-12-18T05:13:08.180Z",
+      "lastSeenAt": "2026-12-18T10:33:57.526Z",
+      "latestItemPublishedAt": "2026-12-18T03:17:35.000Z",
+      "primaryItemId": "news_a35c95745381",
+      "evidenceItemIds": [
+        "news_979dbfab3e67",
+        "news_0274de1bf015",
+        "news_a35c95745381",
+        "news_62c07b3be42f",
+        "news_8388e82d1e69"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_f4a0fed00f7d",
+      "clusterVersion": 2,
+      "title": "财联社12月18日电，‌日本国际协力银行（JBIC）称，摩根大通、美国银行将加入日本国有贷款机构，共同为纽约州格芯半导体",
+      "firstSeenAt": "2026-12-16T19:00:26.624Z",
+      "lastSeenAt": "2026-12-18T10:33:57.526Z",
+      "latestItemPublishedAt": "2026-12-18T05:07:50.000Z",
+      "primaryItemId": "news_59fbd99de8d8",
+      "evidenceItemIds": [
+        "news_2f095b426cc7",
+        "news_6e4cc8d30349",
+        "news_de33bb9f3cfa",
+        "news_59fbd99de8d8"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_17fd4f41e49d",
+      "clusterVersion": 2,
+      "title": "中国海运集团增资至约297.36亿 增幅约205%",
+      "firstSeenAt": "2026-12-18T05:54:28.934Z",
+      "lastSeenAt": "2026-12-18T10:33:57.526Z",
+      "latestItemPublishedAt": "2026-12-18T04:57:20.000Z",
+      "primaryItemId": "news_b658581b8b3b",
+      "evidenceItemIds": [
+        "news_b658581b8b3b",
+        "news_a15a3733f42c"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_c3a082a5518a",
+      "clusterVersion": 2,
+      "title": "能源内参｜国内核电低碳价值获认可 零碳电力证书将于2027年首发；伊朗称4艘油轮在霍尔木兹海峡爆炸",
+      "firstSeenAt": "2026-12-18T05:13:08.180Z",
+      "lastSeenAt": "2026-12-18T10:33:57.526Z",
+      "latestItemPublishedAt": "2026-12-18T03:52:57.000Z",
+      "primaryItemId": "news_d865b68795b1",
+      "evidenceItemIds": [
+        "news_d865b68795b1",
+        "news_337908c3f407"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_a0b529552327",
+      "clusterVersion": 2,
+      "title": "财联社12月18日电，消息人士称，摩根大通CEO戴蒙告知各银行CEO，他力争在7月前完成抗量子加密的准备工作。",
+      "firstSeenAt": "2026-12-18T05:13:08.180Z",
+      "lastSeenAt": "2026-12-18T10:33:57.526Z",
+      "latestItemPublishedAt": "2026-12-18T05:02:51.000Z",
+      "primaryItemId": "news_607f8fffd2c6",
+      "evidenceItemIds": [
+        "news_9433a5c84433",
+        "news_e0a9eb35526d",
+        "news_607f8fffd2c6"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_1ec65bae940a",
+      "clusterVersion": 2,
+      "title": "盈富基金遭南向资金净卖出44.05亿港元",
+      "firstSeenAt": "2026-12-16T11:44:38.983Z",
+      "lastSeenAt": "2026-12-18T10:33:57.526Z",
+      "latestItemPublishedAt": "2026-12-18T09:45:16.000Z",
+      "primaryItemId": "news_01ba8e1cc7a2",
+      "evidenceItemIds": [
+        "news_3d8ade16d028",
+        "news_89003ec7e4ee",
+        "news_cb65c945fe14",
+        "news_01ba8e1cc7a2"
+      ],
+      "status": "developing",
+      "summary": "南向资金今日净买入约65亿港元，盈富基金获买入居前。",
+      "latestProgress": "当日南向资金净买入约65亿港元，盈富基金买入居前。"
+    },
+    {
+      "eventId": "event_3920e4512d80",
+      "clusterVersion": 2,
+      "title": "美光季度营收同比增长366% 与苹果达成85亿美元存储芯片合作协议",
+      "firstSeenAt": "2026-12-17T06:39:38.959Z",
+      "lastSeenAt": "2026-12-18T10:33:57.526Z",
+      "latestItemPublishedAt": "2026-12-18T10:23:15.000Z",
+      "primaryItemId": "news_3396bed39d8e",
+      "evidenceItemIds": [
+        "news_ec02a17614a6",
+        "news_102566ada3bb",
+        "news_3396bed39d8e"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_1a6965e85992",
+      "clusterVersion": 2,
+      "title": "艾布鲁：涉嫌信息披露违法违规被证监会立案",
+      "firstSeenAt": "2026-12-18T10:33:57.526Z",
+      "lastSeenAt": "2026-12-18T10:33:57.526Z",
+      "latestItemPublishedAt": "2026-12-18T09:26:55.000Z",
+      "primaryItemId": "news_a25352e5f7e4",
+      "evidenceItemIds": [
+        "news_a25352e5f7e4",
+        "news_6a3bb8b4ebd2"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
     },
     {
       "eventId": "event_b08feee93501",
@@ -126,47 +398,6 @@
       "latestProgress": "高盛预计AI投资增速将见顶，美股面临重新定价风险"
     },
     {
-      "eventId": "event_e18d06af4d92",
-      "clusterVersion": 2,
-      "title": "港股异动 | 云迹(02670)午后涨超11% 泊寓云城店日单量破1200单 规模化落地迎来重要进展",
-      "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-18T05:54:28.934Z",
-      "latestItemPublishedAt": "2026-12-18T03:20:05.000Z",
-      "primaryItemId": "news_0e993f3588e6",
-      "evidenceItemIds": [
-        "news_563438e6dcf4",
-        "news_e660b67e28cc",
-        "news_fd3b816060a3",
-        "news_fbe9907ed300",
-        "news_14fee67d0ea8",
-        "news_45ce7b5f5cfe",
-        "news_d537856f5ddd",
-        "news_98ce6b3bc8aa",
-        "news_e798e573f835",
-        "news_459ebc089397",
-        "news_8dc3a73148b0",
-        "news_bbe6766c4cd9",
-        "news_cc157d7d9af8",
-        "news_7eef866802e7",
-        "news_6c7531b6a3a4",
-        "news_7e5bc1c647fd",
-        "news_4ea0b7e30244",
-        "news_c882c15fe8a0",
-        "news_0e993f3588e6",
-        "news_25f9bae1a7ec",
-        "news_28b1ab442740",
-        "news_d1c156487693",
-        "news_ad806db12550",
-        "news_ea83f1e20f03",
-        "news_a331ba8e834c",
-        "news_22c82fba2bf0",
-        "news_711b498c8f04"
-      ],
-      "status": "developing",
-      "summary": "云迹午后涨超11%，泊寓云城店日单量突破1200单",
-      "latestProgress": "规模化落地迎来重要进展"
-    },
-    {
       "eventId": "event_2cf05b913cd5",
       "clusterVersion": 2,
       "title": "美国11月成屋签约销售再创历史新低，高利率持续压制购房需求",
@@ -183,22 +414,6 @@
       "status": "developing",
       "summary": "美国11月成屋签约销售创历史新低，高利率持续压制购房需求",
       "latestProgress": "最新报道显示，11月成屋签约销售指数跌至历史最低，高利率抑制需求"
-    },
-    {
-      "eventId": "event_77e9d2b2f280",
-      "clusterVersion": 2,
-      "title": "水滴保上线全家保结节复查也能保一张保单最多保9人",
-      "firstSeenAt": "2026-12-16T15:24:54.845Z",
-      "lastSeenAt": "2026-12-18T05:54:28.934Z",
-      "latestItemPublishedAt": "2026-12-16T13:42:00.000Z",
-      "primaryItemId": "news_4caf273cf191",
-      "evidenceItemIds": [
-        "news_dc153f27d2c8",
-        "news_4caf273cf191"
-      ],
-      "status": "developing",
-      "summary": "水滴保上线全家保，结节复查可保，一张保单最多保9人。",
-      "latestProgress": "12月16日，水滴保独家上线全家保，一张保单最多保9人。"
     },
     {
       "eventId": "event_91d3420385dd",
@@ -238,27 +453,6 @@
       "latestProgress": "欧央行官员考虑明年进一步加息，以应对顽固通胀"
     },
     {
-      "eventId": "event_cef048a890cf",
-      "clusterVersion": 2,
-      "title": "年内第三次加息！日本央行利率创30多年新高，股债汇市场有何影响？",
-      "firstSeenAt": "2026-12-17T15:11:59.946Z",
-      "lastSeenAt": "2026-12-18T05:54:28.934Z",
-      "latestItemPublishedAt": "2026-12-18T05:49:49.000Z",
-      "primaryItemId": "news_44497c39dda5",
-      "evidenceItemIds": [
-        "news_a23e18759c00",
-        "news_1534fa1797d6",
-        "news_ed4bdc4111f6",
-        "news_ec01ecac9cf6",
-        "news_37d638a0dc46",
-        "news_44497c39dda5",
-        "news_43308d0913b0"
-      ],
-      "status": "developing",
-      "summary": "日本央行年内第三次加息25个基点至1.5%，利率创30多年新高。",
-      "latestProgress": "12月18日日本央行以7比2投票加息25基点至1.5%，股债汇市场影响受关注。"
-    },
-    {
       "eventId": "event_e4d32cc9e77c",
       "clusterVersion": 2,
       "title": "财联社12月17日电，美国联邦能源监管委员会批准了为甲骨文与OpenAI在新墨西哥州的数据中心供气的天然气管道项目。",
@@ -280,47 +474,6 @@
       "latestProgress": "12月17日FERC批准该管道项目，为甲骨文与OpenAI数据中心供气"
     },
     {
-      "eventId": "event_af14954dba79",
-      "clusterVersion": 2,
-      "title": "加拿大国债收益率上涨，美联储加息预期升温，资金流入股市",
-      "firstSeenAt": "2026-12-15T19:30:45.152Z",
-      "lastSeenAt": "2026-12-18T05:54:28.934Z",
-      "latestItemPublishedAt": "2026-12-18T01:42:34.000Z",
-      "primaryItemId": "news_dbf36da4d8c5",
-      "evidenceItemIds": [
-        "news_94c0a769282a",
-        "news_d6d23da9c872",
-        "news_3ca1db121ea3",
-        "news_9d0898aac181",
-        "news_56a3c7f2a31a",
-        "news_64dc5e573917",
-        "news_88f61ce158af",
-        "news_be3db164abc2",
-        "news_dbf36da4d8c5",
-        "news_555441ba4b82",
-        "news_7f69fa9fbac1"
-      ],
-      "status": "developing",
-      "summary": "加拿大国债收益率上涨，美联储加息预期升温，资金流入股市",
-      "latestProgress": "机构研判美联储加息空间几乎耗尽，黄金明年有望重返5000美元"
-    },
-    {
-      "eventId": "event_fa946dfa8e8a",
-      "clusterVersion": 2,
-      "title": "WTI原油期货价格涨超4%",
-      "firstSeenAt": "2026-12-17T17:57:41.013Z",
-      "lastSeenAt": "2026-12-18T05:54:28.934Z",
-      "latestItemPublishedAt": "2026-12-17T16:31:45.000Z",
-      "primaryItemId": "news_b560352929cd",
-      "evidenceItemIds": [
-        "news_b560352929cd",
-        "news_35e07b81b0af"
-      ],
-      "status": "developing",
-      "summary": "WTI原油期货价格涨超4%，国际油价显著上行",
-      "latestProgress": "截至2026年12月17日，WTI原油期货涨幅仍超4%"
-    },
-    {
       "eventId": "event_8c5a12ca51ea",
       "clusterVersion": 2,
       "title": "港股午评：恒生指数涨0.83% 恒生科技指数涨0.02%",
@@ -337,59 +490,6 @@
       "latestProgress": ""
     },
     {
-      "eventId": "event_43afb19a6576",
-      "clusterVersion": 2,
-      "title": "ETF午盘：纳指生物科技ETF汇添富领涨2.97% 科创200ETF富国领跌1.58%",
-      "firstSeenAt": "2026-12-18T05:13:08.180Z",
-      "lastSeenAt": "2026-12-18T05:54:28.934Z",
-      "latestItemPublishedAt": "2026-12-18T03:34:52.000Z",
-      "primaryItemId": "news_7e5ab90416d9",
-      "evidenceItemIds": [
-        "news_7e5ab90416d9",
-        "news_3b95029b66ee"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_dd74830bcba6",
-      "clusterVersion": 2,
-      "title": "资深央行记者：特朗普政府多路施压美联储降息，美联储反而可能越加越猛、来彰显独立性",
-      "firstSeenAt": "2026-12-18T05:13:08.180Z",
-      "lastSeenAt": "2026-12-18T05:54:28.934Z",
-      "latestItemPublishedAt": "2026-12-18T03:17:35.000Z",
-      "primaryItemId": "news_a35c95745381",
-      "evidenceItemIds": [
-        "news_979dbfab3e67",
-        "news_0274de1bf015",
-        "news_a35c95745381",
-        "news_62c07b3be42f",
-        "news_8388e82d1e69"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_f4a0fed00f7d",
-      "clusterVersion": 2,
-      "title": "财联社12月18日电，‌日本国际协力银行（JBIC）称，摩根大通、美国银行将加入日本国有贷款机构，共同为纽约州格芯半导体",
-      "firstSeenAt": "2026-12-16T19:00:26.624Z",
-      "lastSeenAt": "2026-12-18T05:54:28.934Z",
-      "latestItemPublishedAt": "2026-12-18T05:07:50.000Z",
-      "primaryItemId": "news_59fbd99de8d8",
-      "evidenceItemIds": [
-        "news_2f095b426cc7",
-        "news_6e4cc8d30349",
-        "news_de33bb9f3cfa",
-        "news_59fbd99de8d8"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
       "eventId": "event_949620255f39",
       "clusterVersion": 2,
       "title": "中央农村工作会议在京召开。（新华社）",
@@ -400,22 +500,6 @@
       "evidenceItemIds": [
         "news_f617d02012de",
         "news_19ef94069437"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_17fd4f41e49d",
-      "clusterVersion": 2,
-      "title": "中国海运集团增资至约297.36亿 增幅约205%",
-      "firstSeenAt": "2026-12-18T05:54:28.934Z",
-      "lastSeenAt": "2026-12-18T05:54:28.934Z",
-      "latestItemPublishedAt": "2026-12-18T04:57:20.000Z",
-      "primaryItemId": "news_b658581b8b3b",
-      "evidenceItemIds": [
-        "news_b658581b8b3b",
-        "news_a15a3733f42c"
       ],
       "status": "developing",
       "summary": "",
@@ -470,38 +554,6 @@
       "latestProgress": ""
     },
     {
-      "eventId": "event_c3a082a5518a",
-      "clusterVersion": 2,
-      "title": "能源内参｜国内核电低碳价值获认可 零碳电力证书将于2027年首发；伊朗称4艘油轮在霍尔木兹海峡爆炸",
-      "firstSeenAt": "2026-12-18T05:13:08.180Z",
-      "lastSeenAt": "2026-12-18T05:13:08.180Z",
-      "latestItemPublishedAt": "2026-12-18T03:52:57.000Z",
-      "primaryItemId": "news_d865b68795b1",
-      "evidenceItemIds": [
-        "news_d865b68795b1",
-        "news_337908c3f407"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_a0b529552327",
-      "clusterVersion": 2,
-      "title": "财联社12月18日电，丹麦中央银行将基准利率从2.1%上调至2.35%。",
-      "firstSeenAt": "2026-12-18T05:13:08.180Z",
-      "lastSeenAt": "2026-12-18T05:13:08.180Z",
-      "latestItemPublishedAt": "2026-12-18T03:56:47.000Z",
-      "primaryItemId": "news_9433a5c84433",
-      "evidenceItemIds": [
-        "news_9433a5c84433",
-        "news_e0a9eb35526d"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
       "eventId": "event_2dde0c4efbb5",
       "clusterVersion": 2,
       "title": "12月18日午间涨停分析",
@@ -532,23 +584,6 @@
       "status": "developing",
       "summary": "证监会就内幕交易、利用未公开信息交易案件行政处罚实施规则征求意见",
       "latestProgress": "两份征求意见稿同日发布，现公开征求意见"
-    },
-    {
-      "eventId": "event_1ec65bae940a",
-      "clusterVersion": 2,
-      "title": "盈富基金逆势遭南向资金净卖出17.72亿港元",
-      "firstSeenAt": "2026-12-16T11:44:38.983Z",
-      "lastSeenAt": "2026-12-17T17:57:41.013Z",
-      "latestItemPublishedAt": "2026-12-17T09:52:43.000Z",
-      "primaryItemId": "news_cb65c945fe14",
-      "evidenceItemIds": [
-        "news_3d8ade16d028",
-        "news_89003ec7e4ee",
-        "news_cb65c945fe14"
-      ],
-      "status": "developing",
-      "summary": "南向资金今日净买入约65亿港元，盈富基金获买入居前。",
-      "latestProgress": "当日南向资金净买入约65亿港元，盈富基金买入居前。"
     },
     {
       "eventId": "event_ac5ef279d0cc",
@@ -745,22 +780,6 @@
         "news_cdf1a7a0668f",
         "news_0ca5e991d031",
         "news_1b871160e4ca"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_3920e4512d80",
-      "clusterVersion": 2,
-      "title": "美光与苹果达成85亿美元内存采购协议，存储股价全线走高",
-      "firstSeenAt": "2026-12-17T06:39:38.959Z",
-      "lastSeenAt": "2026-12-17T06:39:38.959Z",
-      "latestItemPublishedAt": "2026-12-17T01:14:41.000Z",
-      "primaryItemId": "news_ec02a17614a6",
-      "evidenceItemIds": [
-        "news_ec02a17614a6",
-        "news_102566ada3bb"
       ],
       "status": "developing",
       "summary": "",

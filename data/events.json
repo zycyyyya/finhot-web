@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-18T15:07:22.079Z",
+  "generatedAt": "2026-12-18T17:45:00.242Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
@@ -9,7 +9,7 @@
       "clusterVersion": 2,
       "title": "A股四大指数集体高开，市场逾4600股上涨",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-18T15:07:22.079Z",
+      "lastSeenAt": "2026-12-18T17:45:00.242Z",
       "latestItemPublishedAt": "2026-12-18T09:45:00.000Z",
       "primaryItemId": "news_8e5d20a5a40b",
       "evidenceItemIds": [
@@ -45,8 +45,8 @@
       "clusterVersion": 2,
       "title": "5比4！英国央行意外刹车：鹰派暂停还是紧缩周期终点？",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-18T15:07:22.079Z",
-      "latestItemPublishedAt": "2026-12-18T10:35:20.000Z",
+      "lastSeenAt": "2026-12-18T17:45:00.242Z",
+      "latestItemPublishedAt": "2026-12-18T16:22:23.000Z",
       "primaryItemId": "news_fe23c6818fbe",
       "evidenceItemIds": [
         "news_76d461424627",
@@ -78,7 +78,9 @@
         "news_4fa029b47258",
         "news_e1bf47b5e7d9",
         "news_fe23c6818fbe",
-        "news_4ac89d05992e"
+        "news_4ac89d05992e",
+        "news_1eb45dd3c2bd",
+        "news_e501adba0d52"
       ],
       "status": "developing",
       "summary": "交易员加码英国央行加息押注，预计明年三次各25基点。",
@@ -89,7 +91,7 @@
       "clusterVersion": 2,
       "title": "港股异动 | 内银股再度走高 高盛预计内银明年可以继续跑赢 预期回报仍有吸引力",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-18T15:07:22.079Z",
+      "lastSeenAt": "2026-12-18T17:45:00.242Z",
       "latestItemPublishedAt": "2026-12-18T13:16:43.000Z",
       "primaryItemId": "news_711b498c8f04",
       "evidenceItemIds": [
@@ -132,7 +134,7 @@
       "clusterVersion": 2,
       "title": "水滴保独家上线全家保一张保单最多保9人",
       "firstSeenAt": "2026-12-16T15:24:54.845Z",
-      "lastSeenAt": "2026-12-18T15:07:22.079Z",
+      "lastSeenAt": "2026-12-18T17:45:00.242Z",
       "latestItemPublishedAt": "2026-12-16T13:42:00.000Z",
       "primaryItemId": "news_dc153f27d2c8",
       "evidenceItemIds": [
@@ -148,8 +150,8 @@
       "clusterVersion": 2,
       "title": "162关口再响警报：日本央行加息难阻日元失控？",
       "firstSeenAt": "2026-12-17T15:11:59.946Z",
-      "lastSeenAt": "2026-12-18T15:07:22.079Z",
-      "latestItemPublishedAt": "2026-12-18T10:30:18.000Z",
+      "lastSeenAt": "2026-12-18T17:45:00.242Z",
+      "latestItemPublishedAt": "2026-12-18T14:10:48.000Z",
       "primaryItemId": "news_a23e18759c00",
       "evidenceItemIds": [
         "news_a23e18759c00",
@@ -158,7 +160,8 @@
         "news_ec01ecac9cf6",
         "news_37d638a0dc46",
         "news_44497c39dda5",
-        "news_43308d0913b0"
+        "news_43308d0913b0",
+        "news_673923a7aa81"
       ],
       "status": "developing",
       "summary": "日本央行年内第三次加息25个基点至1.5%，利率创30多年新高。",
@@ -169,8 +172,8 @@
       "clusterVersion": 2,
       "title": "被誉为华尔街最准分析师Yardeni：AI泡沫正在“漏气”而非破裂，美联储明年或仅加息一次，5%的美债收益率将是常态 |",
       "firstSeenAt": "2026-12-15T19:30:45.152Z",
-      "lastSeenAt": "2026-12-18T15:07:22.079Z",
-      "latestItemPublishedAt": "2026-12-18T13:17:15.000Z",
+      "lastSeenAt": "2026-12-18T17:45:00.242Z",
+      "latestItemPublishedAt": "2026-12-18T17:18:47.000Z",
       "primaryItemId": "news_90a1bce4c959",
       "evidenceItemIds": [
         "news_94c0a769282a",
@@ -185,11 +188,198 @@
         "news_555441ba4b82",
         "news_7f69fa9fbac1",
         "news_90a1bce4c959",
-        "news_59b7089996b9"
+        "news_59b7089996b9",
+        "news_306a5664e378"
       ],
       "status": "developing",
       "summary": "加拿大国债收益率上涨，美联储加息预期升温，资金流入股市",
       "latestProgress": "机构研判美联储加息空间几乎耗尽，黄金明年有望重返5000美元"
+    },
+    {
+      "eventId": "event_1ec65bae940a",
+      "clusterVersion": 2,
+      "title": "盈富基金遭南向资金净卖出44.05亿港元",
+      "firstSeenAt": "2026-12-16T11:44:38.983Z",
+      "lastSeenAt": "2026-12-18T17:45:00.242Z",
+      "latestItemPublishedAt": "2026-12-18T09:45:16.000Z",
+      "primaryItemId": "news_01ba8e1cc7a2",
+      "evidenceItemIds": [
+        "news_3d8ade16d028",
+        "news_89003ec7e4ee",
+        "news_cb65c945fe14",
+        "news_01ba8e1cc7a2"
+      ],
+      "status": "developing",
+      "summary": "南向资金今日净买入约65亿港元，盈富基金获买入居前。",
+      "latestProgress": "当日南向资金净买入约65亿港元，盈富基金买入居前。"
+    },
+    {
+      "eventId": "event_3920e4512d80",
+      "clusterVersion": 2,
+      "title": "美光季度营收同比增长366% 与苹果达成85亿美元存储芯片合作协议",
+      "firstSeenAt": "2026-12-17T06:39:38.959Z",
+      "lastSeenAt": "2026-12-18T17:45:00.242Z",
+      "latestItemPublishedAt": "2026-12-18T10:23:15.000Z",
+      "primaryItemId": "news_3396bed39d8e",
+      "evidenceItemIds": [
+        "news_ec02a17614a6",
+        "news_102566ada3bb",
+        "news_3396bed39d8e"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_1a6965e85992",
+      "clusterVersion": 2,
+      "title": "涉嫌信息披露违法违规 艾布鲁被证监会立案调查|速读公告",
+      "firstSeenAt": "2026-12-18T10:33:57.526Z",
+      "lastSeenAt": "2026-12-18T17:45:00.242Z",
+      "latestItemPublishedAt": "2026-12-18T15:44:44.000Z",
+      "primaryItemId": "news_f475e3219bf0",
+      "evidenceItemIds": [
+        "news_a25352e5f7e4",
+        "news_6a3bb8b4ebd2",
+        "news_f475e3219bf0"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_b08feee93501",
+      "clusterVersion": 2,
+      "title": "英伟达腰斩、消费板块走强，美股这轮抛售究竟有多广？",
+      "firstSeenAt": "2026-12-15T09:51:44.409Z",
+      "lastSeenAt": "2026-12-18T17:45:00.242Z",
+      "latestItemPublishedAt": "2026-12-18T15:50:44.000Z",
+      "primaryItemId": "news_97be6581e21e",
+      "evidenceItemIds": [
+        "news_818870baea32",
+        "news_dd2a77d76af7",
+        "news_4457e146bb2b",
+        "news_5924e8ba287d",
+        "news_65fa39e60940",
+        "news_a2404c8c4355",
+        "news_d8d1487c2f07",
+        "news_a62bb22cea06",
+        "news_e244ac3f3690",
+        "news_2584b992fe93",
+        "news_f1f107636192",
+        "news_e991d1ce879a",
+        "news_94064aef5569",
+        "news_f35375a0f1a1",
+        "news_c47139657451",
+        "news_5bf5a1981c33",
+        "news_42d49976679e",
+        "news_bbe29ea8ecf2",
+        "news_e3c751e75350",
+        "news_0cbae8767ae1",
+        "news_4b771970e9ef",
+        "news_251bc60e39a5",
+        "news_ce29fcd7f310",
+        "news_dbfe973ae515",
+        "news_014113eae1bf",
+        "news_83b4fe42903d",
+        "news_4e17949eaa28",
+        "news_97be6581e21e",
+        "news_e62fcf14bb82",
+        "news_4d7311c808f5",
+        "news_c7a674cdd16d",
+        "news_2d6d8a20554d",
+        "news_9087470ca3d6",
+        "news_7a0c5e03a4cb",
+        "news_af5dd0e4fb75"
+      ],
+      "status": "developing",
+      "summary": "英伟达股价腰斩、消费板块走强，美股抛售范围引发关注",
+      "latestProgress": "高盛预计AI投资增速将见顶，美股面临重新定价风险"
+    },
+    {
+      "eventId": "event_61a2e38e70ac",
+      "clusterVersion": 2,
+      "title": "中国证监会严肃查处中昊芯英、天普股份及相关主体重大违法案件",
+      "firstSeenAt": "2026-12-18T15:07:22.079Z",
+      "lastSeenAt": "2026-12-18T17:45:00.242Z",
+      "latestItemPublishedAt": "2026-12-18T10:48:31.000Z",
+      "primaryItemId": "news_4b1256389048",
+      "evidenceItemIds": [
+        "news_4b1256389048",
+        "news_70b815b1df67"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_400406eef400",
+      "clusterVersion": 2,
+      "title": "俄罗斯央行维持利率于14%不变，通胀超出全年目标",
+      "firstSeenAt": "2026-12-18T15:07:22.079Z",
+      "lastSeenAt": "2026-12-18T17:45:00.242Z",
+      "latestItemPublishedAt": "2026-12-18T14:18:43.000Z",
+      "primaryItemId": "news_d08abad02a4d",
+      "evidenceItemIds": [
+        "news_d08abad02a4d",
+        "news_fa7251f0fe20",
+        "news_5d8c92973712"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_3687338f9965",
+      "clusterVersion": 2,
+      "title": "欧央行年内第三次加息！英国央行意外按兵不动，释放什么信号",
+      "firstSeenAt": "2026-12-18T15:07:22.079Z",
+      "lastSeenAt": "2026-12-18T17:45:00.242Z",
+      "latestItemPublishedAt": "2026-12-18T12:54:58.000Z",
+      "primaryItemId": "news_02ca73fc9c61",
+      "evidenceItemIds": [
+        "news_02ca73fc9c61",
+        "news_f02f6b079c1f"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_2cf05b913cd5",
+      "clusterVersion": 2,
+      "title": "美国11月成屋签约销售再创历史新低，高利率持续压制购房需求",
+      "firstSeenAt": "2026-12-16T15:24:54.845Z",
+      "lastSeenAt": "2026-12-18T17:45:00.242Z",
+      "latestItemPublishedAt": "2026-12-18T17:41:00.000Z",
+      "primaryItemId": "news_eac6deca3a40",
+      "evidenceItemIds": [
+        "news_1f0380d956d4",
+        "news_79b6023a56da",
+        "news_5337486d9b5a",
+        "news_eac6deca3a40",
+        "news_054a2601ee4e"
+      ],
+      "status": "developing",
+      "summary": "美国11月成屋签约销售创历史新低，高利率持续压制购房需求",
+      "latestProgress": "最新报道显示，11月成屋签约销售指数跌至历史最低，高利率抑制需求"
+    },
+    {
+      "eventId": "event_9f0bb4e8b318",
+      "clusterVersion": 2,
+      "title": "欧洲主要股指集体收涨 德国DAX30指数涨1.16%",
+      "firstSeenAt": "2026-12-16T19:00:26.624Z",
+      "lastSeenAt": "2026-12-18T17:45:00.242Z",
+      "latestItemPublishedAt": "2026-12-18T16:42:19.000Z",
+      "primaryItemId": "news_d7adb3fb699c",
+      "evidenceItemIds": [
+        "news_3d9717322c20",
+        "news_414e46ca15e0",
+        "news_d7adb3fb699c"
+      ],
+      "status": "developing",
+      "summary": "欧洲主要股指集体收跌，德国DAX30指数跌1.28%。",
+      "latestProgress": "2026年12月16日，欧洲主要股指集体收跌，德国DAX30指数跌1.28%。"
     },
     {
       "eventId": "event_43afb19a6576",
@@ -294,103 +484,6 @@
       "latestProgress": ""
     },
     {
-      "eventId": "event_1ec65bae940a",
-      "clusterVersion": 2,
-      "title": "盈富基金遭南向资金净卖出44.05亿港元",
-      "firstSeenAt": "2026-12-16T11:44:38.983Z",
-      "lastSeenAt": "2026-12-18T15:07:22.079Z",
-      "latestItemPublishedAt": "2026-12-18T09:45:16.000Z",
-      "primaryItemId": "news_01ba8e1cc7a2",
-      "evidenceItemIds": [
-        "news_3d8ade16d028",
-        "news_89003ec7e4ee",
-        "news_cb65c945fe14",
-        "news_01ba8e1cc7a2"
-      ],
-      "status": "developing",
-      "summary": "南向资金今日净买入约65亿港元，盈富基金获买入居前。",
-      "latestProgress": "当日南向资金净买入约65亿港元，盈富基金买入居前。"
-    },
-    {
-      "eventId": "event_3920e4512d80",
-      "clusterVersion": 2,
-      "title": "美光季度营收同比增长366% 与苹果达成85亿美元存储芯片合作协议",
-      "firstSeenAt": "2026-12-17T06:39:38.959Z",
-      "lastSeenAt": "2026-12-18T15:07:22.079Z",
-      "latestItemPublishedAt": "2026-12-18T10:23:15.000Z",
-      "primaryItemId": "news_3396bed39d8e",
-      "evidenceItemIds": [
-        "news_ec02a17614a6",
-        "news_102566ada3bb",
-        "news_3396bed39d8e"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_1a6965e85992",
-      "clusterVersion": 2,
-      "title": "艾布鲁：涉嫌信息披露违法违规被证监会立案",
-      "firstSeenAt": "2026-12-18T10:33:57.526Z",
-      "lastSeenAt": "2026-12-18T15:07:22.079Z",
-      "latestItemPublishedAt": "2026-12-18T09:26:55.000Z",
-      "primaryItemId": "news_a25352e5f7e4",
-      "evidenceItemIds": [
-        "news_a25352e5f7e4",
-        "news_6a3bb8b4ebd2"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_b08feee93501",
-      "clusterVersion": 2,
-      "title": "英伟达腰斩、消费板块走强，美股这轮抛售究竟有多广？",
-      "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-18T15:07:22.079Z",
-      "latestItemPublishedAt": "2026-12-18T13:37:34.000Z",
-      "primaryItemId": "news_97be6581e21e",
-      "evidenceItemIds": [
-        "news_818870baea32",
-        "news_dd2a77d76af7",
-        "news_4457e146bb2b",
-        "news_5924e8ba287d",
-        "news_65fa39e60940",
-        "news_a2404c8c4355",
-        "news_d8d1487c2f07",
-        "news_a62bb22cea06",
-        "news_e244ac3f3690",
-        "news_2584b992fe93",
-        "news_f1f107636192",
-        "news_e991d1ce879a",
-        "news_94064aef5569",
-        "news_f35375a0f1a1",
-        "news_c47139657451",
-        "news_5bf5a1981c33",
-        "news_42d49976679e",
-        "news_bbe29ea8ecf2",
-        "news_e3c751e75350",
-        "news_0cbae8767ae1",
-        "news_4b771970e9ef",
-        "news_251bc60e39a5",
-        "news_ce29fcd7f310",
-        "news_dbfe973ae515",
-        "news_014113eae1bf",
-        "news_83b4fe42903d",
-        "news_4e17949eaa28",
-        "news_97be6581e21e",
-        "news_e62fcf14bb82",
-        "news_4d7311c808f5",
-        "news_c7a674cdd16d",
-        "news_2d6d8a20554d"
-      ],
-      "status": "developing",
-      "summary": "英伟达股价腰斩、消费板块走强，美股抛售范围引发关注",
-      "latestProgress": "高盛预计AI投资增速将见顶，美股面临重新定价风险"
-    },
-    {
       "eventId": "event_45c74b5e77c1",
       "clusterVersion": 2,
       "title": "财联社12月18日电，纽约期银日内跌3%，现报42.41美元/盎司。",
@@ -404,55 +497,6 @@
         "news_5fb97d2ed0c0",
         "news_125b75cfe90c",
         "news_fa5a924bf40c"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_61a2e38e70ac",
-      "clusterVersion": 2,
-      "title": "中国证监会严肃查处中昊芯英、天普股份及相关主体重大违法案件",
-      "firstSeenAt": "2026-12-18T15:07:22.079Z",
-      "lastSeenAt": "2026-12-18T15:07:22.079Z",
-      "latestItemPublishedAt": "2026-12-18T10:48:31.000Z",
-      "primaryItemId": "news_4b1256389048",
-      "evidenceItemIds": [
-        "news_4b1256389048",
-        "news_70b815b1df67"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_400406eef400",
-      "clusterVersion": 2,
-      "title": "俄罗斯央行维持利率于14%不变，通胀超出全年目标",
-      "firstSeenAt": "2026-12-18T15:07:22.079Z",
-      "lastSeenAt": "2026-12-18T15:07:22.079Z",
-      "latestItemPublishedAt": "2026-12-18T14:18:43.000Z",
-      "primaryItemId": "news_d08abad02a4d",
-      "evidenceItemIds": [
-        "news_d08abad02a4d",
-        "news_fa7251f0fe20",
-        "news_5d8c92973712"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_3687338f9965",
-      "clusterVersion": 2,
-      "title": "欧央行年内第三次加息！英国央行意外按兵不动，释放什么信号",
-      "firstSeenAt": "2026-12-18T15:07:22.079Z",
-      "lastSeenAt": "2026-12-18T15:07:22.079Z",
-      "latestItemPublishedAt": "2026-12-18T12:54:58.000Z",
-      "primaryItemId": "news_02ca73fc9c61",
-      "evidenceItemIds": [
-        "news_02ca73fc9c61",
-        "news_f02f6b079c1f"
       ],
       "status": "developing",
       "summary": "",
@@ -473,24 +517,6 @@
       "status": "developing",
       "summary": "WTI原油期货价格涨超4%，国际油价显著上行",
       "latestProgress": "截至2026年12月17日，WTI原油期货涨幅仍超4%"
-    },
-    {
-      "eventId": "event_2cf05b913cd5",
-      "clusterVersion": 2,
-      "title": "美国11月成屋签约销售再创历史新低，高利率持续压制购房需求",
-      "firstSeenAt": "2026-12-16T15:24:54.845Z",
-      "lastSeenAt": "2026-12-18T05:54:28.934Z",
-      "latestItemPublishedAt": "2026-12-17T15:25:02.000Z",
-      "primaryItemId": "news_eac6deca3a40",
-      "evidenceItemIds": [
-        "news_1f0380d956d4",
-        "news_79b6023a56da",
-        "news_5337486d9b5a",
-        "news_eac6deca3a40"
-      ],
-      "status": "developing",
-      "summary": "美国11月成屋签约销售创历史新低，高利率持续压制购房需求",
-      "latestProgress": "最新报道显示，11月成屋签约销售指数跌至历史最低，高利率抑制需求"
     },
     {
       "eventId": "event_91d3420385dd",
@@ -748,22 +774,6 @@
       "status": "developing",
       "summary": "谷歌发布网络安全模型Gemini Titanium",
       "latestProgress": "2026年12月16日谷歌正式推出Gemini Titanium网络安全模型"
-    },
-    {
-      "eventId": "event_9f0bb4e8b318",
-      "clusterVersion": 2,
-      "title": "欧洲主要股指集体收跌 德国DAX30指数跌1.28%",
-      "firstSeenAt": "2026-12-16T19:00:26.624Z",
-      "lastSeenAt": "2026-12-17T10:58:45.848Z",
-      "latestItemPublishedAt": "2026-12-16T16:45:26.000Z",
-      "primaryItemId": "news_3d9717322c20",
-      "evidenceItemIds": [
-        "news_3d9717322c20",
-        "news_414e46ca15e0"
-      ],
-      "status": "developing",
-      "summary": "欧洲主要股指集体收跌，德国DAX30指数跌1.28%。",
-      "latestProgress": "2026年12月16日，欧洲主要股指集体收跌，德国DAX30指数跌1.28%。"
     },
     {
       "eventId": "event_da63b387034a",

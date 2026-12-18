@@ -1,33 +1,17 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-17T17:57:41.013Z",
+  "generatedAt": "2026-12-18T05:13:08.180Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
     {
-      "eventId": "event_7a7892c47e84",
-      "clusterVersion": 2,
-      "title": "中国证监会就《证券市场内幕交易案件行政处罚实施规则（征求意见稿）》公开征求意见",
-      "firstSeenAt": "2026-12-11T09:37:26.720Z",
-      "lastSeenAt": "2026-12-17T17:57:41.013Z",
-      "latestItemPublishedAt": "2026-12-03T23:25:05.000Z",
-      "primaryItemId": "news_2dabaee88b4c",
-      "evidenceItemIds": [
-        "news_2dabaee88b4c",
-        "news_fc256a552c1e"
-      ],
-      "status": "developing",
-      "summary": "证监会就内幕交易、利用未公开信息交易案件行政处罚实施规则征求意见",
-      "latestProgress": "两份征求意见稿同日发布，现公开征求意见"
-    },
-    {
       "eventId": "event_296acd2143ce",
       "clusterVersion": 2,
-      "title": "2026年A股IPO：长鑫科技领衔硬科技上市潮，新股首日零破发",
+      "title": "A股四大指数集体高开，市场逾4600股上涨",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-17T17:57:41.013Z",
-      "latestItemPublishedAt": "2026-12-17T12:46:19.000Z",
-      "primaryItemId": "news_beaa8f57f095",
+      "lastSeenAt": "2026-12-18T05:13:08.180Z",
+      "latestItemPublishedAt": "2026-12-18T01:32:26.000Z",
+      "primaryItemId": "news_8e5d20a5a40b",
       "evidenceItemIds": [
         "news_8ce608438e99",
         "news_15d1f71a9283",
@@ -47,7 +31,9 @@
         "news_f716e609b90f",
         "news_beaa8f57f095",
         "news_ae3a17b46ed2",
-        "news_dcb3938f6605"
+        "news_dcb3938f6605",
+        "news_8e5d20a5a40b",
+        "news_fa7c85a04a6e"
       ],
       "status": "developing",
       "summary": "大摩认为A股本轮低点或已过去，更可持续上涨需满足两大条件。",
@@ -56,11 +42,11 @@
     {
       "eventId": "event_5dfc6f5d2bdd",
       "clusterVersion": 2,
-      "title": "不加息！英国央行意外按兵不动，下调明年通胀预测，暗示2月仍可能加息",
+      "title": "年末“超级央行周”再临 欧日央行同步加息英国维持利率不变",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-17T17:57:41.013Z",
-      "latestItemPublishedAt": "2026-12-17T16:34:01.000Z",
-      "primaryItemId": "news_a1f0bf3ab556",
+      "lastSeenAt": "2026-12-18T05:13:08.180Z",
+      "latestItemPublishedAt": "2026-12-18T05:09:14.000Z",
+      "primaryItemId": "news_e1bf47b5e7d9",
       "evidenceItemIds": [
         "news_76d461424627",
         "news_699756bafa17",
@@ -88,7 +74,8 @@
         "news_4f894f8e8d5e",
         "news_e5b9c8483928",
         "news_945c99080848",
-        "news_4fa029b47258"
+        "news_4fa029b47258",
+        "news_e1bf47b5e7d9"
       ],
       "status": "developing",
       "summary": "格鲁吉亚央行宣布将基准利率上调至8.5%。",
@@ -99,7 +86,7 @@
       "clusterVersion": 2,
       "title": "英伟达腰斩、消费板块走强，美股这轮抛售究竟有多广？",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-17T17:57:41.013Z",
+      "lastSeenAt": "2026-12-18T05:13:08.180Z",
       "latestItemPublishedAt": "2026-12-17T14:28:05.000Z",
       "primaryItemId": "news_97be6581e21e",
       "evidenceItemIds": [
@@ -141,11 +128,11 @@
     {
       "eventId": "event_e18d06af4d92",
       "clusterVersion": 2,
-      "title": "港股异动 | 云迹(02670)午后涨超11% 泊寓云城店日单量破1200单 规模化落地迎来重要进展",
+      "title": "港股异动 | 中广核电力(01816)涨逾3% 核电零碳电力证书明年起全国核发 短期增强核电议价能力",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-17T17:57:41.013Z",
-      "latestItemPublishedAt": "2026-12-17T13:21:21.000Z",
-      "primaryItemId": "news_0e993f3588e6",
+      "lastSeenAt": "2026-12-18T05:13:08.180Z",
+      "latestItemPublishedAt": "2026-12-18T03:20:05.000Z",
+      "primaryItemId": "news_ea83f1e20f03",
       "evidenceItemIds": [
         "news_563438e6dcf4",
         "news_e660b67e28cc",
@@ -169,7 +156,11 @@
         "news_25f9bae1a7ec",
         "news_28b1ab442740",
         "news_d1c156487693",
-        "news_ad806db12550"
+        "news_ad806db12550",
+        "news_ea83f1e20f03",
+        "news_a331ba8e834c",
+        "news_22c82fba2bf0",
+        "news_711b498c8f04"
       ],
       "status": "developing",
       "summary": "中国神华港股再涨超2%，11月商品煤产量同比增5.5%，机构看好其分红展望稳定",
@@ -180,7 +171,7 @@
       "clusterVersion": 2,
       "title": "美国11月成屋签约销售再创历史新低，高利率持续压制购房需求",
       "firstSeenAt": "2026-12-16T15:24:54.845Z",
-      "lastSeenAt": "2026-12-17T17:57:41.013Z",
+      "lastSeenAt": "2026-12-18T05:13:08.180Z",
       "latestItemPublishedAt": "2026-12-17T15:25:02.000Z",
       "primaryItemId": "news_eac6deca3a40",
       "evidenceItemIds": [
@@ -198,7 +189,7 @@
       "clusterVersion": 2,
       "title": "水滴保上线全家保结节复查也能保一张保单最多保9人",
       "firstSeenAt": "2026-12-16T15:24:54.845Z",
-      "lastSeenAt": "2026-12-17T17:57:41.013Z",
+      "lastSeenAt": "2026-12-18T05:13:08.180Z",
       "latestItemPublishedAt": "2026-12-16T13:42:00.000Z",
       "primaryItemId": "news_4caf273cf191",
       "evidenceItemIds": [
@@ -214,7 +205,7 @@
       "clusterVersion": 2,
       "title": "上海发布“人工智能+消费”行动方案：增加人工智能产品供给，支持推进人工智能商品发布",
       "firstSeenAt": "2026-12-17T06:39:38.959Z",
-      "lastSeenAt": "2026-12-17T17:57:41.013Z",
+      "lastSeenAt": "2026-12-18T05:13:08.180Z",
       "latestItemPublishedAt": "2026-12-17T11:53:28.000Z",
       "primaryItemId": "news_105535ee9338",
       "evidenceItemIds": [
@@ -225,6 +216,235 @@
       "status": "developing",
       "summary": "",
       "latestProgress": ""
+    },
+    {
+      "eventId": "event_c2520ede1f10",
+      "clusterVersion": 2,
+      "title": "能源冲击持续，欧洲央行如期加息25个基点，2027年通胀预期上调至3.1%",
+      "firstSeenAt": "2026-12-17T15:11:59.946Z",
+      "lastSeenAt": "2026-12-18T05:13:08.180Z",
+      "latestItemPublishedAt": "2026-12-17T15:57:49.000Z",
+      "primaryItemId": "news_d168fe4e9448",
+      "evidenceItemIds": [
+        "news_d168fe4e9448",
+        "news_af0510712243",
+        "news_52abceb7eda5",
+        "news_e12d20659517",
+        "news_a77221033d78",
+        "news_00231ead21e4"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_81a0e1eb88de",
+      "clusterVersion": 2,
+      "title": "美国克利夫兰联储主席：2027年还需要再加息几次",
+      "firstSeenAt": "2026-12-17T15:11:59.946Z",
+      "lastSeenAt": "2026-12-18T05:13:08.180Z",
+      "latestItemPublishedAt": "2026-12-17T12:35:15.000Z",
+      "primaryItemId": "news_b67cbafa31e7",
+      "evidenceItemIds": [
+        "news_b67cbafa31e7",
+        "news_3ce4ca827417"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_cef048a890cf",
+      "clusterVersion": 2,
+      "title": "日本11月核心通胀加速，强化日本央行加息预期",
+      "firstSeenAt": "2026-12-17T15:11:59.946Z",
+      "lastSeenAt": "2026-12-18T05:13:08.180Z",
+      "latestItemPublishedAt": "2026-12-18T04:28:35.000Z",
+      "primaryItemId": "news_ed4bdc4111f6",
+      "evidenceItemIds": [
+        "news_a23e18759c00",
+        "news_1534fa1797d6",
+        "news_ed4bdc4111f6",
+        "news_ec01ecac9cf6",
+        "news_37d638a0dc46"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_e4d32cc9e77c",
+      "clusterVersion": 2,
+      "title": "财联社12月17日电，美国联邦能源监管委员会批准了为甲骨文与OpenAI在新墨西哥州的数据中心供气的天然气管道项目。",
+      "firstSeenAt": "2026-12-15T19:30:45.152Z",
+      "lastSeenAt": "2026-12-18T05:13:08.180Z",
+      "latestItemPublishedAt": "2026-12-17T15:56:25.000Z",
+      "primaryItemId": "news_9b657b45f97b",
+      "evidenceItemIds": [
+        "news_92dad7bdf2ad",
+        "news_c35bdf09d4d3",
+        "news_a13327f0de97",
+        "news_26586e11ef30",
+        "news_8496edddd65f",
+        "news_62c2bc7da5e3",
+        "news_9b657b45f97b"
+      ],
+      "status": "developing",
+      "summary": "美国众议院少数党领袖杰弗瑞斯发布《人工智能权利法案》，提出AI权利保障框架。",
+      "latestProgress": "同日美国启动AI经济影响监测计划，劳工部联合英伟达等企业推进。"
+    },
+    {
+      "eventId": "event_af14954dba79",
+      "clusterVersion": 2,
+      "title": "加拿大国债收益率上涨，美联储加息预期升温，资金流入股市",
+      "firstSeenAt": "2026-12-15T19:30:45.152Z",
+      "lastSeenAt": "2026-12-18T05:13:08.180Z",
+      "latestItemPublishedAt": "2026-12-18T01:42:34.000Z",
+      "primaryItemId": "news_dbf36da4d8c5",
+      "evidenceItemIds": [
+        "news_94c0a769282a",
+        "news_d6d23da9c872",
+        "news_3ca1db121ea3",
+        "news_9d0898aac181",
+        "news_56a3c7f2a31a",
+        "news_64dc5e573917",
+        "news_88f61ce158af",
+        "news_be3db164abc2",
+        "news_dbf36da4d8c5",
+        "news_555441ba4b82",
+        "news_7f69fa9fbac1"
+      ],
+      "status": "developing",
+      "summary": "美联储三把手转鹰，高盛将本轮最后一次加息预期提前至明年1月",
+      "latestProgress": "高盛预计美联储将于2027年1月加息25个基点"
+    },
+    {
+      "eventId": "event_fa946dfa8e8a",
+      "clusterVersion": 2,
+      "title": "WTI原油期货价格涨超4%",
+      "firstSeenAt": "2026-12-17T17:57:41.013Z",
+      "lastSeenAt": "2026-12-18T05:13:08.180Z",
+      "latestItemPublishedAt": "2026-12-17T16:31:45.000Z",
+      "primaryItemId": "news_b560352929cd",
+      "evidenceItemIds": [
+        "news_b560352929cd",
+        "news_35e07b81b0af"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_c3a082a5518a",
+      "clusterVersion": 2,
+      "title": "能源内参｜国内核电低碳价值获认可 零碳电力证书将于2027年首发；伊朗称4艘油轮在霍尔木兹海峡爆炸",
+      "firstSeenAt": "2026-12-18T05:13:08.180Z",
+      "lastSeenAt": "2026-12-18T05:13:08.180Z",
+      "latestItemPublishedAt": "2026-12-18T03:52:57.000Z",
+      "primaryItemId": "news_d865b68795b1",
+      "evidenceItemIds": [
+        "news_d865b68795b1",
+        "news_337908c3f407"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_8c5a12ca51ea",
+      "clusterVersion": 2,
+      "title": "港股午评：恒生指数涨0.83% 恒生科技指数涨0.02%",
+      "firstSeenAt": "2026-12-18T05:13:08.180Z",
+      "lastSeenAt": "2026-12-18T05:13:08.180Z",
+      "latestItemPublishedAt": "2026-12-18T04:00:28.000Z",
+      "primaryItemId": "news_5dcc57a6ee67",
+      "evidenceItemIds": [
+        "news_5dcc57a6ee67",
+        "news_92f082d8549b"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_a0b529552327",
+      "clusterVersion": 2,
+      "title": "财联社12月18日电，丹麦中央银行将基准利率从2.1%上调至2.35%。",
+      "firstSeenAt": "2026-12-18T05:13:08.180Z",
+      "lastSeenAt": "2026-12-18T05:13:08.180Z",
+      "latestItemPublishedAt": "2026-12-18T03:56:47.000Z",
+      "primaryItemId": "news_9433a5c84433",
+      "evidenceItemIds": [
+        "news_9433a5c84433",
+        "news_e0a9eb35526d"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_2dde0c4efbb5",
+      "clusterVersion": 2,
+      "title": "12月18日午间涨停分析",
+      "firstSeenAt": "2026-12-18T05:13:08.180Z",
+      "lastSeenAt": "2026-12-18T05:13:08.180Z",
+      "latestItemPublishedAt": "2026-12-18T03:49:59.000Z",
+      "primaryItemId": "news_5a890a9bcc39",
+      "evidenceItemIds": [
+        "news_5a890a9bcc39",
+        "news_130686765261"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_43afb19a6576",
+      "clusterVersion": 2,
+      "title": "ETF午盘：纳指生物科技ETF汇添富领涨2.97% 科创200ETF富国领跌1.58%",
+      "firstSeenAt": "2026-12-18T05:13:08.180Z",
+      "lastSeenAt": "2026-12-18T05:13:08.180Z",
+      "latestItemPublishedAt": "2026-12-18T03:34:52.000Z",
+      "primaryItemId": "news_7e5ab90416d9",
+      "evidenceItemIds": [
+        "news_7e5ab90416d9",
+        "news_3b95029b66ee"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_dd74830bcba6",
+      "clusterVersion": 2,
+      "title": "特朗普：美联储应该降息“3-4个百分点”！贝森特“抿嘴”",
+      "firstSeenAt": "2026-12-18T05:13:08.180Z",
+      "lastSeenAt": "2026-12-18T05:13:08.180Z",
+      "latestItemPublishedAt": "2026-12-17T23:55:24.000Z",
+      "primaryItemId": "news_979dbfab3e67",
+      "evidenceItemIds": [
+        "news_979dbfab3e67",
+        "news_0274de1bf015"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_7a7892c47e84",
+      "clusterVersion": 2,
+      "title": "中国证监会就《证券市场内幕交易案件行政处罚实施规则（征求意见稿）》公开征求意见",
+      "firstSeenAt": "2026-12-11T09:37:26.720Z",
+      "lastSeenAt": "2026-12-17T17:57:41.013Z",
+      "latestItemPublishedAt": "2026-12-03T23:25:05.000Z",
+      "primaryItemId": "news_2dabaee88b4c",
+      "evidenceItemIds": [
+        "news_2dabaee88b4c",
+        "news_fc256a552c1e"
+      ],
+      "status": "developing",
+      "summary": "证监会就内幕交易、利用未公开信息交易案件行政处罚实施规则征求意见",
+      "latestProgress": "两份征求意见稿同日发布，现公开征求意见"
     },
     {
       "eventId": "event_1ec65bae940a",
@@ -264,119 +484,6 @@
       "status": "developing",
       "summary": "多只纳指ETF将于12月17日开市停牌，10:30复牌，赎回照常。",
       "latestProgress": "纳斯达克100ETF大成12月17日开市停牌，10:30复牌，赎回照常。"
-    },
-    {
-      "eventId": "event_c2520ede1f10",
-      "clusterVersion": 2,
-      "title": "能源冲击持续，欧洲央行如期加息25个基点，2027年通胀预期上调至3.1%",
-      "firstSeenAt": "2026-12-17T15:11:59.946Z",
-      "lastSeenAt": "2026-12-17T17:57:41.013Z",
-      "latestItemPublishedAt": "2026-12-17T15:57:49.000Z",
-      "primaryItemId": "news_d168fe4e9448",
-      "evidenceItemIds": [
-        "news_d168fe4e9448",
-        "news_af0510712243",
-        "news_52abceb7eda5",
-        "news_e12d20659517",
-        "news_a77221033d78",
-        "news_00231ead21e4"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_81a0e1eb88de",
-      "clusterVersion": 2,
-      "title": "美国克利夫兰联储主席：2027年还需要再加息几次",
-      "firstSeenAt": "2026-12-17T15:11:59.946Z",
-      "lastSeenAt": "2026-12-17T17:57:41.013Z",
-      "latestItemPublishedAt": "2026-12-17T12:35:15.000Z",
-      "primaryItemId": "news_b67cbafa31e7",
-      "evidenceItemIds": [
-        "news_b67cbafa31e7",
-        "news_3ce4ca827417"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_cef048a890cf",
-      "clusterVersion": 2,
-      "title": "162关口再响警报：日本央行加息难阻日元失控？",
-      "firstSeenAt": "2026-12-17T15:11:59.946Z",
-      "lastSeenAt": "2026-12-17T17:57:41.013Z",
-      "latestItemPublishedAt": "2026-12-17T12:33:48.000Z",
-      "primaryItemId": "news_a23e18759c00",
-      "evidenceItemIds": [
-        "news_a23e18759c00",
-        "news_1534fa1797d6"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_e4d32cc9e77c",
-      "clusterVersion": 2,
-      "title": "财联社12月17日电，美国联邦能源监管委员会批准了为甲骨文与OpenAI在新墨西哥州的数据中心供气的天然气管道项目。",
-      "firstSeenAt": "2026-12-15T19:30:45.152Z",
-      "lastSeenAt": "2026-12-17T17:57:41.013Z",
-      "latestItemPublishedAt": "2026-12-17T15:56:25.000Z",
-      "primaryItemId": "news_9b657b45f97b",
-      "evidenceItemIds": [
-        "news_92dad7bdf2ad",
-        "news_c35bdf09d4d3",
-        "news_a13327f0de97",
-        "news_26586e11ef30",
-        "news_8496edddd65f",
-        "news_62c2bc7da5e3",
-        "news_9b657b45f97b"
-      ],
-      "status": "developing",
-      "summary": "美国众议院少数党领袖杰弗瑞斯发布《人工智能权利法案》，提出AI权利保障框架。",
-      "latestProgress": "同日美国启动AI经济影响监测计划，劳工部联合英伟达等企业推进。"
-    },
-    {
-      "eventId": "event_af14954dba79",
-      "clusterVersion": 2,
-      "title": "加拿大国债收益率上涨，美联储加息预期升温，资金流入股市",
-      "firstSeenAt": "2026-12-15T19:30:45.152Z",
-      "lastSeenAt": "2026-12-17T17:57:41.013Z",
-      "latestItemPublishedAt": "2026-12-17T15:51:14.000Z",
-      "primaryItemId": "news_dbf36da4d8c5",
-      "evidenceItemIds": [
-        "news_94c0a769282a",
-        "news_d6d23da9c872",
-        "news_3ca1db121ea3",
-        "news_9d0898aac181",
-        "news_56a3c7f2a31a",
-        "news_64dc5e573917",
-        "news_88f61ce158af",
-        "news_be3db164abc2",
-        "news_dbf36da4d8c5",
-        "news_555441ba4b82"
-      ],
-      "status": "developing",
-      "summary": "美联储三把手转鹰，高盛将本轮最后一次加息预期提前至明年1月",
-      "latestProgress": "高盛预计美联储将于2027年1月加息25个基点"
-    },
-    {
-      "eventId": "event_fa946dfa8e8a",
-      "clusterVersion": 2,
-      "title": "WTI原油期货价格涨超4%",
-      "firstSeenAt": "2026-12-17T17:57:41.013Z",
-      "lastSeenAt": "2026-12-17T17:57:41.013Z",
-      "latestItemPublishedAt": "2026-12-17T16:31:45.000Z",
-      "primaryItemId": "news_b560352929cd",
-      "evidenceItemIds": [
-        "news_b560352929cd",
-        "news_35e07b81b0af"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
     },
     {
       "eventId": "event_4146cb940bcf",

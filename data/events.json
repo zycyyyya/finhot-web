@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-18T05:13:08.180Z",
+  "generatedAt": "2026-12-18T05:54:28.934Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
@@ -9,7 +9,7 @@
       "clusterVersion": 2,
       "title": "A股四大指数集体高开，市场逾4600股上涨",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-18T05:13:08.180Z",
+      "lastSeenAt": "2026-12-18T05:54:28.934Z",
       "latestItemPublishedAt": "2026-12-18T01:32:26.000Z",
       "primaryItemId": "news_8e5d20a5a40b",
       "evidenceItemIds": [
@@ -36,17 +36,17 @@
         "news_fa7c85a04a6e"
       ],
       "status": "developing",
-      "summary": "大摩认为A股本轮低点或已过去，更可持续上涨需满足两大条件。",
-      "latestProgress": "12月17日A股四大指数集体高开，光刻机、存储芯片等板块走强。"
+      "summary": "A股四大指数集体高开，市场逾4600股上涨，海南自贸概念掀涨停潮。",
+      "latestProgress": "12月18日四大指数集体高开，逾4600股上涨，延续前日海南自贸涨停潮。"
     },
     {
       "eventId": "event_5dfc6f5d2bdd",
       "clusterVersion": 2,
-      "title": "年末“超级央行周”再临 欧日央行同步加息英国维持利率不变",
+      "title": "财联社12月18日电，交易员增加英国央行加息押注，预计明年加息三次，每次25个基点。",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-18T05:13:08.180Z",
-      "latestItemPublishedAt": "2026-12-18T05:09:14.000Z",
-      "primaryItemId": "news_e1bf47b5e7d9",
+      "lastSeenAt": "2026-12-18T05:54:28.934Z",
+      "latestItemPublishedAt": "2026-12-17T16:34:01.000Z",
+      "primaryItemId": "news_e5b9c8483928",
       "evidenceItemIds": [
         "news_76d461424627",
         "news_699756bafa17",
@@ -78,15 +78,15 @@
         "news_e1bf47b5e7d9"
       ],
       "status": "developing",
-      "summary": "格鲁吉亚央行宣布将基准利率上调至8.5%。",
-      "latestProgress": "12月16日报道显示，格鲁吉亚央行基准利率已上调至8.5%。"
+      "summary": "交易员加码英国央行加息押注，预计明年三次各25基点。",
+      "latestProgress": "超级央行周欧日同步加息，英国维持利率不变。"
     },
     {
       "eventId": "event_b08feee93501",
       "clusterVersion": 2,
       "title": "英伟达腰斩、消费板块走强，美股这轮抛售究竟有多广？",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-18T05:13:08.180Z",
+      "lastSeenAt": "2026-12-18T05:54:28.934Z",
       "latestItemPublishedAt": "2026-12-17T14:28:05.000Z",
       "primaryItemId": "news_97be6581e21e",
       "evidenceItemIds": [
@@ -122,17 +122,17 @@
         "news_4d7311c808f5"
       ],
       "status": "developing",
-      "summary": "流动性收缩全球传导，美股AI信仰遭遇加息现实",
-      "latestProgress": "芒格2010年言论被重提：美股难获超额收益"
+      "summary": "英伟达股价腰斩、消费板块走强，美股抛售范围引发关注",
+      "latestProgress": "高盛预计AI投资增速将见顶，美股面临重新定价风险"
     },
     {
       "eventId": "event_e18d06af4d92",
       "clusterVersion": 2,
-      "title": "港股异动 | 中广核电力(01816)涨逾3% 核电零碳电力证书明年起全国核发 短期增强核电议价能力",
+      "title": "港股异动 | 云迹(02670)午后涨超11% 泊寓云城店日单量破1200单 规模化落地迎来重要进展",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-18T05:13:08.180Z",
+      "lastSeenAt": "2026-12-18T05:54:28.934Z",
       "latestItemPublishedAt": "2026-12-18T03:20:05.000Z",
-      "primaryItemId": "news_ea83f1e20f03",
+      "primaryItemId": "news_0e993f3588e6",
       "evidenceItemIds": [
         "news_563438e6dcf4",
         "news_e660b67e28cc",
@@ -163,15 +163,15 @@
         "news_711b498c8f04"
       ],
       "status": "developing",
-      "summary": "中国神华港股再涨超2%，11月商品煤产量同比增5.5%，机构看好其分红展望稳定",
-      "latestProgress": "同日恒指失守22000点，交投萎靡，机构预计短线反弹动能有限"
+      "summary": "云迹午后涨超11%，泊寓云城店日单量突破1200单",
+      "latestProgress": "规模化落地迎来重要进展"
     },
     {
       "eventId": "event_2cf05b913cd5",
       "clusterVersion": 2,
       "title": "美国11月成屋签约销售再创历史新低，高利率持续压制购房需求",
       "firstSeenAt": "2026-12-16T15:24:54.845Z",
-      "lastSeenAt": "2026-12-18T05:13:08.180Z",
+      "lastSeenAt": "2026-12-18T05:54:28.934Z",
       "latestItemPublishedAt": "2026-12-17T15:25:02.000Z",
       "primaryItemId": "news_eac6deca3a40",
       "evidenceItemIds": [
@@ -181,15 +181,15 @@
         "news_eac6deca3a40"
       ],
       "status": "developing",
-      "summary": "美国杠杆贷款市场分化，弱资质企业折价融资，热门并购贷压低利率。",
-      "latestProgress": "2026年12月16日报道，弱资质企业折价融资，热门并购贷利率走低。"
+      "summary": "美国11月成屋签约销售创历史新低，高利率持续压制购房需求",
+      "latestProgress": "最新报道显示，11月成屋签约销售指数跌至历史最低，高利率抑制需求"
     },
     {
       "eventId": "event_77e9d2b2f280",
       "clusterVersion": 2,
       "title": "水滴保上线全家保结节复查也能保一张保单最多保9人",
       "firstSeenAt": "2026-12-16T15:24:54.845Z",
-      "lastSeenAt": "2026-12-18T05:13:08.180Z",
+      "lastSeenAt": "2026-12-18T05:54:28.934Z",
       "latestItemPublishedAt": "2026-12-16T13:42:00.000Z",
       "primaryItemId": "news_4caf273cf191",
       "evidenceItemIds": [
@@ -198,14 +198,14 @@
       ],
       "status": "developing",
       "summary": "水滴保上线全家保，结节复查可保，一张保单最多保9人。",
-      "latestProgress": "12月16日水滴保独家上线全家保，一张保单最多保9人。"
+      "latestProgress": "12月16日，水滴保独家上线全家保，一张保单最多保9人。"
     },
     {
       "eventId": "event_91d3420385dd",
       "clusterVersion": 2,
       "title": "上海发布“人工智能+消费”行动方案：增加人工智能产品供给，支持推进人工智能商品发布",
       "firstSeenAt": "2026-12-17T06:39:38.959Z",
-      "lastSeenAt": "2026-12-18T05:13:08.180Z",
+      "lastSeenAt": "2026-12-18T05:54:28.934Z",
       "latestItemPublishedAt": "2026-12-17T11:53:28.000Z",
       "primaryItemId": "news_105535ee9338",
       "evidenceItemIds": [
@@ -214,15 +214,15 @@
         "news_105535ee9338"
       ],
       "status": "developing",
-      "summary": "",
-      "latestProgress": ""
+      "summary": "上海发布“人工智能+消费”行动方案，增加人工智能产品供给，支持推进人工智能商品发布。",
+      "latestProgress": "上海出台“人工智能+消费”行动方案，明确增加人工智能产品供给并支持商品发布。"
     },
     {
       "eventId": "event_c2520ede1f10",
       "clusterVersion": 2,
       "title": "能源冲击持续，欧洲央行如期加息25个基点，2027年通胀预期上调至3.1%",
       "firstSeenAt": "2026-12-17T15:11:59.946Z",
-      "lastSeenAt": "2026-12-18T05:13:08.180Z",
+      "lastSeenAt": "2026-12-18T05:54:28.934Z",
       "latestItemPublishedAt": "2026-12-17T15:57:49.000Z",
       "primaryItemId": "news_d168fe4e9448",
       "evidenceItemIds": [
@@ -232,6 +232,222 @@
         "news_e12d20659517",
         "news_a77221033d78",
         "news_00231ead21e4"
+      ],
+      "status": "developing",
+      "summary": "能源冲击持续，欧央行如期加息25个基点，2027年通胀预期升至3.1%",
+      "latestProgress": "欧央行官员考虑明年进一步加息，以应对顽固通胀"
+    },
+    {
+      "eventId": "event_cef048a890cf",
+      "clusterVersion": 2,
+      "title": "年内第三次加息！日本央行利率创30多年新高，股债汇市场有何影响？",
+      "firstSeenAt": "2026-12-17T15:11:59.946Z",
+      "lastSeenAt": "2026-12-18T05:54:28.934Z",
+      "latestItemPublishedAt": "2026-12-18T05:49:49.000Z",
+      "primaryItemId": "news_44497c39dda5",
+      "evidenceItemIds": [
+        "news_a23e18759c00",
+        "news_1534fa1797d6",
+        "news_ed4bdc4111f6",
+        "news_ec01ecac9cf6",
+        "news_37d638a0dc46",
+        "news_44497c39dda5",
+        "news_43308d0913b0"
+      ],
+      "status": "developing",
+      "summary": "日本央行年内第三次加息25个基点至1.5%，利率创30多年新高。",
+      "latestProgress": "12月18日日本央行以7比2投票加息25基点至1.5%，股债汇市场影响受关注。"
+    },
+    {
+      "eventId": "event_e4d32cc9e77c",
+      "clusterVersion": 2,
+      "title": "财联社12月17日电，美国联邦能源监管委员会批准了为甲骨文与OpenAI在新墨西哥州的数据中心供气的天然气管道项目。",
+      "firstSeenAt": "2026-12-15T19:30:45.152Z",
+      "lastSeenAt": "2026-12-18T05:54:28.934Z",
+      "latestItemPublishedAt": "2026-12-17T15:56:25.000Z",
+      "primaryItemId": "news_9b657b45f97b",
+      "evidenceItemIds": [
+        "news_92dad7bdf2ad",
+        "news_c35bdf09d4d3",
+        "news_a13327f0de97",
+        "news_26586e11ef30",
+        "news_8496edddd65f",
+        "news_62c2bc7da5e3",
+        "news_9b657b45f97b"
+      ],
+      "status": "developing",
+      "summary": "美监管机构批准为甲骨文与OpenAI新墨西哥州数据中心供气的天然气管道项目",
+      "latestProgress": "12月17日FERC批准该管道项目，为甲骨文与OpenAI数据中心供气"
+    },
+    {
+      "eventId": "event_af14954dba79",
+      "clusterVersion": 2,
+      "title": "加拿大国债收益率上涨，美联储加息预期升温，资金流入股市",
+      "firstSeenAt": "2026-12-15T19:30:45.152Z",
+      "lastSeenAt": "2026-12-18T05:54:28.934Z",
+      "latestItemPublishedAt": "2026-12-18T01:42:34.000Z",
+      "primaryItemId": "news_dbf36da4d8c5",
+      "evidenceItemIds": [
+        "news_94c0a769282a",
+        "news_d6d23da9c872",
+        "news_3ca1db121ea3",
+        "news_9d0898aac181",
+        "news_56a3c7f2a31a",
+        "news_64dc5e573917",
+        "news_88f61ce158af",
+        "news_be3db164abc2",
+        "news_dbf36da4d8c5",
+        "news_555441ba4b82",
+        "news_7f69fa9fbac1"
+      ],
+      "status": "developing",
+      "summary": "加拿大国债收益率上涨，美联储加息预期升温，资金流入股市",
+      "latestProgress": "机构研判美联储加息空间几乎耗尽，黄金明年有望重返5000美元"
+    },
+    {
+      "eventId": "event_fa946dfa8e8a",
+      "clusterVersion": 2,
+      "title": "WTI原油期货价格涨超4%",
+      "firstSeenAt": "2026-12-17T17:57:41.013Z",
+      "lastSeenAt": "2026-12-18T05:54:28.934Z",
+      "latestItemPublishedAt": "2026-12-17T16:31:45.000Z",
+      "primaryItemId": "news_b560352929cd",
+      "evidenceItemIds": [
+        "news_b560352929cd",
+        "news_35e07b81b0af"
+      ],
+      "status": "developing",
+      "summary": "WTI原油期货价格涨超4%，国际油价显著上行",
+      "latestProgress": "截至2026年12月17日，WTI原油期货涨幅仍超4%"
+    },
+    {
+      "eventId": "event_8c5a12ca51ea",
+      "clusterVersion": 2,
+      "title": "港股午评：恒生指数涨0.83% 恒生科技指数涨0.02%",
+      "firstSeenAt": "2026-12-18T05:13:08.180Z",
+      "lastSeenAt": "2026-12-18T05:54:28.934Z",
+      "latestItemPublishedAt": "2026-12-18T04:00:28.000Z",
+      "primaryItemId": "news_5dcc57a6ee67",
+      "evidenceItemIds": [
+        "news_5dcc57a6ee67",
+        "news_92f082d8549b"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_43afb19a6576",
+      "clusterVersion": 2,
+      "title": "ETF午盘：纳指生物科技ETF汇添富领涨2.97% 科创200ETF富国领跌1.58%",
+      "firstSeenAt": "2026-12-18T05:13:08.180Z",
+      "lastSeenAt": "2026-12-18T05:54:28.934Z",
+      "latestItemPublishedAt": "2026-12-18T03:34:52.000Z",
+      "primaryItemId": "news_7e5ab90416d9",
+      "evidenceItemIds": [
+        "news_7e5ab90416d9",
+        "news_3b95029b66ee"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_dd74830bcba6",
+      "clusterVersion": 2,
+      "title": "资深央行记者：特朗普政府多路施压美联储降息，美联储反而可能越加越猛、来彰显独立性",
+      "firstSeenAt": "2026-12-18T05:13:08.180Z",
+      "lastSeenAt": "2026-12-18T05:54:28.934Z",
+      "latestItemPublishedAt": "2026-12-18T03:17:35.000Z",
+      "primaryItemId": "news_a35c95745381",
+      "evidenceItemIds": [
+        "news_979dbfab3e67",
+        "news_0274de1bf015",
+        "news_a35c95745381",
+        "news_62c07b3be42f",
+        "news_8388e82d1e69"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_f4a0fed00f7d",
+      "clusterVersion": 2,
+      "title": "财联社12月18日电，‌日本国际协力银行（JBIC）称，摩根大通、美国银行将加入日本国有贷款机构，共同为纽约州格芯半导体",
+      "firstSeenAt": "2026-12-16T19:00:26.624Z",
+      "lastSeenAt": "2026-12-18T05:54:28.934Z",
+      "latestItemPublishedAt": "2026-12-18T05:07:50.000Z",
+      "primaryItemId": "news_59fbd99de8d8",
+      "evidenceItemIds": [
+        "news_2f095b426cc7",
+        "news_6e4cc8d30349",
+        "news_de33bb9f3cfa",
+        "news_59fbd99de8d8"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_949620255f39",
+      "clusterVersion": 2,
+      "title": "中央农村工作会议在京召开。（新华社）",
+      "firstSeenAt": "2026-12-18T05:54:28.934Z",
+      "lastSeenAt": "2026-12-18T05:54:28.934Z",
+      "latestItemPublishedAt": "2026-12-18T03:46:58.000Z",
+      "primaryItemId": "news_f617d02012de",
+      "evidenceItemIds": [
+        "news_f617d02012de",
+        "news_19ef94069437"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_17fd4f41e49d",
+      "clusterVersion": 2,
+      "title": "中国海运集团增资至约297.36亿 增幅约205%",
+      "firstSeenAt": "2026-12-18T05:54:28.934Z",
+      "lastSeenAt": "2026-12-18T05:54:28.934Z",
+      "latestItemPublishedAt": "2026-12-18T04:57:20.000Z",
+      "primaryItemId": "news_b658581b8b3b",
+      "evidenceItemIds": [
+        "news_b658581b8b3b",
+        "news_a15a3733f42c"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_2f4b170089b6",
+      "clusterVersion": 2,
+      "title": "逾百吉瓦项目前途未卜，德州电网拟推迟数据中心接入审查至明年四月",
+      "firstSeenAt": "2026-12-18T05:54:28.934Z",
+      "lastSeenAt": "2026-12-18T05:54:28.934Z",
+      "latestItemPublishedAt": "2026-12-17T16:37:26.000Z",
+      "primaryItemId": "news_94d0246eed17",
+      "evidenceItemIds": [
+        "news_94d0246eed17",
+        "news_ce7a8e6a45fe"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_492c1cf07923",
+      "clusterVersion": 2,
+      "title": "财联社12月17日电，美联储古尔斯比表示，美联储的职责与股市无关。",
+      "firstSeenAt": "2026-12-18T05:54:28.934Z",
+      "lastSeenAt": "2026-12-18T05:54:28.934Z",
+      "latestItemPublishedAt": "2026-12-17T13:51:03.000Z",
+      "primaryItemId": "news_951405263ddc",
+      "evidenceItemIds": [
+        "news_951405263ddc",
+        "news_365587390de3"
       ],
       "status": "developing",
       "summary": "",
@@ -254,87 +470,6 @@
       "latestProgress": ""
     },
     {
-      "eventId": "event_cef048a890cf",
-      "clusterVersion": 2,
-      "title": "日本11月核心通胀加速，强化日本央行加息预期",
-      "firstSeenAt": "2026-12-17T15:11:59.946Z",
-      "lastSeenAt": "2026-12-18T05:13:08.180Z",
-      "latestItemPublishedAt": "2026-12-18T04:28:35.000Z",
-      "primaryItemId": "news_ed4bdc4111f6",
-      "evidenceItemIds": [
-        "news_a23e18759c00",
-        "news_1534fa1797d6",
-        "news_ed4bdc4111f6",
-        "news_ec01ecac9cf6",
-        "news_37d638a0dc46"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_e4d32cc9e77c",
-      "clusterVersion": 2,
-      "title": "财联社12月17日电，美国联邦能源监管委员会批准了为甲骨文与OpenAI在新墨西哥州的数据中心供气的天然气管道项目。",
-      "firstSeenAt": "2026-12-15T19:30:45.152Z",
-      "lastSeenAt": "2026-12-18T05:13:08.180Z",
-      "latestItemPublishedAt": "2026-12-17T15:56:25.000Z",
-      "primaryItemId": "news_9b657b45f97b",
-      "evidenceItemIds": [
-        "news_92dad7bdf2ad",
-        "news_c35bdf09d4d3",
-        "news_a13327f0de97",
-        "news_26586e11ef30",
-        "news_8496edddd65f",
-        "news_62c2bc7da5e3",
-        "news_9b657b45f97b"
-      ],
-      "status": "developing",
-      "summary": "美国众议院少数党领袖杰弗瑞斯发布《人工智能权利法案》，提出AI权利保障框架。",
-      "latestProgress": "同日美国启动AI经济影响监测计划，劳工部联合英伟达等企业推进。"
-    },
-    {
-      "eventId": "event_af14954dba79",
-      "clusterVersion": 2,
-      "title": "加拿大国债收益率上涨，美联储加息预期升温，资金流入股市",
-      "firstSeenAt": "2026-12-15T19:30:45.152Z",
-      "lastSeenAt": "2026-12-18T05:13:08.180Z",
-      "latestItemPublishedAt": "2026-12-18T01:42:34.000Z",
-      "primaryItemId": "news_dbf36da4d8c5",
-      "evidenceItemIds": [
-        "news_94c0a769282a",
-        "news_d6d23da9c872",
-        "news_3ca1db121ea3",
-        "news_9d0898aac181",
-        "news_56a3c7f2a31a",
-        "news_64dc5e573917",
-        "news_88f61ce158af",
-        "news_be3db164abc2",
-        "news_dbf36da4d8c5",
-        "news_555441ba4b82",
-        "news_7f69fa9fbac1"
-      ],
-      "status": "developing",
-      "summary": "美联储三把手转鹰，高盛将本轮最后一次加息预期提前至明年1月",
-      "latestProgress": "高盛预计美联储将于2027年1月加息25个基点"
-    },
-    {
-      "eventId": "event_fa946dfa8e8a",
-      "clusterVersion": 2,
-      "title": "WTI原油期货价格涨超4%",
-      "firstSeenAt": "2026-12-17T17:57:41.013Z",
-      "lastSeenAt": "2026-12-18T05:13:08.180Z",
-      "latestItemPublishedAt": "2026-12-17T16:31:45.000Z",
-      "primaryItemId": "news_b560352929cd",
-      "evidenceItemIds": [
-        "news_b560352929cd",
-        "news_35e07b81b0af"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
       "eventId": "event_c3a082a5518a",
       "clusterVersion": 2,
       "title": "能源内参｜国内核电低碳价值获认可 零碳电力证书将于2027年首发；伊朗称4艘油轮在霍尔木兹海峡爆炸",
@@ -345,22 +480,6 @@
       "evidenceItemIds": [
         "news_d865b68795b1",
         "news_337908c3f407"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_8c5a12ca51ea",
-      "clusterVersion": 2,
-      "title": "港股午评：恒生指数涨0.83% 恒生科技指数涨0.02%",
-      "firstSeenAt": "2026-12-18T05:13:08.180Z",
-      "lastSeenAt": "2026-12-18T05:13:08.180Z",
-      "latestItemPublishedAt": "2026-12-18T04:00:28.000Z",
-      "primaryItemId": "news_5dcc57a6ee67",
-      "evidenceItemIds": [
-        "news_5dcc57a6ee67",
-        "news_92f082d8549b"
       ],
       "status": "developing",
       "summary": "",
@@ -393,38 +512,6 @@
       "evidenceItemIds": [
         "news_5a890a9bcc39",
         "news_130686765261"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_43afb19a6576",
-      "clusterVersion": 2,
-      "title": "ETF午盘：纳指生物科技ETF汇添富领涨2.97% 科创200ETF富国领跌1.58%",
-      "firstSeenAt": "2026-12-18T05:13:08.180Z",
-      "lastSeenAt": "2026-12-18T05:13:08.180Z",
-      "latestItemPublishedAt": "2026-12-18T03:34:52.000Z",
-      "primaryItemId": "news_7e5ab90416d9",
-      "evidenceItemIds": [
-        "news_7e5ab90416d9",
-        "news_3b95029b66ee"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_dd74830bcba6",
-      "clusterVersion": 2,
-      "title": "特朗普：美联储应该降息“3-4个百分点”！贝森特“抿嘴”",
-      "firstSeenAt": "2026-12-18T05:13:08.180Z",
-      "lastSeenAt": "2026-12-18T05:13:08.180Z",
-      "latestItemPublishedAt": "2026-12-17T23:55:24.000Z",
-      "primaryItemId": "news_979dbfab3e67",
-      "evidenceItemIds": [
-        "news_979dbfab3e67",
-        "news_0274de1bf015"
       ],
       "status": "developing",
       "summary": "",
@@ -609,23 +696,6 @@
       "evidenceItemIds": [
         "news_81676855c6e8",
         "news_1fca3bfe0cdc"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_f4a0fed00f7d",
-      "clusterVersion": 2,
-      "title": "据悉摩根大通、美国银行将为日本出资的纽约芯片工厂提供合计210亿美元融资",
-      "firstSeenAt": "2026-12-16T19:00:26.624Z",
-      "lastSeenAt": "2026-12-17T10:58:45.848Z",
-      "latestItemPublishedAt": "2026-12-16T17:12:17.000Z",
-      "primaryItemId": "news_2f095b426cc7",
-      "evidenceItemIds": [
-        "news_2f095b426cc7",
-        "news_6e4cc8d30349",
-        "news_de33bb9f3cfa"
       ],
       "status": "developing",
       "summary": "",

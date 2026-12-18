@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-18T10:33:57.526Z",
+  "generatedAt": "2026-12-18T15:07:22.079Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
@@ -9,8 +9,8 @@
       "clusterVersion": 2,
       "title": "A股四大指数集体高开，市场逾4600股上涨",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-18T10:33:57.526Z",
-      "latestItemPublishedAt": "2026-12-18T01:32:26.000Z",
+      "lastSeenAt": "2026-12-18T15:07:22.079Z",
+      "latestItemPublishedAt": "2026-12-18T09:45:00.000Z",
       "primaryItemId": "news_8e5d20a5a40b",
       "evidenceItemIds": [
         "news_8ce608438e99",
@@ -33,7 +33,8 @@
         "news_ae3a17b46ed2",
         "news_dcb3938f6605",
         "news_8e5d20a5a40b",
-        "news_fa7c85a04a6e"
+        "news_fa7c85a04a6e",
+        "news_fbde2deeb9db"
       ],
       "status": "developing",
       "summary": "A股四大指数集体高开，市场逾4600股上涨，海南自贸概念掀涨停潮。",
@@ -42,11 +43,11 @@
     {
       "eventId": "event_5dfc6f5d2bdd",
       "clusterVersion": 2,
-      "title": "年末“超级央行周”再临 欧日央行同步加息英国维持利率不变",
+      "title": "5比4！英国央行意外刹车：鹰派暂停还是紧缩周期终点？",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-18T10:33:57.526Z",
-      "latestItemPublishedAt": "2026-12-18T05:09:14.000Z",
-      "primaryItemId": "news_e1bf47b5e7d9",
+      "lastSeenAt": "2026-12-18T15:07:22.079Z",
+      "latestItemPublishedAt": "2026-12-18T10:35:20.000Z",
+      "primaryItemId": "news_fe23c6818fbe",
       "evidenceItemIds": [
         "news_76d461424627",
         "news_699756bafa17",
@@ -75,7 +76,9 @@
         "news_e5b9c8483928",
         "news_945c99080848",
         "news_4fa029b47258",
-        "news_e1bf47b5e7d9"
+        "news_e1bf47b5e7d9",
+        "news_fe23c6818fbe",
+        "news_4ac89d05992e"
       ],
       "status": "developing",
       "summary": "交易员加码英国央行加息押注，预计明年三次各25基点。",
@@ -84,11 +87,11 @@
     {
       "eventId": "event_e18d06af4d92",
       "clusterVersion": 2,
-      "title": "港股异动 | 中广核电力(01816)涨逾3% 核电零碳电力证书明年起全国核发 短期增强核电议价能力",
+      "title": "港股异动 | 内银股再度走高 高盛预计内银明年可以继续跑赢 预期回报仍有吸引力",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-18T10:33:57.526Z",
-      "latestItemPublishedAt": "2026-12-18T03:20:05.000Z",
-      "primaryItemId": "news_ea83f1e20f03",
+      "lastSeenAt": "2026-12-18T15:07:22.079Z",
+      "latestItemPublishedAt": "2026-12-18T13:16:43.000Z",
+      "primaryItemId": "news_711b498c8f04",
       "evidenceItemIds": [
         "news_563438e6dcf4",
         "news_e660b67e28cc",
@@ -116,7 +119,9 @@
         "news_ea83f1e20f03",
         "news_a331ba8e834c",
         "news_22c82fba2bf0",
-        "news_711b498c8f04"
+        "news_711b498c8f04",
+        "news_f810fe4dbf3d",
+        "news_cdaaf66d94cc"
       ],
       "status": "developing",
       "summary": "云迹午后涨超11%，泊寓云城店日单量突破1200单",
@@ -125,11 +130,11 @@
     {
       "eventId": "event_77e9d2b2f280",
       "clusterVersion": 2,
-      "title": "水滴保上线全家保结节复查也能保一张保单最多保9人",
+      "title": "水滴保独家上线全家保一张保单最多保9人",
       "firstSeenAt": "2026-12-16T15:24:54.845Z",
-      "lastSeenAt": "2026-12-18T10:33:57.526Z",
+      "lastSeenAt": "2026-12-18T15:07:22.079Z",
       "latestItemPublishedAt": "2026-12-16T13:42:00.000Z",
-      "primaryItemId": "news_4caf273cf191",
+      "primaryItemId": "news_dc153f27d2c8",
       "evidenceItemIds": [
         "news_dc153f27d2c8",
         "news_4caf273cf191"
@@ -141,11 +146,11 @@
     {
       "eventId": "event_cef048a890cf",
       "clusterVersion": 2,
-      "title": "年内第三次加息！日本央行利率创30多年新高，股债汇市场有何影响？",
+      "title": "162关口再响警报：日本央行加息难阻日元失控？",
       "firstSeenAt": "2026-12-17T15:11:59.946Z",
-      "lastSeenAt": "2026-12-18T10:33:57.526Z",
-      "latestItemPublishedAt": "2026-12-18T05:49:49.000Z",
-      "primaryItemId": "news_44497c39dda5",
+      "lastSeenAt": "2026-12-18T15:07:22.079Z",
+      "latestItemPublishedAt": "2026-12-18T10:30:18.000Z",
+      "primaryItemId": "news_a23e18759c00",
       "evidenceItemIds": [
         "news_a23e18759c00",
         "news_1534fa1797d6",
@@ -162,11 +167,11 @@
     {
       "eventId": "event_af14954dba79",
       "clusterVersion": 2,
-      "title": "加拿大国债收益率上涨，美联储加息预期升温，资金流入股市",
+      "title": "被誉为华尔街最准分析师Yardeni：AI泡沫正在“漏气”而非破裂，美联储明年或仅加息一次，5%的美债收益率将是常态 |",
       "firstSeenAt": "2026-12-15T19:30:45.152Z",
-      "lastSeenAt": "2026-12-18T10:33:57.526Z",
-      "latestItemPublishedAt": "2026-12-18T01:42:34.000Z",
-      "primaryItemId": "news_dbf36da4d8c5",
+      "lastSeenAt": "2026-12-18T15:07:22.079Z",
+      "latestItemPublishedAt": "2026-12-18T13:17:15.000Z",
+      "primaryItemId": "news_90a1bce4c959",
       "evidenceItemIds": [
         "news_94c0a769282a",
         "news_d6d23da9c872",
@@ -178,34 +183,20 @@
         "news_be3db164abc2",
         "news_dbf36da4d8c5",
         "news_555441ba4b82",
-        "news_7f69fa9fbac1"
+        "news_7f69fa9fbac1",
+        "news_90a1bce4c959",
+        "news_59b7089996b9"
       ],
       "status": "developing",
       "summary": "加拿大国债收益率上涨，美联储加息预期升温，资金流入股市",
       "latestProgress": "机构研判美联储加息空间几乎耗尽，黄金明年有望重返5000美元"
     },
     {
-      "eventId": "event_fa946dfa8e8a",
-      "clusterVersion": 2,
-      "title": "WTI原油期货价格涨超4%",
-      "firstSeenAt": "2026-12-17T17:57:41.013Z",
-      "lastSeenAt": "2026-12-18T10:33:57.526Z",
-      "latestItemPublishedAt": "2026-12-17T16:31:45.000Z",
-      "primaryItemId": "news_b560352929cd",
-      "evidenceItemIds": [
-        "news_b560352929cd",
-        "news_35e07b81b0af"
-      ],
-      "status": "developing",
-      "summary": "WTI原油期货价格涨超4%，国际油价显著上行",
-      "latestProgress": "截至2026年12月17日，WTI原油期货涨幅仍超4%"
-    },
-    {
       "eventId": "event_43afb19a6576",
       "clusterVersion": 2,
       "title": "ETF午盘：纳指生物科技ETF汇添富领涨2.97% 科创200ETF富国领跌1.58%",
       "firstSeenAt": "2026-12-18T05:13:08.180Z",
-      "lastSeenAt": "2026-12-18T10:33:57.526Z",
+      "lastSeenAt": "2026-12-18T15:07:22.079Z",
       "latestItemPublishedAt": "2026-12-18T03:34:52.000Z",
       "primaryItemId": "news_7e5ab90416d9",
       "evidenceItemIds": [
@@ -219,11 +210,11 @@
     {
       "eventId": "event_dd74830bcba6",
       "clusterVersion": 2,
-      "title": "资深央行记者：特朗普政府多路施压美联储降息，美联储反而可能越加越猛、来彰显独立性",
+      "title": "美联储还会救市吗？高盛称最早也要等到2027年春季，AI逆转时的降息缓冲短期指望不上",
       "firstSeenAt": "2026-12-18T05:13:08.180Z",
-      "lastSeenAt": "2026-12-18T10:33:57.526Z",
+      "lastSeenAt": "2026-12-18T15:07:22.079Z",
       "latestItemPublishedAt": "2026-12-18T03:17:35.000Z",
-      "primaryItemId": "news_a35c95745381",
+      "primaryItemId": "news_62c07b3be42f",
       "evidenceItemIds": [
         "news_979dbfab3e67",
         "news_0274de1bf015",
@@ -240,7 +231,7 @@
       "clusterVersion": 2,
       "title": "财联社12月18日电，‌日本国际协力银行（JBIC）称，摩根大通、美国银行将加入日本国有贷款机构，共同为纽约州格芯半导体",
       "firstSeenAt": "2026-12-16T19:00:26.624Z",
-      "lastSeenAt": "2026-12-18T10:33:57.526Z",
+      "lastSeenAt": "2026-12-18T15:07:22.079Z",
       "latestItemPublishedAt": "2026-12-18T05:07:50.000Z",
       "primaryItemId": "news_59fbd99de8d8",
       "evidenceItemIds": [
@@ -258,7 +249,7 @@
       "clusterVersion": 2,
       "title": "中国海运集团增资至约297.36亿 增幅约205%",
       "firstSeenAt": "2026-12-18T05:54:28.934Z",
-      "lastSeenAt": "2026-12-18T10:33:57.526Z",
+      "lastSeenAt": "2026-12-18T15:07:22.079Z",
       "latestItemPublishedAt": "2026-12-18T04:57:20.000Z",
       "primaryItemId": "news_b658581b8b3b",
       "evidenceItemIds": [
@@ -274,7 +265,7 @@
       "clusterVersion": 2,
       "title": "能源内参｜国内核电低碳价值获认可 零碳电力证书将于2027年首发；伊朗称4艘油轮在霍尔木兹海峡爆炸",
       "firstSeenAt": "2026-12-18T05:13:08.180Z",
-      "lastSeenAt": "2026-12-18T10:33:57.526Z",
+      "lastSeenAt": "2026-12-18T15:07:22.079Z",
       "latestItemPublishedAt": "2026-12-18T03:52:57.000Z",
       "primaryItemId": "news_d865b68795b1",
       "evidenceItemIds": [
@@ -290,7 +281,7 @@
       "clusterVersion": 2,
       "title": "财联社12月18日电，消息人士称，摩根大通CEO戴蒙告知各银行CEO，他力争在7月前完成抗量子加密的准备工作。",
       "firstSeenAt": "2026-12-18T05:13:08.180Z",
-      "lastSeenAt": "2026-12-18T10:33:57.526Z",
+      "lastSeenAt": "2026-12-18T15:07:22.079Z",
       "latestItemPublishedAt": "2026-12-18T05:02:51.000Z",
       "primaryItemId": "news_607f8fffd2c6",
       "evidenceItemIds": [
@@ -307,7 +298,7 @@
       "clusterVersion": 2,
       "title": "盈富基金遭南向资金净卖出44.05亿港元",
       "firstSeenAt": "2026-12-16T11:44:38.983Z",
-      "lastSeenAt": "2026-12-18T10:33:57.526Z",
+      "lastSeenAt": "2026-12-18T15:07:22.079Z",
       "latestItemPublishedAt": "2026-12-18T09:45:16.000Z",
       "primaryItemId": "news_01ba8e1cc7a2",
       "evidenceItemIds": [
@@ -325,7 +316,7 @@
       "clusterVersion": 2,
       "title": "美光季度营收同比增长366% 与苹果达成85亿美元存储芯片合作协议",
       "firstSeenAt": "2026-12-17T06:39:38.959Z",
-      "lastSeenAt": "2026-12-18T10:33:57.526Z",
+      "lastSeenAt": "2026-12-18T15:07:22.079Z",
       "latestItemPublishedAt": "2026-12-18T10:23:15.000Z",
       "primaryItemId": "news_3396bed39d8e",
       "evidenceItemIds": [
@@ -342,7 +333,7 @@
       "clusterVersion": 2,
       "title": "艾布鲁：涉嫌信息披露违法违规被证监会立案",
       "firstSeenAt": "2026-12-18T10:33:57.526Z",
-      "lastSeenAt": "2026-12-18T10:33:57.526Z",
+      "lastSeenAt": "2026-12-18T15:07:22.079Z",
       "latestItemPublishedAt": "2026-12-18T09:26:55.000Z",
       "primaryItemId": "news_a25352e5f7e4",
       "evidenceItemIds": [
@@ -358,8 +349,8 @@
       "clusterVersion": 2,
       "title": "英伟达腰斩、消费板块走强，美股这轮抛售究竟有多广？",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-18T05:54:28.934Z",
-      "latestItemPublishedAt": "2026-12-17T14:28:05.000Z",
+      "lastSeenAt": "2026-12-18T15:07:22.079Z",
+      "latestItemPublishedAt": "2026-12-18T13:37:34.000Z",
       "primaryItemId": "news_97be6581e21e",
       "evidenceItemIds": [
         "news_818870baea32",
@@ -391,11 +382,97 @@
         "news_4e17949eaa28",
         "news_97be6581e21e",
         "news_e62fcf14bb82",
-        "news_4d7311c808f5"
+        "news_4d7311c808f5",
+        "news_c7a674cdd16d",
+        "news_2d6d8a20554d"
       ],
       "status": "developing",
       "summary": "英伟达股价腰斩、消费板块走强，美股抛售范围引发关注",
       "latestProgress": "高盛预计AI投资增速将见顶，美股面临重新定价风险"
+    },
+    {
+      "eventId": "event_45c74b5e77c1",
+      "clusterVersion": 2,
+      "title": "财联社12月18日电，纽约期银日内跌3%，现报42.41美元/盎司。",
+      "firstSeenAt": "2026-12-16T11:59:56.511Z",
+      "lastSeenAt": "2026-12-18T15:07:22.079Z",
+      "latestItemPublishedAt": "2026-12-18T13:36:57.000Z",
+      "primaryItemId": "news_fa5a924bf40c",
+      "evidenceItemIds": [
+        "news_4c8d07b8d9b7",
+        "news_3942ff3746ca",
+        "news_5fb97d2ed0c0",
+        "news_125b75cfe90c",
+        "news_fa5a924bf40c"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_61a2e38e70ac",
+      "clusterVersion": 2,
+      "title": "中国证监会严肃查处中昊芯英、天普股份及相关主体重大违法案件",
+      "firstSeenAt": "2026-12-18T15:07:22.079Z",
+      "lastSeenAt": "2026-12-18T15:07:22.079Z",
+      "latestItemPublishedAt": "2026-12-18T10:48:31.000Z",
+      "primaryItemId": "news_4b1256389048",
+      "evidenceItemIds": [
+        "news_4b1256389048",
+        "news_70b815b1df67"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_400406eef400",
+      "clusterVersion": 2,
+      "title": "俄罗斯央行维持利率于14%不变，通胀超出全年目标",
+      "firstSeenAt": "2026-12-18T15:07:22.079Z",
+      "lastSeenAt": "2026-12-18T15:07:22.079Z",
+      "latestItemPublishedAt": "2026-12-18T14:18:43.000Z",
+      "primaryItemId": "news_d08abad02a4d",
+      "evidenceItemIds": [
+        "news_d08abad02a4d",
+        "news_fa7251f0fe20",
+        "news_5d8c92973712"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_3687338f9965",
+      "clusterVersion": 2,
+      "title": "欧央行年内第三次加息！英国央行意外按兵不动，释放什么信号",
+      "firstSeenAt": "2026-12-18T15:07:22.079Z",
+      "lastSeenAt": "2026-12-18T15:07:22.079Z",
+      "latestItemPublishedAt": "2026-12-18T12:54:58.000Z",
+      "primaryItemId": "news_02ca73fc9c61",
+      "evidenceItemIds": [
+        "news_02ca73fc9c61",
+        "news_f02f6b079c1f"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_fa946dfa8e8a",
+      "clusterVersion": 2,
+      "title": "WTI原油期货价格涨超4%",
+      "firstSeenAt": "2026-12-17T17:57:41.013Z",
+      "lastSeenAt": "2026-12-18T10:33:57.526Z",
+      "latestItemPublishedAt": "2026-12-17T16:31:45.000Z",
+      "primaryItemId": "news_b560352929cd",
+      "evidenceItemIds": [
+        "news_b560352929cd",
+        "news_35e07b81b0af"
+      ],
+      "status": "developing",
+      "summary": "WTI原油期货价格涨超4%，国际油价显著上行",
+      "latestProgress": "截至2026年12月17日，WTI原油期货涨幅仍超4%"
     },
     {
       "eventId": "event_2cf05b913cd5",
@@ -812,24 +889,6 @@
       "evidenceItemIds": [
         "news_1034cc3b7dc3",
         "news_42c3cff666a8"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_45c74b5e77c1",
-      "clusterVersion": 2,
-      "title": "财联社12月16日电，现货黄金日内跌幅扩大至2%，报3629.32美元/盎司。",
-      "firstSeenAt": "2026-12-16T11:59:56.511Z",
-      "lastSeenAt": "2026-12-17T05:44:01.385Z",
-      "latestItemPublishedAt": "2026-12-16T13:31:53.000Z",
-      "primaryItemId": "news_125b75cfe90c",
-      "evidenceItemIds": [
-        "news_4c8d07b8d9b7",
-        "news_3942ff3746ca",
-        "news_5fb97d2ed0c0",
-        "news_125b75cfe90c"
       ],
       "status": "developing",
       "summary": "",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-19T14:20:26.835Z",
+  "generatedAt": "2026-12-19T17:10:32.648Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
@@ -9,7 +9,7 @@
       "clusterVersion": 2,
       "title": "英国央行官员Mann呼吁提前加息以遏制通胀",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-19T14:20:26.835Z",
+      "lastSeenAt": "2026-12-19T17:10:32.648Z",
       "latestItemPublishedAt": "2026-12-18T16:22:23.000Z",
       "primaryItemId": "news_4ac89d05992e",
       "evidenceItemIds": [
@@ -55,7 +55,7 @@
       "clusterVersion": 2,
       "title": "水滴保独家上线全家保一张保单最多保9人",
       "firstSeenAt": "2026-12-16T15:24:54.845Z",
-      "lastSeenAt": "2026-12-19T14:20:26.835Z",
+      "lastSeenAt": "2026-12-19T17:10:32.648Z",
       "latestItemPublishedAt": "2026-12-16T13:42:00.000Z",
       "primaryItemId": "news_dc153f27d2c8",
       "evidenceItemIds": [
@@ -71,7 +71,7 @@
       "clusterVersion": 2,
       "title": "美股“圣诞行情”越猛，美联储越可能在1月加息？高盛警告：1月初四大上涨支撑将同时退场",
       "firstSeenAt": "2026-12-15T19:30:45.152Z",
-      "lastSeenAt": "2026-12-19T14:20:26.835Z",
+      "lastSeenAt": "2026-12-19T17:10:32.648Z",
       "latestItemPublishedAt": "2026-12-19T11:41:39.000Z",
       "primaryItemId": "news_923abd5afca6",
       "evidenceItemIds": [
@@ -99,28 +99,11 @@
       "latestProgress": "威廉姆斯放话：AI烧钱推高通胀，还得继续加息。"
     },
     {
-      "eventId": "event_1a6965e85992",
-      "clusterVersion": 2,
-      "title": "涉嫌信息披露违法违规 艾布鲁被证监会立案调查|速读公告",
-      "firstSeenAt": "2026-12-18T10:33:57.526Z",
-      "lastSeenAt": "2026-12-19T14:20:26.835Z",
-      "latestItemPublishedAt": "2026-12-18T15:44:44.000Z",
-      "primaryItemId": "news_f475e3219bf0",
-      "evidenceItemIds": [
-        "news_a25352e5f7e4",
-        "news_6a3bb8b4ebd2",
-        "news_f475e3219bf0"
-      ],
-      "status": "developing",
-      "summary": "艾布鲁因涉嫌信息披露违法违规被证监会立案调查",
-      "latestProgress": "证监会已对艾布鲁立案，事由为涉嫌信息披露违法违规"
-    },
-    {
       "eventId": "event_b08feee93501",
       "clusterVersion": 2,
       "title": "美股三连阳，Anthropic暴涨近13%，特斯拉涨4.6%，英伟达涨2.5%，美光跌超6%，黄金跌破3700美元",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-19T14:20:26.835Z",
+      "lastSeenAt": "2026-12-19T17:10:32.648Z",
       "latestItemPublishedAt": "2026-12-19T01:53:52.000Z",
       "primaryItemId": "news_be7a7b05e8f9",
       "evidenceItemIds": [
@@ -173,7 +156,7 @@
       "clusterVersion": 2,
       "title": "中国证监会严肃查处中昊芯英、天普股份及相关主体重大违法案件",
       "firstSeenAt": "2026-12-18T15:07:22.079Z",
-      "lastSeenAt": "2026-12-19T14:20:26.835Z",
+      "lastSeenAt": "2026-12-19T17:10:32.648Z",
       "latestItemPublishedAt": "2026-12-18T10:48:31.000Z",
       "primaryItemId": "news_a980443bbd52",
       "evidenceItemIds": [
@@ -190,7 +173,7 @@
       "clusterVersion": 2,
       "title": "俄罗斯央行维持利率于14%不变，通胀超出全年目标",
       "firstSeenAt": "2026-12-18T15:07:22.079Z",
-      "lastSeenAt": "2026-12-19T14:20:26.835Z",
+      "lastSeenAt": "2026-12-19T17:10:32.648Z",
       "latestItemPublishedAt": "2026-12-18T14:18:43.000Z",
       "primaryItemId": "news_d08abad02a4d",
       "evidenceItemIds": [
@@ -207,7 +190,7 @@
       "clusterVersion": 2,
       "title": "美国CBO上调GDP和通胀预期，料明年Q2加息至4.5%，三年后利率仍高于4%",
       "firstSeenAt": "2026-12-16T15:24:54.845Z",
-      "lastSeenAt": "2026-12-19T14:20:26.835Z",
+      "lastSeenAt": "2026-12-19T17:10:32.648Z",
       "latestItemPublishedAt": "2026-12-18T23:03:06.000Z",
       "primaryItemId": "news_37953fef0822",
       "evidenceItemIds": [
@@ -224,28 +207,11 @@
       "latestProgress": "CBO预计明年Q2加息至4.5%，三年后利率仍高于4%。"
     },
     {
-      "eventId": "event_9f0bb4e8b318",
-      "clusterVersion": 2,
-      "title": "欧洲主要股指集体收涨 德国DAX30指数涨1.16%",
-      "firstSeenAt": "2026-12-16T19:00:26.624Z",
-      "lastSeenAt": "2026-12-19T14:20:26.835Z",
-      "latestItemPublishedAt": "2026-12-18T16:42:19.000Z",
-      "primaryItemId": "news_d7adb3fb699c",
-      "evidenceItemIds": [
-        "news_3d9717322c20",
-        "news_414e46ca15e0",
-        "news_d7adb3fb699c"
-      ],
-      "status": "developing",
-      "summary": "欧洲主要股指集体收涨，德国DAX30指数涨1.16%",
-      "latestProgress": "最新报道：欧洲主要股指集体收涨，德国DAX30指数涨1.16%"
-    },
-    {
       "eventId": "event_077b13b1abe0",
       "clusterVersion": 2,
       "title": "央行决定授权中国银行澳门分行担任葡语国家人民币清算行",
       "firstSeenAt": "2026-12-19T10:02:45.089Z",
-      "lastSeenAt": "2026-12-19T14:20:26.835Z",
+      "lastSeenAt": "2026-12-19T17:10:32.648Z",
       "latestItemPublishedAt": "2026-12-19T07:01:44.000Z",
       "primaryItemId": "news_498fe2d4ff98",
       "evidenceItemIds": [
@@ -261,7 +227,7 @@
       "clusterVersion": 2,
       "title": "有意出售麦当劳中国部分股权？中信资本回应：不对市场传闻置评",
       "firstSeenAt": "2026-12-19T10:02:45.089Z",
-      "lastSeenAt": "2026-12-19T14:20:26.835Z",
+      "lastSeenAt": "2026-12-19T17:10:32.648Z",
       "latestItemPublishedAt": "2026-12-19T07:06:40.000Z",
       "primaryItemId": "news_a152d9d157a3",
       "evidenceItemIds": [
@@ -277,7 +243,7 @@
       "clusterVersion": 2,
       "title": "新股消息 | 富特科技(301607.SZ)递表港交所 自13家汽车整车厂累计取得104项定点",
       "firstSeenAt": "2026-12-19T10:02:45.089Z",
-      "lastSeenAt": "2026-12-19T14:20:26.835Z",
+      "lastSeenAt": "2026-12-19T17:10:32.648Z",
       "latestItemPublishedAt": "2026-12-19T00:53:48.000Z",
       "primaryItemId": "news_b61cc434ffcc",
       "evidenceItemIds": [
@@ -293,7 +259,7 @@
       "clusterVersion": 2,
       "title": "历史8轮复盘：A股市场底还有多远？",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-19T14:20:26.835Z",
+      "lastSeenAt": "2026-12-19T17:10:32.648Z",
       "latestItemPublishedAt": "2026-12-19T10:16:48.000Z",
       "primaryItemId": "news_99ef9c661d36",
       "evidenceItemIds": [
@@ -324,6 +290,40 @@
       "status": "developing",
       "summary": "A股四大指数集体高开，市场逾4600股上涨，海南自贸概念掀涨停潮。",
       "latestProgress": "12月18日四大指数集体高开，逾4600股上涨，延续前日海南自贸涨停潮。"
+    },
+    {
+      "eventId": "event_1a6965e85992",
+      "clusterVersion": 2,
+      "title": "涉嫌信息披露违法违规 艾布鲁被证监会立案调查|速读公告",
+      "firstSeenAt": "2026-12-18T10:33:57.526Z",
+      "lastSeenAt": "2026-12-19T14:20:26.835Z",
+      "latestItemPublishedAt": "2026-12-18T15:44:44.000Z",
+      "primaryItemId": "news_f475e3219bf0",
+      "evidenceItemIds": [
+        "news_a25352e5f7e4",
+        "news_6a3bb8b4ebd2",
+        "news_f475e3219bf0"
+      ],
+      "status": "developing",
+      "summary": "艾布鲁因涉嫌信息披露违法违规被证监会立案调查",
+      "latestProgress": "证监会已对艾布鲁立案，事由为涉嫌信息披露违法违规"
+    },
+    {
+      "eventId": "event_9f0bb4e8b318",
+      "clusterVersion": 2,
+      "title": "欧洲主要股指集体收涨 德国DAX30指数涨1.16%",
+      "firstSeenAt": "2026-12-16T19:00:26.624Z",
+      "lastSeenAt": "2026-12-19T14:20:26.835Z",
+      "latestItemPublishedAt": "2026-12-18T16:42:19.000Z",
+      "primaryItemId": "news_d7adb3fb699c",
+      "evidenceItemIds": [
+        "news_3d9717322c20",
+        "news_414e46ca15e0",
+        "news_d7adb3fb699c"
+      ],
+      "status": "developing",
+      "summary": "欧洲主要股指集体收涨，德国DAX30指数涨1.16%",
+      "latestProgress": "最新报道：欧洲主要股指集体收涨，德国DAX30指数涨1.16%"
     },
     {
       "eventId": "event_e18d06af4d92",

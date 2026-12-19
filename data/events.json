@@ -1,17 +1,17 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-19T05:45:33.354Z",
+  "generatedAt": "2026-12-19T10:02:45.089Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
     {
       "eventId": "event_5dfc6f5d2bdd",
       "clusterVersion": 2,
-      "title": "财联社12月19日电，秘鲁央行行长称，到2027年底，通胀将回落至1%至3%的目标区间。",
+      "title": "英国央行官员Mann呼吁提前加息以遏制通胀",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-19T05:45:33.354Z",
+      "lastSeenAt": "2026-12-19T10:02:45.089Z",
       "latestItemPublishedAt": "2026-12-18T16:22:23.000Z",
-      "primaryItemId": "news_1eb45dd3c2bd",
+      "primaryItemId": "news_4ac89d05992e",
       "evidenceItemIds": [
         "news_76d461424627",
         "news_699756bafa17",
@@ -55,7 +55,7 @@
       "clusterVersion": 2,
       "title": "港股异动 | 内银股再度走高 高盛预计内银明年可以继续跑赢 预期回报仍有吸引力",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-19T05:45:33.354Z",
+      "lastSeenAt": "2026-12-19T10:02:45.089Z",
       "latestItemPublishedAt": "2026-12-18T13:16:43.000Z",
       "primaryItemId": "news_711b498c8f04",
       "evidenceItemIds": [
@@ -98,7 +98,7 @@
       "clusterVersion": 2,
       "title": "水滴保独家上线全家保一张保单最多保9人",
       "firstSeenAt": "2026-12-16T15:24:54.845Z",
-      "lastSeenAt": "2026-12-19T05:45:33.354Z",
+      "lastSeenAt": "2026-12-19T10:02:45.089Z",
       "latestItemPublishedAt": "2026-12-16T13:42:00.000Z",
       "primaryItemId": "news_dc153f27d2c8",
       "evidenceItemIds": [
@@ -114,7 +114,7 @@
       "clusterVersion": 2,
       "title": "鹰派美联储遇上四十年低点日元：日本央行的难题才刚开始",
       "firstSeenAt": "2026-12-17T15:11:59.946Z",
-      "lastSeenAt": "2026-12-19T05:45:33.354Z",
+      "lastSeenAt": "2026-12-19T10:02:45.089Z",
       "latestItemPublishedAt": "2026-12-18T14:10:48.000Z",
       "primaryItemId": "news_673923a7aa81",
       "evidenceItemIds": [
@@ -134,11 +134,11 @@
     {
       "eventId": "event_af14954dba79",
       "clusterVersion": 2,
-      "title": "美联储“三把手”威廉姆斯放话：AI烧钱推高通胀，还得继续加息！",
+      "title": "美股“圣诞行情”越猛，美联储越可能在1月加息？高盛警告：1月初四大上涨支撑将同时退场",
       "firstSeenAt": "2026-12-15T19:30:45.152Z",
-      "lastSeenAt": "2026-12-19T05:45:33.354Z",
-      "latestItemPublishedAt": "2026-12-18T20:50:17.000Z",
-      "primaryItemId": "news_26e3c29b659a",
+      "lastSeenAt": "2026-12-19T10:02:45.089Z",
+      "latestItemPublishedAt": "2026-12-19T06:18:16.000Z",
+      "primaryItemId": "news_923abd5afca6",
       "evidenceItemIds": [
         "news_94c0a769282a",
         "news_d6d23da9c872",
@@ -155,7 +155,8 @@
         "news_59b7089996b9",
         "news_306a5664e378",
         "news_26e3c29b659a",
-        "news_fd7313f2827f"
+        "news_fd7313f2827f",
+        "news_923abd5afca6"
       ],
       "status": "developing",
       "summary": "美联储威廉姆斯称AI投资热潮推高通胀，暗示仍需加息。",
@@ -166,7 +167,7 @@
       "clusterVersion": 2,
       "title": "涉嫌信息披露违法违规 艾布鲁被证监会立案调查|速读公告",
       "firstSeenAt": "2026-12-18T10:33:57.526Z",
-      "lastSeenAt": "2026-12-19T05:45:33.354Z",
+      "lastSeenAt": "2026-12-19T10:02:45.089Z",
       "latestItemPublishedAt": "2026-12-18T15:44:44.000Z",
       "primaryItemId": "news_f475e3219bf0",
       "evidenceItemIds": [
@@ -181,11 +182,11 @@
     {
       "eventId": "event_b08feee93501",
       "clusterVersion": 2,
-      "title": "债务集中到期叠加利率居高不下， “SaaS浩劫”卷土重来？",
+      "title": "美股三连阳，Anthropic暴涨近13%，特斯拉涨4.6%，英伟达涨2.5%，美光跌超6%，黄金跌破3700美元",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-19T05:45:33.354Z",
-      "latestItemPublishedAt": "2026-12-18T14:43:54.000Z",
-      "primaryItemId": "news_9087470ca3d6",
+      "lastSeenAt": "2026-12-19T10:02:45.089Z",
+      "latestItemPublishedAt": "2026-12-19T01:53:52.000Z",
+      "primaryItemId": "news_be7a7b05e8f9",
       "evidenceItemIds": [
         "news_818870baea32",
         "news_dd2a77d76af7",
@@ -224,7 +225,8 @@
         "news_af5dd0e4fb75",
         "news_be7a7b05e8f9",
         "news_a96e7403d119",
-        "news_24dcb95c4354"
+        "news_24dcb95c4354",
+        "news_34bce00fda55"
       ],
       "status": "developing",
       "summary": "债务集中到期叠加高利率，SaaS企业再融资承压，“浩劫”担忧升温。",
@@ -235,7 +237,7 @@
       "clusterVersion": 2,
       "title": "中国证监会严肃查处中昊芯英、天普股份及相关主体重大违法案件",
       "firstSeenAt": "2026-12-18T15:07:22.079Z",
-      "lastSeenAt": "2026-12-19T05:45:33.354Z",
+      "lastSeenAt": "2026-12-19T10:02:45.089Z",
       "latestItemPublishedAt": "2026-12-18T10:48:31.000Z",
       "primaryItemId": "news_a980443bbd52",
       "evidenceItemIds": [
@@ -252,7 +254,7 @@
       "clusterVersion": 2,
       "title": "俄罗斯央行维持利率于14%不变，通胀超出全年目标",
       "firstSeenAt": "2026-12-18T15:07:22.079Z",
-      "lastSeenAt": "2026-12-19T05:45:33.354Z",
+      "lastSeenAt": "2026-12-19T10:02:45.089Z",
       "latestItemPublishedAt": "2026-12-18T14:18:43.000Z",
       "primaryItemId": "news_d08abad02a4d",
       "evidenceItemIds": [
@@ -265,27 +267,11 @@
       "latestProgress": "俄央行警告2027年可能再度加息"
     },
     {
-      "eventId": "event_3687338f9965",
-      "clusterVersion": 2,
-      "title": "欧央行年内第三次加息！英国央行意外按兵不动，释放什么信号",
-      "firstSeenAt": "2026-12-18T15:07:22.079Z",
-      "lastSeenAt": "2026-12-19T05:45:33.354Z",
-      "latestItemPublishedAt": "2026-12-18T12:54:58.000Z",
-      "primaryItemId": "news_02ca73fc9c61",
-      "evidenceItemIds": [
-        "news_02ca73fc9c61",
-        "news_f02f6b079c1f"
-      ],
-      "status": "developing",
-      "summary": "欧央行年内第三次加息，英国央行意外维持利率不变",
-      "latestProgress": "欧央行温施称，为实现2%通胀目标或需进一步收紧政策"
-    },
-    {
       "eventId": "event_2cf05b913cd5",
       "clusterVersion": 2,
       "title": "美国CBO上调GDP和通胀预期，料明年Q2加息至4.5%，三年后利率仍高于4%",
       "firstSeenAt": "2026-12-16T15:24:54.845Z",
-      "lastSeenAt": "2026-12-19T05:45:33.354Z",
+      "lastSeenAt": "2026-12-19T10:02:45.089Z",
       "latestItemPublishedAt": "2026-12-18T23:03:06.000Z",
       "primaryItemId": "news_37953fef0822",
       "evidenceItemIds": [
@@ -306,7 +292,7 @@
       "clusterVersion": 2,
       "title": "欧洲主要股指集体收涨 德国DAX30指数涨1.16%",
       "firstSeenAt": "2026-12-16T19:00:26.624Z",
-      "lastSeenAt": "2026-12-19T05:45:33.354Z",
+      "lastSeenAt": "2026-12-19T10:02:45.089Z",
       "latestItemPublishedAt": "2026-12-18T16:42:19.000Z",
       "primaryItemId": "news_d7adb3fb699c",
       "evidenceItemIds": [
@@ -323,7 +309,7 @@
       "clusterVersion": 2,
       "title": "仅次于疫情时期！美国养老金年底前或购入630亿美元股票，但反弹或削弱买盘规模",
       "firstSeenAt": "2026-12-19T05:01:43.037Z",
-      "lastSeenAt": "2026-12-19T05:45:33.354Z",
+      "lastSeenAt": "2026-12-19T10:02:45.089Z",
       "latestItemPublishedAt": "2026-12-18T23:04:50.000Z",
       "primaryItemId": "news_245c19abed2b",
       "evidenceItemIds": [
@@ -333,6 +319,70 @@
       "status": "developing",
       "summary": "",
       "latestProgress": ""
+    },
+    {
+      "eventId": "event_077b13b1abe0",
+      "clusterVersion": 2,
+      "title": "央行决定授权中国银行澳门分行担任葡语国家人民币清算行",
+      "firstSeenAt": "2026-12-19T10:02:45.089Z",
+      "lastSeenAt": "2026-12-19T10:02:45.089Z",
+      "latestItemPublishedAt": "2026-12-19T07:01:44.000Z",
+      "primaryItemId": "news_498fe2d4ff98",
+      "evidenceItemIds": [
+        "news_498fe2d4ff98",
+        "news_50d3b3b87d50"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_91c3ff2dccb7",
+      "clusterVersion": 2,
+      "title": "有意出售麦当劳中国部分股权？中信资本回应：不对市场传闻置评",
+      "firstSeenAt": "2026-12-19T10:02:45.089Z",
+      "lastSeenAt": "2026-12-19T10:02:45.089Z",
+      "latestItemPublishedAt": "2026-12-19T07:06:40.000Z",
+      "primaryItemId": "news_a152d9d157a3",
+      "evidenceItemIds": [
+        "news_a152d9d157a3",
+        "news_ddf0168a5188"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_66e9c052eed3",
+      "clusterVersion": 2,
+      "title": "新股消息 | 富特科技(301607.SZ)递表港交所 自13家汽车整车厂累计取得104项定点",
+      "firstSeenAt": "2026-12-19T10:02:45.089Z",
+      "lastSeenAt": "2026-12-19T10:02:45.089Z",
+      "latestItemPublishedAt": "2026-12-19T00:53:48.000Z",
+      "primaryItemId": "news_b61cc434ffcc",
+      "evidenceItemIds": [
+        "news_b61cc434ffcc",
+        "news_1b6f376703d4"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_3687338f9965",
+      "clusterVersion": 2,
+      "title": "欧央行年内第三次加息！英国央行意外按兵不动，释放什么信号",
+      "firstSeenAt": "2026-12-18T15:07:22.079Z",
+      "lastSeenAt": "2026-12-19T05:45:33.354Z",
+      "latestItemPublishedAt": "2026-12-18T12:54:58.000Z",
+      "primaryItemId": "news_02ca73fc9c61",
+      "evidenceItemIds": [
+        "news_02ca73fc9c61",
+        "news_f02f6b079c1f"
+      ],
+      "status": "developing",
+      "summary": "欧央行年内第三次加息，英国央行意外维持利率不变",
+      "latestProgress": "欧央行温施称，为实现2%通胀目标或需进一步收紧政策"
     },
     {
       "eventId": "event_ef597a4b80e0",

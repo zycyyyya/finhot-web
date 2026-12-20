@@ -1,17 +1,17 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-20T10:08:27.810Z",
+  "generatedAt": "2026-12-20T14:40:58.353Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
     {
       "eventId": "event_5dfc6f5d2bdd",
       "clusterVersion": 2,
-      "title": "英国央行官员Mann呼吁提前加息以遏制通胀",
+      "title": "管涛：美欧日央行加息齐步走，英国央行再度落后",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-20T10:08:27.810Z",
-      "latestItemPublishedAt": "2026-12-20T02:54:04.000Z",
-      "primaryItemId": "news_4ac89d05992e",
+      "lastSeenAt": "2026-12-20T14:40:58.353Z",
+      "latestItemPublishedAt": "2026-12-20T12:25:13.000Z",
+      "primaryItemId": "news_ae0b2cf4a384",
       "evidenceItemIds": [
         "news_76d461424627",
         "news_699756bafa17",
@@ -45,7 +45,9 @@
         "news_4ac89d05992e",
         "news_1eb45dd3c2bd",
         "news_e501adba0d52",
-        "news_689a24c39583"
+        "news_689a24c39583",
+        "news_ae0b2cf4a384",
+        "news_f7dda2da5583"
       ],
       "status": "developing",
       "summary": "英国央行官员Mann呼吁提前加息，以遏制通胀压力。",
@@ -56,7 +58,7 @@
       "clusterVersion": 2,
       "title": "水滴保独家上线全家保一张保单最多保9人",
       "firstSeenAt": "2026-12-16T15:24:54.845Z",
-      "lastSeenAt": "2026-12-20T10:08:27.810Z",
+      "lastSeenAt": "2026-12-20T14:40:58.353Z",
       "latestItemPublishedAt": "2026-12-16T13:42:00.000Z",
       "primaryItemId": "news_dc153f27d2c8",
       "evidenceItemIds": [
@@ -70,11 +72,11 @@
     {
       "eventId": "event_af14954dba79",
       "clusterVersion": 2,
-      "title": "下周外盘看点丨美国PCE锁定美联储1月加息？特朗普会见以色列新总理如何影响中东",
+      "title": "美联储暂停加息暂缓危机？野村：2027是“风暴前的平静”，2028是“科技、货币和政治三重周期夹击的完美风暴”",
       "firstSeenAt": "2026-12-15T19:30:45.152Z",
-      "lastSeenAt": "2026-12-20T10:08:27.810Z",
-      "latestItemPublishedAt": "2026-12-20T04:07:38.000Z",
-      "primaryItemId": "news_79ab71072baa",
+      "lastSeenAt": "2026-12-20T14:40:58.353Z",
+      "latestItemPublishedAt": "2026-12-20T08:18:32.000Z",
+      "primaryItemId": "news_20c4876ac1e6",
       "evidenceItemIds": [
         "news_94c0a769282a",
         "news_d6d23da9c872",
@@ -94,7 +96,8 @@
         "news_fd7313f2827f",
         "news_923abd5afca6",
         "news_828bd4b39e2f",
-        "news_79ab71072baa"
+        "news_79ab71072baa",
+        "news_20c4876ac1e6"
       ],
       "status": "developing",
       "summary": "Yardeni预计美联储1月后停止加息，5%美债收益率成常态",
@@ -105,8 +108,8 @@
       "clusterVersion": 2,
       "title": "美股点金丨半导体板块回归技术性牛市，科技股反攻能走多远",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-20T10:08:27.810Z",
-      "latestItemPublishedAt": "2026-12-20T04:19:29.000Z",
+      "lastSeenAt": "2026-12-20T14:40:58.353Z",
+      "latestItemPublishedAt": "2026-12-20T13:53:45.000Z",
       "primaryItemId": "news_c5d1d749e12b",
       "evidenceItemIds": [
         "news_818870baea32",
@@ -151,7 +154,8 @@
         "news_c5d1d749e12b",
         "news_aeeed616002b",
         "news_728ede072ae2",
-        "news_ead14c3cbd3f"
+        "news_ead14c3cbd3f",
+        "news_6377e1d2d993"
       ],
       "status": "developing",
       "summary": "半导体板块重返技术性牛市，科技股反攻，市场关注反弹持续性",
@@ -162,7 +166,7 @@
       "clusterVersion": 2,
       "title": "中国证监会严肃查处中昊芯英、天普股份及相关主体重大违法案件",
       "firstSeenAt": "2026-12-18T15:07:22.079Z",
-      "lastSeenAt": "2026-12-20T10:08:27.810Z",
+      "lastSeenAt": "2026-12-20T14:40:58.353Z",
       "latestItemPublishedAt": "2026-12-18T10:48:31.000Z",
       "primaryItemId": "news_a980443bbd52",
       "evidenceItemIds": [
@@ -179,7 +183,7 @@
       "clusterVersion": 2,
       "title": "俄罗斯央行维持利率于14%不变，通胀超出全年目标",
       "firstSeenAt": "2026-12-18T15:07:22.079Z",
-      "lastSeenAt": "2026-12-20T10:08:27.810Z",
+      "lastSeenAt": "2026-12-20T14:40:58.353Z",
       "latestItemPublishedAt": "2026-12-18T14:18:43.000Z",
       "primaryItemId": "news_d08abad02a4d",
       "evidenceItemIds": [
@@ -196,7 +200,7 @@
       "clusterVersion": 2,
       "title": "央行决定授权中国银行澳门分行担任葡语国家人民币清算行",
       "firstSeenAt": "2026-12-19T10:02:45.089Z",
-      "lastSeenAt": "2026-12-20T10:08:27.810Z",
+      "lastSeenAt": "2026-12-20T14:40:58.353Z",
       "latestItemPublishedAt": "2026-12-19T07:01:44.000Z",
       "primaryItemId": "news_498fe2d4ff98",
       "evidenceItemIds": [
@@ -212,7 +216,7 @@
       "clusterVersion": 2,
       "title": "有意出售麦当劳中国部分股权？中信资本回应：不对市场传闻置评",
       "firstSeenAt": "2026-12-19T10:02:45.089Z",
-      "lastSeenAt": "2026-12-20T10:08:27.810Z",
+      "lastSeenAt": "2026-12-20T14:40:58.353Z",
       "latestItemPublishedAt": "2026-12-19T07:06:40.000Z",
       "primaryItemId": "news_a152d9d157a3",
       "evidenceItemIds": [
@@ -228,8 +232,8 @@
       "clusterVersion": 2,
       "title": "历史8轮复盘：A股市场底还有多远？",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-20T10:08:27.810Z",
-      "latestItemPublishedAt": "2026-12-20T03:53:09.000Z",
+      "lastSeenAt": "2026-12-20T14:40:58.353Z",
+      "latestItemPublishedAt": "2026-12-20T11:14:32.000Z",
       "primaryItemId": "news_99ef9c661d36",
       "evidenceItemIds": [
         "news_8ce608438e99",
@@ -256,7 +260,8 @@
         "news_fbde2deeb9db",
         "news_99ef9c661d36",
         "news_1a7b50a645b3",
-        "news_256cece96319"
+        "news_256cece96319",
+        "news_62858aa2f2fb"
       ],
       "status": "developing",
       "summary": "A股四大指数集体高开，逾4600只个股上涨，市场情绪回暖。",
@@ -267,7 +272,7 @@
       "clusterVersion": 2,
       "title": "风向已变！Anthropic和OpenAI下场力推，特朗普态度软化，美国AI监管“呼之欲出”",
       "firstSeenAt": "2026-12-15T19:30:45.152Z",
-      "lastSeenAt": "2026-12-20T10:08:27.810Z",
+      "lastSeenAt": "2026-12-20T14:40:58.353Z",
       "latestItemPublishedAt": "2026-12-20T02:54:04.000Z",
       "primaryItemId": "news_a80aef056ae1",
       "evidenceItemIds": [
@@ -289,7 +294,7 @@
       "clusterVersion": 2,
       "title": "韩文秀：涉企重大政策调整要充分听取地方和企业的意见",
       "firstSeenAt": "2026-12-20T04:53:19.362Z",
-      "lastSeenAt": "2026-12-20T10:08:27.810Z",
+      "lastSeenAt": "2026-12-20T14:40:58.353Z",
       "latestItemPublishedAt": "2026-12-20T03:02:24.000Z",
       "primaryItemId": "news_76581e3dcf84",
       "evidenceItemIds": [
@@ -303,44 +308,28 @@
     {
       "eventId": "event_4be45e8d6039",
       "clusterVersion": 2,
-      "title": "中信证券：美国经济尚无明显衰退迹象 预计美股仍有反弹空间",
+      "title": "中信证券：促消费下港股更为受益 建议重点关注出行和餐饮龙头",
       "firstSeenAt": "2026-12-20T04:53:19.362Z",
-      "lastSeenAt": "2026-12-20T10:08:27.810Z",
-      "latestItemPublishedAt": "2026-12-19T15:42:07.000Z",
-      "primaryItemId": "news_89cf01929af6",
+      "lastSeenAt": "2026-12-20T14:40:58.353Z",
+      "latestItemPublishedAt": "2026-12-20T10:30:10.000Z",
+      "primaryItemId": "news_108f204d8487",
       "evidenceItemIds": [
         "news_89cf01929af6",
         "news_147431ca056e",
-        "news_6d59dde60ead"
+        "news_6d59dde60ead",
+        "news_108f204d8487",
+        "news_fe7046155a97"
       ],
       "status": "developing",
       "summary": "中信证券称美国经济无明显衰退迹象，预计美股仍有反弹空间",
       "latestProgress": "同日中信证券指金价进入友好区间，黄金珠宝高股息具吸引力"
     },
     {
-      "eventId": "event_1996d51e2c80",
-      "clusterVersion": 2,
-      "title": "三部门联合调查组发布“尊界V800事件”调查结果",
-      "firstSeenAt": "2026-12-19T05:45:33.354Z",
-      "lastSeenAt": "2026-12-20T10:08:27.810Z",
-      "latestItemPublishedAt": "2026-12-19T01:07:26.000Z",
-      "primaryItemId": "news_64a0e4ec666a",
-      "evidenceItemIds": [
-        "news_15db453df303",
-        "news_573ecc4de450",
-        "news_64a0e4ec666a",
-        "news_9879b9e9f392"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
       "eventId": "event_e18d06af4d92",
       "clusterVersion": 2,
       "title": "券商交易系统疑似被黑，港股一只“仙股”单日成交暴增2000倍",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-20T10:08:27.810Z",
+      "lastSeenAt": "2026-12-20T14:40:58.353Z",
       "latestItemPublishedAt": "2026-12-20T10:03:37.000Z",
       "primaryItemId": "news_e0a51b3fd107",
       "evidenceItemIds": [
@@ -384,12 +373,30 @@
       "clusterVersion": 2,
       "title": "广田集团(002482.SZ)控股股东拟1.33亿元至2.66亿元增持公司股份",
       "firstSeenAt": "2026-12-20T10:08:27.810Z",
-      "lastSeenAt": "2026-12-20T10:08:27.810Z",
+      "lastSeenAt": "2026-12-20T14:40:58.353Z",
       "latestItemPublishedAt": "2026-12-20T08:17:48.000Z",
       "primaryItemId": "news_f94815384b0a",
       "evidenceItemIds": [
         "news_f94815384b0a",
         "news_2d7a1fc88d71"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_1996d51e2c80",
+      "clusterVersion": 2,
+      "title": "三部门联合调查组发布“尊界V800事件”调查结果",
+      "firstSeenAt": "2026-12-19T05:45:33.354Z",
+      "lastSeenAt": "2026-12-20T10:08:27.810Z",
+      "latestItemPublishedAt": "2026-12-19T01:07:26.000Z",
+      "primaryItemId": "news_64a0e4ec666a",
+      "evidenceItemIds": [
+        "news_15db453df303",
+        "news_573ecc4de450",
+        "news_64a0e4ec666a",
+        "news_9879b9e9f392"
       ],
       "status": "developing",
       "summary": "",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-20T14:40:58.353Z",
+  "generatedAt": "2026-12-20T17:23:37.910Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
@@ -9,8 +9,8 @@
       "clusterVersion": 2,
       "title": "管涛：美欧日央行加息齐步走，英国央行再度落后",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-20T14:40:58.353Z",
-      "latestItemPublishedAt": "2026-12-20T12:25:13.000Z",
+      "lastSeenAt": "2026-12-20T17:23:37.910Z",
+      "latestItemPublishedAt": "2026-12-20T14:51:21.000Z",
       "primaryItemId": "news_ae0b2cf4a384",
       "evidenceItemIds": [
         "news_76d461424627",
@@ -47,7 +47,8 @@
         "news_e501adba0d52",
         "news_689a24c39583",
         "news_ae0b2cf4a384",
-        "news_f7dda2da5583"
+        "news_f7dda2da5583",
+        "news_48bebe6853eb"
       ],
       "status": "developing",
       "summary": "英国央行官员Mann呼吁提前加息，以遏制通胀压力。",
@@ -58,7 +59,7 @@
       "clusterVersion": 2,
       "title": "水滴保独家上线全家保一张保单最多保9人",
       "firstSeenAt": "2026-12-16T15:24:54.845Z",
-      "lastSeenAt": "2026-12-20T14:40:58.353Z",
+      "lastSeenAt": "2026-12-20T17:23:37.910Z",
       "latestItemPublishedAt": "2026-12-16T13:42:00.000Z",
       "primaryItemId": "news_dc153f27d2c8",
       "evidenceItemIds": [
@@ -74,7 +75,7 @@
       "clusterVersion": 2,
       "title": "美联储暂停加息暂缓危机？野村：2027是“风暴前的平静”，2028是“科技、货币和政治三重周期夹击的完美风暴”",
       "firstSeenAt": "2026-12-15T19:30:45.152Z",
-      "lastSeenAt": "2026-12-20T14:40:58.353Z",
+      "lastSeenAt": "2026-12-20T17:23:37.910Z",
       "latestItemPublishedAt": "2026-12-20T08:18:32.000Z",
       "primaryItemId": "news_20c4876ac1e6",
       "evidenceItemIds": [
@@ -108,7 +109,7 @@
       "clusterVersion": 2,
       "title": "美股点金丨半导体板块回归技术性牛市，科技股反攻能走多远",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-20T14:40:58.353Z",
+      "lastSeenAt": "2026-12-20T17:23:37.910Z",
       "latestItemPublishedAt": "2026-12-20T13:53:45.000Z",
       "primaryItemId": "news_c5d1d749e12b",
       "evidenceItemIds": [
@@ -166,7 +167,7 @@
       "clusterVersion": 2,
       "title": "中国证监会严肃查处中昊芯英、天普股份及相关主体重大违法案件",
       "firstSeenAt": "2026-12-18T15:07:22.079Z",
-      "lastSeenAt": "2026-12-20T14:40:58.353Z",
+      "lastSeenAt": "2026-12-20T17:23:37.910Z",
       "latestItemPublishedAt": "2026-12-18T10:48:31.000Z",
       "primaryItemId": "news_a980443bbd52",
       "evidenceItemIds": [
@@ -183,7 +184,7 @@
       "clusterVersion": 2,
       "title": "俄罗斯央行维持利率于14%不变，通胀超出全年目标",
       "firstSeenAt": "2026-12-18T15:07:22.079Z",
-      "lastSeenAt": "2026-12-20T14:40:58.353Z",
+      "lastSeenAt": "2026-12-20T17:23:37.910Z",
       "latestItemPublishedAt": "2026-12-18T14:18:43.000Z",
       "primaryItemId": "news_d08abad02a4d",
       "evidenceItemIds": [
@@ -196,43 +197,11 @@
       "latestProgress": "2026年12月18日俄央行宣布维持14%利率不变，通胀仍超目标。"
     },
     {
-      "eventId": "event_077b13b1abe0",
-      "clusterVersion": 2,
-      "title": "央行决定授权中国银行澳门分行担任葡语国家人民币清算行",
-      "firstSeenAt": "2026-12-19T10:02:45.089Z",
-      "lastSeenAt": "2026-12-20T14:40:58.353Z",
-      "latestItemPublishedAt": "2026-12-19T07:01:44.000Z",
-      "primaryItemId": "news_498fe2d4ff98",
-      "evidenceItemIds": [
-        "news_498fe2d4ff98",
-        "news_50d3b3b87d50"
-      ],
-      "status": "developing",
-      "summary": "央行授权中国银行澳门分行担任葡语国家人民币清算行",
-      "latestProgress": "央行已正式授权，澳门分行将承担葡语国家人民币清算业务"
-    },
-    {
-      "eventId": "event_91c3ff2dccb7",
-      "clusterVersion": 2,
-      "title": "有意出售麦当劳中国部分股权？中信资本回应：不对市场传闻置评",
-      "firstSeenAt": "2026-12-19T10:02:45.089Z",
-      "lastSeenAt": "2026-12-20T14:40:58.353Z",
-      "latestItemPublishedAt": "2026-12-19T07:06:40.000Z",
-      "primaryItemId": "news_a152d9d157a3",
-      "evidenceItemIds": [
-        "news_a152d9d157a3",
-        "news_ddf0168a5188"
-      ],
-      "status": "developing",
-      "summary": "市场传中信资本拟出售麦当劳中国部分股权，中信资本回应称不对市场传闻置评",
-      "latestProgress": "中信资本回应：不对市场传闻置评，未确认出售麦当劳中国股权事宜"
-    },
-    {
       "eventId": "event_296acd2143ce",
       "clusterVersion": 2,
       "title": "历史8轮复盘：A股市场底还有多远？",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-20T14:40:58.353Z",
+      "lastSeenAt": "2026-12-20T17:23:37.910Z",
       "latestItemPublishedAt": "2026-12-20T11:14:32.000Z",
       "primaryItemId": "news_99ef9c661d36",
       "evidenceItemIds": [
@@ -272,7 +241,7 @@
       "clusterVersion": 2,
       "title": "风向已变！Anthropic和OpenAI下场力推，特朗普态度软化，美国AI监管“呼之欲出”",
       "firstSeenAt": "2026-12-15T19:30:45.152Z",
-      "lastSeenAt": "2026-12-20T14:40:58.353Z",
+      "lastSeenAt": "2026-12-20T17:23:37.910Z",
       "latestItemPublishedAt": "2026-12-20T02:54:04.000Z",
       "primaryItemId": "news_a80aef056ae1",
       "evidenceItemIds": [
@@ -294,7 +263,7 @@
       "clusterVersion": 2,
       "title": "韩文秀：涉企重大政策调整要充分听取地方和企业的意见",
       "firstSeenAt": "2026-12-20T04:53:19.362Z",
-      "lastSeenAt": "2026-12-20T14:40:58.353Z",
+      "lastSeenAt": "2026-12-20T17:23:37.910Z",
       "latestItemPublishedAt": "2026-12-20T03:02:24.000Z",
       "primaryItemId": "news_76581e3dcf84",
       "evidenceItemIds": [
@@ -310,7 +279,7 @@
       "clusterVersion": 2,
       "title": "中信证券：促消费下港股更为受益 建议重点关注出行和餐饮龙头",
       "firstSeenAt": "2026-12-20T04:53:19.362Z",
-      "lastSeenAt": "2026-12-20T14:40:58.353Z",
+      "lastSeenAt": "2026-12-20T17:23:37.910Z",
       "latestItemPublishedAt": "2026-12-20T10:30:10.000Z",
       "primaryItemId": "news_108f204d8487",
       "evidenceItemIds": [
@@ -329,7 +298,7 @@
       "clusterVersion": 2,
       "title": "券商交易系统疑似被黑，港股一只“仙股”单日成交暴增2000倍",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-20T14:40:58.353Z",
+      "lastSeenAt": "2026-12-20T17:23:37.910Z",
       "latestItemPublishedAt": "2026-12-20T10:03:37.000Z",
       "primaryItemId": "news_e0a51b3fd107",
       "evidenceItemIds": [
@@ -362,7 +331,8 @@
         "news_711b498c8f04",
         "news_f810fe4dbf3d",
         "news_cdaaf66d94cc",
-        "news_e0a51b3fd107"
+        "news_e0a51b3fd107",
+        "news_cac0b76adf6f"
       ],
       "status": "developing",
       "summary": "港股内银股再度走高，高盛预计明年继续跑赢，预期回报仍有吸引力。",
@@ -373,7 +343,7 @@
       "clusterVersion": 2,
       "title": "广田集团(002482.SZ)控股股东拟1.33亿元至2.66亿元增持公司股份",
       "firstSeenAt": "2026-12-20T10:08:27.810Z",
-      "lastSeenAt": "2026-12-20T14:40:58.353Z",
+      "lastSeenAt": "2026-12-20T17:23:37.910Z",
       "latestItemPublishedAt": "2026-12-20T08:17:48.000Z",
       "primaryItemId": "news_f94815384b0a",
       "evidenceItemIds": [
@@ -383,6 +353,38 @@
       "status": "developing",
       "summary": "",
       "latestProgress": ""
+    },
+    {
+      "eventId": "event_077b13b1abe0",
+      "clusterVersion": 2,
+      "title": "央行决定授权中国银行澳门分行担任葡语国家人民币清算行",
+      "firstSeenAt": "2026-12-19T10:02:45.089Z",
+      "lastSeenAt": "2026-12-20T14:40:58.353Z",
+      "latestItemPublishedAt": "2026-12-19T07:01:44.000Z",
+      "primaryItemId": "news_498fe2d4ff98",
+      "evidenceItemIds": [
+        "news_498fe2d4ff98",
+        "news_50d3b3b87d50"
+      ],
+      "status": "developing",
+      "summary": "央行授权中国银行澳门分行担任葡语国家人民币清算行",
+      "latestProgress": "央行已正式授权，澳门分行将承担葡语国家人民币清算业务"
+    },
+    {
+      "eventId": "event_91c3ff2dccb7",
+      "clusterVersion": 2,
+      "title": "有意出售麦当劳中国部分股权？中信资本回应：不对市场传闻置评",
+      "firstSeenAt": "2026-12-19T10:02:45.089Z",
+      "lastSeenAt": "2026-12-20T14:40:58.353Z",
+      "latestItemPublishedAt": "2026-12-19T07:06:40.000Z",
+      "primaryItemId": "news_a152d9d157a3",
+      "evidenceItemIds": [
+        "news_a152d9d157a3",
+        "news_ddf0168a5188"
+      ],
+      "status": "developing",
+      "summary": "市场传中信资本拟出售麦当劳中国部分股权，中信资本回应称不对市场传闻置评",
+      "latestProgress": "中信资本回应：不对市场传闻置评，未确认出售麦当劳中国股权事宜"
     },
     {
       "eventId": "event_1996d51e2c80",

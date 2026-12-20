@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-19T17:10:32.648Z",
+  "updatedAt": "2026-12-20T04:53:19.362Z",
   "note": "auto 指标由 scripts/macro.js 每日自动刷新；manual 指标为人工核实值，核实日期见 asOf。",
   "indicators": [
     {
@@ -157,14 +157,14 @@
       "name": "现货黄金",
       "value": "$3,658",
       "numericValue": 3657.75,
-      "note": "较12月18日 $3,651 上升",
-      "direction": "up",
-      "asOf": "2026-12-19",
+      "note": "较12月19日 $3,658 持平",
+      "direction": "flat",
+      "asOf": "2026-12-20",
       "source": "gold-api.com",
       "mode": "auto",
-      "prevValue": "$3,651",
-      "prevNumericValue": 3650.850098,
-      "prevAsOf": "2026-12-18"
+      "prevValue": "$3,658",
+      "prevNumericValue": 3657.75,
+      "prevAsOf": "2026-12-19"
     },
     {
       "key": "cngold",

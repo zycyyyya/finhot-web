@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-19T17:10:32.648Z",
+  "generatedAt": "2026-12-20T04:53:19.362Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
@@ -9,8 +9,8 @@
       "clusterVersion": 2,
       "title": "英国央行官员Mann呼吁提前加息以遏制通胀",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-19T17:10:32.648Z",
-      "latestItemPublishedAt": "2026-12-18T16:22:23.000Z",
+      "lastSeenAt": "2026-12-20T04:53:19.362Z",
+      "latestItemPublishedAt": "2026-12-20T02:54:04.000Z",
       "primaryItemId": "news_4ac89d05992e",
       "evidenceItemIds": [
         "news_76d461424627",
@@ -44,7 +44,8 @@
         "news_fe23c6818fbe",
         "news_4ac89d05992e",
         "news_1eb45dd3c2bd",
-        "news_e501adba0d52"
+        "news_e501adba0d52",
+        "news_689a24c39583"
       ],
       "status": "developing",
       "summary": "秘鲁央行行长表示，2027年底通胀将回落至1%至3%目标区间。",
@@ -55,7 +56,7 @@
       "clusterVersion": 2,
       "title": "水滴保独家上线全家保一张保单最多保9人",
       "firstSeenAt": "2026-12-16T15:24:54.845Z",
-      "lastSeenAt": "2026-12-19T17:10:32.648Z",
+      "lastSeenAt": "2026-12-20T04:53:19.362Z",
       "latestItemPublishedAt": "2026-12-16T13:42:00.000Z",
       "primaryItemId": "news_dc153f27d2c8",
       "evidenceItemIds": [
@@ -71,8 +72,8 @@
       "clusterVersion": 2,
       "title": "美股“圣诞行情”越猛，美联储越可能在1月加息？高盛警告：1月初四大上涨支撑将同时退场",
       "firstSeenAt": "2026-12-15T19:30:45.152Z",
-      "lastSeenAt": "2026-12-19T17:10:32.648Z",
-      "latestItemPublishedAt": "2026-12-19T11:41:39.000Z",
+      "lastSeenAt": "2026-12-20T04:53:19.362Z",
+      "latestItemPublishedAt": "2026-12-20T04:07:38.000Z",
       "primaryItemId": "news_923abd5afca6",
       "evidenceItemIds": [
         "news_94c0a769282a",
@@ -92,7 +93,8 @@
         "news_26e3c29b659a",
         "news_fd7313f2827f",
         "news_923abd5afca6",
-        "news_828bd4b39e2f"
+        "news_828bd4b39e2f",
+        "news_79ab71072baa"
       ],
       "status": "developing",
       "summary": "美联储威廉姆斯称AI投资热潮推高通胀，暗示仍需加息。",
@@ -101,11 +103,11 @@
     {
       "eventId": "event_b08feee93501",
       "clusterVersion": 2,
-      "title": "美股三连阳，Anthropic暴涨近13%，特斯拉涨4.6%，英伟达涨2.5%，美光跌超6%，黄金跌破3700美元",
+      "title": "美股点金丨半导体板块回归技术性牛市，科技股反攻能走多远",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-19T17:10:32.648Z",
-      "latestItemPublishedAt": "2026-12-19T01:53:52.000Z",
-      "primaryItemId": "news_be7a7b05e8f9",
+      "lastSeenAt": "2026-12-20T04:53:19.362Z",
+      "latestItemPublishedAt": "2026-12-20T04:19:29.000Z",
+      "primaryItemId": "news_c5d1d749e12b",
       "evidenceItemIds": [
         "news_818870baea32",
         "news_dd2a77d76af7",
@@ -145,7 +147,10 @@
         "news_be7a7b05e8f9",
         "news_a96e7403d119",
         "news_24dcb95c4354",
-        "news_34bce00fda55"
+        "news_34bce00fda55",
+        "news_c5d1d749e12b",
+        "news_aeeed616002b",
+        "news_728ede072ae2"
       ],
       "status": "developing",
       "summary": "债务集中到期叠加高利率，SaaS企业再融资承压，“浩劫”担忧升温。",
@@ -156,7 +161,7 @@
       "clusterVersion": 2,
       "title": "中国证监会严肃查处中昊芯英、天普股份及相关主体重大违法案件",
       "firstSeenAt": "2026-12-18T15:07:22.079Z",
-      "lastSeenAt": "2026-12-19T17:10:32.648Z",
+      "lastSeenAt": "2026-12-20T04:53:19.362Z",
       "latestItemPublishedAt": "2026-12-18T10:48:31.000Z",
       "primaryItemId": "news_a980443bbd52",
       "evidenceItemIds": [
@@ -173,7 +178,7 @@
       "clusterVersion": 2,
       "title": "俄罗斯央行维持利率于14%不变，通胀超出全年目标",
       "firstSeenAt": "2026-12-18T15:07:22.079Z",
-      "lastSeenAt": "2026-12-19T17:10:32.648Z",
+      "lastSeenAt": "2026-12-20T04:53:19.362Z",
       "latestItemPublishedAt": "2026-12-18T14:18:43.000Z",
       "primaryItemId": "news_d08abad02a4d",
       "evidenceItemIds": [
@@ -186,32 +191,11 @@
       "latestProgress": "俄央行警告2027年可能再度加息"
     },
     {
-      "eventId": "event_2cf05b913cd5",
-      "clusterVersion": 2,
-      "title": "美国CBO上调GDP和通胀预期，料明年Q2加息至4.5%，三年后利率仍高于4%",
-      "firstSeenAt": "2026-12-16T15:24:54.845Z",
-      "lastSeenAt": "2026-12-19T17:10:32.648Z",
-      "latestItemPublishedAt": "2026-12-18T23:03:06.000Z",
-      "primaryItemId": "news_37953fef0822",
-      "evidenceItemIds": [
-        "news_1f0380d956d4",
-        "news_79b6023a56da",
-        "news_5337486d9b5a",
-        "news_eac6deca3a40",
-        "news_054a2601ee4e",
-        "news_37953fef0822",
-        "news_b67cbafa31e7"
-      ],
-      "status": "developing",
-      "summary": "CBO上调美国GDP和通胀预期，预计明年二季度利率升至4.5%。",
-      "latestProgress": "CBO预计明年Q2加息至4.5%，三年后利率仍高于4%。"
-    },
-    {
       "eventId": "event_077b13b1abe0",
       "clusterVersion": 2,
       "title": "央行决定授权中国银行澳门分行担任葡语国家人民币清算行",
       "firstSeenAt": "2026-12-19T10:02:45.089Z",
-      "lastSeenAt": "2026-12-19T17:10:32.648Z",
+      "lastSeenAt": "2026-12-20T04:53:19.362Z",
       "latestItemPublishedAt": "2026-12-19T07:01:44.000Z",
       "primaryItemId": "news_498fe2d4ff98",
       "evidenceItemIds": [
@@ -227,7 +211,7 @@
       "clusterVersion": 2,
       "title": "有意出售麦当劳中国部分股权？中信资本回应：不对市场传闻置评",
       "firstSeenAt": "2026-12-19T10:02:45.089Z",
-      "lastSeenAt": "2026-12-19T17:10:32.648Z",
+      "lastSeenAt": "2026-12-20T04:53:19.362Z",
       "latestItemPublishedAt": "2026-12-19T07:06:40.000Z",
       "primaryItemId": "news_a152d9d157a3",
       "evidenceItemIds": [
@@ -243,7 +227,7 @@
       "clusterVersion": 2,
       "title": "新股消息 | 富特科技(301607.SZ)递表港交所 自13家汽车整车厂累计取得104项定点",
       "firstSeenAt": "2026-12-19T10:02:45.089Z",
-      "lastSeenAt": "2026-12-19T17:10:32.648Z",
+      "lastSeenAt": "2026-12-20T04:53:19.362Z",
       "latestItemPublishedAt": "2026-12-19T00:53:48.000Z",
       "primaryItemId": "news_b61cc434ffcc",
       "evidenceItemIds": [
@@ -259,8 +243,8 @@
       "clusterVersion": 2,
       "title": "历史8轮复盘：A股市场底还有多远？",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-19T17:10:32.648Z",
-      "latestItemPublishedAt": "2026-12-19T10:16:48.000Z",
+      "lastSeenAt": "2026-12-20T04:53:19.362Z",
+      "latestItemPublishedAt": "2026-12-20T03:53:09.000Z",
       "primaryItemId": "news_99ef9c661d36",
       "evidenceItemIds": [
         "news_8ce608438e99",
@@ -285,11 +269,89 @@
         "news_8e5d20a5a40b",
         "news_fa7c85a04a6e",
         "news_fbde2deeb9db",
-        "news_99ef9c661d36"
+        "news_99ef9c661d36",
+        "news_1a7b50a645b3",
+        "news_256cece96319"
       ],
       "status": "developing",
       "summary": "A股四大指数集体高开，市场逾4600股上涨，海南自贸概念掀涨停潮。",
       "latestProgress": "12月18日四大指数集体高开，逾4600股上涨，延续前日海南自贸涨停潮。"
+    },
+    {
+      "eventId": "event_e4d32cc9e77c",
+      "clusterVersion": 2,
+      "title": "风向已变！Anthropic和OpenAI下场力推，特朗普态度软化，美国AI监管“呼之欲出”",
+      "firstSeenAt": "2026-12-15T19:30:45.152Z",
+      "lastSeenAt": "2026-12-20T04:53:19.362Z",
+      "latestItemPublishedAt": "2026-12-20T02:54:04.000Z",
+      "primaryItemId": "news_a80aef056ae1",
+      "evidenceItemIds": [
+        "news_92dad7bdf2ad",
+        "news_c35bdf09d4d3",
+        "news_a13327f0de97",
+        "news_26586e11ef30",
+        "news_8496edddd65f",
+        "news_62c2bc7da5e3",
+        "news_9b657b45f97b",
+        "news_a80aef056ae1"
+      ],
+      "status": "developing",
+      "summary": "美监管机构批准为甲骨文与OpenAI新墨西哥州数据中心供气的天然气管道项目",
+      "latestProgress": "12月17日FERC批准该管道项目，为甲骨文与OpenAI数据中心供气"
+    },
+    {
+      "eventId": "event_741f331d8452",
+      "clusterVersion": 2,
+      "title": "韩文秀：涉企重大政策调整要充分听取地方和企业的意见",
+      "firstSeenAt": "2026-12-20T04:53:19.362Z",
+      "lastSeenAt": "2026-12-20T04:53:19.362Z",
+      "latestItemPublishedAt": "2026-12-20T03:02:24.000Z",
+      "primaryItemId": "news_76581e3dcf84",
+      "evidenceItemIds": [
+        "news_76581e3dcf84",
+        "news_2dd33169cc6e"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_4be45e8d6039",
+      "clusterVersion": 2,
+      "title": "中信证券：美国经济尚无明显衰退迹象 预计美股仍有反弹空间",
+      "firstSeenAt": "2026-12-20T04:53:19.362Z",
+      "lastSeenAt": "2026-12-20T04:53:19.362Z",
+      "latestItemPublishedAt": "2026-12-19T15:42:07.000Z",
+      "primaryItemId": "news_89cf01929af6",
+      "evidenceItemIds": [
+        "news_89cf01929af6",
+        "news_147431ca056e",
+        "news_6d59dde60ead"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_2cf05b913cd5",
+      "clusterVersion": 2,
+      "title": "美国CBO上调GDP和通胀预期，料明年Q2加息至4.5%，三年后利率仍高于4%",
+      "firstSeenAt": "2026-12-16T15:24:54.845Z",
+      "lastSeenAt": "2026-12-19T17:10:32.648Z",
+      "latestItemPublishedAt": "2026-12-18T23:03:06.000Z",
+      "primaryItemId": "news_37953fef0822",
+      "evidenceItemIds": [
+        "news_1f0380d956d4",
+        "news_79b6023a56da",
+        "news_5337486d9b5a",
+        "news_eac6deca3a40",
+        "news_054a2601ee4e",
+        "news_37953fef0822",
+        "news_b67cbafa31e7"
+      ],
+      "status": "developing",
+      "summary": "CBO上调美国GDP和通胀预期，预计明年二季度利率升至4.5%。",
+      "latestProgress": "CBO预计明年Q2加息至4.5%，三年后利率仍高于4%。"
     },
     {
       "eventId": "event_1a6965e85992",
@@ -679,27 +741,6 @@
       "status": "developing",
       "summary": "能源冲击持续，欧央行如期加息25个基点，2027年通胀预期升至3.1%",
       "latestProgress": "欧央行官员考虑明年进一步加息，以应对顽固通胀"
-    },
-    {
-      "eventId": "event_e4d32cc9e77c",
-      "clusterVersion": 2,
-      "title": "财联社12月17日电，美国联邦能源监管委员会批准了为甲骨文与OpenAI在新墨西哥州的数据中心供气的天然气管道项目。",
-      "firstSeenAt": "2026-12-15T19:30:45.152Z",
-      "lastSeenAt": "2026-12-18T05:54:28.934Z",
-      "latestItemPublishedAt": "2026-12-17T15:56:25.000Z",
-      "primaryItemId": "news_9b657b45f97b",
-      "evidenceItemIds": [
-        "news_92dad7bdf2ad",
-        "news_c35bdf09d4d3",
-        "news_a13327f0de97",
-        "news_26586e11ef30",
-        "news_8496edddd65f",
-        "news_62c2bc7da5e3",
-        "news_9b657b45f97b"
-      ],
-      "status": "developing",
-      "summary": "美监管机构批准为甲骨文与OpenAI新墨西哥州数据中心供气的天然气管道项目",
-      "latestProgress": "12月17日FERC批准该管道项目，为甲骨文与OpenAI数据中心供气"
     },
     {
       "eventId": "event_8c5a12ca51ea",

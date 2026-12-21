@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-21T17:59:28.541Z",
+  "generatedAt": "2026-12-21T21:08:15.164Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
@@ -9,7 +9,7 @@
       "clusterVersion": 2,
       "title": "全球央行加息节奏分化，2027资产配置转向",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-21T17:59:28.541Z",
+      "lastSeenAt": "2026-12-21T21:08:15.164Z",
       "latestItemPublishedAt": "2026-12-21T11:00:39.000Z",
       "primaryItemId": "news_48bebe6853eb",
       "evidenceItemIds": [
@@ -58,13 +58,12 @@
     {
       "eventId": "event_b08feee93501",
       "clusterVersion": 2,
-      "title": "亚洲股市追随美股反弹，韩股收涨2.7%，美元走弱，油价上涨",
+      "title": "AI越强，网络安全股越涨？美股网络安全ETF创历史新高",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-21T17:59:28.541Z",
-      "latestItemPublishedAt": "2026-12-21T15:31:33.000Z",
-      "primaryItemId": "news_45d5aa281f22",
+      "lastSeenAt": "2026-12-21T21:08:15.164Z",
+      "latestItemPublishedAt": "2026-12-21T18:48:05.000Z",
+      "primaryItemId": "news_ba3d855d1b99",
       "evidenceItemIds": [
-        "news_4457e146bb2b",
         "news_5924e8ba287d",
         "news_65fa39e60940",
         "news_a2404c8c4355",
@@ -113,7 +112,8 @@
         "news_922f573227f6",
         "news_77e9753234a1",
         "news_e84d3eb13a97",
-        "news_6d35ce0aeefb"
+        "news_6d35ce0aeefb",
+        "news_ba3d855d1b99"
       ],
       "status": "developing",
       "summary": "永丰金证券称美股AI产业增长未见顶但股价将分化，看好腾讯及阿里巴巴。",
@@ -122,11 +122,11 @@
     {
       "eventId": "event_296acd2143ce",
       "clusterVersion": 2,
-      "title": "A股大反转还缺什么催化？",
+      "title": "合作十余年也要 “分手” ，年末A股审计机构密集更替",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-21T17:59:28.541Z",
+      "lastSeenAt": "2026-12-21T21:08:15.164Z",
       "latestItemPublishedAt": "2026-12-21T12:36:03.000Z",
-      "primaryItemId": "news_26b8f58be6f7",
+      "primaryItemId": "news_0913f43705a8",
       "evidenceItemIds": [
         "news_8ce608438e99",
         "news_15d1f71a9283",
@@ -173,7 +173,7 @@
       "clusterVersion": 2,
       "title": "港股的年度叙事：旧有逻辑退潮，新的变量浮现",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-21T17:59:28.541Z",
+      "lastSeenAt": "2026-12-21T21:08:15.164Z",
       "latestItemPublishedAt": "2026-12-21T13:26:51.000Z",
       "primaryItemId": "news_2aedadd5fc5a",
       "evidenceItemIds": [
@@ -226,6 +226,138 @@
       "latestProgress": "同日天元医疗涨超110%，医疗医美股走强；芯天下等四家公司开启招股"
     },
     {
+      "eventId": "event_bf554b1591cb",
+      "clusterVersion": 2,
+      "title": "中方：坚决反对美方泛化国家安全 将采取措施保护中企正当权益",
+      "firstSeenAt": "2026-12-21T07:39:57.565Z",
+      "lastSeenAt": "2026-12-21T21:08:15.164Z",
+      "latestItemPublishedAt": "2026-12-21T07:37:25.000Z",
+      "primaryItemId": "news_c7f2aaec6da1",
+      "evidenceItemIds": [
+        "news_9a24d69d294c",
+        "news_202499f581ea",
+        "news_c7f2aaec6da1"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_3b82351aff49",
+      "clusterVersion": 2,
+      "title": "百傲化学：12月22日停牌，12月23日起实施其他风险警示",
+      "firstSeenAt": "2026-12-21T11:49:03.454Z",
+      "lastSeenAt": "2026-12-21T21:08:15.164Z",
+      "latestItemPublishedAt": "2026-12-21T10:45:14.000Z",
+      "primaryItemId": "news_bf029214235f",
+      "evidenceItemIds": [
+        "news_bf029214235f",
+        "news_21b111e01be5"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_e4d32cc9e77c",
+      "clusterVersion": 2,
+      "title": "硅谷银行倒闭三年后，美国银行业流动性监管改革被曝搁浅",
+      "firstSeenAt": "2026-12-15T19:30:45.152Z",
+      "lastSeenAt": "2026-12-21T21:08:15.164Z",
+      "latestItemPublishedAt": "2026-12-21T15:38:34.000Z",
+      "primaryItemId": "news_d5ae5d2fe218",
+      "evidenceItemIds": [
+        "news_92dad7bdf2ad",
+        "news_c35bdf09d4d3",
+        "news_a13327f0de97",
+        "news_26586e11ef30",
+        "news_8496edddd65f",
+        "news_62c2bc7da5e3",
+        "news_9b657b45f97b",
+        "news_a80aef056ae1",
+        "news_d5ae5d2fe218",
+        "news_c4d76376790c"
+      ],
+      "status": "developing",
+      "summary": "美国AI监管风向转变，Anthropic与OpenAI力推，特朗普态度软化",
+      "latestProgress": "2026年12月20日报道称，美国AI监管呼之欲出"
+    },
+    {
+      "eventId": "event_4be45e8d6039",
+      "clusterVersion": 2,
+      "title": "中信证券再送星星冷链闯关IPO，“轻描淡写”前次撤单旧账？",
+      "firstSeenAt": "2026-12-20T04:53:19.362Z",
+      "lastSeenAt": "2026-12-21T21:08:15.164Z",
+      "latestItemPublishedAt": "2026-12-21T11:33:48.000Z",
+      "primaryItemId": "news_a318c494a2f7",
+      "evidenceItemIds": [
+        "news_89cf01929af6",
+        "news_147431ca056e",
+        "news_6d59dde60ead",
+        "news_108f204d8487",
+        "news_fe7046155a97",
+        "news_a318c494a2f7"
+      ],
+      "status": "developing",
+      "summary": "中信证券称美国经济无明显衰退迹象，预计美股仍有反弹空间",
+      "latestProgress": "同日中信证券指金价进入友好区间，黄金珠宝高股息具吸引力"
+    },
+    {
+      "eventId": "event_222f07ab4e2b",
+      "clusterVersion": 2,
+      "title": "世界正转向“交易型秩序”，挪威主权基金前掌门人建议大幅降低美国敞口",
+      "firstSeenAt": "2026-12-21T17:59:28.541Z",
+      "lastSeenAt": "2026-12-21T21:08:15.164Z",
+      "latestItemPublishedAt": "2026-12-21T11:52:47.000Z",
+      "primaryItemId": "news_6d289800406f",
+      "evidenceItemIds": [
+        "news_6d289800406f",
+        "news_940df46cef10"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_07ee9cac8384",
+      "clusterVersion": 2,
+      "title": "国家发改委：把实施扩大内需战略和就业优先战略摆在突出位置",
+      "firstSeenAt": "2026-12-21T17:59:28.541Z",
+      "lastSeenAt": "2026-12-21T21:08:15.164Z",
+      "latestItemPublishedAt": "2026-12-21T12:22:10.000Z",
+      "primaryItemId": "news_4a650ee990a8",
+      "evidenceItemIds": [
+        "news_4a650ee990a8",
+        "news_02f8c8720822"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_2cf05b913cd5",
+      "clusterVersion": 2,
+      "title": "美国CBO上调GDP和通胀预期，料明年Q2加息至4.5%，三年后利率仍高于4%",
+      "firstSeenAt": "2026-12-16T15:24:54.845Z",
+      "lastSeenAt": "2026-12-21T21:08:15.164Z",
+      "latestItemPublishedAt": "2026-12-21T19:06:04.000Z",
+      "primaryItemId": "news_37953fef0822",
+      "evidenceItemIds": [
+        "news_1f0380d956d4",
+        "news_79b6023a56da",
+        "news_5337486d9b5a",
+        "news_eac6deca3a40",
+        "news_054a2601ee4e",
+        "news_37953fef0822",
+        "news_b67cbafa31e7",
+        "news_13668afd5832",
+        "news_458d9e63835a"
+      ],
+      "status": "developing",
+      "summary": "CBO上调GDP与通胀预期，料明年Q2加息至4.5%，三年后利率仍高于4%",
+      "latestProgress": "富兰克林邓普顿策略师称周三PCE数据对判断利率路径十分关键"
+    },
+    {
       "eventId": "event_1a4a0c6c2942",
       "clusterVersion": 2,
       "title": "报道：韩国股市稳定基金已启动，韩股涨超3%",
@@ -240,23 +372,6 @@
       "status": "developing",
       "summary": "韩国股市稳定基金启动，韩股涨超3%",
       "latestProgress": "韩方讨论将单一股票杠杆ETF退市"
-    },
-    {
-      "eventId": "event_bf554b1591cb",
-      "clusterVersion": 2,
-      "title": "外交部：中方坚决反对美方泛化国家安全，将采取坚决措施保护中国企业正当权益",
-      "firstSeenAt": "2026-12-21T07:39:57.565Z",
-      "lastSeenAt": "2026-12-21T17:59:28.541Z",
-      "latestItemPublishedAt": "2026-12-21T07:37:25.000Z",
-      "primaryItemId": "news_202499f581ea",
-      "evidenceItemIds": [
-        "news_9a24d69d294c",
-        "news_202499f581ea",
-        "news_c7f2aaec6da1"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
     },
     {
       "eventId": "event_cef048a890cf",
@@ -282,22 +397,6 @@
       "latestProgress": "截至12月18日，日本央行尚未给出明确应对方案，难题才刚开始。"
     },
     {
-      "eventId": "event_3b82351aff49",
-      "clusterVersion": 2,
-      "title": "百傲化学：12月22日停牌，12月23日起实施其他风险警示",
-      "firstSeenAt": "2026-12-21T11:49:03.454Z",
-      "lastSeenAt": "2026-12-21T17:59:28.541Z",
-      "latestItemPublishedAt": "2026-12-21T10:45:14.000Z",
-      "primaryItemId": "news_bf029214235f",
-      "evidenceItemIds": [
-        "news_bf029214235f",
-        "news_21b111e01be5"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
       "eventId": "event_510d40ad1ad3",
       "clusterVersion": 2,
       "title": "财联社12月21日电，印度国家证券存管有限公司(NSDL)数据显示，全球基金在前一个交易日净买入1043亿卢比的印度股票",
@@ -308,82 +407,6 @@
       "evidenceItemIds": [
         "news_2e1f8b2cd411",
         "news_a5416454257d"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_e4d32cc9e77c",
-      "clusterVersion": 2,
-      "title": "硅谷银行倒闭三年后，美国银行业流动性监管改革被曝搁浅",
-      "firstSeenAt": "2026-12-15T19:30:45.152Z",
-      "lastSeenAt": "2026-12-21T17:59:28.541Z",
-      "latestItemPublishedAt": "2026-12-21T15:38:34.000Z",
-      "primaryItemId": "news_d5ae5d2fe218",
-      "evidenceItemIds": [
-        "news_92dad7bdf2ad",
-        "news_c35bdf09d4d3",
-        "news_a13327f0de97",
-        "news_26586e11ef30",
-        "news_8496edddd65f",
-        "news_62c2bc7da5e3",
-        "news_9b657b45f97b",
-        "news_a80aef056ae1",
-        "news_d5ae5d2fe218",
-        "news_c4d76376790c"
-      ],
-      "status": "developing",
-      "summary": "美国AI监管风向转变，Anthropic与OpenAI力推，特朗普态度软化",
-      "latestProgress": "2026年12月20日报道称，美国AI监管呼之欲出"
-    },
-    {
-      "eventId": "event_4be45e8d6039",
-      "clusterVersion": 2,
-      "title": "中信证券再送星星冷链闯关IPO，“轻描淡写”前次撤单旧账？",
-      "firstSeenAt": "2026-12-20T04:53:19.362Z",
-      "lastSeenAt": "2026-12-21T17:59:28.541Z",
-      "latestItemPublishedAt": "2026-12-21T11:33:48.000Z",
-      "primaryItemId": "news_a318c494a2f7",
-      "evidenceItemIds": [
-        "news_89cf01929af6",
-        "news_147431ca056e",
-        "news_6d59dde60ead",
-        "news_108f204d8487",
-        "news_fe7046155a97",
-        "news_a318c494a2f7"
-      ],
-      "status": "developing",
-      "summary": "中信证券称美国经济无明显衰退迹象，预计美股仍有反弹空间",
-      "latestProgress": "同日中信证券指金价进入友好区间，黄金珠宝高股息具吸引力"
-    },
-    {
-      "eventId": "event_222f07ab4e2b",
-      "clusterVersion": 2,
-      "title": "世界正转向“交易型秩序”，挪威主权基金前掌门人建议大幅降低美国敞口",
-      "firstSeenAt": "2026-12-21T17:59:28.541Z",
-      "lastSeenAt": "2026-12-21T17:59:28.541Z",
-      "latestItemPublishedAt": "2026-12-21T11:52:47.000Z",
-      "primaryItemId": "news_6d289800406f",
-      "evidenceItemIds": [
-        "news_6d289800406f",
-        "news_940df46cef10"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_07ee9cac8384",
-      "clusterVersion": 2,
-      "title": "国家发改委：把实施扩大内需战略和就业优先战略摆在突出位置",
-      "firstSeenAt": "2026-12-21T17:59:28.541Z",
-      "lastSeenAt": "2026-12-21T17:59:28.541Z",
-      "latestItemPublishedAt": "2026-12-21T12:22:10.000Z",
-      "primaryItemId": "news_4a650ee990a8",
-      "evidenceItemIds": [
-        "news_4a650ee990a8",
-        "news_02f8c8720822"
       ],
       "status": "developing",
       "summary": "",
@@ -457,28 +480,6 @@
       "status": "developing",
       "summary": "12月21日午间涨停分析发布，梳理当日涨停个股情况。",
       "latestProgress": "最新报道为12月21日午间涨停分析，暂无后续更新。"
-    },
-    {
-      "eventId": "event_2cf05b913cd5",
-      "clusterVersion": 2,
-      "title": "美国CBO上调GDP和通胀预期，料明年Q2加息至4.5%，三年后利率仍高于4%",
-      "firstSeenAt": "2026-12-16T15:24:54.845Z",
-      "lastSeenAt": "2026-12-21T11:49:03.454Z",
-      "latestItemPublishedAt": "2026-12-21T05:20:57.000Z",
-      "primaryItemId": "news_37953fef0822",
-      "evidenceItemIds": [
-        "news_1f0380d956d4",
-        "news_79b6023a56da",
-        "news_5337486d9b5a",
-        "news_eac6deca3a40",
-        "news_054a2601ee4e",
-        "news_37953fef0822",
-        "news_b67cbafa31e7",
-        "news_13668afd5832"
-      ],
-      "status": "developing",
-      "summary": "CBO上调GDP与通胀预期，料明年Q2加息至4.5%，三年后利率仍高于4%",
-      "latestProgress": "富兰克林邓普顿策略师称周三PCE数据对判断利率路径十分关键"
     },
     {
       "eventId": "event_8ccd164bc979",

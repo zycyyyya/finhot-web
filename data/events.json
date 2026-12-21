@@ -1,17 +1,17 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-21T08:08:15.055Z",
+  "generatedAt": "2026-12-21T08:14:06.393Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
     {
       "eventId": "event_5dfc6f5d2bdd",
       "clusterVersion": 2,
-      "title": "全球央行加息节奏分化，2027资产配置转向",
+      "title": "管涛：美欧日央行加息齐步走，英国央行再度落后",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-21T08:08:15.055Z",
+      "lastSeenAt": "2026-12-21T08:14:06.393Z",
       "latestItemPublishedAt": "2026-12-20T14:51:21.000Z",
-      "primaryItemId": "news_48bebe6853eb",
+      "primaryItemId": "news_ae0b2cf4a384",
       "evidenceItemIds": [
         "news_76d461424627",
         "news_699756bafa17",
@@ -59,7 +59,7 @@
       "clusterVersion": 2,
       "title": "【华尔街原声】阿波罗首席经济学家：美联储加息是政策失误",
       "firstSeenAt": "2026-12-15T19:30:45.152Z",
-      "lastSeenAt": "2026-12-21T08:08:15.055Z",
+      "lastSeenAt": "2026-12-21T08:14:06.393Z",
       "latestItemPublishedAt": "2026-12-21T02:26:07.000Z",
       "primaryItemId": "news_7c8a6d2248ed",
       "evidenceItemIds": [
@@ -92,11 +92,11 @@
     {
       "eventId": "event_b08feee93501",
       "clusterVersion": 2,
-      "title": "永丰金证券：美股AI产业增长未见顶但股价将分化 看好腾讯(00700)及阿里巴巴(09988)",
+      "title": "亚洲股市追随美股反弹，韩股收涨2.7%，美元走弱，油价上涨",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-21T08:08:15.055Z",
-      "latestItemPublishedAt": "2026-12-20T23:39:06.000Z",
-      "primaryItemId": "news_922f573227f6",
+      "lastSeenAt": "2026-12-21T08:14:06.393Z",
+      "latestItemPublishedAt": "2026-12-21T06:34:22.000Z",
+      "primaryItemId": "news_45d5aa281f22",
       "evidenceItemIds": [
         "news_818870baea32",
         "news_dd2a77d76af7",
@@ -157,7 +157,7 @@
       "clusterVersion": 2,
       "title": "中国证监会严肃查处中昊芯英、天普股份及相关主体重大违法案件",
       "firstSeenAt": "2026-12-18T15:07:22.079Z",
-      "lastSeenAt": "2026-12-21T08:08:15.055Z",
+      "lastSeenAt": "2026-12-21T08:14:06.393Z",
       "latestItemPublishedAt": "2026-12-18T10:48:31.000Z",
       "primaryItemId": "news_a980443bbd52",
       "evidenceItemIds": [
@@ -174,7 +174,7 @@
       "clusterVersion": 2,
       "title": "俄罗斯央行维持利率于14%不变，通胀超出全年目标",
       "firstSeenAt": "2026-12-18T15:07:22.079Z",
-      "lastSeenAt": "2026-12-21T08:08:15.055Z",
+      "lastSeenAt": "2026-12-21T08:14:06.393Z",
       "latestItemPublishedAt": "2026-12-18T14:18:43.000Z",
       "primaryItemId": "news_d08abad02a4d",
       "evidenceItemIds": [
@@ -189,11 +189,11 @@
     {
       "eventId": "event_296acd2143ce",
       "clusterVersion": 2,
-      "title": "A股三大股指早盘齐涨，创业板一度涨1%，网络安全爆发，生物科技拉升，恒科指涨2%，权重科网股反弹",
+      "title": "A股收评 | 沪指涨0.12%，网络安全与量子科技领涨",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-21T08:08:15.055Z",
-      "latestItemPublishedAt": "2026-12-21T07:01:14.000Z",
-      "primaryItemId": "news_7cca13e38b87",
+      "lastSeenAt": "2026-12-21T08:14:06.393Z",
+      "latestItemPublishedAt": "2026-12-21T08:10:31.000Z",
+      "primaryItemId": "news_f6344ed0b97f",
       "evidenceItemIds": [
         "news_8ce608438e99",
         "news_15d1f71a9283",
@@ -226,7 +226,8 @@
         "news_cc276254c7c3",
         "news_ebc645cb8a89",
         "news_de959f0f982f",
-        "news_f6344ed0b97f"
+        "news_f6344ed0b97f",
+        "news_cddfb5162889"
       ],
       "status": "developing",
       "summary": "A股三大股指齐涨，网络安全掀涨停潮，生物科技拉升，恒科指涨2%，超4700股上涨。",
@@ -235,11 +236,11 @@
     {
       "eventId": "event_e18d06af4d92",
       "clusterVersion": 2,
-      "title": "港股的年度叙事：旧有逻辑退潮，新的变量浮现",
+      "title": "券商交易系统疑似被黑，港股一只“仙股”单日成交暴增逾2000倍",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-21T08:08:15.055Z",
-      "latestItemPublishedAt": "2026-12-21T02:02:16.000Z",
-      "primaryItemId": "news_2aedadd5fc5a",
+      "lastSeenAt": "2026-12-21T08:14:06.393Z",
+      "latestItemPublishedAt": "2026-12-21T07:24:47.000Z",
+      "primaryItemId": "news_e0a51b3fd107",
       "evidenceItemIds": [
         "news_563438e6dcf4",
         "news_e660b67e28cc",
@@ -278,7 +279,9 @@
         "news_90c3426ba37a",
         "news_2857a766073d",
         "news_4ba2afa1bece",
-        "news_52e31f50d554"
+        "news_52e31f50d554",
+        "news_ed2c826c973b",
+        "news_fb790a48f65c"
       ],
       "status": "developing",
       "summary": "港股年度叙事生变：旧逻辑退潮，新变量浮现，IPO与板块表现分化",
@@ -289,7 +292,7 @@
       "clusterVersion": 2,
       "title": "12月21日午间涨停分析",
       "firstSeenAt": "2026-12-18T05:13:08.180Z",
-      "lastSeenAt": "2026-12-21T08:08:15.055Z",
+      "lastSeenAt": "2026-12-21T08:14:06.393Z",
       "latestItemPublishedAt": "2026-12-21T03:49:52.000Z",
       "primaryItemId": "news_d11af95ff835",
       "evidenceItemIds": [
@@ -306,7 +309,7 @@
       "clusterVersion": 2,
       "title": "美国CBO上调GDP和通胀预期，料明年Q2加息至4.5%，三年后利率仍高于4%",
       "firstSeenAt": "2026-12-16T15:24:54.845Z",
-      "lastSeenAt": "2026-12-21T08:08:15.055Z",
+      "lastSeenAt": "2026-12-21T08:14:06.393Z",
       "latestItemPublishedAt": "2026-12-21T05:20:57.000Z",
       "primaryItemId": "news_37953fef0822",
       "evidenceItemIds": [
@@ -326,11 +329,11 @@
     {
       "eventId": "event_8ccd164bc979",
       "clusterVersion": 2,
-      "title": "陶冬：美元还能升多久",
+      "title": "强美元还能走多久",
       "firstSeenAt": "2026-12-21T07:12:05.084Z",
-      "lastSeenAt": "2026-12-21T08:08:15.055Z",
-      "latestItemPublishedAt": "2026-12-21T07:13:31.000Z",
-      "primaryItemId": "news_6977628568d0",
+      "lastSeenAt": "2026-12-21T08:14:06.393Z",
+      "latestItemPublishedAt": "2026-12-21T06:19:45.000Z",
+      "primaryItemId": "news_81d30e9a4c45",
       "evidenceItemIds": [
         "news_81d30e9a4c45",
         "news_2251b2d763e7",
@@ -345,7 +348,7 @@
       "clusterVersion": 2,
       "title": "报道：韩国股市稳定基金已启动，韩股涨超3%",
       "firstSeenAt": "2026-12-21T07:12:05.084Z",
-      "lastSeenAt": "2026-12-21T08:08:15.055Z",
+      "lastSeenAt": "2026-12-21T08:14:06.393Z",
       "latestItemPublishedAt": "2026-12-21T06:57:44.000Z",
       "primaryItemId": "news_7bcd1c2a6e0c",
       "evidenceItemIds": [
@@ -361,7 +364,7 @@
       "clusterVersion": 2,
       "title": "财联社12月21日电，日本40年期国债收益率上升3.5个基点至4.100%，日本30年期国债收益率上升3.5个基点至3.",
       "firstSeenAt": "2026-12-21T07:12:05.084Z",
-      "lastSeenAt": "2026-12-21T08:08:15.055Z",
+      "lastSeenAt": "2026-12-21T08:14:06.393Z",
       "latestItemPublishedAt": "2026-12-21T06:14:16.000Z",
       "primaryItemId": "news_3024cfe933d8",
       "evidenceItemIds": [
@@ -378,7 +381,7 @@
       "clusterVersion": 2,
       "title": "三星半导体中国公司变更法定代表人",
       "firstSeenAt": "2026-12-21T07:39:57.565Z",
-      "lastSeenAt": "2026-12-21T08:08:15.055Z",
+      "lastSeenAt": "2026-12-21T08:14:06.393Z",
       "latestItemPublishedAt": "2026-12-21T06:15:39.000Z",
       "primaryItemId": "news_b314e2a4bace",
       "evidenceItemIds": [
@@ -392,11 +395,11 @@
     {
       "eventId": "event_bf554b1591cb",
       "clusterVersion": 2,
-      "title": "外交部：中方坚决反对美方泛化国家安全",
+      "title": "外交部：中方坚决反对美方泛化国家安全，将采取坚决措施保护中国企业正当权益",
       "firstSeenAt": "2026-12-21T07:39:57.565Z",
-      "lastSeenAt": "2026-12-21T08:08:15.055Z",
+      "lastSeenAt": "2026-12-21T08:14:06.393Z",
       "latestItemPublishedAt": "2026-12-21T07:37:25.000Z",
-      "primaryItemId": "news_9a24d69d294c",
+      "primaryItemId": "news_202499f581ea",
       "evidenceItemIds": [
         "news_9a24d69d294c",
         "news_202499f581ea",

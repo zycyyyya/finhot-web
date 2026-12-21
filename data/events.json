@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-21T05:28:18.567Z",
+  "generatedAt": "2026-12-21T06:19:47.527Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
@@ -9,7 +9,7 @@
       "clusterVersion": 2,
       "title": "管涛：美欧日央行加息齐步走，英国央行再度落后",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-21T05:28:18.567Z",
+      "lastSeenAt": "2026-12-21T06:19:47.527Z",
       "latestItemPublishedAt": "2026-12-20T14:51:21.000Z",
       "primaryItemId": "news_ae0b2cf4a384",
       "evidenceItemIds": [
@@ -51,15 +51,15 @@
         "news_48bebe6853eb"
       ],
       "status": "developing",
-      "summary": "英国央行官员Mann呼吁提前加息，以遏制通胀压力。",
-      "latestProgress": "最新报道未涉及该事件，转而关注AI网络攻击对金融业的威胁。"
+      "summary": "管涛称美欧日央行加息同步，英国央行再度落后",
+      "latestProgress": "管涛指美欧日加息同步、英央行落后，全球节奏分化"
     },
     {
       "eventId": "event_77e9d2b2f280",
       "clusterVersion": 2,
       "title": "水滴保独家上线全家保一张保单最多保9人",
       "firstSeenAt": "2026-12-16T15:24:54.845Z",
-      "lastSeenAt": "2026-12-21T05:28:18.567Z",
+      "lastSeenAt": "2026-12-21T06:19:47.527Z",
       "latestItemPublishedAt": "2026-12-16T13:42:00.000Z",
       "primaryItemId": "news_dc153f27d2c8",
       "evidenceItemIds": [
@@ -68,16 +68,16 @@
       ],
       "status": "developing",
       "summary": "水滴保独家上线全家保，一张保单最多可保9人",
-      "latestProgress": "12月16日水滴保独家上线全家保，单张保单最多保障9人"
+      "latestProgress": "该产品于2026年12月16日独家上线，单张保单覆盖至多9人"
     },
     {
       "eventId": "event_af14954dba79",
       "clusterVersion": 2,
-      "title": "美联储暂停加息暂缓危机？野村：2027是“风暴前的平静”，2028是“科技、货币和政治三重周期夹击的完美风暴”",
+      "title": "【华尔街原声】阿波罗首席经济学家：美联储加息是政策失误",
       "firstSeenAt": "2026-12-15T19:30:45.152Z",
-      "lastSeenAt": "2026-12-21T05:28:18.567Z",
+      "lastSeenAt": "2026-12-21T06:19:47.527Z",
       "latestItemPublishedAt": "2026-12-21T02:26:07.000Z",
-      "primaryItemId": "news_20c4876ac1e6",
+      "primaryItemId": "news_7c8a6d2248ed",
       "evidenceItemIds": [
         "news_94c0a769282a",
         "news_d6d23da9c872",
@@ -102,17 +102,17 @@
         "news_7c8a6d2248ed"
       ],
       "status": "developing",
-      "summary": "Yardeni预计美联储1月后停止加息，5%美债收益率成常态",
-      "latestProgress": "下周美国PCE数据或锁定美联储1月加息预期"
+      "summary": "美联储加息引争议：威廉姆斯称AI热潮或推高利率，阿波罗经济学家批政策失误",
+      "latestProgress": "阿波罗首席经济学家：美联储加息是政策失误"
     },
     {
       "eventId": "event_b08feee93501",
       "clusterVersion": 2,
-      "title": "近5万张看跌期权堆在同一行权价，标普7250点或是2026年美股最后战场？",
+      "title": "美股新股解读|翻倍营收难掩结构性隐忧，广达工程的单一客户依赖与估值天花板",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-21T05:28:18.567Z",
-      "latestItemPublishedAt": "2026-12-21T04:55:13.000Z",
-      "primaryItemId": "news_108ce1d35bc6",
+      "lastSeenAt": "2026-12-21T06:19:47.527Z",
+      "latestItemPublishedAt": "2026-12-20T21:57:18.000Z",
+      "primaryItemId": "news_6f30c3833705",
       "evidenceItemIds": [
         "news_818870baea32",
         "news_dd2a77d76af7",
@@ -159,18 +159,19 @@
         "news_ead14c3cbd3f",
         "news_6377e1d2d993",
         "news_108ce1d35bc6",
-        "news_8d34dc3501a5"
+        "news_8d34dc3501a5",
+        "news_6f30c3833705"
       ],
       "status": "developing",
-      "summary": "半导体板块重返技术性牛市，科技股反攻，市场关注反弹持续性",
-      "latestProgress": "12月20日报道聚焦利率逼近5%背景下美股暴涨的支撑因素"
+      "summary": "广达工程营收翻倍，但单一客户依赖与估值天花板构成结构性隐忧",
+      "latestProgress": "截至12月21日暂无新进展，当日报道未再提及广达工程"
     },
     {
       "eventId": "event_61a2e38e70ac",
       "clusterVersion": 2,
       "title": "中国证监会严肃查处中昊芯英、天普股份及相关主体重大违法案件",
       "firstSeenAt": "2026-12-18T15:07:22.079Z",
-      "lastSeenAt": "2026-12-21T05:28:18.567Z",
+      "lastSeenAt": "2026-12-21T06:19:47.527Z",
       "latestItemPublishedAt": "2026-12-18T10:48:31.000Z",
       "primaryItemId": "news_a980443bbd52",
       "evidenceItemIds": [
@@ -180,14 +181,14 @@
       ],
       "status": "developing",
       "summary": "证监会严肃查处中昊芯英、天普股份及相关主体重大违法案件",
-      "latestProgress": "证监会通报查处中昊芯英、天普股份及相关主体重大违法案件"
+      "latestProgress": "12月17日证监会通报查处上述主体重大违法案件"
     },
     {
       "eventId": "event_400406eef400",
       "clusterVersion": 2,
       "title": "俄罗斯央行维持利率于14%不变，通胀超出全年目标",
       "firstSeenAt": "2026-12-18T15:07:22.079Z",
-      "lastSeenAt": "2026-12-21T05:28:18.567Z",
+      "lastSeenAt": "2026-12-21T06:19:47.527Z",
       "latestItemPublishedAt": "2026-12-18T14:18:43.000Z",
       "primaryItemId": "news_d08abad02a4d",
       "evidenceItemIds": [
@@ -196,17 +197,17 @@
         "news_5d8c92973712"
       ],
       "status": "developing",
-      "summary": "俄央行维持利率于14%不变，通胀超出全年目标。",
-      "latestProgress": "2026年12月18日俄央行宣布维持14%利率不变，通胀仍超目标。"
+      "summary": "俄央行维持利率14%不变，通胀超出全年目标",
+      "latestProgress": "2026年12月18日报道，俄央行维持14%利率不变，通胀超目标"
     },
     {
       "eventId": "event_296acd2143ce",
       "clusterVersion": 2,
-      "title": "A股三大股指早盘齐涨，创业板一度涨1%，网络安全爆发，生物科技拉升，恒科指涨2%，权重科网股反弹",
+      "title": "A股四大指数集体高开，市场逾4600股上涨",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-21T05:28:18.567Z",
-      "latestItemPublishedAt": "2026-12-21T04:11:31.000Z",
-      "primaryItemId": "news_7cca13e38b87",
+      "lastSeenAt": "2026-12-21T06:19:47.527Z",
+      "latestItemPublishedAt": "2026-12-20T11:14:32.000Z",
+      "primaryItemId": "news_8e5d20a5a40b",
       "evidenceItemIds": [
         "news_8ce608438e99",
         "news_15d1f71a9283",
@@ -239,8 +240,127 @@
         "news_cc276254c7c3"
       ],
       "status": "developing",
-      "summary": "A股四大指数集体高开，逾4600只个股上涨，市场情绪回暖。",
-      "latestProgress": "最新报道显示，A股大手笔分红下周落地，拟每10股派31.25元。"
+      "summary": "A股四大指数集体高开，逾4600股上涨，跨年行情受关注",
+      "latestProgress": "21日三大股指早盘齐涨，创业板一度涨1%，网络安全、生物科技板块爆发"
+    },
+    {
+      "eventId": "event_e18d06af4d92",
+      "clusterVersion": 2,
+      "title": "港股异动 | 中粮家佳康(01610)再跌超4% 机构指猪肉消费信心受损 公司或遭剔出港股通",
+      "firstSeenAt": "2026-12-15T09:51:44.409Z",
+      "lastSeenAt": "2026-12-21T06:19:47.527Z",
+      "latestItemPublishedAt": "2026-12-20T20:15:16.000Z",
+      "primaryItemId": "news_90c3426ba37a",
+      "evidenceItemIds": [
+        "news_563438e6dcf4",
+        "news_e660b67e28cc",
+        "news_fd3b816060a3",
+        "news_fbe9907ed300",
+        "news_14fee67d0ea8",
+        "news_45ce7b5f5cfe",
+        "news_d537856f5ddd",
+        "news_98ce6b3bc8aa",
+        "news_e798e573f835",
+        "news_459ebc089397",
+        "news_8dc3a73148b0",
+        "news_bbe6766c4cd9",
+        "news_cc157d7d9af8",
+        "news_7eef866802e7",
+        "news_6c7531b6a3a4",
+        "news_7e5bc1c647fd",
+        "news_4ea0b7e30244",
+        "news_c882c15fe8a0",
+        "news_0e993f3588e6",
+        "news_25f9bae1a7ec",
+        "news_28b1ab442740",
+        "news_d1c156487693",
+        "news_ad806db12550",
+        "news_ea83f1e20f03",
+        "news_a331ba8e834c",
+        "news_22c82fba2bf0",
+        "news_711b498c8f04",
+        "news_f810fe4dbf3d",
+        "news_cdaaf66d94cc",
+        "news_e0a51b3fd107",
+        "news_cac0b76adf6f",
+        "news_2aedadd5fc5a",
+        "news_eb4bef43cc2f",
+        "news_610f2d30255d",
+        "news_90c3426ba37a",
+        "news_2857a766073d"
+      ],
+      "status": "developing",
+      "summary": "中粮家佳康再跌超4%，机构指猪肉消费信心受损，公司或遭剔出港股通",
+      "latestProgress": "12月21日港股综述称旧逻辑退潮、新变量浮现，该股暂无新消息，港股通调整风险仍存"
+    },
+    {
+      "eventId": "event_dd74830bcba6",
+      "clusterVersion": 2,
+      "title": "美联储还会救市吗？高盛称最早也要等到2027年春季，AI逆转时的降息缓冲短期指望不上",
+      "firstSeenAt": "2026-12-18T05:13:08.180Z",
+      "lastSeenAt": "2026-12-21T06:19:47.527Z",
+      "latestItemPublishedAt": "2026-12-21T00:14:59.000Z",
+      "primaryItemId": "news_62c07b3be42f",
+      "evidenceItemIds": [
+        "news_979dbfab3e67",
+        "news_0274de1bf015",
+        "news_a35c95745381",
+        "news_62c07b3be42f",
+        "news_8388e82d1e69",
+        "news_a10b6bddcd10"
+      ],
+      "status": "developing",
+      "summary": "高盛称美联储救市最早需等到2027年春季，AI逆转时降息缓冲短期难指望",
+      "latestProgress": "特朗普再催美联储降息3个百分点，称十年可带来20万亿美元收益"
+    },
+    {
+      "eventId": "event_2dde0c4efbb5",
+      "clusterVersion": 2,
+      "title": "12月21日午间涨停分析",
+      "firstSeenAt": "2026-12-18T05:13:08.180Z",
+      "lastSeenAt": "2026-12-21T06:19:47.527Z",
+      "latestItemPublishedAt": "2026-12-21T03:49:52.000Z",
+      "primaryItemId": "news_d11af95ff835",
+      "evidenceItemIds": [
+        "news_5a890a9bcc39",
+        "news_130686765261",
+        "news_d11af95ff835"
+      ],
+      "status": "developing",
+      "summary": "12月21日午间涨停分析发布，梳理当日涨停个股与板块表现。",
+      "latestProgress": "最新报道为12月21日午间涨停分析，暂无后续更新。"
+    },
+    {
+      "eventId": "event_cc5621069492",
+      "clusterVersion": 2,
+      "title": "财政有余钱=不缺钱=能发力？",
+      "firstSeenAt": "2026-12-21T05:28:18.567Z",
+      "lastSeenAt": "2026-12-21T06:19:47.527Z",
+      "latestItemPublishedAt": "2026-12-21T01:59:12.000Z",
+      "primaryItemId": "news_9d3f31344f16",
+      "evidenceItemIds": [
+        "news_9d3f31344f16",
+        "news_8162b6daf7ec"
+      ],
+      "status": "developing",
+      "summary": "舆论以设问形式讨论财政有余钱是否等于不缺钱、能发力",
+      "latestProgress": "两篇报道同日发布，均以设问提出该议题，暂无实质新进展"
+    },
+    {
+      "eventId": "event_794efd3ab686",
+      "clusterVersion": 2,
+      "title": "华尔街见闻早餐FM-Radio | 2026年12月21日",
+      "firstSeenAt": "2026-12-21T05:28:18.567Z",
+      "lastSeenAt": "2026-12-21T06:19:47.527Z",
+      "latestItemPublishedAt": "2026-12-20T23:00:23.000Z",
+      "primaryItemId": "news_33b2b5bb758a",
+      "evidenceItemIds": [
+        "news_33b2b5bb758a",
+        "news_f0ee0a17cac9"
+      ],
+      "status": "developing",
+      "summary": "华尔街见闻12月21日早餐FM-Radio播报财经资讯。",
+      "latestProgress": "12月20日已发布12月21日早餐FM-Radio音频节目。"
     },
     {
       "eventId": "event_e4d32cc9e77c",
@@ -300,55 +420,6 @@
       "latestProgress": "同日中信证券指金价进入友好区间，黄金珠宝高股息具吸引力"
     },
     {
-      "eventId": "event_e18d06af4d92",
-      "clusterVersion": 2,
-      "title": "券商交易系统疑似被黑，港股一只“仙股”单日成交暴增2000倍",
-      "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-21T05:28:18.567Z",
-      "latestItemPublishedAt": "2026-12-21T04:01:20.000Z",
-      "primaryItemId": "news_e0a51b3fd107",
-      "evidenceItemIds": [
-        "news_563438e6dcf4",
-        "news_e660b67e28cc",
-        "news_fd3b816060a3",
-        "news_fbe9907ed300",
-        "news_14fee67d0ea8",
-        "news_45ce7b5f5cfe",
-        "news_d537856f5ddd",
-        "news_98ce6b3bc8aa",
-        "news_e798e573f835",
-        "news_459ebc089397",
-        "news_8dc3a73148b0",
-        "news_bbe6766c4cd9",
-        "news_cc157d7d9af8",
-        "news_7eef866802e7",
-        "news_6c7531b6a3a4",
-        "news_7e5bc1c647fd",
-        "news_4ea0b7e30244",
-        "news_c882c15fe8a0",
-        "news_0e993f3588e6",
-        "news_25f9bae1a7ec",
-        "news_28b1ab442740",
-        "news_d1c156487693",
-        "news_ad806db12550",
-        "news_ea83f1e20f03",
-        "news_a331ba8e834c",
-        "news_22c82fba2bf0",
-        "news_711b498c8f04",
-        "news_f810fe4dbf3d",
-        "news_cdaaf66d94cc",
-        "news_e0a51b3fd107",
-        "news_cac0b76adf6f",
-        "news_2aedadd5fc5a",
-        "news_eb4bef43cc2f",
-        "news_610f2d30255d",
-        "news_90c3426ba37a"
-      ],
-      "status": "developing",
-      "summary": "港股内银股再度走高，高盛预计明年继续跑赢，预期回报仍有吸引力。",
-      "latestProgress": "工行拟斥资百亿参投互联网投资基金，恒指放量反弹，机构预计港股延续震荡。"
-    },
-    {
       "eventId": "event_57e05b7de159",
       "clusterVersion": 2,
       "title": "广田集团(002482.SZ)控股股东拟1.33亿元至2.66亿元增持公司股份",
@@ -359,75 +430,6 @@
       "evidenceItemIds": [
         "news_f94815384b0a",
         "news_2d7a1fc88d71"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_dd74830bcba6",
-      "clusterVersion": 2,
-      "title": "美联储还会救市吗？高盛称最早也要等到2027年春季，AI逆转时的降息缓冲短期指望不上",
-      "firstSeenAt": "2026-12-18T05:13:08.180Z",
-      "lastSeenAt": "2026-12-21T05:28:18.567Z",
-      "latestItemPublishedAt": "2026-12-21T00:14:59.000Z",
-      "primaryItemId": "news_62c07b3be42f",
-      "evidenceItemIds": [
-        "news_979dbfab3e67",
-        "news_0274de1bf015",
-        "news_a35c95745381",
-        "news_62c07b3be42f",
-        "news_8388e82d1e69",
-        "news_a10b6bddcd10"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_2dde0c4efbb5",
-      "clusterVersion": 2,
-      "title": "12月21日午间涨停分析",
-      "firstSeenAt": "2026-12-18T05:13:08.180Z",
-      "lastSeenAt": "2026-12-21T05:28:18.567Z",
-      "latestItemPublishedAt": "2026-12-21T03:49:52.000Z",
-      "primaryItemId": "news_d11af95ff835",
-      "evidenceItemIds": [
-        "news_5a890a9bcc39",
-        "news_130686765261",
-        "news_d11af95ff835"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_cc5621069492",
-      "clusterVersion": 2,
-      "title": "财政有余钱=不缺钱=能发力？",
-      "firstSeenAt": "2026-12-21T05:28:18.567Z",
-      "lastSeenAt": "2026-12-21T05:28:18.567Z",
-      "latestItemPublishedAt": "2026-12-21T01:59:12.000Z",
-      "primaryItemId": "news_9d3f31344f16",
-      "evidenceItemIds": [
-        "news_9d3f31344f16",
-        "news_8162b6daf7ec"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_794efd3ab686",
-      "clusterVersion": 2,
-      "title": "华尔街见闻早餐FM-Radio | 2026年12月21日",
-      "firstSeenAt": "2026-12-21T05:28:18.567Z",
-      "lastSeenAt": "2026-12-21T05:28:18.567Z",
-      "latestItemPublishedAt": "2026-12-20T23:00:23.000Z",
-      "primaryItemId": "news_33b2b5bb758a",
-      "evidenceItemIds": [
-        "news_33b2b5bb758a",
-        "news_f0ee0a17cac9"
       ],
       "status": "developing",
       "summary": "",

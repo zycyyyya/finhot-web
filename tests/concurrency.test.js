@@ -297,6 +297,20 @@ function fetchSourceContracts() {
     !/setTimeout\(resolve, 5000\)/.test(src),
     '两次调用之间的 5 秒硬等必须删除'
   );
+
+  // AI 分析解析失败必须留下可诊断的信息，并且重试一次。
+  // 2026-12-21 run #10 的 call 1/2 就是「内容非空但解析不出对象」，旧实现只打一句
+  // unparsable，既不知道失败模式、也不重试——半个页面的板块静默回落规则模板。
+  assert.ok(
+    /parseSection\(raw, label\)/.test(src)
+      && /unparsable JSON \(len=/.test(src)
+      && /head=\$\{JSON\.stringify\(text\.slice\(0, 160\)\)\}/.test(src),
+    '解析失败必须打印长度与首尾片段'
+  );
+  assert.ok(
+    /沿渠道链重试一次/.test(src) && /parseSection\(raw2, label\)/.test(src),
+    '内容非空但 JSON 无法解析时必须沿渠道链重试一次'
+  );
 }
 
 (async () => {

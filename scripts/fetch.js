@@ -879,12 +879,32 @@ async function generateAIAnalysisWithLLM(items, macroContext) {
   // 并行会把瞬时 token 速率翻倍，所以保留一条**串行补救**：某次调用最终因 429 失败时，
   // 等另一次结束后单独再试一次（此时已无并发压力），等于退回旧行为。
   // 非 429 的失败不重试，避免白烧配额。
+  // 解析失败必须留下「长度 + 首尾片段」。2026-12-21 run #10 的 call 1/2 就是内容非空
+  // 但 extractJSON 拿不到对象，日志只有一句 unparsable，无从判断是截断、散文还是
+  // 字符串里漏了转义——下次再遇到只能靠猜。
+  const parseSection = (raw, label) => {
+    const text = String(raw == null ? '' : raw);
+    const parsed = extractJSON(text, {});
+    if (!Object.keys(parsed).length) {
+      console.error(`[llm] ${label} returned unparsable JSON (len=${text.length}); `
+        + `head=${JSON.stringify(text.slice(0, 160))} tail=${JSON.stringify(text.slice(-160))}`);
+    }
+    return parsed;
+  };
   const runSection = async (messages, maxTokens, label) => {
     try {
       const raw = await callLLMWithModelFallback(messages, maxTokens, label);
-      const parsed = extractJSON(raw, {});
+      let parsed = parseSection(raw, label);
+      // 「拿到内容但解析不出对象」值得再试一次：这类失败是偶发的，run #10 出现而
+      // 同一 prompt 本地连打两次都返回合法 JSON。只在这种情况下重试，且只重试一次——
+      // 429、超时、空 content 各有自己的路径（退避 / 换渠道 / 抛错），不混进来。
       if (!Object.keys(parsed).length) {
-        console.error(`[llm] ${label} returned unparsable JSON; those sections will use rules`);
+        console.error(`[llm] ${label} 内容非空但 JSON 无法解析，沿渠道链重试一次`);
+        const raw2 = await callLLMWithModelFallback(messages, maxTokens, label);
+        parsed = parseSection(raw2, label);
+        if (!Object.keys(parsed).length) {
+          console.error(`[llm] ${label} 重试后仍无法解析；对应板块回落规则模板`);
+        }
       }
       return { parsed, rateLimited: false };
     } catch (error) {
@@ -896,11 +916,7 @@ async function generateAIAnalysisWithLLM(items, macroContext) {
     console.error(`[llm] ${label} 并发下被限流，改为单独重试一次`);
     try {
       const raw = await callLLMWithModelFallback(messages, maxTokens, label);
-      const parsed = extractJSON(raw, {});
-      if (!Object.keys(parsed).length) {
-        console.error(`[llm] ${label} returned unparsable JSON; those sections will use rules`);
-      }
-      return parsed;
+      return parseSection(raw, label);
     } catch (error) {
       console.error(`[llm] ${label} 单独重试仍失败: ${error.message}; affected sections will use rules`);
       return {};

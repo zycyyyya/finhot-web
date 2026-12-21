@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-21T07:56:12.843Z",
+  "generatedAt": "2026-12-21T08:08:15.055Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
@@ -9,7 +9,7 @@
       "clusterVersion": 2,
       "title": "全球央行加息节奏分化，2027资产配置转向",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-21T07:56:12.843Z",
+      "lastSeenAt": "2026-12-21T08:08:15.055Z",
       "latestItemPublishedAt": "2026-12-20T14:51:21.000Z",
       "primaryItemId": "news_48bebe6853eb",
       "evidenceItemIds": [
@@ -51,15 +51,15 @@
         "news_48bebe6853eb"
       ],
       "status": "developing",
-      "summary": "全球央行加息节奏分化，2027年资产配置转向",
-      "latestProgress": "12月20日报道：加息分化推动2027资产配置转向"
+      "summary": "英国央行官员呼吁提前加息，全球央行加息节奏分化",
+      "latestProgress": "12月20日报道：加息节奏分化，2027资产配置转向"
     },
     {
       "eventId": "event_af14954dba79",
       "clusterVersion": 2,
       "title": "【华尔街原声】阿波罗首席经济学家：美联储加息是政策失误",
       "firstSeenAt": "2026-12-15T19:30:45.152Z",
-      "lastSeenAt": "2026-12-21T07:56:12.843Z",
+      "lastSeenAt": "2026-12-21T08:08:15.055Z",
       "latestItemPublishedAt": "2026-12-21T02:26:07.000Z",
       "primaryItemId": "news_7c8a6d2248ed",
       "evidenceItemIds": [
@@ -86,15 +86,15 @@
         "news_7c8a6d2248ed"
       ],
       "status": "developing",
-      "summary": "威廉姆斯称AI热潮或推高利率，阿波罗首席经济学家批加息是政策失误",
-      "latestProgress": "阿波罗首席经济学家认为美联储加息是政策失误"
+      "summary": "阿波罗首席经济学家批评美联储加息属政策失误，与威廉姆斯AI推高利率观点形成分歧",
+      "latestProgress": "阿波罗首席经济学家最新表态称，美联储加息是政策失误"
     },
     {
       "eventId": "event_b08feee93501",
       "clusterVersion": 2,
       "title": "永丰金证券：美股AI产业增长未见顶但股价将分化 看好腾讯(00700)及阿里巴巴(09988)",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-21T07:56:12.843Z",
+      "lastSeenAt": "2026-12-21T08:08:15.055Z",
       "latestItemPublishedAt": "2026-12-20T23:39:06.000Z",
       "primaryItemId": "news_922f573227f6",
       "evidenceItemIds": [
@@ -149,15 +149,15 @@
         "news_922f573227f6"
       ],
       "status": "developing",
-      "summary": "永丰金证券称美股AI增长未见顶但股价将分化，看好腾讯及阿里巴巴。",
-      "latestProgress": "12月21日Anthropic美股夜盘跌近4%，亚洲股市追随美股反弹。"
+      "summary": "永丰金证券称美股AI产业增长未见顶但股价将分化，看好腾讯及阿里巴巴。",
+      "latestProgress": "12月21日亚洲股市追随美股反弹，韩股收涨2.7%，美元走弱，油价上涨。"
     },
     {
       "eventId": "event_61a2e38e70ac",
       "clusterVersion": 2,
       "title": "中国证监会严肃查处中昊芯英、天普股份及相关主体重大违法案件",
       "firstSeenAt": "2026-12-18T15:07:22.079Z",
-      "lastSeenAt": "2026-12-21T07:56:12.843Z",
+      "lastSeenAt": "2026-12-21T08:08:15.055Z",
       "latestItemPublishedAt": "2026-12-18T10:48:31.000Z",
       "primaryItemId": "news_a980443bbd52",
       "evidenceItemIds": [
@@ -167,14 +167,14 @@
       ],
       "status": "developing",
       "summary": "证监会严肃查处中昊芯英、天普股份及相关主体重大违法案件",
-      "latestProgress": "2026年12月17日，证监会公布对上述主体重大违法案件的查处情况"
+      "latestProgress": "证监会通报查处中昊芯英、天普股份等重大违法案件"
     },
     {
       "eventId": "event_400406eef400",
       "clusterVersion": 2,
       "title": "俄罗斯央行维持利率于14%不变，通胀超出全年目标",
       "firstSeenAt": "2026-12-18T15:07:22.079Z",
-      "lastSeenAt": "2026-12-21T07:56:12.843Z",
+      "lastSeenAt": "2026-12-21T08:08:15.055Z",
       "latestItemPublishedAt": "2026-12-18T14:18:43.000Z",
       "primaryItemId": "news_d08abad02a4d",
       "evidenceItemIds": [
@@ -183,16 +183,16 @@
         "news_5d8c92973712"
       ],
       "status": "developing",
-      "summary": "俄央行维持利率14%不变，通胀超出全年目标",
-      "latestProgress": "12月18日俄央行维持利率14%不变，通胀仍超目标"
+      "summary": "俄央行维持利率于14%不变，通胀超出全年目标。",
+      "latestProgress": "2026年12月18日，俄央行宣布维持利率于14%不变，通胀仍超目标。"
     },
     {
       "eventId": "event_296acd2143ce",
       "clusterVersion": 2,
       "title": "A股三大股指早盘齐涨，创业板一度涨1%，网络安全爆发，生物科技拉升，恒科指涨2%，权重科网股反弹",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-21T07:56:12.843Z",
-      "latestItemPublishedAt": "2026-12-21T04:11:31.000Z",
+      "lastSeenAt": "2026-12-21T08:08:15.055Z",
+      "latestItemPublishedAt": "2026-12-21T07:01:14.000Z",
       "primaryItemId": "news_7cca13e38b87",
       "evidenceItemIds": [
         "news_8ce608438e99",
@@ -229,15 +229,15 @@
         "news_f6344ed0b97f"
       ],
       "status": "developing",
-      "summary": "A股三大股指早盘齐涨，网络安全、生物科技板块拉升，恒科指涨2%。",
-      "latestProgress": "A股三大指数集体收涨，全市场超4700股上涨。"
+      "summary": "A股三大股指齐涨，网络安全掀涨停潮，生物科技拉升，恒科指涨2%，超4700股上涨。",
+      "latestProgress": "三大指数集体收涨，全市场超4700股上涨，网络安全板块掀涨停潮。"
     },
     {
       "eventId": "event_e18d06af4d92",
       "clusterVersion": 2,
       "title": "港股的年度叙事：旧有逻辑退潮，新的变量浮现",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-21T07:56:12.843Z",
+      "lastSeenAt": "2026-12-21T08:08:15.055Z",
       "latestItemPublishedAt": "2026-12-21T02:02:16.000Z",
       "primaryItemId": "news_2aedadd5fc5a",
       "evidenceItemIds": [
@@ -281,15 +281,15 @@
         "news_52e31f50d554"
       ],
       "status": "developing",
-      "summary": "港股旧有逻辑退潮、新变量浮现，IPO与板块轮动活跃。",
-      "latestProgress": "芯天下等四家公司开启招股，医疗医美股走强。"
+      "summary": "港股年度叙事生变：旧逻辑退潮，新变量浮现，IPO与板块表现分化",
+      "latestProgress": "同日天元医疗涨超110%，医疗医美股走强；芯天下等四家公司开启招股"
     },
     {
       "eventId": "event_2dde0c4efbb5",
       "clusterVersion": 2,
       "title": "12月21日午间涨停分析",
       "firstSeenAt": "2026-12-18T05:13:08.180Z",
-      "lastSeenAt": "2026-12-21T07:56:12.843Z",
+      "lastSeenAt": "2026-12-21T08:08:15.055Z",
       "latestItemPublishedAt": "2026-12-21T03:49:52.000Z",
       "primaryItemId": "news_d11af95ff835",
       "evidenceItemIds": [
@@ -298,31 +298,15 @@
         "news_d11af95ff835"
       ],
       "status": "developing",
-      "summary": "12月21日午间涨停分析发布，梳理当日涨停个股情况",
-      "latestProgress": "12月21日午间涨停分析为最新报道，暂无后续进展"
-    },
-    {
-      "eventId": "event_cc5621069492",
-      "clusterVersion": 2,
-      "title": "财政有余钱=不缺钱=能发力？",
-      "firstSeenAt": "2026-12-21T05:28:18.567Z",
-      "lastSeenAt": "2026-12-21T07:56:12.843Z",
-      "latestItemPublishedAt": "2026-12-21T01:59:12.000Z",
-      "primaryItemId": "news_9d3f31344f16",
-      "evidenceItemIds": [
-        "news_9d3f31344f16",
-        "news_8162b6daf7ec"
-      ],
-      "status": "developing",
-      "summary": "有报道探讨财政有余钱是否等于不缺钱、能否发力。",
-      "latestProgress": "该报道以设问形式提出财政余钱与发力能力的关系，未给出结论。"
+      "summary": "12月21日午间涨停分析发布，梳理当日涨停个股情况。",
+      "latestProgress": "最新报道为12月21日午间涨停分析，暂无后续更新。"
     },
     {
       "eventId": "event_2cf05b913cd5",
       "clusterVersion": 2,
       "title": "美国CBO上调GDP和通胀预期，料明年Q2加息至4.5%，三年后利率仍高于4%",
       "firstSeenAt": "2026-12-16T15:24:54.845Z",
-      "lastSeenAt": "2026-12-21T07:56:12.843Z",
+      "lastSeenAt": "2026-12-21T08:08:15.055Z",
       "latestItemPublishedAt": "2026-12-21T05:20:57.000Z",
       "primaryItemId": "news_37953fef0822",
       "evidenceItemIds": [
@@ -336,15 +320,15 @@
         "news_13668afd5832"
       ],
       "status": "developing",
-      "summary": "CBO上调美国GDP和通胀预期，预计明年Q2加息至4.5%，三年后利率仍高于4%",
-      "latestProgress": "富兰克林邓普顿策略师称周三PCE数据对判断利率路径关键"
+      "summary": "CBO上调GDP与通胀预期，料明年Q2加息至4.5%，三年后利率仍高于4%",
+      "latestProgress": "富兰克林邓普顿策略师称周三PCE数据对判断利率路径十分关键"
     },
     {
       "eventId": "event_8ccd164bc979",
       "clusterVersion": 2,
       "title": "陶冬：美元还能升多久",
       "firstSeenAt": "2026-12-21T07:12:05.084Z",
-      "lastSeenAt": "2026-12-21T07:56:12.843Z",
+      "lastSeenAt": "2026-12-21T08:08:15.055Z",
       "latestItemPublishedAt": "2026-12-21T07:13:31.000Z",
       "primaryItemId": "news_6977628568d0",
       "evidenceItemIds": [
@@ -353,15 +337,15 @@
         "news_6977628568d0"
       ],
       "status": "developing",
-      "summary": "陶冬分析美元强势还能持续多久，探讨其升值空间。",
-      "latestProgress": "两篇报道同日发布，均聚焦美元升值还能走多久。"
+      "summary": "陶冬撰文分析强美元还能走多久，探讨美元升势的持续性。",
+      "latestProgress": "最新报道中，陶冬就美元还能升多久给出分析判断。"
     },
     {
       "eventId": "event_1a4a0c6c2942",
       "clusterVersion": 2,
       "title": "报道：韩国股市稳定基金已启动，韩股涨超3%",
       "firstSeenAt": "2026-12-21T07:12:05.084Z",
-      "lastSeenAt": "2026-12-21T07:56:12.843Z",
+      "lastSeenAt": "2026-12-21T08:08:15.055Z",
       "latestItemPublishedAt": "2026-12-21T06:57:44.000Z",
       "primaryItemId": "news_7bcd1c2a6e0c",
       "evidenceItemIds": [
@@ -369,15 +353,15 @@
         "news_ef2847d45fb9"
       ],
       "status": "developing",
-      "summary": "韩国启动股市稳定基金，韩股涨超3%，并讨论单一股票杠杆ETF退市",
-      "latestProgress": "韩国股市稳定基金已启动，韩股当日涨超3%"
+      "summary": "韩国股市稳定基金启动，韩股涨超3%",
+      "latestProgress": "韩方讨论将单一股票杠杆ETF退市"
     },
     {
       "eventId": "event_232aac293b46",
       "clusterVersion": 2,
       "title": "财联社12月21日电，日本40年期国债收益率上升3.5个基点至4.100%，日本30年期国债收益率上升3.5个基点至3.",
       "firstSeenAt": "2026-12-21T07:12:05.084Z",
-      "lastSeenAt": "2026-12-21T07:56:12.843Z",
+      "lastSeenAt": "2026-12-21T08:08:15.055Z",
       "latestItemPublishedAt": "2026-12-21T06:14:16.000Z",
       "primaryItemId": "news_3024cfe933d8",
       "evidenceItemIds": [
@@ -386,15 +370,15 @@
         "news_3024cfe933d8"
       ],
       "status": "developing",
-      "summary": "",
-      "latestProgress": ""
+      "summary": "日本超长期国债收益率普遍上行，40年期升至4.100%。",
+      "latestProgress": "40年期升3.5基点至4.100%，30年期至3.930%。"
     },
     {
       "eventId": "event_808d23b571b2",
       "clusterVersion": 2,
       "title": "三星半导体中国公司变更法定代表人",
       "firstSeenAt": "2026-12-21T07:39:57.565Z",
-      "lastSeenAt": "2026-12-21T07:56:12.843Z",
+      "lastSeenAt": "2026-12-21T08:08:15.055Z",
       "latestItemPublishedAt": "2026-12-21T06:15:39.000Z",
       "primaryItemId": "news_b314e2a4bace",
       "evidenceItemIds": [
@@ -410,7 +394,7 @@
       "clusterVersion": 2,
       "title": "外交部：中方坚决反对美方泛化国家安全",
       "firstSeenAt": "2026-12-21T07:39:57.565Z",
-      "lastSeenAt": "2026-12-21T07:56:12.843Z",
+      "lastSeenAt": "2026-12-21T08:08:15.055Z",
       "latestItemPublishedAt": "2026-12-21T07:37:25.000Z",
       "primaryItemId": "news_9a24d69d294c",
       "evidenceItemIds": [
@@ -427,7 +411,7 @@
       "clusterVersion": 2,
       "title": "Nscale耗资450亿美元的数据中心在停工前几日发生局部坍塌",
       "firstSeenAt": "2026-12-21T07:56:12.843Z",
-      "lastSeenAt": "2026-12-21T07:56:12.843Z",
+      "lastSeenAt": "2026-12-21T08:08:15.055Z",
       "latestItemPublishedAt": "2026-12-21T07:46:36.000Z",
       "primaryItemId": "news_76ac5c32e532",
       "evidenceItemIds": [
@@ -437,6 +421,22 @@
       "status": "developing",
       "summary": "",
       "latestProgress": ""
+    },
+    {
+      "eventId": "event_cc5621069492",
+      "clusterVersion": 2,
+      "title": "财政有余钱=不缺钱=能发力？",
+      "firstSeenAt": "2026-12-21T05:28:18.567Z",
+      "lastSeenAt": "2026-12-21T07:56:12.843Z",
+      "latestItemPublishedAt": "2026-12-21T01:59:12.000Z",
+      "primaryItemId": "news_9d3f31344f16",
+      "evidenceItemIds": [
+        "news_9d3f31344f16",
+        "news_8162b6daf7ec"
+      ],
+      "status": "developing",
+      "summary": "有报道探讨财政有余钱是否等于不缺钱、能否发力。",
+      "latestProgress": "该报道以设问形式提出财政余钱与发力能力的关系，未给出结论。"
     },
     {
       "eventId": "event_d85eb49ca7aa",

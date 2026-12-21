@@ -50,6 +50,8 @@ const {
 } = require('./history');
 const {
   TIER_GATES,
+  PRODUCT_NAME_PENALTY,
+  applyProductNamePenalty,
   isHardLeadAd,
   scoreItem,
   tierGateFor,
@@ -1535,6 +1537,8 @@ async function main() {
   // cached / 无 key 时恢复条目上已缓存的模型分；任何失败软降级回启发式，不影响发布门。
   const llmConfig = resolveLLMConfig(process.env);
   const llmActive = (process.env.FINHOT_ANALYSIS_MODE || 'full') === 'full' && llmConfig.configured;
+  // 入选门槛只读一次：下面降权重算 passesTierGate 时要用它对齐模型分口径。
+  const llmGate = resolveLLMSelectOptions().gate;
   if (llmActive) {
     try {
       const opts = resolveLLMSelectOptions();
@@ -1548,6 +1552,18 @@ async function main() {
     let restored = 0;
     mergedItems.forEach(item => { if (restoreStoredLLMScore(item)) restored += 1; });
     if (restored > 0) console.error(`[llm-select] cached/无 key：恢复 ${restored} 条缓存模型分`);
+  }
+  // === 具体产品名降权 ===
+  // 必须放在模型分之后：模型分会整条覆盖 item.score 与 passesTierGate，
+  // 放在前面等于对拿到模型分的条目（恰恰是进精选的那批）完全无效。
+  const penalized = [];
+  mergedItems.forEach(item => {
+    const hit = applyProductNamePenalty(item, { gate: llmGate });
+    if (hit) penalized.push(hit);
+  });
+  if (penalized.length > 0) {
+    const titleLevel = penalized.filter(hit => hit.scope === 'title').length;
+    console.error(`[product-penalty] ${penalized.length} 条指向具体产品名（标题级 ${titleLevel} 条），已降权（标题 -${PRODUCT_NAME_PENALTY.title} / 正文 -${PRODUCT_NAME_PENALTY.body}）并重算入选结论`);
   }
   phase.lap('llm-select');
   // 截断到前端上限时给每个来源留底：否则 30 天窗口的知乎会被 7 天窗口的新闻源整体挤出去。

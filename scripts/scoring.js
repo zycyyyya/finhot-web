@@ -344,6 +344,189 @@ function applyNoiseCaps(rawScore, title, summary) {
   return { score: Math.min(rawScore, cap), cap, matched };
 }
 
+// === 具体产品名降权 ===
+//
+// 背景：知乎这类 UGC 源里，指向某一款具体产品的内容绝大多数是软文或带货测评。
+// 线上实测样本：「尊享e生中高端医疗险2025测评」「某公司承保的XX年金」这类标题
+// 本身就带满行业词（保险/医疗险/年金），相关性与影响轴天然满分，
+// 在旧规则下能拿到 60–85 分稳过门槛，于是被推进首页精选。
+//
+// 为什么不用 NOISE_RULES 的 cap：
+//   cap 只能压住启发式分，而模型分会整条覆盖 item.score 与 passesTierGate
+//   （见 select-llm.applyLLMScores）。也就是说 cap 对"拿到模型分的条目"完全无效，
+//   而恰恰是这些条目进了精选。所以降权必须落在最终分上，且必须能重算入选结论。
+//
+// 处置是"适当降权"而非丢弃：条款解读、费率对比确有参考价值，条目仍留在全部动态里。
+//
+// 三重限定，避免误伤真实新闻：
+//   1) 必须落在保险/理财语境；
+//   2) 官方主体（监管原文、公司公告）豁免；
+//   3) 标题带产品/监管事件标记（停售、费率调整、处罚、批复…）豁免——
+//      「某产品停售」是影响产品供给的真实事件，不是带货。
+//      标记只看标题：测评文的正文常写"该产品 2025 年上线"，按正文判定会全线豁免。
+
+/** 险种词：产品全称、版本号这类结构信号必须与它同现才算数。 */
+const PRODUCT_TYPE_PATTERN = /(医疗险|寿险|年金险|年金|重疾险|意外险|护理险|分红险|万能险|投连险|两全险|防癌险|失能险|终身寿|增额|惠民保|税优|保险产品)/;
+/** 法规/报告名：书名号里是这些词时不是产品名。 */
+const REGULATION_NAME_PATTERN = /(办法|规定|通知|条例|指引|细则|征求意见|意见稿|公告|规则|准则|公约|目录|报告|白皮书|规划)/;
+/** 版本与计划号：具体到某一版的才是"某一款产品"。 */
+const PRODUCT_VERSION_SOURCE = '(?:20\\d{2}\\s*年?\\s*版|第\\s*[一二三四五六七八九十\\d]+\\s*代|计划\\s*[1-9一二三四五]|版本\\s*[1-9])';
+/** 承保主体：写明"由哪家公司承保"几乎只出现在产品介绍里。 */
+const UNDERWRITER_PATTERN = /[\u4e00-\u9fa5]{2,12}(?:在线|人寿|财险|健康保险|养老保险|保险)\s*(?:独家)?承保/;
+/**
+ * 险企产品线命名：既不带书名号、也没有版本号的那些产品名（盛世金越、鑫享鸿福…）。
+ * 险种词必须在产品线词之后 4 字内出现——否则「安享幸福生活的保险」这类
+ * 公关文案会被当成产品名。
+ */
+const PRODUCT_LINE_WORDS = [
+  '盛世', '金越', '鑫享', '鑫裕', '鑫利', '传家', '传世', '安享', '福享', '尊享',
+  '乐享', '悦享', '优享', '嘉享', '享赢', '长盈', '盈瑞', '智盈', '如意', '福瑞',
+  '康宁', '金生', '常青树', '鸿运', '吉星', '满堂', '安康', '福佑',
+];
+const PRODUCT_LINE_PATTERN = new RegExp(
+  `[\\u4e00-\\u9fa5]{0,4}(?:${PRODUCT_LINE_WORDS.join('|')})[\\u4e00-\\u9fa5]{0,4}`
+  + '(?:终身寿|寿险|年金|医疗险|重疾险|健康险|养老险|两全险|护理险|意外险|分红险|万能险|投连险)',
+);
+const PRODUCT_LINE_WORD_PATTERN = new RegExp(`(?:${PRODUCT_LINE_WORDS.join('|')})`);
+/** 互联网保险的常见产品 IP 名录。刻意不收公司名——公司名是行业事实，不是产品名。 */
+const KNOWN_PRODUCT_NAMES = [
+  '尊享e生', '好医保', '达尔文', '超级玛丽', '妈咪保贝', '晴天保保', '凡尔赛',
+  '守护神', '传家保', '康健一生', '百年康惠保', '昆仑健康保', '大麦定寿', '定海柱',
+  '瑞华颐悦', '沪惠保', '京惠保', '惠蓉保', '穗岁康', '齐鲁保', '渝惠保', 'i无忧',
+];
+/** 产品/监管事件标记：标题出现即说明这是在报道事件而不是在推销。 */
+const PRODUCT_NEWS_MARKERS = [
+  '停售', '下架', '上架', '上市', '发售', '发布', '上线', '获批', '批复', '备案',
+  '处罚', '罚单', '约谈', '通报', '立案', '整改', '征求意见', '新规', '费率调整',
+  '预定利率', '演示利率', '分红实现率', '偿付能力', '增资', '并购', '财报', '业绩',
+  '披露', '招标', '中标', '费率', '条款调整',
+];
+
+/** 降权幅度：标题级更重（标题点名产品基本就是带货），仅正文提及只是举例。 */
+const PRODUCT_NAME_PENALTY = Object.freeze({ title: 14, body: 8 });
+
+/** 书名号/引号里是否包着一个具体产品全称。 */
+function hasQuotedProductName(text) {
+  const quoted = /[「『《“"]\s*([^」』》”"]{4,30})\s*[」』》”"]/g;
+  let match;
+  while ((match = quoted.exec(text)) !== null) {
+    const segment = match[1];
+    if (PRODUCT_TYPE_PATTERN.test(segment) && !REGULATION_NAME_PATTERN.test(segment)) return true;
+  }
+  return false;
+}
+
+/**
+ * 书名号里只有产品线名、没有险种词（平安「盛世金越」增额终身寿）。
+ * 这类必须要求全文另有险种词，否则「尊享服务」这种活动名会被当成产品。
+ */
+function hasQuotedProductLine(text) {
+  const quoted = /[「『《“"]\s*([^」』》”"]{2,10})\s*[」』》”"]/g;
+  let match;
+  while ((match = quoted.exec(text)) !== null) {
+    const segment = match[1];
+    if (REGULATION_NAME_PATTERN.test(segment)) continue;
+    if (PRODUCT_LINE_WORD_PATTERN.test(segment) && PRODUCT_TYPE_PATTERN.test(text)) return true;
+  }
+  return false;
+}
+
+/** 版本/计划号是否紧贴着险种词出现（±16 字内），避免"2026年版保险法"这类误判。 */
+function hasVersionedProductName(text) {
+  const versioned = new RegExp(PRODUCT_VERSION_SOURCE, 'g');
+  let match;
+  while ((match = versioned.exec(text)) !== null) {
+    const start = Math.max(0, match.index - 16);
+    const around = text.slice(start, match.index + match[0].length + 16);
+    if (PRODUCT_TYPE_PATTERN.test(around) && !REGULATION_NAME_PATTERN.test(around)) return true;
+  }
+  return false;
+}
+
+/** 保险语境：产品 IP 名（尊享e生）与险种词本身就足以说明语境，不必再出现"保险"二字。 */
+function hasInsuranceContext(text) {
+  return INSURANCE_CONTEXT.some(context => text.includes(context))
+    || PRODUCT_TYPE_PATTERN.test(text)
+    || KNOWN_PRODUCT_NAMES.some(name => text.includes(name));
+}
+
+/** 命中了哪些具体产品名信号。 */
+function detectProductNames(text) {
+  const value = text || '';
+  const signals = [];
+  if (hasQuotedProductName(value)) signals.push('书名号产品全称');
+  else if (hasQuotedProductLine(value)) signals.push('书名号产品名');
+  if (hasVersionedProductName(value)) signals.push('产品版本或计划号');
+  if (UNDERWRITER_PATTERN.test(value)) signals.push('点名承保公司');
+  if (PRODUCT_LINE_PATTERN.test(value)) signals.push('产品线命名');
+  const known = KNOWN_PRODUCT_NAMES.filter(name => value.includes(name));
+  if (known.length > 0) signals.push(`知名产品名(${known.slice(0, 3).join('/')})`);
+  return signals;
+}
+
+/**
+ * 判定这条是否"在讲某一款具体产品"，并给出降权幅度。
+ * 返回 { applied, scope, signals, penalty }；未命中时 applied 为 false。
+ */
+function productNamePenalty(title, summary) {
+  const titleText = title || '';
+  const bodyText = `${titleText} ${summary || ''}`;
+  // 三重限定：保险语境 + 非官方主体 + 标题无事件标记。
+  if (!hasInsuranceContext(bodyText)) {
+    return { applied: false, scope: '', signals: [], penalty: 0 };
+  }
+  if (OFFICIAL_SUBJECTS.some(subject => bodyText.includes(subject))) {
+    return { applied: false, scope: '', signals: [], penalty: 0 };
+  }
+  if (PRODUCT_NEWS_MARKERS.some(marker => titleText.includes(marker))) {
+    return { applied: false, scope: '', signals: [], penalty: 0 };
+  }
+  const titleSignals = detectProductNames(titleText);
+  if (titleSignals.length > 0) {
+    return { applied: true, scope: 'title', signals: titleSignals, penalty: PRODUCT_NAME_PENALTY.title };
+  }
+  const bodySignals = detectProductNames(bodyText);
+  if (bodySignals.length > 0) {
+    return { applied: true, scope: 'body', signals: bodySignals, penalty: PRODUCT_NAME_PENALTY.body };
+  }
+  return { applied: false, scope: '', signals: [], penalty: 0 };
+}
+
+/**
+ * 把具体产品名降权落到条目的最终分上，并重算入选结论。
+ *
+ * 必须在模型分之后调用（applyLLMScores / restoreStoredLLMScore 之后），
+ * 否则模型分会整条覆盖 item.score 与 passesTierGate，降权等于没做。
+ * llmScores 保持原样不动：它是模型的原始采样，下轮复用时仍按原值读取，
+ * 因此不会跨轮重复扣分。
+ *
+ * options.gate：模型分条目的入选门槛（对应 select-llm 的 gate）；
+ * 未传时按来源等级门槛处理启发式条目。
+ */
+function applyProductNamePenalty(item, options) {
+  if (!item) return null;
+  const opts = options || {};
+  const result = productNamePenalty(item.title, item.summary);
+  if (!result.applied) return null;
+  const before = Number(item.score) || 0;
+  const after = Math.max(0, before - result.penalty);
+  item.score = after;
+  const isLlm = item.scoredBy === 'llm';
+  const threshold = isLlm && Number.isFinite(opts.gate)
+    ? opts.gate
+    : tierGateFor(item.sourceTier || item.tier);
+  // 已经没过的条目不因为降权而"复活"；其余按降权后的分数重算。
+  if (item.passesTierGate !== false) item.passesTierGate = after >= threshold;
+  item.productNamePenalty = {
+    penalty: result.penalty,
+    scope: result.scope,
+    signals: result.signals,
+    scoreBefore: before,
+    scoreAfter: after,
+  };
+  return item.productNamePenalty;
+}
+
 /** 各等级的默认说明。UGC（知乎）走 evidenceType 覆盖，不能被叫成"快讯线索"。 */
 const TIER_REASONS = Object.freeze({
   S0: '权威原始来源',
@@ -460,9 +643,12 @@ module.exports = {
   HARD_LEAD_PATTERNS,
   IMPACT_GROUPS,
   INSURANCE_CONTEXT,
+  KNOWN_PRODUCT_NAMES,
   NEWS_RECENCY_BUCKETS,
   NOISE_RULES,
   OFFICIAL_SUBJECTS,
+  PRODUCT_NAME_PENALTY,
+  PRODUCT_NEWS_MARKERS,
   RELEVANCE_GROUPS,
   REPORTING_MARKERS,
   SOURCE_WINDOW_FALLBACK_DAYS,
@@ -470,10 +656,13 @@ module.exports = {
   TIER_REASONS,
   WINDOW_RECENCY_BUCKETS,
   applyNoiseCaps,
+  applyProductNamePenalty,
   bestGroupScore,
   buildWhy,
   confidenceFor,
+  detectProductNames,
   isHardLeadAd,
+  productNamePenalty,
   recencyScore,
   scoreEvidence,
   scoreItem,

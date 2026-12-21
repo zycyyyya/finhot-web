@@ -254,4 +254,119 @@ assert.strictEqual(isHardLeadAd('重疾险怎么选？', '<p>条款对比分析<
 // 非保险语境不丢（避免把「避雷」类财经快讯误杀）。
 assert.strictEqual(isHardLeadAd('投资避雷针：市场风险提示', '<p>扫码关注获取报告</p>'), false);
 
+// === 具体产品名降权 ===
+// 背景：知乎等 UGC 源里，指向某一款具体产品的内容基本都是带货测评，
+// 但标题自带满行业词，启发式分与模型分都能过门槛，于是被推进首页精选。
+const {
+  PRODUCT_NAME_PENALTY,
+  applyProductNamePenalty,
+  detectProductNames,
+  productNamePenalty,
+} = require('../scripts/scoring');
+
+// 标题点名具体产品：最重的一档。
+const titledProduct = productNamePenalty(
+  '尊享e生中高端医疗险2025测评：0免赔赴日疗法但不保证续保',
+  '众安在线承保的1年期中高端医疗险，分计划1和计划2两个版本',
+);
+assert.strictEqual(titledProduct.applied, true);
+assert.strictEqual(titledProduct.scope, 'title');
+assert.strictEqual(titledProduct.penalty, PRODUCT_NAME_PENALTY.title);
+assert.ok(titledProduct.signals.length > 0);
+
+// 只在正文里提到产品：降得轻一些。
+const bodyProduct = productNamePenalty(
+  '养老年金怎么选？3个步骤带你入门',
+  '以「某某鑫享年金保险2025版」为例，说明四个核心数据怎么核对',
+);
+assert.strictEqual(bodyProduct.applied, true);
+assert.strictEqual(bodyProduct.scope, 'body');
+assert.strictEqual(bodyProduct.penalty, PRODUCT_NAME_PENALTY.body);
+
+// 真实事件不是带货：产品停售、费率调整、监管处罚一律豁免。
+[
+  '金监总局通报：某公司中高端医疗险2025版停售',
+  '某险企宣布增额终身寿险费率调整，预定利率下调',
+  '监管处罚某公司「尊享e生」销售误导',
+].forEach(title => {
+  assert.strictEqual(
+    productNamePenalty(title, '众安在线承保的产品线调整').applied,
+    false,
+    `产品/监管事件不得降权: ${title}`,
+  );
+});
+
+// 官方主体豁免。
+assert.strictEqual(
+  productNamePenalty('金融监管总局发布「个人税收优惠型健康保险」业务通知', '监管原文').applied,
+  false,
+);
+
+// 非保险语境不得误伤：版本号、书名号在科技新闻里极常见。
+[
+  ['华为发布 Mate70 2024版 手机', '新品发布会'],
+  ['《人工智能产业规划（2026年版）》印发', '工信部'],
+  ['某基金「XX优选」2025版上线', '净值'],
+].forEach(([title, summary]) => {
+  assert.strictEqual(productNamePenalty(title, summary).applied, false, `非保险语境不得误伤: ${title}`);
+});
+
+// 书名号里是法规/报告名时不是产品名。
+assert.deepStrictEqual(detectProductNames('《保险销售行为管理办法》正式实施'), []);
+assert.deepStrictEqual(detectProductNames('《2026年保险行业白皮书》发布'), []);
+
+// 险企产品线命名：没有书名号也没有版本号，但紧贴险种词。
+assert.ok(detectProductNames('中国人寿盛世金越终身寿险').includes('产品线命名'));
+assert.ok(detectProductNames('平安鑫享鸿福年金保险').includes('产品线命名'));
+// 公关文案里"安享/乐享"离险种词太远，不得当成产品名。
+assert.deepStrictEqual(detectProductNames('以专业服务守护客户安享幸福生活的保险'), []);
+assert.deepStrictEqual(detectProductNames('乐享美好生活的保险服务'), []);
+
+// 落到条目上：重算分数与入选结论，且不动模型原始采样（否则跨轮会重复扣分）。
+const llmProductItem = {
+  title: '尊享e生中高端医疗险2025测评：0免赔赴日疗法但不保证续保',
+  summary: '众安在线承保的中高端医疗险',
+  score: 62,
+  scoredBy: 'llm',
+  llmScores: [60, 64],
+  passesTierGate: true,
+  sourceTier: 'S3',
+};
+const hit = applyProductNamePenalty(llmProductItem, { gate: 50 });
+assert.strictEqual(hit.scoreBefore, 62);
+assert.strictEqual(hit.scoreAfter, 62 - PRODUCT_NAME_PENALTY.title);
+assert.strictEqual(llmProductItem.score, 48);
+assert.strictEqual(llmProductItem.passesTierGate, false, '降权后低于模型门槛必须落选');
+assert.deepStrictEqual(llmProductItem.llmScores, [60, 64], '模型原始采样不得被改写');
+assert.strictEqual(llmProductItem.productNamePenalty.scope, 'title');
+
+// 启发式条目按来源等级门槛重算；已经落选的不因为降权复活。
+const heuristicItem = {
+  title: '「某某鑫享年金保险2025版」值得买吗',
+  summary: '年金险对比',
+  score: 74,
+  sourceTier: 'S3',
+  passesTierGate: true,
+};
+applyProductNamePenalty(heuristicItem);
+assert.strictEqual(heuristicItem.score, 74 - PRODUCT_NAME_PENALTY.title);
+assert.strictEqual(heuristicItem.passesTierGate, false, 'S3 门槛 70，降权后必须落选');
+
+const alreadyOut = {
+  title: '「某某鑫享年金保险2025版」值得买吗',
+  summary: '年金险对比',
+  score: 40,
+  sourceTier: 'S3',
+  passesTierGate: false,
+};
+applyProductNamePenalty(alreadyOut);
+assert.strictEqual(alreadyOut.passesTierGate, false);
+assert.strictEqual(alreadyOut.score, 40 - PRODUCT_NAME_PENALTY.title);
+
+// 未命中就不写字段，避免给每条都挂一个空对象。
+const cleanItem = { title: '保险理赔诉讼要多久：一审二审各几个月', summary: '法律给一审定的审限是三个月', score: 74, sourceTier: 'S3', passesTierGate: true };
+assert.strictEqual(applyProductNamePenalty(cleanItem), null);
+assert.ok(!('productNamePenalty' in cleanItem));
+assert.strictEqual(cleanItem.score, 74);
+
 console.log('scoring tests passed');

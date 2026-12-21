@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-21T06:19:47.527Z",
+  "generatedAt": "2026-12-21T07:12:05.084Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
@@ -9,7 +9,7 @@
       "clusterVersion": 2,
       "title": "管涛：美欧日央行加息齐步走，英国央行再度落后",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-21T06:19:47.527Z",
+      "lastSeenAt": "2026-12-21T07:12:05.084Z",
       "latestItemPublishedAt": "2026-12-20T14:51:21.000Z",
       "primaryItemId": "news_ae0b2cf4a384",
       "evidenceItemIds": [
@@ -51,15 +51,15 @@
         "news_48bebe6853eb"
       ],
       "status": "developing",
-      "summary": "管涛称美欧日央行加息同步，英国央行再度落后",
-      "latestProgress": "管涛指美欧日加息同步、英央行落后，全球节奏分化"
+      "summary": "管涛指出美欧日央行加息同步，英国央行再度落后",
+      "latestProgress": "全球央行加息节奏分化，2027年资产配置转向"
     },
     {
       "eventId": "event_77e9d2b2f280",
       "clusterVersion": 2,
       "title": "水滴保独家上线全家保一张保单最多保9人",
       "firstSeenAt": "2026-12-16T15:24:54.845Z",
-      "lastSeenAt": "2026-12-21T06:19:47.527Z",
+      "lastSeenAt": "2026-12-21T07:12:05.084Z",
       "latestItemPublishedAt": "2026-12-16T13:42:00.000Z",
       "primaryItemId": "news_dc153f27d2c8",
       "evidenceItemIds": [
@@ -68,16 +68,16 @@
       ],
       "status": "developing",
       "summary": "水滴保独家上线全家保，一张保单最多可保9人",
-      "latestProgress": "该产品于2026年12月16日独家上线，单张保单覆盖至多9人"
+      "latestProgress": "该产品为独家上线，单张保单最多覆盖9名家庭成员"
     },
     {
       "eventId": "event_af14954dba79",
       "clusterVersion": 2,
-      "title": "【华尔街原声】阿波罗首席经济学家：美联储加息是政策失误",
+      "title": "下周外盘看点丨美国PCE锁定美联储1月加息？特朗普会见以色列新总理如何影响中东",
       "firstSeenAt": "2026-12-15T19:30:45.152Z",
-      "lastSeenAt": "2026-12-21T06:19:47.527Z",
-      "latestItemPublishedAt": "2026-12-21T02:26:07.000Z",
-      "primaryItemId": "news_7c8a6d2248ed",
+      "lastSeenAt": "2026-12-21T07:12:05.084Z",
+      "latestItemPublishedAt": "2026-12-20T08:18:32.000Z",
+      "primaryItemId": "news_79ab71072baa",
       "evidenceItemIds": [
         "news_94c0a769282a",
         "news_d6d23da9c872",
@@ -102,17 +102,17 @@
         "news_7c8a6d2248ed"
       ],
       "status": "developing",
-      "summary": "美联储加息引争议：威廉姆斯称AI热潮或推高利率，阿波罗经济学家批政策失误",
-      "latestProgress": "阿波罗首席经济学家：美联储加息是政策失误"
+      "summary": "下周外盘聚焦美国PCE与美联储1月加息预期，及特朗普会见以色列新总理。",
+      "latestProgress": "阿波罗首席经济学家称美联储加息是政策失误。"
     },
     {
       "eventId": "event_b08feee93501",
       "clusterVersion": 2,
-      "title": "美股新股解读|翻倍营收难掩结构性隐忧，广达工程的单一客户依赖与估值天花板",
+      "title": "美股点金丨半导体板块回归技术性牛市，科技股反攻能走多远",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-21T06:19:47.527Z",
-      "latestItemPublishedAt": "2026-12-20T21:57:18.000Z",
-      "primaryItemId": "news_6f30c3833705",
+      "lastSeenAt": "2026-12-21T07:12:05.084Z",
+      "latestItemPublishedAt": "2026-12-20T04:19:29.000Z",
+      "primaryItemId": "news_c5d1d749e12b",
       "evidenceItemIds": [
         "news_818870baea32",
         "news_dd2a77d76af7",
@@ -160,18 +160,19 @@
         "news_6377e1d2d993",
         "news_108ce1d35bc6",
         "news_8d34dc3501a5",
-        "news_6f30c3833705"
+        "news_6f30c3833705",
+        "news_45d5aa281f22"
       ],
       "status": "developing",
-      "summary": "广达工程营收翻倍，但单一客户依赖与估值天花板构成结构性隐忧",
-      "latestProgress": "截至12月21日暂无新进展，当日报道未再提及广达工程"
+      "summary": "半导体板块回归技术性牛市，美股科技股反攻，市场关注反弹持续性",
+      "latestProgress": "亚洲股市追随美股反弹，韩股收涨2.7%，美元走弱、油价上涨"
     },
     {
       "eventId": "event_61a2e38e70ac",
       "clusterVersion": 2,
       "title": "中国证监会严肃查处中昊芯英、天普股份及相关主体重大违法案件",
       "firstSeenAt": "2026-12-18T15:07:22.079Z",
-      "lastSeenAt": "2026-12-21T06:19:47.527Z",
+      "lastSeenAt": "2026-12-21T07:12:05.084Z",
       "latestItemPublishedAt": "2026-12-18T10:48:31.000Z",
       "primaryItemId": "news_a980443bbd52",
       "evidenceItemIds": [
@@ -181,14 +182,14 @@
       ],
       "status": "developing",
       "summary": "证监会严肃查处中昊芯英、天普股份及相关主体重大违法案件",
-      "latestProgress": "12月17日证监会通报查处上述主体重大违法案件"
+      "latestProgress": "最新报道显示，证监会已对上述重大违法案件严肃查处"
     },
     {
       "eventId": "event_400406eef400",
       "clusterVersion": 2,
       "title": "俄罗斯央行维持利率于14%不变，通胀超出全年目标",
       "firstSeenAt": "2026-12-18T15:07:22.079Z",
-      "lastSeenAt": "2026-12-21T06:19:47.527Z",
+      "lastSeenAt": "2026-12-21T07:12:05.084Z",
       "latestItemPublishedAt": "2026-12-18T14:18:43.000Z",
       "primaryItemId": "news_d08abad02a4d",
       "evidenceItemIds": [
@@ -198,16 +199,16 @@
       ],
       "status": "developing",
       "summary": "俄央行维持利率14%不变，通胀超出全年目标",
-      "latestProgress": "2026年12月18日报道，俄央行维持14%利率不变，通胀超目标"
+      "latestProgress": "2026年12月18日俄央行宣布维持利率于14%不变"
     },
     {
       "eventId": "event_296acd2143ce",
       "clusterVersion": 2,
-      "title": "A股四大指数集体高开，市场逾4600股上涨",
+      "title": "A股三大股指早盘齐涨，创业板一度涨1%，网络安全爆发，生物科技拉升，恒科指涨2%，权重科网股反弹",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-21T06:19:47.527Z",
-      "latestItemPublishedAt": "2026-12-20T11:14:32.000Z",
-      "primaryItemId": "news_8e5d20a5a40b",
+      "lastSeenAt": "2026-12-21T07:12:05.084Z",
+      "latestItemPublishedAt": "2026-12-21T07:01:14.000Z",
+      "primaryItemId": "news_7cca13e38b87",
       "evidenceItemIds": [
         "news_8ce608438e99",
         "news_15d1f71a9283",
@@ -237,20 +238,22 @@
         "news_62858aa2f2fb",
         "news_7cca13e38b87",
         "news_b8923f959fb4",
-        "news_cc276254c7c3"
+        "news_cc276254c7c3",
+        "news_ebc645cb8a89",
+        "news_de959f0f982f"
       ],
       "status": "developing",
-      "summary": "A股四大指数集体高开，逾4600股上涨，跨年行情受关注",
-      "latestProgress": "21日三大股指早盘齐涨，创业板一度涨1%，网络安全、生物科技板块爆发"
+      "summary": "A股三大股指早盘齐涨，创业板一度涨1%，网络安全爆发",
+      "latestProgress": "A股三大指数集体收涨，全市场超4700股上涨"
     },
     {
       "eventId": "event_e18d06af4d92",
       "clusterVersion": 2,
-      "title": "港股异动 | 中粮家佳康(01610)再跌超4% 机构指猪肉消费信心受损 公司或遭剔出港股通",
+      "title": "券商交易系统疑似被黑，港股一只“仙股”单日成交暴增逾2000倍",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-21T06:19:47.527Z",
-      "latestItemPublishedAt": "2026-12-20T20:15:16.000Z",
-      "primaryItemId": "news_90c3426ba37a",
+      "lastSeenAt": "2026-12-21T07:12:05.084Z",
+      "latestItemPublishedAt": "2026-12-20T10:03:37.000Z",
+      "primaryItemId": "news_e0a51b3fd107",
       "evidenceItemIds": [
         "news_563438e6dcf4",
         "news_e660b67e28cc",
@@ -290,15 +293,15 @@
         "news_2857a766073d"
       ],
       "status": "developing",
-      "summary": "中粮家佳康再跌超4%，机构指猪肉消费信心受损，公司或遭剔出港股通",
-      "latestProgress": "12月21日港股综述称旧逻辑退潮、新变量浮现，该股暂无新消息，港股通调整风险仍存"
+      "summary": "券商交易系统疑遭黑客入侵，港股仙股单日成交暴增逾2000倍",
+      "latestProgress": "最新报道仍为12月20日，暂无进一步调查或回应披露"
     },
     {
       "eventId": "event_dd74830bcba6",
       "clusterVersion": 2,
       "title": "美联储还会救市吗？高盛称最早也要等到2027年春季，AI逆转时的降息缓冲短期指望不上",
       "firstSeenAt": "2026-12-18T05:13:08.180Z",
-      "lastSeenAt": "2026-12-21T06:19:47.527Z",
+      "lastSeenAt": "2026-12-21T07:12:05.084Z",
       "latestItemPublishedAt": "2026-12-21T00:14:59.000Z",
       "primaryItemId": "news_62c07b3be42f",
       "evidenceItemIds": [
@@ -310,7 +313,7 @@
         "news_a10b6bddcd10"
       ],
       "status": "developing",
-      "summary": "高盛称美联储救市最早需等到2027年春季，AI逆转时降息缓冲短期难指望",
+      "summary": "高盛称美联储最早2027年春降息，短期难靠降息缓冲AI逆转",
       "latestProgress": "特朗普再催美联储降息3个百分点，称十年可带来20万亿美元收益"
     },
     {
@@ -318,7 +321,7 @@
       "clusterVersion": 2,
       "title": "12月21日午间涨停分析",
       "firstSeenAt": "2026-12-18T05:13:08.180Z",
-      "lastSeenAt": "2026-12-21T06:19:47.527Z",
+      "lastSeenAt": "2026-12-21T07:12:05.084Z",
       "latestItemPublishedAt": "2026-12-21T03:49:52.000Z",
       "primaryItemId": "news_d11af95ff835",
       "evidenceItemIds": [
@@ -327,15 +330,15 @@
         "news_d11af95ff835"
       ],
       "status": "developing",
-      "summary": "12月21日午间涨停分析发布，梳理当日涨停个股与板块表现。",
-      "latestProgress": "最新报道为12月21日午间涨停分析，暂无后续更新。"
+      "summary": "12月21日午间涨停分析发布，梳理当日涨停个股情况",
+      "latestProgress": "最新报道为12月21日午间涨停分析，暂无后续更新"
     },
     {
       "eventId": "event_cc5621069492",
       "clusterVersion": 2,
       "title": "财政有余钱=不缺钱=能发力？",
       "firstSeenAt": "2026-12-21T05:28:18.567Z",
-      "lastSeenAt": "2026-12-21T06:19:47.527Z",
+      "lastSeenAt": "2026-12-21T07:12:05.084Z",
       "latestItemPublishedAt": "2026-12-21T01:59:12.000Z",
       "primaryItemId": "news_9d3f31344f16",
       "evidenceItemIds": [
@@ -343,15 +346,15 @@
         "news_8162b6daf7ec"
       ],
       "status": "developing",
-      "summary": "舆论以设问形式讨论财政有余钱是否等于不缺钱、能发力",
-      "latestProgress": "两篇报道同日发布，均以设问提出该议题，暂无实质新进展"
+      "summary": "舆论质疑“财政有余钱即不缺钱、能发力”的简单等式。",
+      "latestProgress": "两篇同日报道均聚焦该等式是否成立，暂无新回应。"
     },
     {
       "eventId": "event_794efd3ab686",
       "clusterVersion": 2,
       "title": "华尔街见闻早餐FM-Radio | 2026年12月21日",
       "firstSeenAt": "2026-12-21T05:28:18.567Z",
-      "lastSeenAt": "2026-12-21T06:19:47.527Z",
+      "lastSeenAt": "2026-12-21T07:12:05.084Z",
       "latestItemPublishedAt": "2026-12-20T23:00:23.000Z",
       "primaryItemId": "news_33b2b5bb758a",
       "evidenceItemIds": [
@@ -359,8 +362,78 @@
         "news_f0ee0a17cac9"
       ],
       "status": "developing",
-      "summary": "华尔街见闻12月21日早餐FM-Radio播报财经资讯。",
-      "latestProgress": "12月20日已发布12月21日早餐FM-Radio音频节目。"
+      "summary": "华尔街见闻发布12月21日早餐FM-Radio，汇总隔夜市场要闻",
+      "latestProgress": "最新一期早餐FM-Radio于12月20日发布，覆盖12月21日盘前资讯"
+    },
+    {
+      "eventId": "event_2cf05b913cd5",
+      "clusterVersion": 2,
+      "title": "美国CBO上调GDP和通胀预期，料明年Q2加息至4.5%，三年后利率仍高于4%",
+      "firstSeenAt": "2026-12-16T15:24:54.845Z",
+      "lastSeenAt": "2026-12-21T07:12:05.084Z",
+      "latestItemPublishedAt": "2026-12-21T05:20:57.000Z",
+      "primaryItemId": "news_37953fef0822",
+      "evidenceItemIds": [
+        "news_1f0380d956d4",
+        "news_79b6023a56da",
+        "news_5337486d9b5a",
+        "news_eac6deca3a40",
+        "news_054a2601ee4e",
+        "news_37953fef0822",
+        "news_b67cbafa31e7",
+        "news_13668afd5832"
+      ],
+      "status": "developing",
+      "summary": "CBO上调美国GDP和通胀预期，预计明年二季度利率升至4.5%。",
+      "latestProgress": "CBO预计明年Q2加息至4.5%，三年后利率仍高于4%。"
+    },
+    {
+      "eventId": "event_8ccd164bc979",
+      "clusterVersion": 2,
+      "title": "强美元还能走多久",
+      "firstSeenAt": "2026-12-21T07:12:05.084Z",
+      "lastSeenAt": "2026-12-21T07:12:05.084Z",
+      "latestItemPublishedAt": "2026-12-21T06:19:45.000Z",
+      "primaryItemId": "news_81d30e9a4c45",
+      "evidenceItemIds": [
+        "news_81d30e9a4c45",
+        "news_2251b2d763e7"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_1a4a0c6c2942",
+      "clusterVersion": 2,
+      "title": "报道：韩国股市稳定基金已启动，韩股涨超3%",
+      "firstSeenAt": "2026-12-21T07:12:05.084Z",
+      "lastSeenAt": "2026-12-21T07:12:05.084Z",
+      "latestItemPublishedAt": "2026-12-21T06:57:44.000Z",
+      "primaryItemId": "news_7bcd1c2a6e0c",
+      "evidenceItemIds": [
+        "news_7bcd1c2a6e0c",
+        "news_ef2847d45fb9"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_232aac293b46",
+      "clusterVersion": 2,
+      "title": "财联社12月21日电，日本20年期国债收益率上升1.5个基点，至3.585%。日本5年期国债收益率下跌1.5个基点，至2",
+      "firstSeenAt": "2026-12-21T07:12:05.084Z",
+      "lastSeenAt": "2026-12-21T07:12:05.084Z",
+      "latestItemPublishedAt": "2026-12-21T05:15:23.000Z",
+      "primaryItemId": "news_5ec9faecfc45",
+      "evidenceItemIds": [
+        "news_5ec9faecfc45",
+        "news_b032f4d19528"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
     },
     {
       "eventId": "event_e4d32cc9e77c",
@@ -500,27 +573,6 @@
       "status": "developing",
       "summary": "",
       "latestProgress": ""
-    },
-    {
-      "eventId": "event_2cf05b913cd5",
-      "clusterVersion": 2,
-      "title": "美国CBO上调GDP和通胀预期，料明年Q2加息至4.5%，三年后利率仍高于4%",
-      "firstSeenAt": "2026-12-16T15:24:54.845Z",
-      "lastSeenAt": "2026-12-19T17:10:32.648Z",
-      "latestItemPublishedAt": "2026-12-18T23:03:06.000Z",
-      "primaryItemId": "news_37953fef0822",
-      "evidenceItemIds": [
-        "news_1f0380d956d4",
-        "news_79b6023a56da",
-        "news_5337486d9b5a",
-        "news_eac6deca3a40",
-        "news_054a2601ee4e",
-        "news_37953fef0822",
-        "news_b67cbafa31e7"
-      ],
-      "status": "developing",
-      "summary": "CBO上调美国GDP和通胀预期，预计明年二季度利率升至4.5%。",
-      "latestProgress": "CBO预计明年Q2加息至4.5%，三年后利率仍高于4%。"
     },
     {
       "eventId": "event_1a6965e85992",

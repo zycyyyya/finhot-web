@@ -1,17 +1,17 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-21T08:14:06.393Z",
+  "generatedAt": "2026-12-21T11:49:03.454Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
     {
       "eventId": "event_5dfc6f5d2bdd",
       "clusterVersion": 2,
-      "title": "管涛：美欧日央行加息齐步走，英国央行再度落后",
+      "title": "全球央行加息节奏分化，2027资产配置转向",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-21T08:14:06.393Z",
-      "latestItemPublishedAt": "2026-12-20T14:51:21.000Z",
-      "primaryItemId": "news_ae0b2cf4a384",
+      "lastSeenAt": "2026-12-21T11:49:03.454Z",
+      "latestItemPublishedAt": "2026-12-21T11:00:39.000Z",
+      "primaryItemId": "news_48bebe6853eb",
       "evidenceItemIds": [
         "news_76d461424627",
         "news_699756bafa17",
@@ -48,7 +48,8 @@
         "news_689a24c39583",
         "news_ae0b2cf4a384",
         "news_f7dda2da5583",
-        "news_48bebe6853eb"
+        "news_48bebe6853eb",
+        "news_fd5491757bd0"
       ],
       "status": "developing",
       "summary": "英国央行官员呼吁提前加息，全球央行加息节奏分化",
@@ -57,11 +58,11 @@
     {
       "eventId": "event_af14954dba79",
       "clusterVersion": 2,
-      "title": "【华尔街原声】阿波罗首席经济学家：美联储加息是政策失误",
+      "title": "美联储威廉姆斯：AI热潮或将推动利率进一步上升",
       "firstSeenAt": "2026-12-15T19:30:45.152Z",
-      "lastSeenAt": "2026-12-21T08:14:06.393Z",
-      "latestItemPublishedAt": "2026-12-21T02:26:07.000Z",
-      "primaryItemId": "news_7c8a6d2248ed",
+      "lastSeenAt": "2026-12-21T11:49:03.454Z",
+      "latestItemPublishedAt": "2026-12-18T13:17:15.000Z",
+      "primaryItemId": "news_fd7313f2827f",
       "evidenceItemIds": [
         "news_94c0a769282a",
         "news_d6d23da9c872",
@@ -94,8 +95,8 @@
       "clusterVersion": 2,
       "title": "亚洲股市追随美股反弹，韩股收涨2.7%，美元走弱，油价上涨",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-21T08:14:06.393Z",
-      "latestItemPublishedAt": "2026-12-21T06:34:22.000Z",
+      "lastSeenAt": "2026-12-21T11:49:03.454Z",
+      "latestItemPublishedAt": "2026-12-21T09:16:04.000Z",
       "primaryItemId": "news_45d5aa281f22",
       "evidenceItemIds": [
         "news_818870baea32",
@@ -157,7 +158,7 @@
       "clusterVersion": 2,
       "title": "中国证监会严肃查处中昊芯英、天普股份及相关主体重大违法案件",
       "firstSeenAt": "2026-12-18T15:07:22.079Z",
-      "lastSeenAt": "2026-12-21T08:14:06.393Z",
+      "lastSeenAt": "2026-12-21T11:49:03.454Z",
       "latestItemPublishedAt": "2026-12-18T10:48:31.000Z",
       "primaryItemId": "news_a980443bbd52",
       "evidenceItemIds": [
@@ -170,30 +171,13 @@
       "latestProgress": "证监会通报查处中昊芯英、天普股份等重大违法案件"
     },
     {
-      "eventId": "event_400406eef400",
-      "clusterVersion": 2,
-      "title": "俄罗斯央行维持利率于14%不变，通胀超出全年目标",
-      "firstSeenAt": "2026-12-18T15:07:22.079Z",
-      "lastSeenAt": "2026-12-21T08:14:06.393Z",
-      "latestItemPublishedAt": "2026-12-18T14:18:43.000Z",
-      "primaryItemId": "news_d08abad02a4d",
-      "evidenceItemIds": [
-        "news_d08abad02a4d",
-        "news_fa7251f0fe20",
-        "news_5d8c92973712"
-      ],
-      "status": "developing",
-      "summary": "俄央行维持利率于14%不变，通胀超出全年目标。",
-      "latestProgress": "2026年12月18日，俄央行宣布维持利率于14%不变，通胀仍超目标。"
-    },
-    {
       "eventId": "event_296acd2143ce",
       "clusterVersion": 2,
-      "title": "A股收评 | 沪指涨0.12%，网络安全与量子科技领涨",
+      "title": "A股大反转还缺什么催化？",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-21T08:14:06.393Z",
-      "latestItemPublishedAt": "2026-12-21T08:10:31.000Z",
-      "primaryItemId": "news_f6344ed0b97f",
+      "lastSeenAt": "2026-12-21T11:49:03.454Z",
+      "latestItemPublishedAt": "2026-12-21T08:47:46.000Z",
+      "primaryItemId": "news_26b8f58be6f7",
       "evidenceItemIds": [
         "news_8ce608438e99",
         "news_15d1f71a9283",
@@ -227,7 +211,8 @@
         "news_ebc645cb8a89",
         "news_de959f0f982f",
         "news_f6344ed0b97f",
-        "news_cddfb5162889"
+        "news_cddfb5162889",
+        "news_26b8f58be6f7"
       ],
       "status": "developing",
       "summary": "A股三大股指齐涨，网络安全掀涨停潮，生物科技拉升，恒科指涨2%，超4700股上涨。",
@@ -236,11 +221,11 @@
     {
       "eventId": "event_e18d06af4d92",
       "clusterVersion": 2,
-      "title": "券商交易系统疑似被黑，港股一只“仙股”单日成交暴增逾2000倍",
+      "title": "港股异动 | 美图公司(01357)涨超6% 自研视频世界模型登顶WBench 机构指公司AI应用兑现度较高",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-21T08:14:06.393Z",
-      "latestItemPublishedAt": "2026-12-21T07:24:47.000Z",
-      "primaryItemId": "news_e0a51b3fd107",
+      "lastSeenAt": "2026-12-21T11:49:03.454Z",
+      "latestItemPublishedAt": "2026-12-21T08:42:19.000Z",
+      "primaryItemId": "news_b26bcda0b5d3",
       "evidenceItemIds": [
         "news_563438e6dcf4",
         "news_e660b67e28cc",
@@ -281,7 +266,9 @@
         "news_4ba2afa1bece",
         "news_52e31f50d554",
         "news_ed2c826c973b",
-        "news_fb790a48f65c"
+        "news_fb790a48f65c",
+        "news_b26bcda0b5d3",
+        "news_bab841ff34ab"
       ],
       "status": "developing",
       "summary": "港股年度叙事生变：旧逻辑退潮，新变量浮现，IPO与板块表现分化",
@@ -292,7 +279,7 @@
       "clusterVersion": 2,
       "title": "12月21日午间涨停分析",
       "firstSeenAt": "2026-12-18T05:13:08.180Z",
-      "lastSeenAt": "2026-12-21T08:14:06.393Z",
+      "lastSeenAt": "2026-12-21T11:49:03.454Z",
       "latestItemPublishedAt": "2026-12-21T03:49:52.000Z",
       "primaryItemId": "news_d11af95ff835",
       "evidenceItemIds": [
@@ -309,7 +296,7 @@
       "clusterVersion": 2,
       "title": "美国CBO上调GDP和通胀预期，料明年Q2加息至4.5%，三年后利率仍高于4%",
       "firstSeenAt": "2026-12-16T15:24:54.845Z",
-      "lastSeenAt": "2026-12-21T08:14:06.393Z",
+      "lastSeenAt": "2026-12-21T11:49:03.454Z",
       "latestItemPublishedAt": "2026-12-21T05:20:57.000Z",
       "primaryItemId": "news_37953fef0822",
       "evidenceItemIds": [
@@ -331,7 +318,7 @@
       "clusterVersion": 2,
       "title": "强美元还能走多久",
       "firstSeenAt": "2026-12-21T07:12:05.084Z",
-      "lastSeenAt": "2026-12-21T08:14:06.393Z",
+      "lastSeenAt": "2026-12-21T11:49:03.454Z",
       "latestItemPublishedAt": "2026-12-21T06:19:45.000Z",
       "primaryItemId": "news_81d30e9a4c45",
       "evidenceItemIds": [
@@ -348,7 +335,7 @@
       "clusterVersion": 2,
       "title": "报道：韩国股市稳定基金已启动，韩股涨超3%",
       "firstSeenAt": "2026-12-21T07:12:05.084Z",
-      "lastSeenAt": "2026-12-21T08:14:06.393Z",
+      "lastSeenAt": "2026-12-21T11:49:03.454Z",
       "latestItemPublishedAt": "2026-12-21T06:57:44.000Z",
       "primaryItemId": "news_7bcd1c2a6e0c",
       "evidenceItemIds": [
@@ -364,7 +351,7 @@
       "clusterVersion": 2,
       "title": "财联社12月21日电，日本40年期国债收益率上升3.5个基点至4.100%，日本30年期国债收益率上升3.5个基点至3.",
       "firstSeenAt": "2026-12-21T07:12:05.084Z",
-      "lastSeenAt": "2026-12-21T08:14:06.393Z",
+      "lastSeenAt": "2026-12-21T11:49:03.454Z",
       "latestItemPublishedAt": "2026-12-21T06:14:16.000Z",
       "primaryItemId": "news_3024cfe933d8",
       "evidenceItemIds": [
@@ -381,7 +368,7 @@
       "clusterVersion": 2,
       "title": "三星半导体中国公司变更法定代表人",
       "firstSeenAt": "2026-12-21T07:39:57.565Z",
-      "lastSeenAt": "2026-12-21T08:14:06.393Z",
+      "lastSeenAt": "2026-12-21T11:49:03.454Z",
       "latestItemPublishedAt": "2026-12-21T06:15:39.000Z",
       "primaryItemId": "news_b314e2a4bace",
       "evidenceItemIds": [
@@ -397,7 +384,7 @@
       "clusterVersion": 2,
       "title": "外交部：中方坚决反对美方泛化国家安全，将采取坚决措施保护中国企业正当权益",
       "firstSeenAt": "2026-12-21T07:39:57.565Z",
-      "lastSeenAt": "2026-12-21T08:14:06.393Z",
+      "lastSeenAt": "2026-12-21T11:49:03.454Z",
       "latestItemPublishedAt": "2026-12-21T07:37:25.000Z",
       "primaryItemId": "news_202499f581ea",
       "evidenceItemIds": [
@@ -408,6 +395,78 @@
       "status": "developing",
       "summary": "",
       "latestProgress": ""
+    },
+    {
+      "eventId": "event_cef048a890cf",
+      "clusterVersion": 2,
+      "title": "鹰派美联储遇上四十年低点日元：日本央行的难题才刚开始",
+      "firstSeenAt": "2026-12-17T15:11:59.946Z",
+      "lastSeenAt": "2026-12-21T11:49:03.454Z",
+      "latestItemPublishedAt": "2026-12-21T10:01:00.000Z",
+      "primaryItemId": "news_673923a7aa81",
+      "evidenceItemIds": [
+        "news_a23e18759c00",
+        "news_1534fa1797d6",
+        "news_ed4bdc4111f6",
+        "news_ec01ecac9cf6",
+        "news_37d638a0dc46",
+        "news_44497c39dda5",
+        "news_43308d0913b0",
+        "news_673923a7aa81",
+        "news_a7d4773b0421"
+      ],
+      "status": "developing",
+      "summary": "美联储鹰派立场叠加日元跌至四十年低点，日本央行政策陷入两难。",
+      "latestProgress": "截至12月18日，日本央行尚未给出明确应对方案，难题才刚开始。"
+    },
+    {
+      "eventId": "event_3b82351aff49",
+      "clusterVersion": 2,
+      "title": "百傲化学：12月22日停牌，12月23日起实施其他风险警示",
+      "firstSeenAt": "2026-12-21T11:49:03.454Z",
+      "lastSeenAt": "2026-12-21T11:49:03.454Z",
+      "latestItemPublishedAt": "2026-12-21T10:45:14.000Z",
+      "primaryItemId": "news_bf029214235f",
+      "evidenceItemIds": [
+        "news_bf029214235f",
+        "news_21b111e01be5"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_510d40ad1ad3",
+      "clusterVersion": 2,
+      "title": "财联社12月21日电，印度国家证券存管有限公司(NSDL)数据显示，全球基金在前一个交易日净买入1043亿卢比的印度股票",
+      "firstSeenAt": "2026-12-21T11:49:03.454Z",
+      "lastSeenAt": "2026-12-21T11:49:03.454Z",
+      "latestItemPublishedAt": "2026-12-21T10:23:28.000Z",
+      "primaryItemId": "news_2e1f8b2cd411",
+      "evidenceItemIds": [
+        "news_2e1f8b2cd411",
+        "news_a5416454257d"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_400406eef400",
+      "clusterVersion": 2,
+      "title": "俄罗斯央行维持利率于14%不变，通胀超出全年目标",
+      "firstSeenAt": "2026-12-18T15:07:22.079Z",
+      "lastSeenAt": "2026-12-21T08:14:06.393Z",
+      "latestItemPublishedAt": "2026-12-18T14:18:43.000Z",
+      "primaryItemId": "news_d08abad02a4d",
+      "evidenceItemIds": [
+        "news_d08abad02a4d",
+        "news_fa7251f0fe20",
+        "news_5d8c92973712"
+      ],
+      "status": "developing",
+      "summary": "俄央行维持利率于14%不变，通胀超出全年目标。",
+      "latestProgress": "2026年12月18日，俄央行宣布维持利率于14%不变，通胀仍超目标。"
     },
     {
       "eventId": "event_38e8e1cca971",
@@ -681,28 +740,6 @@
       "status": "developing",
       "summary": "欧洲主要股指集体收涨，德国DAX30指数涨1.16%",
       "latestProgress": "最新报道：欧洲主要股指集体收涨，德国DAX30指数涨1.16%"
-    },
-    {
-      "eventId": "event_cef048a890cf",
-      "clusterVersion": 2,
-      "title": "鹰派美联储遇上四十年低点日元：日本央行的难题才刚开始",
-      "firstSeenAt": "2026-12-17T15:11:59.946Z",
-      "lastSeenAt": "2026-12-19T10:02:45.089Z",
-      "latestItemPublishedAt": "2026-12-18T14:10:48.000Z",
-      "primaryItemId": "news_673923a7aa81",
-      "evidenceItemIds": [
-        "news_a23e18759c00",
-        "news_1534fa1797d6",
-        "news_ed4bdc4111f6",
-        "news_ec01ecac9cf6",
-        "news_37d638a0dc46",
-        "news_44497c39dda5",
-        "news_43308d0913b0",
-        "news_673923a7aa81"
-      ],
-      "status": "developing",
-      "summary": "美联储鹰派立场叠加日元跌至四十年低点，日本央行政策陷入两难。",
-      "latestProgress": "截至12月18日，日本央行尚未给出明确应对方案，难题才刚开始。"
     },
     {
       "eventId": "event_91e897214d44",

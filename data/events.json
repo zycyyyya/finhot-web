@@ -1,17 +1,17 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-21T07:39:57.565Z",
+  "generatedAt": "2026-12-21T07:56:12.843Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
     {
       "eventId": "event_5dfc6f5d2bdd",
       "clusterVersion": 2,
-      "title": "英国央行官员Mann呼吁提前加息以遏制通胀",
+      "title": "全球央行加息节奏分化，2027资产配置转向",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-21T07:39:57.565Z",
-      "latestItemPublishedAt": "2026-12-18T02:14:57.000Z",
-      "primaryItemId": "news_4ac89d05992e",
+      "lastSeenAt": "2026-12-21T07:56:12.843Z",
+      "latestItemPublishedAt": "2026-12-20T14:51:21.000Z",
+      "primaryItemId": "news_48bebe6853eb",
       "evidenceItemIds": [
         "news_76d461424627",
         "news_699756bafa17",
@@ -51,31 +51,15 @@
         "news_48bebe6853eb"
       ],
       "status": "developing",
-      "summary": "英国央行官员Mann呼吁提前加息以遏制通胀",
-      "latestProgress": "全球央行加息节奏分化，2027年资产配置转向"
-    },
-    {
-      "eventId": "event_77e9d2b2f280",
-      "clusterVersion": 2,
-      "title": "水滴保独家上线全家保一张保单最多保9人",
-      "firstSeenAt": "2026-12-16T15:24:54.845Z",
-      "lastSeenAt": "2026-12-21T07:39:57.565Z",
-      "latestItemPublishedAt": "2026-12-16T13:42:00.000Z",
-      "primaryItemId": "news_dc153f27d2c8",
-      "evidenceItemIds": [
-        "news_dc153f27d2c8",
-        "news_4caf273cf191"
-      ],
-      "status": "developing",
-      "summary": "水滴保独家上线“全家保”，一张保单最多可保9人。",
-      "latestProgress": "该产品已独家上线，一张保单最多覆盖9名家庭成员。"
+      "summary": "全球央行加息节奏分化，2027年资产配置转向",
+      "latestProgress": "12月20日报道：加息分化推动2027资产配置转向"
     },
     {
       "eventId": "event_af14954dba79",
       "clusterVersion": 2,
       "title": "【华尔街原声】阿波罗首席经济学家：美联储加息是政策失误",
       "firstSeenAt": "2026-12-15T19:30:45.152Z",
-      "lastSeenAt": "2026-12-21T07:39:57.565Z",
+      "lastSeenAt": "2026-12-21T07:56:12.843Z",
       "latestItemPublishedAt": "2026-12-21T02:26:07.000Z",
       "primaryItemId": "news_7c8a6d2248ed",
       "evidenceItemIds": [
@@ -102,17 +86,17 @@
         "news_7c8a6d2248ed"
       ],
       "status": "developing",
-      "summary": "阿波罗首席经济学家称美联储加息属政策失误，威廉姆斯则称AI热潮或推高利率。",
-      "latestProgress": "阿波罗首席经济学家批评美联储加息为政策失误，与威廉姆斯观点相左。"
+      "summary": "威廉姆斯称AI热潮或推高利率，阿波罗首席经济学家批加息是政策失误",
+      "latestProgress": "阿波罗首席经济学家认为美联储加息是政策失误"
     },
     {
       "eventId": "event_b08feee93501",
       "clusterVersion": 2,
-      "title": "美股新股解读|翻倍营收难掩结构性隐忧，广达工程的单一客户依赖与估值天花板",
+      "title": "永丰金证券：美股AI产业增长未见顶但股价将分化 看好腾讯(00700)及阿里巴巴(09988)",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-21T07:39:57.565Z",
-      "latestItemPublishedAt": "2026-12-20T21:57:18.000Z",
-      "primaryItemId": "news_6f30c3833705",
+      "lastSeenAt": "2026-12-21T07:56:12.843Z",
+      "latestItemPublishedAt": "2026-12-20T23:39:06.000Z",
+      "primaryItemId": "news_922f573227f6",
       "evidenceItemIds": [
         "news_818870baea32",
         "news_dd2a77d76af7",
@@ -161,18 +145,19 @@
         "news_108ce1d35bc6",
         "news_8d34dc3501a5",
         "news_6f30c3833705",
-        "news_45d5aa281f22"
+        "news_45d5aa281f22",
+        "news_922f573227f6"
       ],
       "status": "developing",
-      "summary": "广达工程营收翻倍，但单一客户依赖与估值天花板成隐忧",
-      "latestProgress": "截至12月21日暂无该股新报道，客户集中风险仍待验证"
+      "summary": "永丰金证券称美股AI增长未见顶但股价将分化，看好腾讯及阿里巴巴。",
+      "latestProgress": "12月21日Anthropic美股夜盘跌近4%，亚洲股市追随美股反弹。"
     },
     {
       "eventId": "event_61a2e38e70ac",
       "clusterVersion": 2,
       "title": "中国证监会严肃查处中昊芯英、天普股份及相关主体重大违法案件",
       "firstSeenAt": "2026-12-18T15:07:22.079Z",
-      "lastSeenAt": "2026-12-21T07:39:57.565Z",
+      "lastSeenAt": "2026-12-21T07:56:12.843Z",
       "latestItemPublishedAt": "2026-12-18T10:48:31.000Z",
       "primaryItemId": "news_a980443bbd52",
       "evidenceItemIds": [
@@ -182,14 +167,14 @@
       ],
       "status": "developing",
       "summary": "证监会严肃查处中昊芯英、天普股份及相关主体重大违法案件",
-      "latestProgress": "2026年12月17日，证监会通报查处中昊芯英、天普股份等重大违法案件"
+      "latestProgress": "2026年12月17日，证监会公布对上述主体重大违法案件的查处情况"
     },
     {
       "eventId": "event_400406eef400",
       "clusterVersion": 2,
       "title": "俄罗斯央行维持利率于14%不变，通胀超出全年目标",
       "firstSeenAt": "2026-12-18T15:07:22.079Z",
-      "lastSeenAt": "2026-12-21T07:39:57.565Z",
+      "lastSeenAt": "2026-12-21T07:56:12.843Z",
       "latestItemPublishedAt": "2026-12-18T14:18:43.000Z",
       "primaryItemId": "news_d08abad02a4d",
       "evidenceItemIds": [
@@ -198,16 +183,16 @@
         "news_5d8c92973712"
       ],
       "status": "developing",
-      "summary": "俄央行维持利率于14%不变，通胀超出全年目标。",
-      "latestProgress": "2026年12月18日，俄央行宣布维持利率14%不变，通胀仍超目标。"
+      "summary": "俄央行维持利率14%不变，通胀超出全年目标",
+      "latestProgress": "12月18日俄央行维持利率14%不变，通胀仍超目标"
     },
     {
       "eventId": "event_296acd2143ce",
       "clusterVersion": 2,
       "title": "A股三大股指早盘齐涨，创业板一度涨1%，网络安全爆发，生物科技拉升，恒科指涨2%，权重科网股反弹",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-21T07:39:57.565Z",
-      "latestItemPublishedAt": "2026-12-21T07:01:14.000Z",
+      "lastSeenAt": "2026-12-21T07:56:12.843Z",
+      "latestItemPublishedAt": "2026-12-21T04:11:31.000Z",
       "primaryItemId": "news_7cca13e38b87",
       "evidenceItemIds": [
         "news_8ce608438e99",
@@ -240,18 +225,19 @@
         "news_b8923f959fb4",
         "news_cc276254c7c3",
         "news_ebc645cb8a89",
-        "news_de959f0f982f"
+        "news_de959f0f982f",
+        "news_f6344ed0b97f"
       ],
       "status": "developing",
-      "summary": "A股三大股指早盘齐涨，创业板一度涨1%，网络安全、生物科技拉升，恒科指涨2%",
-      "latestProgress": "A股三大指数集体收涨，全市场超4700股上涨"
+      "summary": "A股三大股指早盘齐涨，网络安全、生物科技板块拉升，恒科指涨2%。",
+      "latestProgress": "A股三大指数集体收涨，全市场超4700股上涨。"
     },
     {
       "eventId": "event_e18d06af4d92",
       "clusterVersion": 2,
       "title": "港股的年度叙事：旧有逻辑退潮，新的变量浮现",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-21T07:39:57.565Z",
+      "lastSeenAt": "2026-12-21T07:56:12.843Z",
       "latestItemPublishedAt": "2026-12-21T02:02:16.000Z",
       "primaryItemId": "news_2aedadd5fc5a",
       "evidenceItemIds": [
@@ -291,11 +277,198 @@
         "news_610f2d30255d",
         "news_90c3426ba37a",
         "news_2857a766073d",
-        "news_4ba2afa1bece"
+        "news_4ba2afa1bece",
+        "news_52e31f50d554"
       ],
       "status": "developing",
-      "summary": "港股年度叙事转向，旧有逻辑退潮，新变量浮现，市场结构性分化加剧。",
-      "latestProgress": "12月21日港股医疗医美股走强，天元医疗涨超110%，四只新股开启招股。"
+      "summary": "港股旧有逻辑退潮、新变量浮现，IPO与板块轮动活跃。",
+      "latestProgress": "芯天下等四家公司开启招股，医疗医美股走强。"
+    },
+    {
+      "eventId": "event_2dde0c4efbb5",
+      "clusterVersion": 2,
+      "title": "12月21日午间涨停分析",
+      "firstSeenAt": "2026-12-18T05:13:08.180Z",
+      "lastSeenAt": "2026-12-21T07:56:12.843Z",
+      "latestItemPublishedAt": "2026-12-21T03:49:52.000Z",
+      "primaryItemId": "news_d11af95ff835",
+      "evidenceItemIds": [
+        "news_5a890a9bcc39",
+        "news_130686765261",
+        "news_d11af95ff835"
+      ],
+      "status": "developing",
+      "summary": "12月21日午间涨停分析发布，梳理当日涨停个股情况",
+      "latestProgress": "12月21日午间涨停分析为最新报道，暂无后续进展"
+    },
+    {
+      "eventId": "event_cc5621069492",
+      "clusterVersion": 2,
+      "title": "财政有余钱=不缺钱=能发力？",
+      "firstSeenAt": "2026-12-21T05:28:18.567Z",
+      "lastSeenAt": "2026-12-21T07:56:12.843Z",
+      "latestItemPublishedAt": "2026-12-21T01:59:12.000Z",
+      "primaryItemId": "news_9d3f31344f16",
+      "evidenceItemIds": [
+        "news_9d3f31344f16",
+        "news_8162b6daf7ec"
+      ],
+      "status": "developing",
+      "summary": "有报道探讨财政有余钱是否等于不缺钱、能否发力。",
+      "latestProgress": "该报道以设问形式提出财政余钱与发力能力的关系，未给出结论。"
+    },
+    {
+      "eventId": "event_2cf05b913cd5",
+      "clusterVersion": 2,
+      "title": "美国CBO上调GDP和通胀预期，料明年Q2加息至4.5%，三年后利率仍高于4%",
+      "firstSeenAt": "2026-12-16T15:24:54.845Z",
+      "lastSeenAt": "2026-12-21T07:56:12.843Z",
+      "latestItemPublishedAt": "2026-12-21T05:20:57.000Z",
+      "primaryItemId": "news_37953fef0822",
+      "evidenceItemIds": [
+        "news_1f0380d956d4",
+        "news_79b6023a56da",
+        "news_5337486d9b5a",
+        "news_eac6deca3a40",
+        "news_054a2601ee4e",
+        "news_37953fef0822",
+        "news_b67cbafa31e7",
+        "news_13668afd5832"
+      ],
+      "status": "developing",
+      "summary": "CBO上调美国GDP和通胀预期，预计明年Q2加息至4.5%，三年后利率仍高于4%",
+      "latestProgress": "富兰克林邓普顿策略师称周三PCE数据对判断利率路径关键"
+    },
+    {
+      "eventId": "event_8ccd164bc979",
+      "clusterVersion": 2,
+      "title": "陶冬：美元还能升多久",
+      "firstSeenAt": "2026-12-21T07:12:05.084Z",
+      "lastSeenAt": "2026-12-21T07:56:12.843Z",
+      "latestItemPublishedAt": "2026-12-21T07:13:31.000Z",
+      "primaryItemId": "news_6977628568d0",
+      "evidenceItemIds": [
+        "news_81d30e9a4c45",
+        "news_2251b2d763e7",
+        "news_6977628568d0"
+      ],
+      "status": "developing",
+      "summary": "陶冬分析美元强势还能持续多久，探讨其升值空间。",
+      "latestProgress": "两篇报道同日发布，均聚焦美元升值还能走多久。"
+    },
+    {
+      "eventId": "event_1a4a0c6c2942",
+      "clusterVersion": 2,
+      "title": "报道：韩国股市稳定基金已启动，韩股涨超3%",
+      "firstSeenAt": "2026-12-21T07:12:05.084Z",
+      "lastSeenAt": "2026-12-21T07:56:12.843Z",
+      "latestItemPublishedAt": "2026-12-21T06:57:44.000Z",
+      "primaryItemId": "news_7bcd1c2a6e0c",
+      "evidenceItemIds": [
+        "news_7bcd1c2a6e0c",
+        "news_ef2847d45fb9"
+      ],
+      "status": "developing",
+      "summary": "韩国启动股市稳定基金，韩股涨超3%，并讨论单一股票杠杆ETF退市",
+      "latestProgress": "韩国股市稳定基金已启动，韩股当日涨超3%"
+    },
+    {
+      "eventId": "event_232aac293b46",
+      "clusterVersion": 2,
+      "title": "财联社12月21日电，日本40年期国债收益率上升3.5个基点至4.100%，日本30年期国债收益率上升3.5个基点至3.",
+      "firstSeenAt": "2026-12-21T07:12:05.084Z",
+      "lastSeenAt": "2026-12-21T07:56:12.843Z",
+      "latestItemPublishedAt": "2026-12-21T06:14:16.000Z",
+      "primaryItemId": "news_3024cfe933d8",
+      "evidenceItemIds": [
+        "news_5ec9faecfc45",
+        "news_b032f4d19528",
+        "news_3024cfe933d8"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_808d23b571b2",
+      "clusterVersion": 2,
+      "title": "三星半导体中国公司变更法定代表人",
+      "firstSeenAt": "2026-12-21T07:39:57.565Z",
+      "lastSeenAt": "2026-12-21T07:56:12.843Z",
+      "latestItemPublishedAt": "2026-12-21T06:15:39.000Z",
+      "primaryItemId": "news_b314e2a4bace",
+      "evidenceItemIds": [
+        "news_b314e2a4bace",
+        "news_0a6763d17faf"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_bf554b1591cb",
+      "clusterVersion": 2,
+      "title": "外交部：中方坚决反对美方泛化国家安全",
+      "firstSeenAt": "2026-12-21T07:39:57.565Z",
+      "lastSeenAt": "2026-12-21T07:56:12.843Z",
+      "latestItemPublishedAt": "2026-12-21T07:37:25.000Z",
+      "primaryItemId": "news_9a24d69d294c",
+      "evidenceItemIds": [
+        "news_9a24d69d294c",
+        "news_202499f581ea",
+        "news_c7f2aaec6da1"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_38e8e1cca971",
+      "clusterVersion": 2,
+      "title": "Nscale耗资450亿美元的数据中心在停工前几日发生局部坍塌",
+      "firstSeenAt": "2026-12-21T07:56:12.843Z",
+      "lastSeenAt": "2026-12-21T07:56:12.843Z",
+      "latestItemPublishedAt": "2026-12-21T07:46:36.000Z",
+      "primaryItemId": "news_76ac5c32e532",
+      "evidenceItemIds": [
+        "news_76ac5c32e532",
+        "news_b6c74c0fada9"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_d85eb49ca7aa",
+      "clusterVersion": 2,
+      "title": "国泰海通证券：冰箱新能效实施 关注VIP板投资机会",
+      "firstSeenAt": "2026-12-21T07:56:12.843Z",
+      "lastSeenAt": "2026-12-21T07:56:12.843Z",
+      "latestItemPublishedAt": "2026-12-20T23:05:08.000Z",
+      "primaryItemId": "news_72bece1c4eb3",
+      "evidenceItemIds": [
+        "news_72bece1c4eb3",
+        "news_946c583e22dd"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_77e9d2b2f280",
+      "clusterVersion": 2,
+      "title": "水滴保独家上线全家保一张保单最多保9人",
+      "firstSeenAt": "2026-12-16T15:24:54.845Z",
+      "lastSeenAt": "2026-12-21T07:39:57.565Z",
+      "latestItemPublishedAt": "2026-12-16T13:42:00.000Z",
+      "primaryItemId": "news_dc153f27d2c8",
+      "evidenceItemIds": [
+        "news_dc153f27d2c8",
+        "news_4caf273cf191"
+      ],
+      "status": "developing",
+      "summary": "水滴保独家上线“全家保”，一张保单最多可保9人。",
+      "latestProgress": "该产品已独家上线，一张保单最多覆盖9名家庭成员。"
     },
     {
       "eventId": "event_dd74830bcba6",
@@ -316,143 +489,6 @@
       "status": "developing",
       "summary": "高盛称美联储救市最早2027年春，AI逆转时降息缓冲短期难指望",
       "latestProgress": "特朗普再催美联储降息3个百分点，称十年可带来20万亿美元收益"
-    },
-    {
-      "eventId": "event_2dde0c4efbb5",
-      "clusterVersion": 2,
-      "title": "12月21日午间涨停分析",
-      "firstSeenAt": "2026-12-18T05:13:08.180Z",
-      "lastSeenAt": "2026-12-21T07:39:57.565Z",
-      "latestItemPublishedAt": "2026-12-21T03:49:52.000Z",
-      "primaryItemId": "news_d11af95ff835",
-      "evidenceItemIds": [
-        "news_5a890a9bcc39",
-        "news_130686765261",
-        "news_d11af95ff835"
-      ],
-      "status": "developing",
-      "summary": "12月21日午间涨停分析报道发布，具体涨停个股信息未披露。",
-      "latestProgress": "截至12月21日，仅有午间涨停分析标题，暂无更多细节。"
-    },
-    {
-      "eventId": "event_cc5621069492",
-      "clusterVersion": 2,
-      "title": "财政有余钱=不缺钱=能发力？",
-      "firstSeenAt": "2026-12-21T05:28:18.567Z",
-      "lastSeenAt": "2026-12-21T07:39:57.565Z",
-      "latestItemPublishedAt": "2026-12-21T01:59:12.000Z",
-      "primaryItemId": "news_9d3f31344f16",
-      "evidenceItemIds": [
-        "news_9d3f31344f16",
-        "news_8162b6daf7ec"
-      ],
-      "status": "developing",
-      "summary": "多篇报道聚焦财政“有余钱”是否等于不缺钱、能发力。",
-      "latestProgress": "12月21日报道以同一设问探讨财政发力空间。"
-    },
-    {
-      "eventId": "event_2cf05b913cd5",
-      "clusterVersion": 2,
-      "title": "美国CBO上调GDP和通胀预期，料明年Q2加息至4.5%，三年后利率仍高于4%",
-      "firstSeenAt": "2026-12-16T15:24:54.845Z",
-      "lastSeenAt": "2026-12-21T07:39:57.565Z",
-      "latestItemPublishedAt": "2026-12-21T05:20:57.000Z",
-      "primaryItemId": "news_37953fef0822",
-      "evidenceItemIds": [
-        "news_1f0380d956d4",
-        "news_79b6023a56da",
-        "news_5337486d9b5a",
-        "news_eac6deca3a40",
-        "news_054a2601ee4e",
-        "news_37953fef0822",
-        "news_b67cbafa31e7",
-        "news_13668afd5832"
-      ],
-      "status": "developing",
-      "summary": "CBO上调美国GDP与通胀预期，料明年Q2加息至4.5%，三年后利率仍高于4%。",
-      "latestProgress": "富兰克林邓普顿策略师称，周三PCE数据对判断利率路径十分关键。"
-    },
-    {
-      "eventId": "event_8ccd164bc979",
-      "clusterVersion": 2,
-      "title": "陶冬：美元还能升多久",
-      "firstSeenAt": "2026-12-21T07:12:05.084Z",
-      "lastSeenAt": "2026-12-21T07:39:57.565Z",
-      "latestItemPublishedAt": "2026-12-21T07:13:31.000Z",
-      "primaryItemId": "news_6977628568d0",
-      "evidenceItemIds": [
-        "news_81d30e9a4c45",
-        "news_2251b2d763e7",
-        "news_6977628568d0"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_1a4a0c6c2942",
-      "clusterVersion": 2,
-      "title": "报道：韩国股市稳定基金已启动，韩股涨超3%",
-      "firstSeenAt": "2026-12-21T07:12:05.084Z",
-      "lastSeenAt": "2026-12-21T07:39:57.565Z",
-      "latestItemPublishedAt": "2026-12-21T06:57:44.000Z",
-      "primaryItemId": "news_7bcd1c2a6e0c",
-      "evidenceItemIds": [
-        "news_7bcd1c2a6e0c",
-        "news_ef2847d45fb9"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_232aac293b46",
-      "clusterVersion": 2,
-      "title": "财联社12月21日电，日本40年期国债收益率上升3.5个基点至4.100%，日本30年期国债收益率上升3.5个基点至3.",
-      "firstSeenAt": "2026-12-21T07:12:05.084Z",
-      "lastSeenAt": "2026-12-21T07:39:57.565Z",
-      "latestItemPublishedAt": "2026-12-21T06:14:16.000Z",
-      "primaryItemId": "news_3024cfe933d8",
-      "evidenceItemIds": [
-        "news_5ec9faecfc45",
-        "news_b032f4d19528",
-        "news_3024cfe933d8"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_808d23b571b2",
-      "clusterVersion": 2,
-      "title": "三星半导体中国公司变更法定代表人",
-      "firstSeenAt": "2026-12-21T07:39:57.565Z",
-      "lastSeenAt": "2026-12-21T07:39:57.565Z",
-      "latestItemPublishedAt": "2026-12-21T06:15:39.000Z",
-      "primaryItemId": "news_b314e2a4bace",
-      "evidenceItemIds": [
-        "news_b314e2a4bace",
-        "news_0a6763d17faf"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_bf554b1591cb",
-      "clusterVersion": 2,
-      "title": "外交部：中方坚决反对美方泛化国家安全",
-      "firstSeenAt": "2026-12-21T07:39:57.565Z",
-      "lastSeenAt": "2026-12-21T07:39:57.565Z",
-      "latestItemPublishedAt": "2026-12-21T07:30:49.000Z",
-      "primaryItemId": "news_9a24d69d294c",
-      "evidenceItemIds": [
-        "news_9a24d69d294c",
-        "news_202499f581ea"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
     },
     {
       "eventId": "event_794efd3ab686",

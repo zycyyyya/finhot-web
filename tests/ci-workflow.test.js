@@ -320,6 +320,27 @@ assert.ok(
   enrichRaw.includes('bash scripts/ci-push.sh "chore: enrich finhot data with LLM"'),
   'enrich.yml 的数据提交必须走 ci-push.sh'
 );
+
+// AI 分析专用渠道的三个 secret 必须同时注入。少了 BASE_URL 时
+// resolveAnalysisChannels 会跳过该渠道——功能不会坏，但配了等于没配，
+// 而日志只有一行告警，很容易被忽略；这里锁住「要么三个都注入，要么都不注入」。
+const analysisEnvKeys = [
+  'FINHOT_LLM_ANALYSIS_API_KEY',
+  'FINHOT_LLM_ANALYSIS_BASE_URL',
+  'FINHOT_LLM_ANALYSIS_MODEL',
+];
+const injectedAnalysis = analysisEnvKeys.filter(k => k in (enrichFetchStep.env || {}));
+assert.ok(
+  injectedAnalysis.length === 0 || injectedAnalysis.length === analysisEnvKeys.length,
+  `AI 分析专用渠道必须三个变量同时注入（当前只注入 ${injectedAnalysis.join(', ') || '无'}）；`
+  + '缺 BASE_URL 会被静默跳过'
+);
+if (injectedAnalysis.length === analysisEnvKeys.length) {
+  assert.ok(
+    /secrets\.FINHOT_LLM_ANALYSIS_API_KEY/.test(enrichFetchStep.env.FINHOT_LLM_ANALYSIS_API_KEY),
+    '分析渠道的 key 必须来自 secret，不能硬编码进 workflow'
+  );
+}
 assert.ok(
   !/^\s*git push\b/m.test(enrichRaw),
   'enrich.yml 里不能有裸 git push'

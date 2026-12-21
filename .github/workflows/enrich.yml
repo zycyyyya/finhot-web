@@ -59,6 +59,15 @@ jobs:
           # 主模型显式写出来：模型名换过好几轮（deepseek-v4-flash 下线、deepseek-flash 持续 429），
           # 藏在代码默认值里出问题最难查。备选模型链见 scripts/llm.js 的 SENSENOVA_FALLBACK_MODELS。
           FINHOT_LLM_SENSENOVA_MODEL: sensenova-6.9-flash
+          # AI 分析专用渠道（可选）。与评分路径分开配，因为两者最优渠道不同：
+          # 评分要「240 次小请求不触限流」，分析要「2 个大请求不超时」。
+          # 2026-12-21 run #8 实测 SenseNova 三个模型池同时 429，而 LongCat 12s 就返回合法 JSON。
+          # 未配这三个 secret 时链路退化为纯 SenseNova，行为与现在完全一致。
+          # ⚠️ BASE_URL 必须给：缺了会被 parseEndpoint 兜底成 SenseNova 主机却带外部模型名，
+          # 代码会直接跳过该渠道并报错，不会静默发一个必然失败的请求。
+          FINHOT_LLM_ANALYSIS_API_KEY: ${{ secrets.FINHOT_LLM_ANALYSIS_API_KEY }}
+          FINHOT_LLM_ANALYSIS_BASE_URL: ${{ secrets.FINHOT_LLM_ANALYSIS_BASE_URL }}
+          FINHOT_LLM_ANALYSIS_MODEL: ${{ secrets.FINHOT_LLM_ANALYSIS_MODEL }}
           ZHIHU_API_TOKEN: ${{ secrets.ZHIHU_API_TOKEN }}
           FINHOT_ZHIHU_MAX_QUERIES: "40"
           FINHOT_ZHIHU_DAILY_BUDGET: "800"

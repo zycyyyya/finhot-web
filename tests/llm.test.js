@@ -2,6 +2,7 @@
 
 const assert = require('assert');
 const {
+  DEFAULT_MODEL,
   RateLimitOpenError,
   callChat,
   callChatWithRetry,
@@ -12,6 +13,7 @@ const {
   extractJSON,
   isRateLimitError,
   parseEndpoint,
+  resolveAnalysisChannels,
   resolveLLMConfig,
   runPool,
 } = require('../scripts/llm');
@@ -571,6 +573,75 @@ assert.strictEqual(coerceScore('abc'), null);
   assert.ok(
     legacy.channels.every(c => !/stepfun/i.test(c.name)),
     '已下线的渠道不得再进渠道链'
+  );
+
+  // === resolveAnalysisChannels：AI 分析专用渠道 ===
+  // 评分与AI 分析的最优渠道不同（评分怕限流、分析怕超时），所以各配各的。
+  // 核心约束：专用渠道只影响分析路径，绝不能改动评分渠道链的顺序。
+
+  // 未配置时必须与 resolveLLMConfig 完全一致——这是「不配就不变」的向后兼容契约。
+  const analysisDefault = resolveAnalysisChannels({ DEEPSEEK_API_KEY: 'sk-sensenova' });
+  assert.deepStrictEqual(
+    analysisDefault,
+    resolveLLMConfig({ DEEPSEEK_API_KEY: 'sk-sensenova' }).channels,
+    '未配专用渠道时，分析链必须与评分链逐字段相同'
+  );
+
+  // 配了就插到链首，且原评分链原样跟在后面。
+  const withLongcat = resolveAnalysisChannels({
+    FINHOT_LLM_ANALYSIS_API_KEY: 'ak_longcat',
+    FINHOT_LLM_ANALYSIS_BASE_URL: 'https://api.longcat.chat/openai/v1/chat/completions',
+    FINHOT_LLM_ANALYSIS_MODEL: 'LongCat-2.6-Flash-Preview',
+    DEEPSEEK_API_KEY: 'sk-sensenova',
+  });
+  assert.strictEqual(withLongcat[0].name, 'analysis', '专用渠道必须排在链首');
+  assert.strictEqual(withLongcat[0].apiKey, 'ak_longcat');
+  assert.strictEqual(withLongcat[0].baseUrl, 'https://api.longcat.chat/openai/v1/chat/completions');
+  assert.strictEqual(withLongcat[0].model, 'LongCat-2.6-Flash-Preview');
+  assert.deepStrictEqual(
+    withLongcat.slice(1),
+    resolveLLMConfig({ DEEPSEEK_API_KEY: 'sk-sensenova' }).channels,
+    '专用渠道不得改变原有评分渠道链的内容与顺序'
+  );
+
+  // 关键回归：只配专用渠道时评分链不受影响——两者必须解耦。
+  assert.deepStrictEqual(
+    resolveLLMConfig({
+      FINHOT_LLM_ANALYSIS_API_KEY: 'ak_longcat',
+      FINHOT_LLM_ANALYSIS_BASE_URL: 'https://api.longcat.chat/openai/v1',
+      DEEPSEEK_API_KEY: 'sk-sensenova',
+    }).channels.map(c => c.name),
+    ['sensenova', 'sensenova:deepseek-flash', 'sensenova:sensenova-6.8-flash'],
+    '分析专用变量不得进入评分渠道链'
+  );
+
+  // ⚠️ 缺 baseUrl 必须跳过而不是兜底成 SenseNova：
+  // 这正是 StepFun「key 存在但 baseUrl 为空」导致整轮全量失败的那个坑。
+  const missingBase = resolveAnalysisChannels({
+    FINHOT_LLM_ANALYSIS_API_KEY: 'ak_longcat',
+    DEEPSEEK_API_KEY: 'sk-sensenova',
+  });
+  assert.ok(
+    missingBase.every(c => c.name !== 'analysis'),
+    '缺 baseUrl 的专用渠道必须被跳过，不能带着外部模型名打到 SenseNova'
+  );
+  assert.strictEqual(missingBase.length, 3, '跳过后仍保留原评分链作为兜底');
+
+  // 没给model 时回落到 DEFAULT_MODEL，不留空（空 model 会被 API 拒）。
+  const noModel = resolveAnalysisChannels({
+    FINHOT_LLM_ANALYSIS_API_KEY: 'ak_longcat',
+    FINHOT_LLM_ANALYSIS_BASE_URL: 'https://api.longcat.chat/openai/v1',
+  });
+  assert.strictEqual(noModel[0].model, DEFAULT_MODEL, '未给 model 时回落到默认模型');
+  assert.strictEqual(noModel.length, 1, '没配 SenseNova key 时链里只有专用渠道');
+
+  // 全空时返回空数组——调用方据此判定「没配任何渠道」走规则兜底。
+  assert.deepStrictEqual(resolveAnalysisChannels({}), [], '无任何 key 时应返回空链');
+  // 空串/纯空白不能被当成有效 key
+  assert.deepStrictEqual(
+    resolveAnalysisChannels({ FINHOT_LLM_ANALYSIS_API_KEY: '   ' }),
+    [],
+    '纯空白 key 必须视为未配置'
   );
 
   console.log('llm tests passed');

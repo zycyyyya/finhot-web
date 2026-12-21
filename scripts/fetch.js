@@ -59,7 +59,12 @@ const {
   fetchZhihu,
 } = require('./zhihu');
 const { fetchHuibaoxian } = require('./huibaoxian');
-const { DEFAULT_MODEL, resolveLLMConfig } = require('./llm');
+const {
+  DEFAULT_MODEL,
+  parseEndpoint,
+  resolveAnalysisChannels,
+  resolveLLMConfig,
+} = require('./llm');
 const {
   applyLLMScores,
   resolveOptions: resolveLLMSelectOptions,
@@ -669,9 +674,11 @@ function buildKeywordIndex(items) {
 }
 
 // === AI Analysis Generator ===
-// Uses SenseNova API when DEEPSEEK_API_KEY is set; falls back to rule-based
-const LLM_API_HOST = 'token.sensenova.cn';
-const LLM_API_PATH = '/v1/chat/completions';
+// 端点不再硬编码：走 llm.parseEndpoint，SenseNova 只是「没配 baseUrl 时的默认」。
+// 硬编码的代价是 AI 分析永远只能用 SenseNova——2026-12-21 实测 SenseNova 三个模型
+// 资源池同时 429（run #8），而同一时刻 LongCat 12s 就能出合法 JSON，却因为
+// host 写死而根本用不上。
+//
 // 60s 对 6.9 这类推理模型偏紧：2026-12-21 enrich run #7 的 call 1/2 就在 60s 上
 // 超时失败，整段 AI 分析静默回落规则模板（界面看不出差别）。
 // call 1 要产出 5 个板块的嵌套 JSON、max_tokens 16000，实测需要 70–110s。
@@ -721,14 +728,22 @@ function httpsPost(host, path, data, apiKey, timeout) {
   });
 }
 
-async function callLLM(messages, apiKey, maxTokens, model) {
-  const raw = await httpsPost(LLM_API_HOST, LLM_API_PATH, {
-    // 模型名只在 llm.js 维护一份：写死在这里的话，下次厂商换 ID 又要改两个地方。
-    model: model || DEFAULT_MODEL,
+/**
+ * 单次调用。channel: { apiKey, baseUrl, model }。
+ *
+ * 端点走 parseEndpoint 而不是常量：host 写死时任何外部供应商都接不进来。
+ * baseUrl 为空时 parseEndpoint 会回落到 SenseNova 默认端点，与旧行为一致。
+ */
+async function callLLM(messages, channel, maxTokens) {
+  const ch = channel || {};
+  const endpoint = parseEndpoint(ch.baseUrl);
+  const raw = await httpsPost(endpoint.host, endpoint.path, {
+    // 模型名只在 llm.js / 渠道链里维护一份：写死在这里的话，下次厂商换 ID 又要改两个地方。
+    model: ch.model || DEFAULT_MODEL,
     messages,
     temperature: 0.7,
     max_tokens: maxTokens || 16000,
-  }, apiKey, LLM_TIMEOUT_MS);
+  }, ch.apiKey, LLM_TIMEOUT_MS);
   const data = JSON.parse(raw);
   const choice = data.choices && data.choices[0];
   const content = choice && choice.message && choice.message.content;
@@ -742,11 +757,11 @@ async function callLLM(messages, apiKey, maxTokens, model) {
   return content;
 }
 
-async function callLLMWithRateLimitRetry(messages, apiKey, maxTokens, label) {
+async function callLLMWithRateLimitRetry(messages, channel, maxTokens, label) {
   const delays = [10000, 20000];
   for (let attempt = 0; attempt <= delays.length; attempt++) {
     try {
-      return await callLLM(messages, apiKey, maxTokens);
+      return await callLLM(messages, channel, maxTokens);
     } catch (error) {
       const rateLimited = /HTTP 429/i.test(error.message || '');
       if (!rateLimited || attempt === delays.length) throw error;
@@ -759,39 +774,39 @@ async function callLLMWithRateLimitRetry(messages, apiKey, maxTokens, label) {
 }
 
 /**
- * 主模型最终失败后的备选模型补救。
+ * 沿渠道链逐个尝试，直到某个渠道成功。
  *
  * 为什么需要：AI 分析是单个大请求（call 1 要产出 5 个板块的嵌套 JSON、max_tokens 16000），
- * 主模型一旦超时或返回空 content，整段就静默回落规则模板——界面看不出差别，
+ * 主渠道一旦超时或返回空 content，整段就静默回落规则模板——界面看不出差别，
  * 但内容质量差一个档。2026-12-21 run #7 的 call 1/2 就是 60s 超时后直接回落。
  *
- * 限流失败同样值得切：限流按模型资源池算，主模型限流时备选往往还能用
+ * 限流失败同样值得切：限流按模型资源池算，主渠道限流时备选往往还能用
  * （实测 deepseek-flash 报 rpm exhausted 时 6.8/6.9 照常可用）。
- * 但备选模型**只试一次、不重试**——它本来就是兜底，再重试只会把请求量翻倍。
+ * 链首带 429 退避重试；备选**只试一次、不重试**——它们本来就是兜底，
+ * 再重试只会把请求量翻倍、加剧限流。
  *
- * 渠道链来自 resolveLLMConfig，与评分路径共用同一份配置，不另起一套。
- * 备选渠道用自己的 apiKey（custom 渠道可能与主渠道不是同一把 key）。
+ * 每个渠道用自己的 apiKey / baseUrl / model，绝不跨渠道复用：
+ * 外部供应商的 key 打不到 SenseNova，SenseNova 的模型名外部也不认。
  */
-async function callLLMWithModelFallback(messages, apiKey, maxTokens, label) {
-  try {
-    return await callLLMWithRateLimitRetry(messages, apiKey, maxTokens, label);
-  } catch (primaryError) {
-    const config = resolveLLMConfig(process.env);
-    // 链首就是刚失败的主模型，从第二个开始试。
-    const backups = (config.channels || []).slice(1).filter(c => c && c.apiKey);
-    if (backups.length === 0) throw primaryError;
-    const errors = [String(primaryError.message || primaryError)];
-    for (const channel of backups) {
-      try {
-        const raw = await callLLM(messages, channel.apiKey, maxTokens, channel.model);
-        console.error(`[llm] ${label} 已切换到备用模型 ${channel.model}`);
-        return raw;
-      } catch (error) {
-        errors.push(`${channel.model}: ${error.message}`);
+async function callLLMWithModelFallback(messages, maxTokens, label) {
+  const chain = resolveAnalysisChannels(process.env);
+  if (chain.length === 0) throw new Error('no LLM channel configured');
+  const errors = [];
+  for (let i = 0; i < chain.length; i++) {
+    const channel = chain[i];
+    try {
+      const raw = i === 0
+        ? await callLLMWithRateLimitRetry(messages, channel, maxTokens, label)
+        : await callLLM(messages, channel, maxTokens);
+      if (i > 0) {
+        console.error(`[llm] ${label} 已切换到备用渠道 ${channel.name}:${channel.model}`);
       }
+      return raw;
+    } catch (error) {
+      errors.push(`${channel.name}:${channel.model}: ${error.message}`);
     }
-    throw new Error(errors.join(' | '));
   }
+  throw new Error(errors.join(' | '));
 }
 
 // Safe JSON extraction: strips markdown fences, finds first { last }, attempts repair on failure
@@ -824,7 +839,7 @@ function extractJSON(raw, fallback) {
   }
 }
 
-async function generateAIAnalysisWithLLM(items, apiKey, macroContext) {
+async function generateAIAnalysisWithLLM(items, macroContext) {
   const topItems = [...items]
     .sort((a, b) => (b.score || 0) - (a.score || 0))
     .slice(0, 20);
@@ -866,7 +881,7 @@ async function generateAIAnalysisWithLLM(items, apiKey, macroContext) {
   // 非 429 的失败不重试，避免白烧配额。
   const runSection = async (messages, maxTokens, label) => {
     try {
-      const raw = await callLLMWithModelFallback(messages, apiKey, maxTokens, label);
+      const raw = await callLLMWithModelFallback(messages, maxTokens, label);
       const parsed = extractJSON(raw, {});
       if (!Object.keys(parsed).length) {
         console.error(`[llm] ${label} returned unparsable JSON; those sections will use rules`);
@@ -880,7 +895,7 @@ async function generateAIAnalysisWithLLM(items, apiKey, macroContext) {
   const retryAlone = async (messages, maxTokens, label) => {
     console.error(`[llm] ${label} 并发下被限流，改为单独重试一次`);
     try {
-      const raw = await callLLMWithModelFallback(messages, apiKey, maxTokens, label);
+      const raw = await callLLMWithModelFallback(messages, maxTokens, label);
       const parsed = extractJSON(raw, {});
       if (!Object.keys(parsed).length) {
         console.error(`[llm] ${label} returned unparsable JSON; those sections will use rules`);
@@ -926,7 +941,6 @@ async function loadAndRefreshMacro(now) {
 }
 
 async function generateAIAnalysisWithFallback(items, eventClusters, cachedAnalysis, macroContext) {
-  const apiKey = process.env.DEEPSEEK_API_KEY;
   const analysisMode = process.env.FINHOT_ANALYSIS_MODE || 'full';
   const ruleBased = generateAIAnalysis(items);
   if (analysisMode === 'cached' && cachedAnalysis && typeof cachedAnalysis === 'object') {
@@ -935,10 +949,13 @@ async function generateAIAnalysisWithFallback(items, eventClusters, cachedAnalys
     const normalized = normalizeAIAnalysis(cachedAnalysis, items, ruleBased, cachedGeneratedBy, eventClusters);
     return { ...normalized, generatedBy: 'cached', sourceGeneratedBy: cachedGeneratedBy };
   }
-  if (apiKey) {
+  // 判据是「渠道链非空」而不是「DEEPSEEK_API_KEY 存在」：AI 分析已支持独立渠道，
+  // 只配 FINHOT_LLM_ANALYSIS_API_KEY 时旧判据会误判成「没配 key」直接走规则。
+  const channels = resolveAnalysisChannels(process.env);
+  if (channels.length > 0) {
     try {
-      console.error('[llm] generating AI analysis with SenseNova API...');
-      const result = await generateAIAnalysisWithLLM(items, apiKey, macroContext);
+      console.error(`[llm] generating AI analysis via ${channels.map(c => `${c.name}:${c.model}`).join(' → ')}...`);
+      const result = await generateAIAnalysisWithLLM(items, macroContext);
       // 两次调用都没拿到可用 JSON 时 result 是 {}，内容其实全部来自规则兜底。
       // 这种情况必须标 rules：否则界面写着「AI 生成」，读者看到的却是关键词模板，
       // 而且从外部完全无法分辨——这是最容易长期潜伏的一类故障。
@@ -953,7 +970,7 @@ async function generateAIAnalysisWithFallback(items, eventClusters, cachedAnalys
       console.error(`[llm] LLM all calls failed: ${e.message}, falling back to rule-based`);
     }
   } else {
-    console.error('[llm] DEEPSEEK_API_KEY not set, using rule-based analysis');
+    console.error('[llm] no LLM channel configured, using rule-based analysis');
   }
   return normalizeAIAnalysis(ruleBased, items, ruleBased, 'rules', eventClusters);
 }
@@ -1619,7 +1636,7 @@ async function main() {
       events: eventState.events.length,
     },
     ai: {
-      keyConfigured: Boolean(process.env.DEEPSEEK_API_KEY),
+      keyConfigured: resolveAnalysisChannels(process.env).length > 0,
       llmConfigured: llmConfig.configured,
       llmActive,
       llmProvider: llmConfig.configured && llmConfig.primary
@@ -1710,7 +1727,7 @@ async function main() {
       ...baseHealthReport,
       historyWriteError: sanitizeError(error),
       ai: {
-        keyConfigured: Boolean(process.env.DEEPSEEK_API_KEY),
+        keyConfigured: resolveAnalysisChannels(process.env).length > 0,
         requestedMode: process.env.FINHOT_ANALYSIS_MODE || 'full',
         generatedBy: output.aiAnalysis.generatedBy || 'unknown',
         sourceGeneratedBy: output.aiAnalysis.sourceGeneratedBy || output.aiAnalysis.generatedBy || 'unknown',
@@ -1725,7 +1742,7 @@ async function main() {
     published: true,
     gateErrors: [],
     ai: {
-      keyConfigured: Boolean(process.env.DEEPSEEK_API_KEY),
+      keyConfigured: resolveAnalysisChannels(process.env).length > 0,
       requestedMode: process.env.FINHOT_ANALYSIS_MODE || 'full',
       generatedBy: output.aiAnalysis.generatedBy || 'unknown',
       sourceGeneratedBy: output.aiAnalysis.sourceGeneratedBy || output.aiAnalysis.generatedBy || 'unknown',

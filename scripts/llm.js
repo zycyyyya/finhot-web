@@ -554,6 +554,49 @@ function createDispatcher(staggerMs) {
   };
 }
 
+/**
+ * 解析 **AI 分析**专用的渠道链。
+ *
+ * 为什么不直接复用 resolveLLMConfig：两条路径的最优渠道不同。
+ * 评分要「240 次小请求不触限流」，最怕 RPM/TPM；AI 分析只要 2 个大请求，
+ * 最怕超时和空 content。2026-12-21 run #8 实测 SenseNova 三个模型资源池同时 429
+ * （评分覆盖率掉到 48/104），而同一时刻 LongCat 12s 就返回合法 JSON——
+ * 评分该用的渠道和分析该用的渠道可以完全不同。
+ *
+ * 因此给 AI 分析一组独立变量，配了就插到链首，不影响评分路径的渠道顺序：
+ *   FINHOT_LLM_ANALYSIS_API_KEY / _BASE_URL / _MODEL
+ * 未配时链退化为 resolveLLMConfig 的结果，行为与引入本函数前完全一致。
+ *
+ * ⚠️ 专用渠道必须给 BASE_URL：缺了 parseEndpoint 会兜底成 SenseNova 主机，
+ * 却带着外部模型名发过去——与 StepFun「key 存在但 baseUrl 为空」是同一个坑。
+ * 这里直接跳过并告警，而不是静默发一个必然失败的请求。
+ */
+function resolveAnalysisChannels(env) {
+  const e = env || process.env;
+  const channels = [];
+  const key = String(e.FINHOT_LLM_ANALYSIS_API_KEY || '').trim();
+  if (key) {
+    const baseUrl = String(e.FINHOT_LLM_ANALYSIS_BASE_URL || '').trim();
+    if (!baseUrl) {
+      if (typeof console !== 'undefined') {
+        console.error('[llm] FINHOT_LLM_ANALYSIS_API_KEY 已配置但缺 FINHOT_LLM_ANALYSIS_BASE_URL，'
+          + '已跳过该渠道（缺 baseUrl 会打到 SenseNova 却带外部模型名，必然失败）');
+      }
+    } else {
+      channels.push({
+        name: 'analysis',
+        apiKey: key,
+        baseUrl,
+        model: String(e.FINHOT_LLM_ANALYSIS_MODEL || '').trim() || DEFAULT_MODEL,
+      });
+    }
+  }
+  for (const c of resolveLLMConfig(e).channels || []) {
+    if (c && c.apiKey) channels.push(c);
+  }
+  return channels;
+}
+
 module.exports = {
   DEFAULT_MODEL,
   SENSENOVA_FALLBACK_MODELS,
@@ -567,6 +610,7 @@ module.exports = {
   extractJSON,
   isRateLimitError,
   parseEndpoint,
+  resolveAnalysisChannels,
   resolveLLMConfig,
   runPool,
 };

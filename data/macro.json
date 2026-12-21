@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-20T17:23:37.910Z",
+  "updatedAt": "2026-12-21T05:28:18.567Z",
   "note": "auto 指标由 scripts/macro.js 每日自动刷新；manual 指标为人工核实值，核实日期见 asOf。",
   "indicators": [
     {
@@ -8,28 +8,28 @@
       "name": "LPR 1年期",
       "value": "3.00%",
       "numericValue": 3,
-      "note": "较10月20日 3.00% 持平",
+      "note": "较11月20日 3.00% 持平",
       "direction": "flat",
-      "asOf": "2026-11-20",
+      "asOf": "2026-12-21",
       "source": "中国货币网",
       "mode": "auto",
       "prevValue": "3.00%",
       "prevNumericValue": 3,
-      "prevAsOf": "2026-10-20"
+      "prevAsOf": "2026-11-20"
     },
     {
       "key": "lpr5y",
       "name": "LPR 5年期以上",
       "value": "3.50%",
       "numericValue": 3.5,
-      "note": "较10月20日 3.50% 持平",
+      "note": "较11月20日 3.50% 持平",
       "direction": "flat",
-      "asOf": "2026-11-20",
+      "asOf": "2026-12-21",
       "source": "中国货币网",
       "mode": "auto",
       "prevValue": "3.50%",
       "prevNumericValue": 3.5,
-      "prevAsOf": "2026-10-20"
+      "prevAsOf": "2026-11-20"
     },
     {
       "key": "cn10y",
@@ -123,10 +123,6 @@
       "prevAsOf": "2026-12-17",
       "series": [
         {
-          "date": "2026-12-10",
-          "value": 6.6722
-        },
-        {
           "date": "2026-12-11",
           "value": 6.6806
         },
@@ -155,16 +151,16 @@
     {
       "key": "gold",
       "name": "现货黄金",
-      "value": "$3,658",
-      "numericValue": 3657.75,
-      "note": "较12月19日 $3,658 持平",
-      "direction": "flat",
-      "asOf": "2026-12-20",
+      "value": "$3,662",
+      "numericValue": 3661.689941,
+      "note": "较12月20日 $3,658 上升",
+      "direction": "up",
+      "asOf": "2026-12-21",
       "source": "gold-api.com",
       "mode": "auto",
       "prevValue": "$3,658",
       "prevNumericValue": 3657.75,
-      "prevAsOf": "2026-12-19"
+      "prevAsOf": "2026-12-20"
     },
     {
       "key": "cngold",

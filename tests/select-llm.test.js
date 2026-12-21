@@ -294,5 +294,76 @@ assert.strictEqual(parseScore('不是json'), null);
   const none = resolveOptions({});
   assert.strictEqual(none.configured, false);
 
+  // === P1 回归：熔断必须按渠道独立计数（2026-12-21 线上事故）===
+  // 事故：整个阶段共用一个 guard，主渠道与备选的 429 混在同一个窗口里，
+  // 累计到阈值就把整段中止——120 条只成功 48 条、72 条被放弃，
+  // 而同一份日志里熔断打开后仍有 4 次切到 6.8 并成功。
+  // 判据：主渠道被打到熔断后，备选渠道仍可用，条目不应被标记为 aborted。
+  const chanItems = [];
+  for (let i = 0; i < 40; i++) {
+    chanItems.push({ id: `c${i}`, title: `标题${i}`, summary: 's', score: 60 });
+  }
+  let primaryHits = 0;
+  let backupHits = 0;
+  const chanLogs = [];
+  const chanResult = await selectWithLLM(chanItems, {
+    apiKey: 'k-primary',
+    model: 'm-primary',
+    channels: [
+      { name: 'sensenova', apiKey: 'k-primary', baseUrl: '', model: 'm-primary' },
+      { name: 'sensenova:backup', apiKey: 'k-primary', baseUrl: '', model: 'm-backup' },
+    ],
+    concurrency: 1,
+    rateLimitThreshold: 3,
+    rateLimitWindow: 10,
+    retryDelays: [1],
+    staggerMs: 0,
+    fetchImpl: async (messages, o) => {
+      if (o.model === 'm-primary') {
+        primaryHits += 1;
+        throw new Error('HTTP 429: resource pool instance rpm exhausted');
+      }
+      backupHits += 1;
+      return '{"attentionScore": 66}';
+    },
+    log: line => chanLogs.push(line),
+  });
+
+  assert.strictEqual(chanResult.abortReason, '',
+    '主渠道熔断但备选可用时，整段不应中止（旧实现会在这里放弃剩余条目）');
+  assert.strictEqual(chanResult.aborted, 0, '不应有条目被标记为未评分');
+  assert.strictEqual(chanResult.results.size, 40,
+    `备选渠道可用时全部条目都应拿到模型分（实际 ${chanResult.results.size}/40）`);
+  assert.ok(backupHits >= 80, `备选渠道应承担全部打分（每条 2 次，实际 ${backupHits} 次）`);
+  assert.ok(primaryHits <= 10,
+    `主渠道熔断后不应再被反复重试（实际 ${primaryHits} 次）`);
+  assert.ok(chanLogs.some(l => l.includes('sensenova:backup')),
+    '日志应标出实际用了哪个备选渠道');
+
+  // 反向：全链都熔断时必须整段收手，不能继续空转。
+  const deadItems = [];
+  for (let i = 0; i < 40; i++) {
+    deadItems.push({ id: `d${i}`, title: `标题${i}`, summary: 's', score: 60 });
+  }
+  let deadCalls = 0;
+  const dead = await selectWithLLM(deadItems, {
+    apiKey: 'k',
+    model: 'm-primary',
+    channels: [
+      { name: 'sensenova', apiKey: 'k', baseUrl: '', model: 'm-primary' },
+      { name: 'sensenova:backup', apiKey: 'k', baseUrl: '', model: 'm-backup' },
+    ],
+    concurrency: 1,
+    rateLimitThreshold: 3,
+    rateLimitWindow: 10,
+    retryDelays: [1],
+    staggerMs: 0,
+    fetchImpl: async () => { deadCalls += 1; throw new Error('HTTP 429: all exhausted'); },
+    log: () => {},
+  });
+  assert.strictEqual(dead.abortReason, 'rate-limited', '全链熔断应判定为限流中止');
+  assert.ok(dead.aborted > 0, '应有条目标记为未评分');
+  assert.ok(deadCalls <= 40, `全链熔断后应快速收手（实际 ${deadCalls} 次请求）`);
+
   console.log('select-llm tests passed');
 })().catch(error => { console.error(error); process.exit(1); });

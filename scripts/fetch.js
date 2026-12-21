@@ -672,7 +672,13 @@ function buildKeywordIndex(items) {
 // Uses SenseNova API when DEEPSEEK_API_KEY is set; falls back to rule-based
 const LLM_API_HOST = 'token.sensenova.cn';
 const LLM_API_PATH = '/v1/chat/completions';
-const LLM_TIMEOUT_MS = 60000;
+// 60s 对 6.9 这类推理模型偏紧：2026-12-21 enrich run #7 的 call 1/2 就在 60s 上
+// 超时失败，整段 AI 分析静默回落规则模板（界面看不出差别）。
+// call 1 要产出 5 个板块的嵌套 JSON、max_tokens 16000，实测需要 70–110s。
+// 可用 FINHOT_LLM_ANALYSIS_TIMEOUT_MS 覆盖。
+const LLM_TIMEOUT_MS = Number(process.env.FINHOT_LLM_ANALYSIS_TIMEOUT_MS) > 0
+  ? Number(process.env.FINHOT_LLM_ANALYSIS_TIMEOUT_MS)
+  : 120000;
 
 function httpsPost(host, path, data, apiKey, timeout) {
   return new Promise((resolve, reject) => {
@@ -715,10 +721,10 @@ function httpsPost(host, path, data, apiKey, timeout) {
   });
 }
 
-async function callLLM(messages, apiKey, maxTokens) {
+async function callLLM(messages, apiKey, maxTokens, model) {
   const raw = await httpsPost(LLM_API_HOST, LLM_API_PATH, {
     // 模型名只在 llm.js 维护一份：写死在这里的话，下次厂商换 ID 又要改两个地方。
-    model: DEFAULT_MODEL,
+    model: model || DEFAULT_MODEL,
     messages,
     temperature: 0.7,
     max_tokens: maxTokens || 16000,
@@ -750,6 +756,42 @@ async function callLLMWithRateLimitRetry(messages, apiKey, maxTokens, label) {
     }
   }
   return '';
+}
+
+/**
+ * 主模型最终失败后的备选模型补救。
+ *
+ * 为什么需要：AI 分析是单个大请求（call 1 要产出 5 个板块的嵌套 JSON、max_tokens 16000），
+ * 主模型一旦超时或返回空 content，整段就静默回落规则模板——界面看不出差别，
+ * 但内容质量差一个档。2026-12-21 run #7 的 call 1/2 就是 60s 超时后直接回落。
+ *
+ * 限流失败同样值得切：限流按模型资源池算，主模型限流时备选往往还能用
+ * （实测 deepseek-flash 报 rpm exhausted 时 6.8/6.9 照常可用）。
+ * 但备选模型**只试一次、不重试**——它本来就是兜底，再重试只会把请求量翻倍。
+ *
+ * 渠道链来自 resolveLLMConfig，与评分路径共用同一份配置，不另起一套。
+ * 备选渠道用自己的 apiKey（custom 渠道可能与主渠道不是同一把 key）。
+ */
+async function callLLMWithModelFallback(messages, apiKey, maxTokens, label) {
+  try {
+    return await callLLMWithRateLimitRetry(messages, apiKey, maxTokens, label);
+  } catch (primaryError) {
+    const config = resolveLLMConfig(process.env);
+    // 链首就是刚失败的主模型，从第二个开始试。
+    const backups = (config.channels || []).slice(1).filter(c => c && c.apiKey);
+    if (backups.length === 0) throw primaryError;
+    const errors = [String(primaryError.message || primaryError)];
+    for (const channel of backups) {
+      try {
+        const raw = await callLLM(messages, channel.apiKey, maxTokens, channel.model);
+        console.error(`[llm] ${label} 已切换到备用模型 ${channel.model}`);
+        return raw;
+      } catch (error) {
+        errors.push(`${channel.model}: ${error.message}`);
+      }
+    }
+    throw new Error(errors.join(' | '));
+  }
 }
 
 // Safe JSON extraction: strips markdown fences, finds first { last }, attempts repair on failure
@@ -824,7 +866,7 @@ async function generateAIAnalysisWithLLM(items, apiKey, macroContext) {
   // 非 429 的失败不重试，避免白烧配额。
   const runSection = async (messages, maxTokens, label) => {
     try {
-      const raw = await callLLMWithRateLimitRetry(messages, apiKey, maxTokens, label);
+      const raw = await callLLMWithModelFallback(messages, apiKey, maxTokens, label);
       const parsed = extractJSON(raw, {});
       if (!Object.keys(parsed).length) {
         console.error(`[llm] ${label} returned unparsable JSON; those sections will use rules`);
@@ -838,7 +880,7 @@ async function generateAIAnalysisWithLLM(items, apiKey, macroContext) {
   const retryAlone = async (messages, maxTokens, label) => {
     console.error(`[llm] ${label} 并发下被限流，改为单独重试一次`);
     try {
-      const raw = await callLLM(messages, apiKey, maxTokens);
+      const raw = await callLLMWithModelFallback(messages, apiKey, maxTokens, label);
       const parsed = extractJSON(raw, {});
       if (!Object.keys(parsed).length) {
         console.error(`[llm] ${label} returned unparsable JSON; those sections will use rules`);

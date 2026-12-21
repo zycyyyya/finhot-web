@@ -6,6 +6,7 @@ const {
   callChat,
   callChatWithRetry,
   coerceScore,
+  createChannelGuards,
   createDispatcher,
   createRateLimitGuard,
   extractJSON,
@@ -62,6 +63,59 @@ for (const outcome of ['429', 'ok', '429', 'ok', '429']) {
 assert.strictEqual(capTest.count429(), 2, `窗口只留最近 3 次（实际 ${capTest.count429()}）`);
 assert.strictEqual(capTest.total, 3, 'total 仍记累计值，不受窗口容量影响');
 assert.strictEqual(capTest.open, false, '窗口容量不足时不应误熔断');
+
+// === createChannelGuards：渠道级独立计数（P1 核心）===
+// 旧实现整个阶段共用一个计数器，主渠道与备选的 429 混在同一个窗口里，
+// 累计到阈值就把整段中止——2026-12-21 run #7 实证 120 条只成功 48 条、
+// 72 条被放弃，而熔断打开后备选渠道仍在成功。
+const chain3 = [
+  { name: 'sensenova', apiKey: 'k' },
+  { name: 'sensenova:deepseek-flash', apiKey: 'k' },
+  { name: 'sensenova:sensenova-6.8-flash', apiKey: 'k' },
+];
+const cg = createChannelGuards(chain3, { threshold: 2, windowSize: 4 });
+assert.strictEqual(cg.size, 3, '每个渠道一个独立计数器');
+assert.strictEqual(cg.allOpen(), false, '初始全链未熔断');
+
+// 把主渠道打到熔断：其它渠道必须不受影响。
+cg.get('sensenova').recordRateLimit();
+cg.get('sensenova').recordRateLimit();
+assert.strictEqual(cg.get('sensenova').open, true, '主渠道达阈值应熔断');
+assert.strictEqual(cg.allOpen(), false, '主渠道熔断≠ 全链熔断，这是 P1 的关键');
+assert.strictEqual(cg.anyOpen(), true);
+assert.deepStrictEqual(cg.openNames(), ['sensenova']);
+
+// 备选渠道的 429 只记在自己头上，不污染主渠道。
+cg.get('sensenova:sensenova-6.8-flash').recordRateLimit();
+assert.strictEqual(cg.get('sensenova').count429(), 2, '备选的 429 不应计入主渠道');
+assert.strictEqual(cg.get('sensenova:sensenova-6.8-flash').open, false, '备选只 1 次 429，未达阈值');
+
+// 备选成功不应冲淡主渠道的 429 计数（与旧 guard 语义一致）。
+cg.get('sensenova:sensenova-6.8-flash').recordSuccess();
+assert.strictEqual(cg.get('sensenova').count429(), 2);
+
+// 全部渠道都熔断才算整段该收手。
+cg.get('sensenova:deepseek-flash').recordRateLimit();
+cg.get('sensenova:deepseek-flash').recordRateLimit();
+cg.get('sensenova:sensenova-6.8-flash').recordRateLimit();
+assert.strictEqual(cg.allOpen(), true, '全链熔断才应整段中止');
+
+// 聚合视图只供日志/错误信息，不代表任何单渠道的真实窗口。
+// 各渠道累计：sensenova 2 + deepseek-flash 2 + 6.8-flash 2 = 6。
+assert.strictEqual(cg.total, 6, '聚合 total = 各渠道累计之和');
+assert.strictEqual(cg.count429(), 6, '聚合 count429 = 各渠道窗口内 429 之和');
+assert.ok(cg.summary().includes('sensenova'), 'summary 应标出渠道名');
+assert.ok(cg.summary().includes('熔断'), 'summary 应标出熔断状态');
+
+// 无名渠道与空链要安全降级，不能凭空造计数器。
+assert.strictEqual(createChannelGuards([], {}), null, '空链返回 null（调用方退回单 guard）');
+assert.strictEqual(createChannelGuards(undefined, {}), null);
+assert.strictEqual(createChannelGuards([{ apiKey: 'k' }], {}), null, '渠道无 name 时不注册');
+// 重名渠道只注册一次，否则同一渠道会有两个计数器互相看不见。
+assert.strictEqual(
+  createChannelGuards([{ name: 'a', apiKey: 'k' }, { name: 'a', apiKey: 'k' }], {}).size,
+  1, '同名渠道只注册一次',
+);
 
 const sliding = createRateLimitGuard({ threshold: 2, windowSize: 2 });
 sliding.recordRateLimit();
@@ -302,6 +356,106 @@ assert.strictEqual(coerceScore('abc'), null);
     error => error.code === 'RATE_LIMIT_OPEN' || /429/.test(error.message),
     '单渠道限流应报限流而非「no channel available」',
   );
+
+  // === P1：渠道级熔断（guards）——链首熔断不等于整段该收手 ===
+  // 旧实现共用单 guard：链首 429 累计到阈值就把整段中止，备选明明可用却不再尝试。
+  const cgChain = [
+    { name: 'sensenova', apiKey: 'k', baseUrl: '', model: 'm-primary' },
+    { name: 'sensenova:backup', apiKey: 'k', baseUrl: '', model: 'm-backup' },
+  ];
+  const cgGuards = createChannelGuards(cgChain, { threshold: 2, windowSize: 4 });
+  // 预先把链首打到熔断，模拟「上一批遗留」。
+  cgGuards.get('sensenova').recordRateLimit();
+  cgGuards.get('sensenova').recordRateLimit();
+  assert.strictEqual(cgGuards.get('sensenova').open, true);
+
+  let cgPrimary = 0;
+  let cgBackup = 0;
+  const cgOk = await callChatWithRetry([{ role: 'user', content: 'x' }], {
+    apiKey: 'k',
+    channels: cgChain,
+    guards: cgGuards,
+    retryDelays: [1, 1],
+    fetchImpl: async (messages, o) => {
+      if (o.model === 'm-primary') { cgPrimary += 1; throw new Error('HTTP 429: primary'); }
+      cgBackup += 1;
+      return 'BACKUP_OK';
+    },
+  }, 'test');
+  assert.strictEqual(cgOk, 'BACKUP_OK', '链首熔断时必须落到备选，而不是整段放弃');
+  assert.strictEqual(cgPrimary, 0, '链首已熔断，不应再发请求');
+  assert.strictEqual(cgBackup, 1, '备选应被调用一次');
+  assert.strictEqual(cgGuards.allOpen(), false, '备选成功时全链不应算熔断');
+
+  // 全链都熔断：必须抛哨兵错误（调用方据此判为限流中止，而非条目失败）。
+  const deadGuards = createChannelGuards(cgChain, { threshold: 1, windowSize: 2 });
+  deadGuards.get('sensenova').recordRateLimit();
+  deadGuards.get('sensenova:backup').recordRateLimit();
+  let deadTouched = 0;
+  await assert.rejects(
+    () => callChatWithRetry([{ role: 'user', content: 'x' }], {
+      apiKey: 'k',
+      channels: cgChain,
+      guards: deadGuards,
+      retryDelays: [1, 1],
+      fetchImpl: async () => { deadTouched += 1; return 'SHOULD_NOT_HAPPEN'; },
+    }, 'test'),
+    error => error.code === 'RATE_LIMIT_OPEN',
+    '全链熔断应抛限流哨兵错误',
+  );
+  assert.strictEqual(deadTouched, 0, '全链熔断时不应再发任何请求');
+
+  // 渠道级计数互不污染：备选的 429 不能把链首一起熔断。
+  const isoGuards = createChannelGuards(cgChain, { threshold: 2, windowSize: 4 });
+  let isoCalls = 0;
+  const iso = await callChatWithRetry([{ role: 'user', content: 'x' }], {
+    apiKey: 'k',
+    channels: cgChain,
+    guards: isoGuards,
+    retryDelays: [1, 1],
+    fetchImpl: async (messages, o) => {
+      isoCalls += 1;
+      if (o.model === 'm-primary') return 'PRIMARY_OK';
+      throw new Error('HTTP 429: backup limited');
+    },
+  }, 'test');
+  assert.strictEqual(iso, 'PRIMARY_OK', '链首可用时不应走备选');
+  assert.strictEqual(isoCalls, 1, '链首成功即返回，不应再试备选');
+  assert.strictEqual(isoGuards.get('sensenova').open, false, '链首没被 429 不应熔断');
+  assert.strictEqual(isoGuards.get('sensenova:backup').count429(), 0, '备选没被调用，不应有计数');
+
+  // guards 路径下备选渠道的 429 也要记到它自己头上（否则坏渠道会一直被反复试）。
+  const recGuards = createChannelGuards(cgChain, { threshold: 5, windowSize: 10 });
+  await callChatWithRetry([{ role: 'user', content: 'x' }], {
+    apiKey: 'k',
+    channels: cgChain,
+    guards: recGuards,
+    retryDelays: [1],
+    fetchImpl: async (messages, o) => {
+      if (o.model === 'm-primary') throw new Error('HTTP 500: primary down');
+      throw new Error('HTTP 429: backup limited');
+    },
+  }, 'test').catch(() => {});
+  assert.strictEqual(recGuards.get('sensenova:backup').count429(), 1,
+    '备选渠道的 429 应记到它自己的计数器上');
+  assert.strictEqual(recGuards.get('sensenova').count429(), 0,
+    '链首的 500 不是限流，不应计入 429');
+
+  // 旧语义（只传 guard）必须保持不变：链首熔断即视为整段熔断，备选仍放行。
+  const oldGuard = createRateLimitGuard({ threshold: 1, windowSize: 1 });
+  oldGuard.recordRateLimit();
+  let oldPrimary = 0;
+  let oldBackup = 0;
+  const oldPath = await callChatWithRetry([{ role: 'user', content: 'x' }], {
+    apiKey: 'k',
+    guard: oldGuard,
+    retryDelays: [1],
+    fetchImpl: async () => { oldPrimary += 1; return 'PRIMARY'; },
+    fallback: { apiKey: 'k2', fetchImpl: async () => { oldBackup += 1; return 'FB'; } },
+  }, 'test');
+  assert.strictEqual(oldPath, 'FB', '旧语义：链首熔断时放行 fallback');
+  assert.strictEqual(oldPrimary, 0);
+  assert.strictEqual(oldBackup, 1);
 
   // === runPool：并发执行且互不影响 ===
   const order = [];

@@ -110,6 +110,53 @@ function createRateLimitGuard(options) {
   };
 }
 
+/**
+ * 渠道级熔断器组：每个渠道一个独立计数器。
+ *
+ * 为什么必须有（2026-12-21 线上实证）：限流是按**模型资源池**算的
+ * ——deepseek-flash 报 rpm exhausted 时 6.8/6.9 照常可用。但旧实现整个阶段
+ * 共用一个 guard，主渠道与备选的 429 混在同一个 30 次窗口里，累计到阈值就
+ * `open = true`，随后 select-llm 把**所有**剩余条目标记为 aborted。
+ *
+ * 实测后果（enrich run #7）：120 条新评只成功 48 条，72 条被放弃；而同一份日志里
+ * 熔断打开后仍有 4 次「已切换到备用渠道 sensenova-6.8-flash（熔断）」并成功。
+ * 即**备选渠道明明还能用，整段却已经收手**——这是计数器口径错配，不是配额不够。
+ *
+ * 独立计数后：某渠道熔断只跳过它自己，其余渠道继续服务；
+ * 只有**全部**渠道都熔断才让整段中止。
+ *
+ * 聚合视图（total / count429 / window）只为兼容 RateLimitOpenError 与日志，
+ * 它们是各渠道之和，不代表任何一个渠道的真实窗口。
+ */
+function createChannelGuards(channels, options) {
+  const guards = new Map();
+  for (const channel of (Array.isArray(channels) ? channels : [])) {
+    if (!channel || !channel.name || guards.has(channel.name)) continue;
+    guards.set(channel.name, createRateLimitGuard(options));
+  }
+  if (guards.size === 0) return null;
+
+  const list = () => [...guards.values()];
+  return {
+    size: guards.size,
+    get(name) { return guards.get(name) || null; },
+    names() { return [...guards.keys()]; },
+    /** 全部渠道都已熔断——只有这时才该让整段中止。 */
+    allOpen() { return list().every(g => g.open); },
+    anyOpen() { return list().some(g => g.open); },
+    openNames() { return [...guards.entries()].filter(([, g]) => g.open).map(([n]) => n); },
+    // === 以下为聚合视图，仅供错误信息与日志 ===
+    get total() { return list().reduce((sum, g) => sum + g.total, 0); },
+    get window() { return list().flatMap(g => g.window); },
+    count429() { return list().reduce((sum, g) => sum + g.count429(), 0); },
+    summary() {
+      return [...guards.entries()]
+        .map(([name, g]) => `${name} ${g.count429()}/${g.window.length}${g.open ? '(熔断)' : ''}`)
+        .join('，');
+    },
+  };
+}
+
 function parseEndpoint(baseUrl) {
   if (!baseUrl) return { host: DEFAULT_HOST, path: DEFAULT_PATH };
   const url = new URL(baseUrl);
@@ -194,86 +241,139 @@ async function callChat(messages, options) {
 }
 
 /**
- * 带 429 重试的 callChat；最终失败且配置了 fallback 时，用 fallback 配置再试一次。
+ * 带 429 重试的 callChat；主渠道最终失败后沿渠道链逐个尝试。
  * fallback: { apiKey, baseUrl?, model? }（通常 = SenseNova 兜底）。
  *
  * options 额外支持：
  * - retryDelays: 退避数组，默认 [8000, 16000]
- * - guard: createRateLimitGuard() 的实例。熔断打开时立刻抛 RateLimitOpenError，
- *   不再 sleep、不再重试——这是把「12 分钟空转」压到「几秒内降级」的关键。
- *   每次成功会调guard.recordSuccess()，每次 429 调 recordRateLimit()。
+ * - guard: createRateLimitGuard() 的实例（**旧语义**，只管链首）。
+ * - guards: createChannelGuards() 的实例（**新语义**，每个渠道一个独立计数器）。
  *
- * 熔断的语义边界（重要）：熔断只针对**主渠道**。fallback 走的是另一家供应商的
- * 独立配额，不共享限流窗口，因此熔断打开时必须放行 fallback —— 否则「主渠道限流」
- * 会退化成「全渠道放弃」，明明有备用额度却不用。
+ * 熔断的语义边界（重要）：熔断只针对**单个渠道**。每家供应商/每个模型资源池的配额
+ * 独立，换到下一个渠道时不能沿用上一个渠道的计数，否则「主渠道限流」会退化成
+ * 「全渠道放弃」——明明备选还有额度却整段收手。
+ *
+ * 为什么要有 guards：实测 SenseNova 的限流按**模型资源池**算（deepseek-flash 报
+ * rpm exhausted 时 6.8/6.9 照常可用），但旧实现整个阶段共用一个 guard，主渠道与
+ * 备选的 429 混在同一个窗口里，累计到阈值就把整段中止。2026-12-21 enrich run #7
+ * 实证：120 条只成功 48 条、72 条被放弃，而同一份日志里熔断打开后仍有 4 次
+ * 「已切换到备用渠道 sensenova-6.8-flash（熔断）」并**成功**——计数器口径错配，
+ * 不是配额不够。
+ *
+ * 两条路径并存：传 guards 走渠道级；只传 guard 时保持旧行为（链首单 guard），
+ * 既有调用方与测试不受影响。
  */
 async function callChatWithRetry(messages, options, label) {
   const opts = options || {};
   const delays = Array.isArray(opts.retryDelays) ? opts.retryDelays : [8000, 16000];
   const guard = opts.guard || null;
+  const guards = opts.guards || null;
   const chain = Array.isArray(opts.channels) && opts.channels.length
     ? opts.channels
     : [opts].concat(opts.fallback ? [opts.fallback] : []);
   const hasFallback = chain.length > 1;
 
   /**
+   * 某个渠道自己的熔断器。
+   * guards 路径按渠道名取；旧路径只有链首有 guard，备选渠道不设防
+   * （备选本就是「主渠道不行时的兜底」，给它挂主渠道的计数会连坐）。
+   */
+  const guardFor = (channel, index) => {
+    if (guards) return (channel && channel.name && guards.get(channel.name)) || null;
+    return index === 0 ? guard : null;
+  };
+
+  /** 全链是否都已熔断——只有这时才该让整段中止。 */
+  const allOpen = () => {
+    if (guards) {
+      const tracked = chain.filter(c => c && c.name && guards.get(c.name));
+      return tracked.length > 0 && guards.allOpen();
+    }
+    return Boolean(guard && guard.open);
+  };
+
+  const openError = () => new RateLimitOpenError(guards || guard);
+
+  /**
    * 沿渠道链逐个尝试，直到某个渠道成功。
-   *
-   * 关键语义：**熔断只针对当前渠道**。每家供应商配额独立，换到下一个渠道时
-   * 必须清掉 guard，否则上一家的限流会把有独立额度的下一家一起误杀。
-   * 已试过的渠道记入 tried，失败原因累积到 errors 里便于排查。
+   * 备选渠道只试一次（不重试）：它们是兜底，各自重试只会把请求量翻倍、加剧限流。
    */
   async function tryChannelChain(primaryError, labelSuffix) {
-    const list = Array.isArray(opts.channels) && opts.channels.length
-      ? opts.channels
-      : [opts].concat(opts.fallback ? [opts.fallback] : []);
     const errors = [];
     if (primaryError) errors.push(String(primaryError.message || primaryError));
+    let skippedByGuard = 0;
+    let attempted = 0;
 
-    for (let i = 0; i < list.length; i++) {
-      const channel = list[i];
+    for (let i = 0; i < chain.length; i++) {
+      const channel = chain[i];
       if (i === 0 && primaryError) {
         // 链首就是当前主渠道，已经在重试循环里试过了，不重复发请求。
         continue;
       }
       if (!channel || !channel.apiKey) continue;
+      const channelGuard = guardFor(channel, i);
+      if (channelGuard && channelGuard.open) {
+        // 该渠道自己已熔断：跳过它，但**别的渠道还能用**，不能因此整段放弃。
+        errors.push(`${channel.name || 'fallback'}: 熔断跳过`);
+        skippedByGuard += 1;
+        continue;
+      }
+      attempted += 1;
       try {
         const r = await callChat(messages, {
-          ...opts, ...channel, channels: undefined, fallback: undefined, guard: undefined,
+          ...opts, ...channel, channels: undefined, fallback: undefined, guard: undefined, guards: undefined,
         });
+        if (channelGuard) channelGuard.recordSuccess();
         if (typeof console !== 'undefined' && label) {
-          console.error(`[llm] ${label} 已切换到备用渠道 ${channel.name}${labelSuffix || ''}`);
+          console.error(`[llm] ${label} 已切换到备用渠道 ${channel.name || 'fallback'}${labelSuffix || ''}`);
         }
         return r;
       } catch (error) {
         // 老式 fallback 对象可能没有 name，标成 fallback 而不是 undefined。
+        if (channelGuard && isRateLimitError(error)) channelGuard.recordRateLimit();
         errors.push(`${channel.name || 'fallback'}: ${error.message}`);
       }
     }
+    // 一个都没试就全被熔断挡掉：这是「整段该收手」的信号，必须抛哨兵错误，
+    // 否则调用方会把它当成条目自身失败（failed）而不是限流中止（aborted）。
+    if (attempted === 0 && skippedByGuard > 0) throw openError();
     throw new Error(errors.join(' | ') || 'no channel available');
   }
 
-  // 入口先看熔断：主渠道已经打满就别再发了。但有备用渠道就直奔fallback，
-  // 不要因为主渠道限流而让整条链路直接失败。
-  if (guard && guard.open) {
-    if (hasFallback) return tryChannelChain(new RateLimitOpenError(guard), '（熔断）');
-    throw new RateLimitOpenError(guard);
+  // 入口先看熔断。
+  // 渠道级：全链都熔断才整段收手；只有链首熔断就直奔备选（备选还有额度）。
+  // 旧语义：链首熔断即视为整段熔断（备选渠道没有自己的计数器）。
+  const primaryGuard = guardFor(chain[0], 0);
+  if (guards) {
+    if (allOpen()) throw openError();
+    if (primaryGuard && primaryGuard.open) return tryChannelChain(openError(), '（熔断）');
+  } else if (primaryGuard && primaryGuard.open) {
+    if (hasFallback) return tryChannelChain(openError(), '（熔断）');
+    throw openError();
   }
+
+  // 链首配置必须显式取 chain[0]，不能直接用 opts：
+  // 只传 channels 不传顶层 model 时，opts.model 是 undefined，callChat 会回落到
+  // DEFAULT_MODEL——主渠道就会打到默认模型而不是链首模型。生产路径靠 resolveOptions
+  // 恰好把 primary.model 填进顶层才没暴露，但那是巧合，不是契约。
+  const primaryOptions = {
+    ...opts, ...chain[0], channels: undefined, fallback: undefined, guard: undefined, guards: undefined,
+  };
 
   for (let attempt = 0; attempt <= delays.length; attempt++) {
     try {
-      const result = await callChat(messages, opts);
-      if (guard) guard.recordSuccess();
+      const result = await callChat(messages, primaryOptions);
+      if (primaryGuard) primaryGuard.recordSuccess();
       return result;
     } catch (error) {
       const rateLimited = isRateLimitError(error);
 
-      if (rateLimited && guard) {
-        guard.recordRateLimit();
+      if (rateLimited && primaryGuard) {
+        primaryGuard.recordRateLimit();
         // 熔断刚被这一条触发：不要睡。有 fallback 就切过去，两者都没有才冒泡。
-        if (guard.open) {
+        if (primaryGuard.open) {
           if (hasFallback) return tryChannelChain(error);
-          throw new RateLimitOpenError(guard);
+          throw openError();
         }
       }
 
@@ -284,8 +384,13 @@ async function callChatWithRetry(messages, options, label) {
       const delay = delays[attempt];
       if (typeof console !== 'undefined') console.error(`[llm] ${label || 'call'} rate limited; retrying in ${delay / 1000}s`);
       await new Promise(resolve => setTimeout(resolve, delay));
-      // sleep 期间别的worker 可能已把熔断打开：让位给 fallback 再决定是否中止。
-      if (guard && guard.open && !hasFallback) throw new RateLimitOpenError(guard);
+      // sleep 期间别的 worker 可能已把链首熔断打开：别再打链首，让位给备选。
+      // 渠道级路径下要区分「链首熔断」与「全链熔断」——后者才该整段收手。
+      if (primaryGuard && primaryGuard.open) {
+        if (guards && !allOpen()) return tryChannelChain(error, '（熔断）');
+        if (!guards && hasFallback) return tryChannelChain(error, '（熔断）');
+        throw openError();
+      }
     }
   }
   return '';
@@ -456,6 +561,7 @@ module.exports = {
   callChat,
   callChatWithRetry,
   coerceScore,
+  createChannelGuards,
   createDispatcher,
   createRateLimitGuard,
   extractJSON,

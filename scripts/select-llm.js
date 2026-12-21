@@ -17,6 +17,7 @@ const {
   RateLimitOpenError,
   callChatWithRetry,
   coerceScore,
+  createChannelGuards,
   createDispatcher,
   createRateLimitGuard,
   extractJSON,
@@ -45,9 +46,11 @@ const DEFAULTS = {
   staggerMs: 300,
   // 独立性来源：同一提示词高温采样两次。
   temperature: 0.8,
-  // 限流熔断：滑动窗口 30 次调用里 429 达到 12 次就中止整个 LLM 阶段。
-  // 免费端点（SenseNova）是 RPM/TPM 限流，240 次请求必然触顶；
-  // 没有熔断时每条各自重试 2 次= 720 次请求，纯 sleep 就12 分钟且零产出。
+  // 限流熔断：滑动窗口 30 次调用里 429 达到 12 次就熔断**该渠道**。
+  // 关键：计数必须**按渠道分开**。SenseNova 的限流按模型资源池算（deepseek-flash 报
+  // rpm exhausted 时 6.8/6.9 照常可用），共用一个计数器会把主渠道与备选的 429
+  // 混在一起，累计到阈值就把整段中止——2026-12-21 run #7 实证：120 条只成功 48 条、
+  // 72 条被放弃，而熔断后仍有 4 次切到 6.8 并成功。详见 llm.createChannelGuards。
   rateLimitThreshold: 12,
   rateLimitWindow: 30,
   // 429 退避（毫秒）。免费端点是 RPM/TPM 配额限流，等8s/16s 并不会让配额回来，
@@ -128,7 +131,9 @@ async function scoreItemTwice(item, template, options) {
     // 给足余量；调用方没指定就用 4000。
     maxTokens: options.maxTokens || 4000,
     fetchImpl: options.fetchImpl,
-    // 阶段共享的熔断器：限流时让整个阶段一起停下，而不是这条继续空转重试。
+    // 渠道级熔断器组：某个渠道熔断只跳过它自己，不连累其它渠道。
+    guards: options.guards,
+    // 旧语义单熔断器（仅当调用方显式传入时生效，兼容既有测试与调用方）。
     guard: options.guard,
     retryDelays: options.retryDelays,
   };
@@ -185,10 +190,27 @@ async function selectWithLLM(items, options) {
   const candidates = pending.slice(0, opts.maxItemsPerRun);
 
   const log = opts.log || (() => {});
-  const guard = opts.guard || createRateLimitGuard({
+  // 渠道级熔断器组：每个渠道独立计数。
+  // 只有「全链都熔断」才该让整段收手——旧实现共用一个 guard，主渠道的 429 会
+  // 把备选渠道一起误杀（2026-12-21 run #7：72 条被放弃，而熔断后 6.8 仍成功 4 次）。
+  // 调用方显式传 guard 时保留旧语义（单计数器），既有测试与调用方不受影响。
+  const channels = Array.isArray(opts.channels) ? opts.channels : [];
+  const guards = opts.guard
+    ? null
+    : createChannelGuards(channels, {
+      threshold: opts.rateLimitThreshold,
+      windowSize: opts.rateLimitWindow,
+    });
+  const guard = opts.guard || (guards ? null : createRateLimitGuard({
     threshold: opts.rateLimitThreshold,
     windowSize: opts.rateLimitWindow,
-  });
+  }));
+  /** 整段是否该收手：渠道级看全链熔断，旧语义看单计数器。 */
+  const circuitOpen = () => (guards ? guards.allOpen() : Boolean(guard && guard.open));
+  /** 熔断统计，用于日志。 */
+  const guardStats = () => (guards
+    ? `${guards.count429()} 次（${guards.summary()}）`
+    : `${guard.count429()}/${guard.window.length}，累计 ${guard.total} 次`);
 
   let failed = 0;
   let aborted = 0;
@@ -199,7 +221,7 @@ async function selectWithLLM(items, options) {
   const waitSlot = createDispatcher(opts.concurrency > 1 ? opts.staggerMs : 0);
 
   const tasks = candidates.map(item => async () => {
-    if (guard.open) {
+    if (circuitOpen()) {
       aborted += 1;
       if (!abortReason) abortReason = 'rate-limited';
       return;
@@ -215,7 +237,7 @@ async function selectWithLLM(items, options) {
     await waitSlot();
     let r;
     try {
-      r = await scoreItemTwice(item, template, { ...opts, guard });
+      r = await scoreItemTwice(item, template, { ...opts, guard, guards });
     } catch (error) {
       // 熔断哨兵错误：整段中止，不算条目自身失败。
       if (error instanceof RateLimitOpenError || error.code === 'RATE_LIMIT_OPEN') {
@@ -231,17 +253,18 @@ async function selectWithLLM(items, options) {
   });
   await runPool(tasks, opts.concurrency);
 
-  if (guard.open && !abortReason) abortReason = 'rate-limited';
+  if (circuitOpen() && !abortReason) abortReason = 'rate-limited';
   const elapsed = Date.now() - startedAt;
   const scored = results.size - reused;
   log(`[llm-select] 预筛 ${preselected.length} 条：复用 ${reused} 条，新评 ${candidates.length} 条`
     + `（成功 ${scored}，失败 ${failed}）`);
   if (abortReason) {
     log(`[llm-select] 提前中止（${abortReason}）：${aborted} 条未评分，回退启发式分`
-      + `｜429 计数 ${guard.count429()}/${guard.window.length}，累计 ${guard.total} 次`
+      + `｜429 计数 ${guardStats()}`
       + `｜耗时 ${(elapsed / 1000).toFixed(1)}s`);
   } else {
-    log(`[llm-select] 耗时 ${(elapsed / 1000).toFixed(1)}s`);
+    log(`[llm-select] 耗时 ${(elapsed / 1000).toFixed(1)}s`
+      + (guards ? `｜429 ${guardStats()}` : ''));
   }
   return {
     results,

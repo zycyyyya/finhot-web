@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-21T21:08:15.164Z",
+  "generatedAt": "2026-12-22T06:39:32.936Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
@@ -9,7 +9,7 @@
       "clusterVersion": 2,
       "title": "全球央行加息节奏分化，2027资产配置转向",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-21T21:08:15.164Z",
+      "lastSeenAt": "2026-12-22T06:39:32.936Z",
       "latestItemPublishedAt": "2026-12-21T11:00:39.000Z",
       "primaryItemId": "news_48bebe6853eb",
       "evidenceItemIds": [
@@ -60,13 +60,10 @@
       "clusterVersion": 2,
       "title": "AI越强，网络安全股越涨？美股网络安全ETF创历史新高",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-21T21:08:15.164Z",
-      "latestItemPublishedAt": "2026-12-21T18:48:05.000Z",
+      "lastSeenAt": "2026-12-22T06:39:32.936Z",
+      "latestItemPublishedAt": "2026-12-22T03:04:46.000Z",
       "primaryItemId": "news_ba3d855d1b99",
       "evidenceItemIds": [
-        "news_5924e8ba287d",
-        "news_65fa39e60940",
-        "news_a2404c8c4355",
         "news_d8d1487c2f07",
         "news_a62bb22cea06",
         "news_e244ac3f3690",
@@ -113,7 +110,10 @@
         "news_77e9753234a1",
         "news_e84d3eb13a97",
         "news_6d35ce0aeefb",
-        "news_ba3d855d1b99"
+        "news_ba3d855d1b99",
+        "news_8c71581ffb18",
+        "news_5f06ab79bd81",
+        "news_6b5ae31a09d6"
       ],
       "status": "developing",
       "summary": "永丰金证券称美股AI产业增长未见顶但股价将分化，看好腾讯及阿里巴巴。",
@@ -122,11 +122,11 @@
     {
       "eventId": "event_296acd2143ce",
       "clusterVersion": 2,
-      "title": "合作十余年也要 “分手” ，年末A股审计机构密集更替",
+      "title": "A股三大股指早盘小幅下跌，科创50跌0.5%，机器人再度拉升，算力硬件下跌，恒科指走低，科网股回落",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-21T21:08:15.164Z",
-      "latestItemPublishedAt": "2026-12-21T12:36:03.000Z",
-      "primaryItemId": "news_0913f43705a8",
+      "lastSeenAt": "2026-12-22T06:39:32.936Z",
+      "latestItemPublishedAt": "2026-12-22T04:28:28.000Z",
+      "primaryItemId": "news_a424669e774f",
       "evidenceItemIds": [
         "news_8ce608438e99",
         "news_15d1f71a9283",
@@ -162,7 +162,9 @@
         "news_f6344ed0b97f",
         "news_cddfb5162889",
         "news_26b8f58be6f7",
-        "news_0913f43705a8"
+        "news_0913f43705a8",
+        "news_a424669e774f",
+        "news_9b3b1157c50a"
       ],
       "status": "developing",
       "summary": "A股三大股指齐涨，网络安全掀涨停潮，生物科技拉升，恒科指涨2%，超4700股上涨。",
@@ -171,11 +173,11 @@
     {
       "eventId": "event_e18d06af4d92",
       "clusterVersion": 2,
-      "title": "港股的年度叙事：旧有逻辑退潮，新的变量浮现",
+      "title": "港股异动 | 曹操出行(02643)午后涨超17% Robotaxi启动阿布扎比封闭道路测试 海外业务进入实地验证",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-21T21:08:15.164Z",
-      "latestItemPublishedAt": "2026-12-21T13:26:51.000Z",
-      "primaryItemId": "news_2aedadd5fc5a",
+      "lastSeenAt": "2026-12-22T06:39:32.936Z",
+      "latestItemPublishedAt": "2026-12-22T06:35:20.000Z",
+      "primaryItemId": "news_f4b66566bd64",
       "evidenceItemIds": [
         "news_563438e6dcf4",
         "news_e660b67e28cc",
@@ -219,35 +221,22 @@
         "news_fb790a48f65c",
         "news_b26bcda0b5d3",
         "news_bab841ff34ab",
-        "news_b6b6e7e95104"
+        "news_b6b6e7e95104",
+        "news_f4b66566bd64",
+        "news_a9693c5205fb",
+        "news_d1b356ee83ad",
+        "news_0bed04fb49d8"
       ],
       "status": "developing",
       "summary": "港股年度叙事生变：旧逻辑退潮，新变量浮现，IPO与板块表现分化",
       "latestProgress": "同日天元医疗涨超110%，医疗医美股走强；芯天下等四家公司开启招股"
     },
     {
-      "eventId": "event_bf554b1591cb",
-      "clusterVersion": 2,
-      "title": "中方：坚决反对美方泛化国家安全 将采取措施保护中企正当权益",
-      "firstSeenAt": "2026-12-21T07:39:57.565Z",
-      "lastSeenAt": "2026-12-21T21:08:15.164Z",
-      "latestItemPublishedAt": "2026-12-21T07:37:25.000Z",
-      "primaryItemId": "news_c7f2aaec6da1",
-      "evidenceItemIds": [
-        "news_9a24d69d294c",
-        "news_202499f581ea",
-        "news_c7f2aaec6da1"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
       "eventId": "event_3b82351aff49",
       "clusterVersion": 2,
       "title": "百傲化学：12月22日停牌，12月23日起实施其他风险警示",
       "firstSeenAt": "2026-12-21T11:49:03.454Z",
-      "lastSeenAt": "2026-12-21T21:08:15.164Z",
+      "lastSeenAt": "2026-12-22T06:39:32.936Z",
       "latestItemPublishedAt": "2026-12-21T10:45:14.000Z",
       "primaryItemId": "news_bf029214235f",
       "evidenceItemIds": [
@@ -263,7 +252,7 @@
       "clusterVersion": 2,
       "title": "硅谷银行倒闭三年后，美国银行业流动性监管改革被曝搁浅",
       "firstSeenAt": "2026-12-15T19:30:45.152Z",
-      "lastSeenAt": "2026-12-21T21:08:15.164Z",
+      "lastSeenAt": "2026-12-22T06:39:32.936Z",
       "latestItemPublishedAt": "2026-12-21T15:38:34.000Z",
       "primaryItemId": "news_d5ae5d2fe218",
       "evidenceItemIds": [
@@ -287,7 +276,7 @@
       "clusterVersion": 2,
       "title": "中信证券再送星星冷链闯关IPO，“轻描淡写”前次撤单旧账？",
       "firstSeenAt": "2026-12-20T04:53:19.362Z",
-      "lastSeenAt": "2026-12-21T21:08:15.164Z",
+      "lastSeenAt": "2026-12-22T06:39:32.936Z",
       "latestItemPublishedAt": "2026-12-21T11:33:48.000Z",
       "primaryItemId": "news_a318c494a2f7",
       "evidenceItemIds": [
@@ -307,7 +296,7 @@
       "clusterVersion": 2,
       "title": "世界正转向“交易型秩序”，挪威主权基金前掌门人建议大幅降低美国敞口",
       "firstSeenAt": "2026-12-21T17:59:28.541Z",
-      "lastSeenAt": "2026-12-21T21:08:15.164Z",
+      "lastSeenAt": "2026-12-22T06:39:32.936Z",
       "latestItemPublishedAt": "2026-12-21T11:52:47.000Z",
       "primaryItemId": "news_6d289800406f",
       "evidenceItemIds": [
@@ -323,7 +312,7 @@
       "clusterVersion": 2,
       "title": "国家发改委：把实施扩大内需战略和就业优先战略摆在突出位置",
       "firstSeenAt": "2026-12-21T17:59:28.541Z",
-      "lastSeenAt": "2026-12-21T21:08:15.164Z",
+      "lastSeenAt": "2026-12-22T06:39:32.936Z",
       "latestItemPublishedAt": "2026-12-21T12:22:10.000Z",
       "primaryItemId": "news_4a650ee990a8",
       "evidenceItemIds": [
@@ -339,7 +328,7 @@
       "clusterVersion": 2,
       "title": "美国CBO上调GDP和通胀预期，料明年Q2加息至4.5%，三年后利率仍高于4%",
       "firstSeenAt": "2026-12-16T15:24:54.845Z",
-      "lastSeenAt": "2026-12-21T21:08:15.164Z",
+      "lastSeenAt": "2026-12-22T06:39:32.936Z",
       "latestItemPublishedAt": "2026-12-21T19:06:04.000Z",
       "primaryItemId": "news_37953fef0822",
       "evidenceItemIds": [
@@ -362,16 +351,150 @@
       "clusterVersion": 2,
       "title": "报道：韩国股市稳定基金已启动，韩股涨超3%",
       "firstSeenAt": "2026-12-21T07:12:05.084Z",
-      "lastSeenAt": "2026-12-21T17:59:28.541Z",
-      "latestItemPublishedAt": "2026-12-21T06:57:44.000Z",
+      "lastSeenAt": "2026-12-22T06:39:32.936Z",
+      "latestItemPublishedAt": "2026-12-22T05:34:58.000Z",
       "primaryItemId": "news_7bcd1c2a6e0c",
       "evidenceItemIds": [
         "news_7bcd1c2a6e0c",
-        "news_ef2847d45fb9"
+        "news_ef2847d45fb9",
+        "news_a869dc4e6e16"
       ],
       "status": "developing",
       "summary": "韩国股市稳定基金启动，韩股涨超3%",
       "latestProgress": "韩方讨论将单一股票杠杆ETF退市"
+    },
+    {
+      "eventId": "event_af14954dba79",
+      "clusterVersion": 2,
+      "title": "美联储边加息边购债，如何影响美元指数",
+      "firstSeenAt": "2026-12-15T19:30:45.152Z",
+      "lastSeenAt": "2026-12-22T06:39:32.936Z",
+      "latestItemPublishedAt": "2026-12-22T01:45:06.000Z",
+      "primaryItemId": "news_41ed481c6974",
+      "evidenceItemIds": [
+        "news_94c0a769282a",
+        "news_d6d23da9c872",
+        "news_3ca1db121ea3",
+        "news_9d0898aac181",
+        "news_56a3c7f2a31a",
+        "news_64dc5e573917",
+        "news_88f61ce158af",
+        "news_be3db164abc2",
+        "news_dbf36da4d8c5",
+        "news_555441ba4b82",
+        "news_7f69fa9fbac1",
+        "news_90a1bce4c959",
+        "news_59b7089996b9",
+        "news_306a5664e378",
+        "news_26e3c29b659a",
+        "news_fd7313f2827f",
+        "news_923abd5afca6",
+        "news_828bd4b39e2f",
+        "news_79ab71072baa",
+        "news_20c4876ac1e6",
+        "news_7c8a6d2248ed",
+        "news_41ed481c6974"
+      ],
+      "status": "developing",
+      "summary": "阿波罗首席经济学家批评美联储加息属政策失误，与威廉姆斯AI推高利率观点形成分歧",
+      "latestProgress": "阿波罗首席经济学家最新表态称，美联储加息是政策失误"
+    },
+    {
+      "eventId": "event_e059d8abd768",
+      "clusterVersion": 2,
+      "title": "【市场动态】从资金涌入到大举撤离 美国比特币现货ETF迈向首个净流出之年",
+      "firstSeenAt": "2026-12-22T06:39:32.936Z",
+      "lastSeenAt": "2026-12-22T06:39:32.936Z",
+      "latestItemPublishedAt": "2026-12-22T01:28:19.000Z",
+      "primaryItemId": "news_bab070fa216e",
+      "evidenceItemIds": [
+        "news_bab070fa216e",
+        "news_d5c891a7825c"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_c31defbc5dd6",
+      "clusterVersion": 2,
+      "title": "商务部新闻发言人就美国会审议通过《2026年出口管制现代化法案》答记者问",
+      "firstSeenAt": "2026-12-22T06:39:32.936Z",
+      "lastSeenAt": "2026-12-22T06:39:32.936Z",
+      "latestItemPublishedAt": "2026-12-22T05:28:35.000Z",
+      "primaryItemId": "news_2e1034341cc4",
+      "evidenceItemIds": [
+        "news_2e1034341cc4",
+        "news_d8646394078c"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_1bc8f834a450",
+      "clusterVersion": 2,
+      "title": "洪灏：流动性决定一切、2027年二季度后半段或迎转机，看好AI不代表看涨半导体 | Alpha峰会",
+      "firstSeenAt": "2026-12-22T06:39:32.936Z",
+      "lastSeenAt": "2026-12-22T06:39:32.936Z",
+      "latestItemPublishedAt": "2026-12-22T05:19:44.000Z",
+      "primaryItemId": "news_adf543d1bc58",
+      "evidenceItemIds": [
+        "news_adf543d1bc58",
+        "news_45fa168dd9b1"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_0c2c4fc8da6a",
+      "clusterVersion": 2,
+      "title": "财联社12月22日电，欧洲央行管委卡扎克斯表示，大部分紧缩措施已经落地，后续政策仍将取决于通胀与经济数据表现。",
+      "firstSeenAt": "2026-12-22T06:39:32.936Z",
+      "lastSeenAt": "2026-12-22T06:39:32.936Z",
+      "latestItemPublishedAt": "2026-12-22T06:37:38.000Z",
+      "primaryItemId": "news_52c276b3ddc6",
+      "evidenceItemIds": [
+        "news_52c276b3ddc6",
+        "news_640a4d99940a"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_adedde307556",
+      "clusterVersion": 2,
+      "title": "12月22日全国农产品批发市场猪肉平均价格为15.32元/公斤 比昨天下降0.4%",
+      "firstSeenAt": "2026-12-22T06:39:32.936Z",
+      "lastSeenAt": "2026-12-22T06:39:32.936Z",
+      "latestItemPublishedAt": "2026-12-22T06:35:52.000Z",
+      "primaryItemId": "news_aed0b5825fb8",
+      "evidenceItemIds": [
+        "news_aed0b5825fb8",
+        "news_753412322cb0"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_bf554b1591cb",
+      "clusterVersion": 2,
+      "title": "中方：坚决反对美方泛化国家安全 将采取措施保护中企正当权益",
+      "firstSeenAt": "2026-12-21T07:39:57.565Z",
+      "lastSeenAt": "2026-12-21T21:08:15.164Z",
+      "latestItemPublishedAt": "2026-12-21T07:37:25.000Z",
+      "primaryItemId": "news_c7f2aaec6da1",
+      "evidenceItemIds": [
+        "news_9a24d69d294c",
+        "news_202499f581ea",
+        "news_c7f2aaec6da1"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
     },
     {
       "eventId": "event_cef048a890cf",
@@ -411,41 +534,6 @@
       "status": "developing",
       "summary": "",
       "latestProgress": ""
-    },
-    {
-      "eventId": "event_af14954dba79",
-      "clusterVersion": 2,
-      "title": "美联储威廉姆斯：AI热潮或将推动利率进一步上升",
-      "firstSeenAt": "2026-12-15T19:30:45.152Z",
-      "lastSeenAt": "2026-12-21T11:49:03.454Z",
-      "latestItemPublishedAt": "2026-12-18T13:17:15.000Z",
-      "primaryItemId": "news_fd7313f2827f",
-      "evidenceItemIds": [
-        "news_94c0a769282a",
-        "news_d6d23da9c872",
-        "news_3ca1db121ea3",
-        "news_9d0898aac181",
-        "news_56a3c7f2a31a",
-        "news_64dc5e573917",
-        "news_88f61ce158af",
-        "news_be3db164abc2",
-        "news_dbf36da4d8c5",
-        "news_555441ba4b82",
-        "news_7f69fa9fbac1",
-        "news_90a1bce4c959",
-        "news_59b7089996b9",
-        "news_306a5664e378",
-        "news_26e3c29b659a",
-        "news_fd7313f2827f",
-        "news_923abd5afca6",
-        "news_828bd4b39e2f",
-        "news_79ab71072baa",
-        "news_20c4876ac1e6",
-        "news_7c8a6d2248ed"
-      ],
-      "status": "developing",
-      "summary": "阿波罗首席经济学家批评美联储加息属政策失误，与威廉姆斯AI推高利率观点形成分歧",
-      "latestProgress": "阿波罗首席经济学家最新表态称，美联储加息是政策失误"
     },
     {
       "eventId": "event_61a2e38e70ac",

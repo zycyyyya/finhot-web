@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-22T11:35:56.919Z",
+  "updatedAt": "2026-12-22T15:58:02.597Z",
   "note": "auto 指标由 scripts/macro.js 每日自动刷新；manual 指标为人工核实值，核实日期见 asOf。",
   "indicators": [
     {
@@ -111,21 +111,17 @@
     {
       "key": "usdcny",
       "name": "美元兑人民币",
-      "value": "6.7042",
-      "numericValue": 6.7042,
-      "note": "较12月18日 6.7038 持平",
-      "direction": "flat",
-      "asOf": "2026-12-21",
+      "value": "6.7065",
+      "numericValue": 6.7065,
+      "note": "较12月21日 6.7042 上升",
+      "direction": "up",
+      "asOf": "2026-12-22",
       "source": "Frankfurter/ECB",
       "mode": "auto",
-      "prevValue": "6.7038",
-      "prevNumericValue": 6.7038,
-      "prevAsOf": "2026-12-18",
+      "prevValue": "6.7042",
+      "prevNumericValue": 6.7042,
+      "prevAsOf": "2026-12-21",
       "series": [
-        {
-          "date": "2026-12-11",
-          "value": 6.6806
-        },
         {
           "date": "2026-12-14",
           "value": 6.692
@@ -149,14 +145,18 @@
         {
           "date": "2026-12-21",
           "value": 6.7042
+        },
+        {
+          "date": "2026-12-22",
+          "value": 6.7065
         }
       ]
     },
     {
       "key": "gold",
       "name": "现货黄金",
-      "value": "$3,589",
-      "numericValue": 3589.300049,
+      "value": "$3,603",
+      "numericValue": 3603.280029,
       "note": "较12月21日 $3,619 下降",
       "direction": "down",
       "asOf": "2026-12-22",

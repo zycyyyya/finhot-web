@@ -1,22 +1,18 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-22T11:35:56.919Z",
+  "generatedAt": "2026-12-22T15:58:02.597Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
     {
       "eventId": "event_b08feee93501",
       "clusterVersion": 2,
-      "title": "AI越强，网络安全股越涨？美股网络安全ETF创历史新高",
+      "title": "美股异动 | 入指行情退潮 Anthropic(ANT.US)跌近5% 连续第二个交易日下挫",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-22T11:35:56.919Z",
-      "latestItemPublishedAt": "2026-12-22T09:12:44.000Z",
-      "primaryItemId": "news_ba3d855d1b99",
+      "lastSeenAt": "2026-12-22T15:58:02.597Z",
+      "latestItemPublishedAt": "2026-12-22T14:33:39.000Z",
+      "primaryItemId": "news_53cc5067f743",
       "evidenceItemIds": [
-        "news_2584b992fe93",
-        "news_f1f107636192",
-        "news_e991d1ce879a",
-        "news_94064aef5569",
         "news_f35375a0f1a1",
         "news_c47139657451",
         "news_5bf5a1981c33",
@@ -62,7 +58,11 @@
         "news_6b5ae31a09d6",
         "news_f68de7838bab",
         "news_72696eb42023",
-        "news_54a182445688"
+        "news_54a182445688",
+        "news_53cc5067f743",
+        "news_89fb4f0bbbe2",
+        "news_a2d13b952e56",
+        "news_8ea4addc835a"
       ],
       "status": "developing",
       "summary": "AI推动网络安全需求升温，美股网络安全ETF创历史新高",
@@ -71,11 +71,11 @@
     {
       "eventId": "event_296acd2143ce",
       "clusterVersion": 2,
-      "title": "消费领涨A股，谁在买？",
+      "title": "30家公司冲刺年末A股分红窗口，60多亿元“现金红包”将到账",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-22T11:35:56.919Z",
-      "latestItemPublishedAt": "2026-12-22T10:15:50.000Z",
-      "primaryItemId": "news_5c858d49c41c",
+      "lastSeenAt": "2026-12-22T15:58:02.597Z",
+      "latestItemPublishedAt": "2026-12-22T15:46:16.000Z",
+      "primaryItemId": "news_8dcb59ea5cb4",
       "evidenceItemIds": [
         "news_8ce608438e99",
         "news_15d1f71a9283",
@@ -115,7 +115,11 @@
         "news_a424669e774f",
         "news_9b3b1157c50a",
         "news_5c858d49c41c",
-        "news_f23845a4ef61"
+        "news_f23845a4ef61",
+        "news_8dcb59ea5cb4",
+        "news_d0adb863d43f",
+        "news_0e28e9a7f6fd",
+        "news_197da7947100"
       ],
       "status": "developing",
       "summary": "A股三大股指早盘小幅下跌，科创50跌0.5%，机器人拉升，算力硬件与科网股回落",
@@ -126,7 +130,7 @@
       "clusterVersion": 2,
       "title": "港股异动 | 曹操出行(02643)午后涨超17% Robotaxi启动阿布扎比封闭道路测试 海外业务进入实地验证",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-22T11:35:56.919Z",
+      "lastSeenAt": "2026-12-22T15:58:02.597Z",
       "latestItemPublishedAt": "2026-12-22T09:06:48.000Z",
       "primaryItemId": "news_f4b66566bd64",
       "evidenceItemIds": [
@@ -189,7 +193,7 @@
       "clusterVersion": 2,
       "title": "7%利率冰封美国楼市：美国地产市场已摇摇欲坠？",
       "firstSeenAt": "2026-12-16T15:24:54.845Z",
-      "lastSeenAt": "2026-12-22T11:35:56.919Z",
+      "lastSeenAt": "2026-12-22T15:58:02.597Z",
       "latestItemPublishedAt": "2026-12-22T08:58:11.000Z",
       "primaryItemId": "news_1f0380d956d4",
       "evidenceItemIds": [
@@ -210,11 +214,11 @@
     {
       "eventId": "event_1a4a0c6c2942",
       "clusterVersion": 2,
-      "title": "报道：韩国股市稳定基金已启动，韩股涨超3%",
+      "title": "半年就退市？韩国单只股票杠杆ETF日交易额较高峰下跌98%",
       "firstSeenAt": "2026-12-21T07:12:05.084Z",
-      "lastSeenAt": "2026-12-22T11:35:56.919Z",
-      "latestItemPublishedAt": "2026-12-22T05:34:58.000Z",
-      "primaryItemId": "news_7bcd1c2a6e0c",
+      "lastSeenAt": "2026-12-22T15:58:02.597Z",
+      "latestItemPublishedAt": "2026-12-22T09:11:14.000Z",
+      "primaryItemId": "news_ba70ef403847",
       "evidenceItemIds": [
         "news_7bcd1c2a6e0c",
         "news_ef2847d45fb9",
@@ -228,11 +232,11 @@
     {
       "eventId": "event_af14954dba79",
       "clusterVersion": 2,
-      "title": "美联储边加息边购债，如何影响美元指数",
+      "title": "野村2027推演：美联储春季停手则AI行情续命，若加息拖到夏天，信用危机恐年内降临",
       "firstSeenAt": "2026-12-15T19:30:45.152Z",
-      "lastSeenAt": "2026-12-22T11:35:56.919Z",
-      "latestItemPublishedAt": "2026-12-22T10:36:51.000Z",
-      "primaryItemId": "news_41ed481c6974",
+      "lastSeenAt": "2026-12-22T15:58:02.597Z",
+      "latestItemPublishedAt": "2026-12-22T11:18:10.000Z",
+      "primaryItemId": "news_784f590fb353",
       "evidenceItemIds": [
         "news_94c0a769282a",
         "news_d6d23da9c872",
@@ -257,66 +261,19 @@
         "news_7c8a6d2248ed",
         "news_41ed481c6974",
         "news_dd19b9d4df7f",
-        "news_a2cb58a8514c"
+        "news_a2cb58a8514c",
+        "news_784f590fb353"
       ],
       "status": "developing",
       "summary": "美联储一边加息一边购债，市场关注其对美元指数的影响",
       "latestProgress": "富兰克林邓普顿预计2027年一季度末前美联储至少加息两次"
     },
     {
-      "eventId": "event_e059d8abd768",
-      "clusterVersion": 2,
-      "title": "【市场动态】从资金涌入到大举撤离 美国比特币现货ETF迈向首个净流出之年",
-      "firstSeenAt": "2026-12-22T06:39:32.936Z",
-      "lastSeenAt": "2026-12-22T11:35:56.919Z",
-      "latestItemPublishedAt": "2026-12-22T01:28:19.000Z",
-      "primaryItemId": "news_bab070fa216e",
-      "evidenceItemIds": [
-        "news_bab070fa216e",
-        "news_d5c891a7825c"
-      ],
-      "status": "developing",
-      "summary": "美国比特币现货ETF从资金涌入转向大举撤离，迈向首个净流出之年",
-      "latestProgress": "12月22日报道称，美国比特币现货ETF迈向首个净流出之年"
-    },
-    {
-      "eventId": "event_c31defbc5dd6",
-      "clusterVersion": 2,
-      "title": "商务部新闻发言人就美国会审议通过《2026年出口管制现代化法案》答记者问",
-      "firstSeenAt": "2026-12-22T06:39:32.936Z",
-      "lastSeenAt": "2026-12-22T11:35:56.919Z",
-      "latestItemPublishedAt": "2026-12-22T05:28:35.000Z",
-      "primaryItemId": "news_2e1034341cc4",
-      "evidenceItemIds": [
-        "news_2e1034341cc4",
-        "news_d8646394078c"
-      ],
-      "status": "developing",
-      "summary": "美国会审议通过《2026年出口管制现代化法案》，商务部新闻发言人就此答记者问。",
-      "latestProgress": "截至12月22日，商务部已就该法案通过作出回应。"
-    },
-    {
-      "eventId": "event_1bc8f834a450",
-      "clusterVersion": 2,
-      "title": "洪灏：流动性决定一切、2027年二季度后半段或迎转机，看好AI不代表看涨半导体 | Alpha峰会",
-      "firstSeenAt": "2026-12-22T06:39:32.936Z",
-      "lastSeenAt": "2026-12-22T11:35:56.919Z",
-      "latestItemPublishedAt": "2026-12-22T05:19:44.000Z",
-      "primaryItemId": "news_adf543d1bc58",
-      "evidenceItemIds": [
-        "news_adf543d1bc58",
-        "news_45fa168dd9b1"
-      ],
-      "status": "developing",
-      "summary": "洪灏称流动性决定一切，2027年二季度后半段或迎转机",
-      "latestProgress": "洪灏看好AI但不代表看涨半导体，强调流动性决定一切"
-    },
-    {
       "eventId": "event_0c2c4fc8da6a",
       "clusterVersion": 2,
       "title": "财联社12月22日电，欧洲央行管委卡扎克斯表示，大部分紧缩措施已经落地，后续政策仍将取决于通胀与经济数据表现。",
       "firstSeenAt": "2026-12-22T06:39:32.936Z",
-      "lastSeenAt": "2026-12-22T11:35:56.919Z",
+      "lastSeenAt": "2026-12-22T15:58:02.597Z",
       "latestItemPublishedAt": "2026-12-22T06:37:38.000Z",
       "primaryItemId": "news_52c276b3ddc6",
       "evidenceItemIds": [
@@ -332,7 +289,7 @@
       "clusterVersion": 2,
       "title": "12月22日全国农产品批发市场猪肉平均价格为15.32元/公斤 比昨天下降0.4%",
       "firstSeenAt": "2026-12-22T06:39:32.936Z",
-      "lastSeenAt": "2026-12-22T11:35:56.919Z",
+      "lastSeenAt": "2026-12-22T15:58:02.597Z",
       "latestItemPublishedAt": "2026-12-22T06:35:52.000Z",
       "primaryItemId": "news_aed0b5825fb8",
       "evidenceItemIds": [
@@ -348,7 +305,7 @@
       "clusterVersion": 2,
       "title": "一波未平一波又起！三宗违规落袋，华龙证券接到央行罚单",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-22T11:35:56.919Z",
+      "lastSeenAt": "2026-12-22T15:58:02.597Z",
       "latestItemPublishedAt": "2026-12-22T10:49:35.000Z",
       "primaryItemId": "news_6d4b126b60ee",
       "evidenceItemIds": [
@@ -401,7 +358,7 @@
       "clusterVersion": 2,
       "title": "不到半年估值增长近四成！德国无人机制造商Quantum Systems估值升至110亿美元",
       "firstSeenAt": "2026-12-22T11:35:56.919Z",
-      "lastSeenAt": "2026-12-22T11:35:56.919Z",
+      "lastSeenAt": "2026-12-22T15:58:02.597Z",
       "latestItemPublishedAt": "2026-12-22T11:31:56.000Z",
       "primaryItemId": "news_42733eef485b",
       "evidenceItemIds": [
@@ -411,6 +368,54 @@
       "status": "developing",
       "summary": "",
       "latestProgress": ""
+    },
+    {
+      "eventId": "event_e059d8abd768",
+      "clusterVersion": 2,
+      "title": "【市场动态】从资金涌入到大举撤离 美国比特币现货ETF迈向首个净流出之年",
+      "firstSeenAt": "2026-12-22T06:39:32.936Z",
+      "lastSeenAt": "2026-12-22T11:35:56.919Z",
+      "latestItemPublishedAt": "2026-12-22T01:28:19.000Z",
+      "primaryItemId": "news_bab070fa216e",
+      "evidenceItemIds": [
+        "news_bab070fa216e",
+        "news_d5c891a7825c"
+      ],
+      "status": "developing",
+      "summary": "美国比特币现货ETF从资金涌入转向大举撤离，迈向首个净流出之年",
+      "latestProgress": "12月22日报道称，美国比特币现货ETF迈向首个净流出之年"
+    },
+    {
+      "eventId": "event_c31defbc5dd6",
+      "clusterVersion": 2,
+      "title": "商务部新闻发言人就美国会审议通过《2026年出口管制现代化法案》答记者问",
+      "firstSeenAt": "2026-12-22T06:39:32.936Z",
+      "lastSeenAt": "2026-12-22T11:35:56.919Z",
+      "latestItemPublishedAt": "2026-12-22T05:28:35.000Z",
+      "primaryItemId": "news_2e1034341cc4",
+      "evidenceItemIds": [
+        "news_2e1034341cc4",
+        "news_d8646394078c"
+      ],
+      "status": "developing",
+      "summary": "美国会审议通过《2026年出口管制现代化法案》，商务部新闻发言人就此答记者问。",
+      "latestProgress": "截至12月22日，商务部已就该法案通过作出回应。"
+    },
+    {
+      "eventId": "event_1bc8f834a450",
+      "clusterVersion": 2,
+      "title": "洪灏：流动性决定一切、2027年二季度后半段或迎转机，看好AI不代表看涨半导体 | Alpha峰会",
+      "firstSeenAt": "2026-12-22T06:39:32.936Z",
+      "lastSeenAt": "2026-12-22T11:35:56.919Z",
+      "latestItemPublishedAt": "2026-12-22T05:19:44.000Z",
+      "primaryItemId": "news_adf543d1bc58",
+      "evidenceItemIds": [
+        "news_adf543d1bc58",
+        "news_45fa168dd9b1"
+      ],
+      "status": "developing",
+      "summary": "洪灏称流动性决定一切，2027年二季度后半段或迎转机",
+      "latestProgress": "洪灏看好AI但不代表看涨半导体，强调流动性决定一切"
     },
     {
       "eventId": "event_e4d32cc9e77c",

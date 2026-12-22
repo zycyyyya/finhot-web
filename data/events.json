@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-22T15:58:02.597Z",
+  "generatedAt": "2026-12-22T19:25:14.841Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
@@ -9,11 +9,10 @@
       "clusterVersion": 2,
       "title": "美股异动 | 入指行情退潮 Anthropic(ANT.US)跌近5% 连续第二个交易日下挫",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-22T15:58:02.597Z",
+      "lastSeenAt": "2026-12-22T19:25:14.841Z",
       "latestItemPublishedAt": "2026-12-22T14:33:39.000Z",
       "primaryItemId": "news_53cc5067f743",
       "evidenceItemIds": [
-        "news_f35375a0f1a1",
         "news_c47139657451",
         "news_5bf5a1981c33",
         "news_42d49976679e",
@@ -62,7 +61,8 @@
         "news_53cc5067f743",
         "news_89fb4f0bbbe2",
         "news_a2d13b952e56",
-        "news_8ea4addc835a"
+        "news_8ea4addc835a",
+        "news_2871d6c62d4b"
       ],
       "status": "developing",
       "summary": "AI推动网络安全需求升温，美股网络安全ETF创历史新高",
@@ -73,7 +73,7 @@
       "clusterVersion": 2,
       "title": "30家公司冲刺年末A股分红窗口，60多亿元“现金红包”将到账",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-22T15:58:02.597Z",
+      "lastSeenAt": "2026-12-22T19:25:14.841Z",
       "latestItemPublishedAt": "2026-12-22T15:46:16.000Z",
       "primaryItemId": "news_8dcb59ea5cb4",
       "evidenceItemIds": [
@@ -130,8 +130,8 @@
       "clusterVersion": 2,
       "title": "港股异动 | 曹操出行(02643)午后涨超17% Robotaxi启动阿布扎比封闭道路测试 海外业务进入实地验证",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-22T15:58:02.597Z",
-      "latestItemPublishedAt": "2026-12-22T09:06:48.000Z",
+      "lastSeenAt": "2026-12-22T19:25:14.841Z",
+      "latestItemPublishedAt": "2026-12-22T13:09:24.000Z",
       "primaryItemId": "news_f4b66566bd64",
       "evidenceItemIds": [
         "news_563438e6dcf4",
@@ -182,7 +182,8 @@
         "news_d1b356ee83ad",
         "news_0bed04fb49d8",
         "news_e5bcaf7eb598",
-        "news_d0ae64edbd0a"
+        "news_d0ae64edbd0a",
+        "news_7535e24f538f"
       ],
       "status": "developing",
       "summary": "港股叙事切换：AI硬件退潮，Robotaxi、重卡等新变量浮现",
@@ -191,11 +192,11 @@
     {
       "eventId": "event_2cf05b913cd5",
       "clusterVersion": 2,
-      "title": "7%利率冰封美国楼市：美国地产市场已摇摇欲坠？",
+      "title": "美国12月消费者信心超预期大跌，超2/3受访者预计未来一年利率继续走高",
       "firstSeenAt": "2026-12-16T15:24:54.845Z",
-      "lastSeenAt": "2026-12-22T15:58:02.597Z",
-      "latestItemPublishedAt": "2026-12-22T08:58:11.000Z",
-      "primaryItemId": "news_1f0380d956d4",
+      "lastSeenAt": "2026-12-22T19:25:14.841Z",
+      "latestItemPublishedAt": "2026-12-22T18:45:57.000Z",
+      "primaryItemId": "news_e1abef999f26",
       "evidenceItemIds": [
         "news_1f0380d956d4",
         "news_79b6023a56da",
@@ -205,7 +206,8 @@
         "news_37953fef0822",
         "news_b67cbafa31e7",
         "news_13668afd5832",
-        "news_458d9e63835a"
+        "news_458d9e63835a",
+        "news_e1abef999f26"
       ],
       "status": "developing",
       "summary": "杰富瑞裁减美国利率与机构债券交易部门人员，涉及相关交易团队岗位调整。",
@@ -216,7 +218,7 @@
       "clusterVersion": 2,
       "title": "半年就退市？韩国单只股票杠杆ETF日交易额较高峰下跌98%",
       "firstSeenAt": "2026-12-21T07:12:05.084Z",
-      "lastSeenAt": "2026-12-22T15:58:02.597Z",
+      "lastSeenAt": "2026-12-22T19:25:14.841Z",
       "latestItemPublishedAt": "2026-12-22T09:11:14.000Z",
       "primaryItemId": "news_ba70ef403847",
       "evidenceItemIds": [
@@ -234,7 +236,7 @@
       "clusterVersion": 2,
       "title": "野村2027推演：美联储春季停手则AI行情续命，若加息拖到夏天，信用危机恐年内降临",
       "firstSeenAt": "2026-12-15T19:30:45.152Z",
-      "lastSeenAt": "2026-12-22T15:58:02.597Z",
+      "lastSeenAt": "2026-12-22T19:25:14.841Z",
       "latestItemPublishedAt": "2026-12-22T11:18:10.000Z",
       "primaryItemId": "news_784f590fb353",
       "evidenceItemIds": [
@@ -269,43 +271,11 @@
       "latestProgress": "富兰克林邓普顿预计2027年一季度末前美联储至少加息两次"
     },
     {
-      "eventId": "event_0c2c4fc8da6a",
-      "clusterVersion": 2,
-      "title": "财联社12月22日电，欧洲央行管委卡扎克斯表示，大部分紧缩措施已经落地，后续政策仍将取决于通胀与经济数据表现。",
-      "firstSeenAt": "2026-12-22T06:39:32.936Z",
-      "lastSeenAt": "2026-12-22T15:58:02.597Z",
-      "latestItemPublishedAt": "2026-12-22T06:37:38.000Z",
-      "primaryItemId": "news_52c276b3ddc6",
-      "evidenceItemIds": [
-        "news_52c276b3ddc6",
-        "news_640a4d99940a"
-      ],
-      "status": "developing",
-      "summary": "卡扎克斯称大部分紧缩已落地，后续政策取决于通胀与经济数据，未来或需进一步加息。",
-      "latestProgress": "卡扎克斯称未来可能需要进一步加息，政策仍取决于通胀与经济数据。"
-    },
-    {
-      "eventId": "event_adedde307556",
-      "clusterVersion": 2,
-      "title": "12月22日全国农产品批发市场猪肉平均价格为15.32元/公斤 比昨天下降0.4%",
-      "firstSeenAt": "2026-12-22T06:39:32.936Z",
-      "lastSeenAt": "2026-12-22T15:58:02.597Z",
-      "latestItemPublishedAt": "2026-12-22T06:35:52.000Z",
-      "primaryItemId": "news_aed0b5825fb8",
-      "evidenceItemIds": [
-        "news_aed0b5825fb8",
-        "news_753412322cb0"
-      ],
-      "status": "developing",
-      "summary": "12月22日全国农产品批发市场猪肉均价15.32元/公斤，环比下降0.4%",
-      "latestProgress": "12月22日猪肉批发均价15.32元/公斤，较前一日下降0.4%"
-    },
-    {
       "eventId": "event_5dfc6f5d2bdd",
       "clusterVersion": 2,
       "title": "一波未平一波又起！三宗违规落袋，华龙证券接到央行罚单",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-22T15:58:02.597Z",
+      "lastSeenAt": "2026-12-22T19:25:14.841Z",
       "latestItemPublishedAt": "2026-12-22T10:49:35.000Z",
       "primaryItemId": "news_6d4b126b60ee",
       "evidenceItemIds": [
@@ -358,7 +328,7 @@
       "clusterVersion": 2,
       "title": "不到半年估值增长近四成！德国无人机制造商Quantum Systems估值升至110亿美元",
       "firstSeenAt": "2026-12-22T11:35:56.919Z",
-      "lastSeenAt": "2026-12-22T15:58:02.597Z",
+      "lastSeenAt": "2026-12-22T19:25:14.841Z",
       "latestItemPublishedAt": "2026-12-22T11:31:56.000Z",
       "primaryItemId": "news_42733eef485b",
       "evidenceItemIds": [
@@ -368,6 +338,111 @@
       "status": "developing",
       "summary": "",
       "latestProgress": ""
+    },
+    {
+      "eventId": "event_e4d32cc9e77c",
+      "clusterVersion": 2,
+      "title": "硅谷银行倒闭三年后，美国银行业流动性监管改革被曝搁浅",
+      "firstSeenAt": "2026-12-15T19:30:45.152Z",
+      "lastSeenAt": "2026-12-22T19:25:14.841Z",
+      "latestItemPublishedAt": "2026-12-22T17:46:55.000Z",
+      "primaryItemId": "news_d5ae5d2fe218",
+      "evidenceItemIds": [
+        "news_92dad7bdf2ad",
+        "news_c35bdf09d4d3",
+        "news_a13327f0de97",
+        "news_26586e11ef30",
+        "news_8496edddd65f",
+        "news_62c2bc7da5e3",
+        "news_9b657b45f97b",
+        "news_a80aef056ae1",
+        "news_d5ae5d2fe218",
+        "news_c4d76376790c",
+        "news_a7d7794f5d45"
+      ],
+      "status": "developing",
+      "summary": "硅谷银行倒闭三年后，美国银行业流动性监管改革被曝搁浅",
+      "latestProgress": "截至2026年12月，该改革仍被曝搁浅，未见推进"
+    },
+    {
+      "eventId": "event_c2d27fa65716",
+      "clusterVersion": 2,
+      "title": "财联社12月23日电，恒指期货夜盘收涨0.44%，报22286点，高水155点。",
+      "firstSeenAt": "2026-12-22T19:25:14.841Z",
+      "lastSeenAt": "2026-12-22T19:25:14.841Z",
+      "latestItemPublishedAt": "2026-12-22T19:01:08.000Z",
+      "primaryItemId": "news_7a10451ced27",
+      "evidenceItemIds": [
+        "news_7a10451ced27",
+        "news_695d2ce61542"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_5673b225e162",
+      "clusterVersion": 2,
+      "title": "财联社12月23日电，上期所原油期货夜盘收涨2.96%，报598元/桶。沪金主力合约收跌0.83%，报778元/克，沪银",
+      "firstSeenAt": "2026-12-22T19:25:14.841Z",
+      "lastSeenAt": "2026-12-22T19:25:14.841Z",
+      "latestItemPublishedAt": "2026-12-22T18:31:53.000Z",
+      "primaryItemId": "news_253f3d264c7e",
+      "evidenceItemIds": [
+        "news_253f3d264c7e",
+        "news_aa7f78823435"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_ab2541363e99",
+      "clusterVersion": 2,
+      "title": "财联社12月23日电，美联储周二隔夜逆回购协议（RRP）使用规模为2.62亿美元。",
+      "firstSeenAt": "2026-12-22T19:25:14.841Z",
+      "lastSeenAt": "2026-12-22T19:25:14.841Z",
+      "latestItemPublishedAt": "2026-12-22T18:16:53.000Z",
+      "primaryItemId": "news_780597e6e26f",
+      "evidenceItemIds": [
+        "news_780597e6e26f",
+        "news_8405e62ae373"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_0c2c4fc8da6a",
+      "clusterVersion": 2,
+      "title": "财联社12月22日电，欧洲央行管委卡扎克斯表示，大部分紧缩措施已经落地，后续政策仍将取决于通胀与经济数据表现。",
+      "firstSeenAt": "2026-12-22T06:39:32.936Z",
+      "lastSeenAt": "2026-12-22T15:58:02.597Z",
+      "latestItemPublishedAt": "2026-12-22T06:37:38.000Z",
+      "primaryItemId": "news_52c276b3ddc6",
+      "evidenceItemIds": [
+        "news_52c276b3ddc6",
+        "news_640a4d99940a"
+      ],
+      "status": "developing",
+      "summary": "卡扎克斯称大部分紧缩已落地，后续政策取决于通胀与经济数据，未来或需进一步加息。",
+      "latestProgress": "卡扎克斯称未来可能需要进一步加息，政策仍取决于通胀与经济数据。"
+    },
+    {
+      "eventId": "event_adedde307556",
+      "clusterVersion": 2,
+      "title": "12月22日全国农产品批发市场猪肉平均价格为15.32元/公斤 比昨天下降0.4%",
+      "firstSeenAt": "2026-12-22T06:39:32.936Z",
+      "lastSeenAt": "2026-12-22T15:58:02.597Z",
+      "latestItemPublishedAt": "2026-12-22T06:35:52.000Z",
+      "primaryItemId": "news_aed0b5825fb8",
+      "evidenceItemIds": [
+        "news_aed0b5825fb8",
+        "news_753412322cb0"
+      ],
+      "status": "developing",
+      "summary": "12月22日全国农产品批发市场猪肉均价15.32元/公斤，环比下降0.4%",
+      "latestProgress": "12月22日猪肉批发均价15.32元/公斤，较前一日下降0.4%"
     },
     {
       "eventId": "event_e059d8abd768",
@@ -416,30 +491,6 @@
       "status": "developing",
       "summary": "洪灏称流动性决定一切，2027年二季度后半段或迎转机",
       "latestProgress": "洪灏看好AI但不代表看涨半导体，强调流动性决定一切"
-    },
-    {
-      "eventId": "event_e4d32cc9e77c",
-      "clusterVersion": 2,
-      "title": "硅谷银行倒闭三年后，美国银行业流动性监管改革被曝搁浅",
-      "firstSeenAt": "2026-12-15T19:30:45.152Z",
-      "lastSeenAt": "2026-12-22T07:07:50.949Z",
-      "latestItemPublishedAt": "2026-12-21T15:38:34.000Z",
-      "primaryItemId": "news_d5ae5d2fe218",
-      "evidenceItemIds": [
-        "news_92dad7bdf2ad",
-        "news_c35bdf09d4d3",
-        "news_a13327f0de97",
-        "news_26586e11ef30",
-        "news_8496edddd65f",
-        "news_62c2bc7da5e3",
-        "news_9b657b45f97b",
-        "news_a80aef056ae1",
-        "news_d5ae5d2fe218",
-        "news_c4d76376790c"
-      ],
-      "status": "developing",
-      "summary": "硅谷银行倒闭三年后，美国银行业流动性监管改革被曝搁浅",
-      "latestProgress": "截至2026年12月，该改革仍被曝搁浅，未见推进"
     },
     {
       "eventId": "event_d5d607043a03",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-22T07:07:50.949Z",
+  "generatedAt": "2026-12-22T11:35:56.919Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
@@ -9,12 +9,10 @@
       "clusterVersion": 2,
       "title": "AI越强，网络安全股越涨？美股网络安全ETF创历史新高",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-22T07:07:50.949Z",
-      "latestItemPublishedAt": "2026-12-22T03:04:46.000Z",
+      "lastSeenAt": "2026-12-22T11:35:56.919Z",
+      "latestItemPublishedAt": "2026-12-22T09:12:44.000Z",
       "primaryItemId": "news_ba3d855d1b99",
       "evidenceItemIds": [
-        "news_a62bb22cea06",
-        "news_e244ac3f3690",
         "news_2584b992fe93",
         "news_f1f107636192",
         "news_e991d1ce879a",
@@ -62,7 +60,9 @@
         "news_8c71581ffb18",
         "news_5f06ab79bd81",
         "news_6b5ae31a09d6",
-        "news_f68de7838bab"
+        "news_f68de7838bab",
+        "news_72696eb42023",
+        "news_54a182445688"
       ],
       "status": "developing",
       "summary": "AI推动网络安全需求升温，美股网络安全ETF创历史新高",
@@ -71,11 +71,11 @@
     {
       "eventId": "event_296acd2143ce",
       "clusterVersion": 2,
-      "title": "A股三大股指早盘小幅下跌，科创50跌0.5%，机器人再度拉升，算力硬件下跌，恒科指走低，科网股回落",
+      "title": "消费领涨A股，谁在买？",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-22T07:07:50.949Z",
-      "latestItemPublishedAt": "2026-12-22T04:28:28.000Z",
-      "primaryItemId": "news_a424669e774f",
+      "lastSeenAt": "2026-12-22T11:35:56.919Z",
+      "latestItemPublishedAt": "2026-12-22T10:15:50.000Z",
+      "primaryItemId": "news_5c858d49c41c",
       "evidenceItemIds": [
         "news_8ce608438e99",
         "news_15d1f71a9283",
@@ -113,7 +113,9 @@
         "news_26b8f58be6f7",
         "news_0913f43705a8",
         "news_a424669e774f",
-        "news_9b3b1157c50a"
+        "news_9b3b1157c50a",
+        "news_5c858d49c41c",
+        "news_f23845a4ef61"
       ],
       "status": "developing",
       "summary": "A股三大股指早盘小幅下跌，科创50跌0.5%，机器人拉升，算力硬件与科网股回落",
@@ -122,11 +124,11 @@
     {
       "eventId": "event_e18d06af4d92",
       "clusterVersion": 2,
-      "title": "港股的年度叙事：旧有逻辑退潮，新的变量浮现",
+      "title": "港股异动 | 曹操出行(02643)午后涨超17% Robotaxi启动阿布扎比封闭道路测试 海外业务进入实地验证",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-22T07:07:50.949Z",
-      "latestItemPublishedAt": "2026-12-22T06:42:05.000Z",
-      "primaryItemId": "news_2aedadd5fc5a",
+      "lastSeenAt": "2026-12-22T11:35:56.919Z",
+      "latestItemPublishedAt": "2026-12-22T09:06:48.000Z",
+      "primaryItemId": "news_f4b66566bd64",
       "evidenceItemIds": [
         "news_563438e6dcf4",
         "news_e660b67e28cc",
@@ -175,44 +177,21 @@
         "news_a9693c5205fb",
         "news_d1b356ee83ad",
         "news_0bed04fb49d8",
-        "news_e5bcaf7eb598"
+        "news_e5bcaf7eb598",
+        "news_d0ae64edbd0a"
       ],
       "status": "developing",
       "summary": "港股叙事切换：AI硬件退潮，Robotaxi、重卡等新变量浮现",
       "latestProgress": "12月22日港股AI硬件与PCB概念股集体下挫，多股跌逾10%"
     },
     {
-      "eventId": "event_e4d32cc9e77c",
-      "clusterVersion": 2,
-      "title": "硅谷银行倒闭三年后，美国银行业流动性监管改革被曝搁浅",
-      "firstSeenAt": "2026-12-15T19:30:45.152Z",
-      "lastSeenAt": "2026-12-22T07:07:50.949Z",
-      "latestItemPublishedAt": "2026-12-21T15:38:34.000Z",
-      "primaryItemId": "news_d5ae5d2fe218",
-      "evidenceItemIds": [
-        "news_92dad7bdf2ad",
-        "news_c35bdf09d4d3",
-        "news_a13327f0de97",
-        "news_26586e11ef30",
-        "news_8496edddd65f",
-        "news_62c2bc7da5e3",
-        "news_9b657b45f97b",
-        "news_a80aef056ae1",
-        "news_d5ae5d2fe218",
-        "news_c4d76376790c"
-      ],
-      "status": "developing",
-      "summary": "硅谷银行倒闭三年后，美国银行业流动性监管改革被曝搁浅",
-      "latestProgress": "截至2026年12月，该改革仍被曝搁浅，未见推进"
-    },
-    {
       "eventId": "event_2cf05b913cd5",
       "clusterVersion": 2,
-      "title": "杰富瑞裁减美国利率与机构债券交易部门人员‌",
+      "title": "7%利率冰封美国楼市：美国地产市场已摇摇欲坠？",
       "firstSeenAt": "2026-12-16T15:24:54.845Z",
-      "lastSeenAt": "2026-12-22T07:07:50.949Z",
-      "latestItemPublishedAt": "2026-12-21T19:06:04.000Z",
-      "primaryItemId": "news_458d9e63835a",
+      "lastSeenAt": "2026-12-22T11:35:56.919Z",
+      "latestItemPublishedAt": "2026-12-22T08:58:11.000Z",
+      "primaryItemId": "news_1f0380d956d4",
       "evidenceItemIds": [
         "news_1f0380d956d4",
         "news_79b6023a56da",
@@ -233,13 +212,14 @@
       "clusterVersion": 2,
       "title": "报道：韩国股市稳定基金已启动，韩股涨超3%",
       "firstSeenAt": "2026-12-21T07:12:05.084Z",
-      "lastSeenAt": "2026-12-22T07:07:50.949Z",
+      "lastSeenAt": "2026-12-22T11:35:56.919Z",
       "latestItemPublishedAt": "2026-12-22T05:34:58.000Z",
       "primaryItemId": "news_7bcd1c2a6e0c",
       "evidenceItemIds": [
         "news_7bcd1c2a6e0c",
         "news_ef2847d45fb9",
-        "news_a869dc4e6e16"
+        "news_a869dc4e6e16",
+        "news_ba70ef403847"
       ],
       "status": "developing",
       "summary": "韩国启动股市稳定基金，韩股涨超3%，养老基金拟增配另类资产",
@@ -250,8 +230,8 @@
       "clusterVersion": 2,
       "title": "美联储边加息边购债，如何影响美元指数",
       "firstSeenAt": "2026-12-15T19:30:45.152Z",
-      "lastSeenAt": "2026-12-22T07:07:50.949Z",
-      "latestItemPublishedAt": "2026-12-22T06:56:34.000Z",
+      "lastSeenAt": "2026-12-22T11:35:56.919Z",
+      "latestItemPublishedAt": "2026-12-22T10:36:51.000Z",
       "primaryItemId": "news_41ed481c6974",
       "evidenceItemIds": [
         "news_94c0a769282a",
@@ -276,7 +256,8 @@
         "news_20c4876ac1e6",
         "news_7c8a6d2248ed",
         "news_41ed481c6974",
-        "news_dd19b9d4df7f"
+        "news_dd19b9d4df7f",
+        "news_a2cb58a8514c"
       ],
       "status": "developing",
       "summary": "美联储一边加息一边购债，市场关注其对美元指数的影响",
@@ -287,7 +268,7 @@
       "clusterVersion": 2,
       "title": "【市场动态】从资金涌入到大举撤离 美国比特币现货ETF迈向首个净流出之年",
       "firstSeenAt": "2026-12-22T06:39:32.936Z",
-      "lastSeenAt": "2026-12-22T07:07:50.949Z",
+      "lastSeenAt": "2026-12-22T11:35:56.919Z",
       "latestItemPublishedAt": "2026-12-22T01:28:19.000Z",
       "primaryItemId": "news_bab070fa216e",
       "evidenceItemIds": [
@@ -303,7 +284,7 @@
       "clusterVersion": 2,
       "title": "商务部新闻发言人就美国会审议通过《2026年出口管制现代化法案》答记者问",
       "firstSeenAt": "2026-12-22T06:39:32.936Z",
-      "lastSeenAt": "2026-12-22T07:07:50.949Z",
+      "lastSeenAt": "2026-12-22T11:35:56.919Z",
       "latestItemPublishedAt": "2026-12-22T05:28:35.000Z",
       "primaryItemId": "news_2e1034341cc4",
       "evidenceItemIds": [
@@ -319,7 +300,7 @@
       "clusterVersion": 2,
       "title": "洪灏：流动性决定一切、2027年二季度后半段或迎转机，看好AI不代表看涨半导体 | Alpha峰会",
       "firstSeenAt": "2026-12-22T06:39:32.936Z",
-      "lastSeenAt": "2026-12-22T07:07:50.949Z",
+      "lastSeenAt": "2026-12-22T11:35:56.919Z",
       "latestItemPublishedAt": "2026-12-22T05:19:44.000Z",
       "primaryItemId": "news_adf543d1bc58",
       "evidenceItemIds": [
@@ -335,7 +316,7 @@
       "clusterVersion": 2,
       "title": "财联社12月22日电，欧洲央行管委卡扎克斯表示，大部分紧缩措施已经落地，后续政策仍将取决于通胀与经济数据表现。",
       "firstSeenAt": "2026-12-22T06:39:32.936Z",
-      "lastSeenAt": "2026-12-22T07:07:50.949Z",
+      "lastSeenAt": "2026-12-22T11:35:56.919Z",
       "latestItemPublishedAt": "2026-12-22T06:37:38.000Z",
       "primaryItemId": "news_52c276b3ddc6",
       "evidenceItemIds": [
@@ -351,7 +332,7 @@
       "clusterVersion": 2,
       "title": "12月22日全国农产品批发市场猪肉平均价格为15.32元/公斤 比昨天下降0.4%",
       "firstSeenAt": "2026-12-22T06:39:32.936Z",
-      "lastSeenAt": "2026-12-22T07:07:50.949Z",
+      "lastSeenAt": "2026-12-22T11:35:56.919Z",
       "latestItemPublishedAt": "2026-12-22T06:35:52.000Z",
       "primaryItemId": "news_aed0b5825fb8",
       "evidenceItemIds": [
@@ -363,29 +344,13 @@
       "latestProgress": "12月22日猪肉批发均价15.32元/公斤，较前一日下降0.4%"
     },
     {
-      "eventId": "event_d5d607043a03",
-      "clusterVersion": 2,
-      "title": "创业板指、科创50双双跌逾3%",
-      "firstSeenAt": "2026-12-22T07:07:50.949Z",
-      "lastSeenAt": "2026-12-22T07:07:50.949Z",
-      "latestItemPublishedAt": "2026-12-22T06:39:15.000Z",
-      "primaryItemId": "news_160ab7a2006d",
-      "evidenceItemIds": [
-        "news_160ab7a2006d",
-        "news_0115841a8be6"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
       "eventId": "event_5dfc6f5d2bdd",
       "clusterVersion": 2,
-      "title": "全球央行加息节奏分化，2027资产配置转向",
+      "title": "一波未平一波又起！三宗违规落袋，华龙证券接到央行罚单",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-22T06:39:32.936Z",
-      "latestItemPublishedAt": "2026-12-21T11:00:39.000Z",
-      "primaryItemId": "news_48bebe6853eb",
+      "lastSeenAt": "2026-12-22T11:35:56.919Z",
+      "latestItemPublishedAt": "2026-12-22T10:49:35.000Z",
+      "primaryItemId": "news_6d4b126b60ee",
       "evidenceItemIds": [
         "news_76d461424627",
         "news_699756bafa17",
@@ -423,11 +388,69 @@
         "news_ae0b2cf4a384",
         "news_f7dda2da5583",
         "news_48bebe6853eb",
-        "news_fd5491757bd0"
+        "news_fd5491757bd0",
+        "news_6d4b126b60ee",
+        "news_5bd1f22bba42"
       ],
       "status": "developing",
       "summary": "英国央行官员呼吁提前加息，全球央行加息节奏分化",
       "latestProgress": "12月20日报道：加息节奏分化，2027资产配置转向"
+    },
+    {
+      "eventId": "event_15eec56415fe",
+      "clusterVersion": 2,
+      "title": "不到半年估值增长近四成！德国无人机制造商Quantum Systems估值升至110亿美元",
+      "firstSeenAt": "2026-12-22T11:35:56.919Z",
+      "lastSeenAt": "2026-12-22T11:35:56.919Z",
+      "latestItemPublishedAt": "2026-12-22T11:31:56.000Z",
+      "primaryItemId": "news_42733eef485b",
+      "evidenceItemIds": [
+        "news_42733eef485b",
+        "news_88728b2309e0"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_e4d32cc9e77c",
+      "clusterVersion": 2,
+      "title": "硅谷银行倒闭三年后，美国银行业流动性监管改革被曝搁浅",
+      "firstSeenAt": "2026-12-15T19:30:45.152Z",
+      "lastSeenAt": "2026-12-22T07:07:50.949Z",
+      "latestItemPublishedAt": "2026-12-21T15:38:34.000Z",
+      "primaryItemId": "news_d5ae5d2fe218",
+      "evidenceItemIds": [
+        "news_92dad7bdf2ad",
+        "news_c35bdf09d4d3",
+        "news_a13327f0de97",
+        "news_26586e11ef30",
+        "news_8496edddd65f",
+        "news_62c2bc7da5e3",
+        "news_9b657b45f97b",
+        "news_a80aef056ae1",
+        "news_d5ae5d2fe218",
+        "news_c4d76376790c"
+      ],
+      "status": "developing",
+      "summary": "硅谷银行倒闭三年后，美国银行业流动性监管改革被曝搁浅",
+      "latestProgress": "截至2026年12月，该改革仍被曝搁浅，未见推进"
+    },
+    {
+      "eventId": "event_d5d607043a03",
+      "clusterVersion": 2,
+      "title": "创业板指、科创50双双跌逾3%",
+      "firstSeenAt": "2026-12-22T07:07:50.949Z",
+      "lastSeenAt": "2026-12-22T07:07:50.949Z",
+      "latestItemPublishedAt": "2026-12-22T06:39:15.000Z",
+      "primaryItemId": "news_160ab7a2006d",
+      "evidenceItemIds": [
+        "news_160ab7a2006d",
+        "news_0115841a8be6"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
     },
     {
       "eventId": "event_3b82351aff49",

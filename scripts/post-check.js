@@ -19,10 +19,12 @@ const { spawnSync } = require('child_process');
 const ROOT = path.join(__dirname, '..');
 const TESTS_DIR = path.join(ROOT, 'tests');
 
-// 生成物特征：fetch.js 会重写 data.js、data/ 下的 json、reports/ 下的 json。
+// 生成物特征：fetch.js 会重写 data.js、板块专用精简载荷、data/ 下的 json、reports/ 下的 json。
 // 用 path.join(root, 'data', 'macro.json') 这种写法也能命中 'data'。
 const GENERATED_PATTERNS = [
   /data\.js/,
+  /data-daily\.js/,
+  /data-health\.js/,
   /['"]data['"]/,
   /['"]reports['"]/,
   /reports\//,

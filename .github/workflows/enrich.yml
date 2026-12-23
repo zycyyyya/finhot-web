@@ -155,5 +155,6 @@ jobs:
         if: success()
         run: |
           bash scripts/ci-push.sh "chore: enrich finhot data with LLM" \
-            data.js data/history.json data/events.json data/alert-state.json \
+            data.js data-daily.js data-health.js \
+            data/history.json data/events.json data/alert-state.json \
             data/macro.json data/zhihu-usage.json

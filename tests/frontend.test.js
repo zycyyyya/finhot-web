@@ -117,4 +117,45 @@ assert.ok(dailyHtml.includes('analysis.dailyTakeaway'), 'daily.html must read an
 assert.ok(/escapeHtml\(body\)/.test(dailyHtml), 'takeaway text must be escaped before injection');
 assert.ok(styles.includes('.daily-takeaway-text'), 'takeaway needs its own typography rule');
 
+// === 板块专用精简载荷 ===
+// 背景：三个板块是三个独立 HTML，切换＝整页重载。原来三页都拉同一份全量数据
+// （gzip 约 66KB），而日报只用 aiAnalysis + 被引用的条目、关于页只用 sourceHealth。
+// 实测国内访问 GitHub Pages 首字节 1–6s，每切一次板块都要为用不上的字段再等一遍。
+// 拆成两个小文件后：日报 gzip 约 7KB、关于页约 1KB。
+const aboutHtml = fs.readFileSync(path.join(root, 'about.html'), 'utf8');
+const enrichWorkflow = fs.readFileSync(path.join(root, '.github', 'workflows', 'enrich.yml'), 'utf8');
+const updateWorkflow = fs.readFileSync(path.join(root, '.github', 'workflows', 'update.yml'), 'utf8');
+
+// 首页仍然用全量数据，行为不变。
+assert.ok(indexHtml.includes('<script src="data.js"></script>'), '首页必须继续引用全量 data.js');
+// 日报与关于页必须改用各自的精简载荷，否则拆分等于没做。
+assert.ok(dailyHtml.includes('<script src="data-daily.js"></script>'), '日报必须引用 data-daily.js');
+assert.ok(!dailyHtml.includes('src="data.js"'), '日报不得再引用全量 data.js');
+assert.ok(aboutHtml.includes('src="data-health.js"'), '关于页必须引用 data-health.js');
+assert.ok(!aboutHtml.includes('src="data.js"'), '关于页不得再引用全量 data.js');
+
+// fetch.js 必须真的写出这两个文件，且日报条目按 evidenceItemIds 过滤、只带四个字段。
+assert.ok(fetchScript.includes('data-daily.js'), 'fetch.js 必须写出 data-daily.js');
+assert.ok(fetchScript.includes('data-health.js'), 'fetch.js 必须写出 data-health.js');
+assert.ok(fetchScript.includes('function slimDailyItems'), '日报条目必须走 slimDailyItems 过滤');
+assert.ok(fetchScript.includes("key === 'evidenceItemIds'"), '必须按 evidenceItemIds 收集被引用的条目');
+assert.ok(fetchScript.includes('const DAILY_FILE'), '必须声明 DAILY_FILE');
+assert.ok(fetchScript.includes('const HEALTH_FILE'), '必须声明 HEALTH_FILE');
+// 只带渲染「原文依据」链接要用的四个字段，多带一个字段都是白传的字节。
+const slimFields = fetchScript.slice(
+  fetchScript.indexOf('function slimDailyItems'),
+  fetchScript.indexOf('// === Main ==='),
+);
+['id: item.id', 'title: item.title', 'sourceName: item.sourceName', 'sourceUrl: item.sourceUrl']
+  .forEach(fragment => assert.ok(slimFields.includes(fragment), `精简条目缺少字段: ${fragment}`));
+assert.ok(!slimFields.includes('scoreBreakdown'), '精简条目不得带上评分明细');
+assert.ok(!slimFields.includes('scenarioScores'), '精简条目不得带上场景分');
+
+// 两个 workflow 都必须把新文件提交上去，否则线上页面会 404。
+[enrichWorkflow, updateWorkflow].forEach((workflow, i) => {
+  const name = i === 0 ? 'enrich.yml' : 'update.yml';
+  assert.ok(workflow.includes('data-daily.js'), `${name} 必须提交 data-daily.js`);
+  assert.ok(workflow.includes('data-health.js'), `${name} 必须提交 data-health.js`);
+});
+
 console.log('frontend tests passed');

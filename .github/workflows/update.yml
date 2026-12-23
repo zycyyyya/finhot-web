@@ -170,5 +170,6 @@ jobs:
           # 推送走 ci-push.sh：本轮要跑十几分钟，期间任何外部推送都会让裸的
           # git push 被拒，把整轮取数白扔掉。
           bash scripts/ci-push.sh "chore: update finhot data" \
-            data.js data/history.json data/events.json data/alert-state.json \
+            data.js data-daily.js data-health.js \
+            data/history.json data/events.json data/alert-state.json \
             data/macro.json data/zhihu-usage.json

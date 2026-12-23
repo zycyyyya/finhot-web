@@ -101,6 +101,19 @@ const SOURCE_RESERVE_MIN = 6;
 const INITIAL_SOURCE_FETCH_LIMIT = 30;
 const EXPANDED_SOURCE_FETCH_LIMIT = 50;
 const DATA_FILE = path.resolve(__dirname, '..', 'data.js');
+/**
+ * 板块专用的精简数据文件。
+ *
+ * 三个板块是三个独立 HTML，切换＝整页重载。原来三页都拉同一份 data.js
+ * （gzip 后约 69KB），而 AI 日报只用 aiAnalysis + 条目的 id/标题/链接，
+ * 关于页只用 sourceHealth —— 实测国内访问 GitHub Pages 首字节 1–6s，
+ * 于是每切一次板块都要为用不上的字段再等一遍。
+ *
+ * 拆成两个小文件后：关于页约 1.5KB、日报约 10KB（gzip），切换基本秒开；
+ * 首页仍用全量 data.js，行为不变。
+ */
+const DAILY_FILE = path.resolve(__dirname, '..', 'data-daily.js');
+const HEALTH_FILE = path.resolve(__dirname, '..', 'data-health.js');
 const REPORT_DIR = path.resolve(__dirname, '..', 'reports');
 const HEALTH_REPORT_FILE = path.join(REPORT_DIR, 'source-health.json');
 const FETCH_TIMEOUT = 15000; // 15s per request
@@ -1380,6 +1393,41 @@ function createPhaseTimer() {
   };
 }
 
+// === 板块专用精简载荷 ===
+/** 递归收集 aiAnalysis 里所有 evidenceItemIds。 */
+function collectEvidenceIds(node, sink) {
+  if (Array.isArray(node)) {
+    node.forEach(child => collectEvidenceIds(child, sink));
+    return;
+  }
+  if (!node || typeof node !== 'object') return;
+  for (const [key, value] of Object.entries(node)) {
+    if (key === 'evidenceItemIds' && Array.isArray(value)) {
+      value.forEach(id => { if (id !== null && id !== undefined) sink.add(String(id)); });
+    } else {
+      collectEvidenceIds(value, sink);
+    }
+  }
+}
+
+/**
+ * 日报页的条目列表：只保留被 evidenceItemIds 引用到的那几条，且只带渲染链接要用的四个字段。
+ * daily.html 只用 data.items 建 id → 条目索引来渲染「原文依据」，没有别的用途，
+ * 所以没被引用的条目带过去纯属浪费带宽（实测 150 条里只有 31 条被引用）。
+ */
+function slimDailyItems(output) {
+  const referenced = new Set();
+  collectEvidenceIds(output && output.aiAnalysis, referenced);
+  return ((output && output.items) || [])
+    .filter(item => item && referenced.has(String(item.id)))
+    .map(item => ({
+      id: item.id,
+      title: item.title,
+      sourceName: item.sourceName,
+      sourceUrl: item.sourceUrl,
+    }));
+}
+
 // === Main ===
 async function main() {
   const phase = createPhaseTimer();
@@ -1767,6 +1815,27 @@ async function main() {
     });
     throw error;
   }
+  // 板块专用精简载荷：先写小文件、再写全量 data.js，
+  // 与「data.js 最后发布」的既有约定一致——任何一步失败都不会让首页拿到半份数据。
+  const slimHeader = [
+    '// finhot auto-generated slim payload - do not edit by hand',
+    `// Generated: ${now.toISOString()}`,
+  ].join('\n');
+  const dailyPayload = {
+    date: output.date,
+    generatedAt: output.generatedAt,
+    lead: output.lead,
+    aiAnalysis: output.aiAnalysis,
+    // 日报只用这四个字段渲染「原文依据」链接，其余字段一律不带。
+    items: slimDailyItems(output),
+  };
+  const healthPayload = {
+    generatedAt: output.generatedAt,
+    sourceHealth: output.sourceHealth,
+  };
+  fs.writeFileSync(DAILY_FILE, `${slimHeader}\nwindow.FINHOT_DATA = ${JSON.stringify(dailyPayload, null, 2)};\n`, 'utf8');
+  fs.writeFileSync(HEALTH_FILE, `${slimHeader}\nwindow.FINHOT_DATA = ${JSON.stringify(healthPayload, null, 2)};\n`, 'utf8');
+  console.error(`[write] data-daily.js ${(fs.statSync(DAILY_FILE).size / 1024).toFixed(1)}KB，data-health.js ${(fs.statSync(HEALTH_FILE).size / 1024).toFixed(1)}KB`);
   fs.writeFileSync(DATA_FILE, lines.join('\n') + '\n', 'utf8');
   phase.lap('write');
   writeHealthReport({

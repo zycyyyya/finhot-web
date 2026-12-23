@@ -1,9 +1,9 @@
 // finhot auto-generated slim payload - do not edit by hand
-// Generated: 2026-12-23T15:52:58.162Z
+// Generated: 2026-12-23T19:04:32.494Z
 window.FINHOT_DATA = {
-  "date": "2026-12-23",
-  "generatedAt": "2026-12-23T15:52:58.162Z",
-  "lead": "今日新增 152 条，共 150 条精选资讯",
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-23T19:04:32.494Z",
+  "lead": "今日新增 109 条，共 150 条精选资讯",
   "aiAnalysis": {
     "schemaVersion": "2.0",
     "generatedBy": "cached",
@@ -16,22 +16,24 @@ window.FINHOT_DATA = {
     "eventClusters": [
       {
         "eventId": "event_b08feee93501",
-        "title": "美股“接盘力量”告急？家庭股票配置逼近五成，明年逾2万亿美元股票供给压境",
+        "title": "美股年末掀起税损收割潮，英伟达、谷歌成主要减仓对象",
         "mainItemId": "news_e074e2483b7d",
         "relatedItemIds": [
           "news_efa832fdb681",
           "news_8760c30616da",
-          "news_66dbb8ff2bbe"
+          "news_66dbb8ff2bbe",
+          "news_2d5156dd0d6b"
         ],
         "evidenceItemIds": [
           "news_e074e2483b7d",
           "news_efa832fdb681",
           "news_8760c30616da",
-          "news_66dbb8ff2bbe"
+          "news_66dbb8ff2bbe",
+          "news_2d5156dd0d6b"
         ],
-        "historicalEvidenceCount": 46,
+        "historicalEvidenceCount": 45,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-23T15:52:58.162Z",
+        "lastSeenAt": "2026-12-23T19:04:32.494Z",
         "status": "developing",
         "summary": "刘迪凡称AI硬件牛市收尾，美股2027或在看空声中平稳度劫",
         "latestProgress": "刘迪凡在Alpha峰会判断AI硬件牛市收尾，美股2027平稳度劫"
@@ -49,7 +51,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 47,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-23T15:52:58.162Z",
+        "lastSeenAt": "2026-12-23T19:04:32.494Z",
         "status": "developing",
         "summary": "A股三大股指早盘小幅下跌，光刻机逆势拉升，AI硬件承压，恒指恒科指涨超1%。",
         "latestProgress": "12月23日早盘AI大模型股下挫，智谱跌超10%，光刻机逆势拉升。"
@@ -67,7 +69,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 48,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-23T15:52:58.162Z",
+        "lastSeenAt": "2026-12-23T19:04:32.494Z",
         "status": "developing",
         "summary": "港股AI应用股表现分化，深演智能近三日累涨超200%，科网股走强",
         "latestProgress": "港股大型科网股走强，腾讯控股与阿里巴巴均涨超4%"
@@ -82,7 +84,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 27,
         "firstSeenAt": "2026-12-15T19:30:45.152Z",
-        "lastSeenAt": "2026-12-23T15:52:58.162Z",
+        "lastSeenAt": "2026-12-23T19:04:32.494Z",
         "status": "developing",
         "summary": "金价跌破3600美元，多头仍看2027年底冲5000美元",
         "latestProgress": "前提是美联储先加息两次再被迫转向"
@@ -92,21 +94,17 @@ window.FINHOT_DATA = {
         "title": "AI“央行”要踩刹车了？英伟达明年或收紧投资",
         "mainItemId": "news_66a7c3f1237b",
         "relatedItemIds": [
-          "news_8f01f31c3c5c",
-          "news_df51ac178dd0",
-          "news_5835bd784a2b",
-          "news_d4eae74c1a98"
+          "news_dabc2cbd7970",
+          "news_78acf9b29804"
         ],
         "evidenceItemIds": [
-          "news_8f01f31c3c5c",
-          "news_df51ac178dd0",
-          "news_5835bd784a2b",
-          "news_d4eae74c1a98",
-          "news_66a7c3f1237b"
+          "news_66a7c3f1237b",
+          "news_dabc2cbd7970",
+          "news_78acf9b29804"
         ],
-        "historicalEvidenceCount": 42,
+        "historicalEvidenceCount": 46,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-23T15:52:58.162Z",
+        "lastSeenAt": "2026-12-23T19:04:32.494Z",
         "status": "developing",
         "summary": "华龙证券因三宗违规被央行处罚，罚单正式落地。",
         "latestProgress": "最新报道聚焦全球央行风险议题，未披露该罚单后续。"
@@ -124,7 +122,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 0,
         "firstSeenAt": "2026-12-23T11:29:04.352Z",
-        "lastSeenAt": "2026-12-23T15:52:58.162Z",
+        "lastSeenAt": "2026-12-23T19:04:32.494Z",
         "status": "developing",
         "summary": "",
         "latestProgress": ""
@@ -139,7 +137,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 1,
         "firstSeenAt": "2026-12-23T11:29:04.352Z",
-        "lastSeenAt": "2026-12-23T15:52:58.162Z",
+        "lastSeenAt": "2026-12-23T19:04:32.494Z",
         "status": "developing",
         "summary": "",
         "latestProgress": ""
@@ -154,7 +152,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 1,
         "firstSeenAt": "2026-12-23T15:52:58.162Z",
-        "lastSeenAt": "2026-12-23T15:52:58.162Z",
+        "lastSeenAt": "2026-12-23T19:04:32.494Z",
         "status": "developing",
         "summary": "",
         "latestProgress": ""
@@ -172,7 +170,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 0,
         "firstSeenAt": "2026-12-23T15:52:58.162Z",
-        "lastSeenAt": "2026-12-23T15:52:58.162Z",
+        "lastSeenAt": "2026-12-23T19:04:32.494Z",
         "status": "developing",
         "summary": "",
         "latestProgress": ""
@@ -181,16 +179,13 @@ window.FINHOT_DATA = {
         "eventId": "event_d658ae050ab5",
         "title": "华海清科、芯源微等4只半导体股同日公告：获科创半导体ETF华夏继续加仓",
         "mainItemId": "news_3f757e8024a9",
-        "relatedItemIds": [
-          "news_6ab69f8dbb9d"
-        ],
+        "relatedItemIds": [],
         "evidenceItemIds": [
-          "news_3f757e8024a9",
-          "news_6ab69f8dbb9d"
+          "news_3f757e8024a9"
         ],
-        "historicalEvidenceCount": 0,
+        "historicalEvidenceCount": 1,
         "firstSeenAt": "2026-12-23T15:52:58.162Z",
-        "lastSeenAt": "2026-12-23T15:52:58.162Z",
+        "lastSeenAt": "2026-12-23T19:04:32.494Z",
         "status": "developing",
         "summary": "",
         "latestProgress": ""
@@ -429,6 +424,18 @@ window.FINHOT_DATA = {
   },
   "items": [
     {
+      "id": "news_dabc2cbd7970",
+      "title": "塞尔维亚央行前行长绍什基奇被提名为总理候选人",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2571034"
+    },
+    {
+      "id": "news_78acf9b29804",
+      "title": "财联社12月24日电，加拿大央行不再预计通胀将在2026年继续上升。加拿大央行表示，自10月货币政策报告发布以来，近期通胀前景有所改善。",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2571032"
+    },
+    {
       "id": "news_3f811e67772c",
       "title": "美国11月核心PCE同比加速至3.4%，创三年新高！市场继续押注1月加息",
       "sourceName": "华尔街见闻",
@@ -531,34 +538,10 @@ window.FINHOT_DATA = {
       "sourceUrl": "https://www.cls.cn/detail/2570643"
     },
     {
-      "id": "news_6ab69f8dbb9d",
-      "title": "华海清科：科创半导体ETF华夏增持至6.13%",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2570633"
-    },
-    {
-      "id": "news_8f01f31c3c5c",
-      "title": "央行：11月末银行间外汇市场人民币对美元汇率收盘价为6.6527，较上月末升值0.05%",
-      "sourceName": "36氪",
-      "sourceUrl": "https://www.36kr.com/newsflashes/4124663318073602"
-    },
-    {
-      "id": "news_df51ac178dd0",
-      "title": "央行：11月两市日均成交16601.8亿元，环比增加3.9%",
-      "sourceName": "36氪",
-      "sourceUrl": "https://www.36kr.com/newsflashes/4124658544939267"
-    },
-    {
-      "id": "news_5835bd784a2b",
-      "title": "央行：11月上海黄金交易所黄金成交7266.6吨，同比增加57.1%",
-      "sourceName": "36氪",
-      "sourceUrl": "https://www.36kr.com/newsflashes/4124658213801990"
-    },
-    {
-      "id": "news_d4eae74c1a98",
-      "title": "央行：11月银行间市场人民币衍生品市场成交额9.2万亿元，同比增加94.6%",
-      "sourceName": "36氪",
-      "sourceUrl": "https://www.36kr.com/newsflashes/4124657775464706"
+      "id": "news_2d5156dd0d6b",
+      "title": "嘉信理财对2027年美股持中性立场，盈利增长放缓叠加波动持续",
+      "sourceName": "英为财情",
+      "sourceUrl": "https://cn.investing.com/news/stock-market-news/article-3726666"
     },
     {
       "id": "news_a980443bbd52",

@@ -1,19 +1,18 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-23T15:52:58.162Z",
+  "generatedAt": "2026-12-23T19:04:32.494Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
     {
       "eventId": "event_b08feee93501",
       "clusterVersion": 2,
-      "title": "美股“接盘力量”告急？家庭股票配置逼近五成，明年逾2万亿美元股票供给压境",
+      "title": "美股年末掀起税损收割潮，英伟达、谷歌成主要减仓对象",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-23T15:52:58.162Z",
+      "lastSeenAt": "2026-12-23T19:04:32.494Z",
       "latestItemPublishedAt": "2026-12-23T15:05:07.000Z",
-      "primaryItemId": "news_844560be2133",
+      "primaryItemId": "news_e074e2483b7d",
       "evidenceItemIds": [
-        "news_4b771970e9ef",
         "news_251bc60e39a5",
         "news_ce29fcd7f310",
         "news_dbfe973ae515",
@@ -62,7 +61,8 @@
         "news_e074e2483b7d",
         "news_efa832fdb681",
         "news_8760c30616da",
-        "news_66dbb8ff2bbe"
+        "news_66dbb8ff2bbe",
+        "news_2d5156dd0d6b"
       ],
       "status": "developing",
       "summary": "刘迪凡称AI硬件牛市收尾，美股2027或在看空声中平稳度劫",
@@ -73,7 +73,7 @@
       "clusterVersion": 2,
       "title": "聚焦成长新势力，未来20·2026A股上市公司成长力年度企业揭晓",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-23T15:52:58.162Z",
+      "lastSeenAt": "2026-12-23T19:04:32.494Z",
       "latestItemPublishedAt": "2026-12-23T14:18:53.000Z",
       "primaryItemId": "news_db2f091ce916",
       "evidenceItemIds": [
@@ -136,7 +136,7 @@
       "clusterVersion": 2,
       "title": "港股便宜归便宜，反转还要等什么？",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-23T15:52:58.162Z",
+      "lastSeenAt": "2026-12-23T19:04:32.494Z",
       "latestItemPublishedAt": "2026-12-23T13:26:22.000Z",
       "primaryItemId": "news_27efaa0eafbd",
       "evidenceItemIds": [
@@ -200,7 +200,7 @@
       "clusterVersion": 2,
       "title": "爆表！美联储最青睐通胀指标创三年新高，黄金急跳水，1月加息概率升至85%",
       "firstSeenAt": "2026-12-15T19:30:45.152Z",
-      "lastSeenAt": "2026-12-23T15:52:58.162Z",
+      "lastSeenAt": "2026-12-23T19:04:32.494Z",
       "latestItemPublishedAt": "2026-12-23T15:14:37.000Z",
       "primaryItemId": "news_9f59063dd64f",
       "evidenceItemIds": [
@@ -242,8 +242,8 @@
       "clusterVersion": 2,
       "title": "AI“央行”要踩刹车了？英伟达明年或收紧投资",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-23T15:52:58.162Z",
-      "latestItemPublishedAt": "2026-12-23T12:30:30.000Z",
+      "lastSeenAt": "2026-12-23T19:04:32.494Z",
+      "latestItemPublishedAt": "2026-12-23T18:48:20.000Z",
       "primaryItemId": "news_66a7c3f1237b",
       "evidenceItemIds": [
         "news_76d461424627",
@@ -292,11 +292,193 @@
         "news_df51ac178dd0",
         "news_5835bd784a2b",
         "news_d4eae74c1a98",
-        "news_66a7c3f1237b"
+        "news_66a7c3f1237b",
+        "news_dabc2cbd7970",
+        "news_78acf9b29804"
       ],
       "status": "developing",
       "summary": "华龙证券因三宗违规被央行处罚，罚单正式落地。",
       "latestProgress": "最新报道聚焦全球央行风险议题，未披露该罚单后续。"
+    },
+    {
+      "eventId": "event_1319b2c2ee84",
+      "clusterVersion": 2,
+      "title": "镇洋发展：公司已提出主动终止上市申请",
+      "firstSeenAt": "2026-12-23T11:29:04.352Z",
+      "lastSeenAt": "2026-12-23T19:04:32.494Z",
+      "latestItemPublishedAt": "2026-12-23T11:02:54.000Z",
+      "primaryItemId": "news_a0a06d944e15",
+      "evidenceItemIds": [
+        "news_a0a06d944e15",
+        "news_190dca9d78f0"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_3af4c6bad3bd",
+      "clusterVersion": 2,
+      "title": "普邦股份：拟3000万元—6000万元回购公司股份",
+      "firstSeenAt": "2026-12-23T11:29:04.352Z",
+      "lastSeenAt": "2026-12-23T19:04:32.494Z",
+      "latestItemPublishedAt": "2026-12-23T11:24:07.000Z",
+      "primaryItemId": "news_70902c4bbab5",
+      "evidenceItemIds": [
+        "news_70902c4bbab5",
+        "news_c86c23f09400"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_d7dbe8cfac1e",
+      "clusterVersion": 2,
+      "title": "美国11月核心PCE同比加速至3.4%，创三年新高！市场继续押注1月加息",
+      "firstSeenAt": "2026-12-23T15:52:58.162Z",
+      "lastSeenAt": "2026-12-23T19:04:32.494Z",
+      "latestItemPublishedAt": "2026-12-23T15:33:40.000Z",
+      "primaryItemId": "news_3f811e67772c",
+      "evidenceItemIds": [
+        "news_3f811e67772c",
+        "news_f6f131e2d54c"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_e8eb91df8bd3",
+      "clusterVersion": 2,
+      "title": "财联社12月23日电，Anthropic股价上涨6.8%，报147.225美元/股，总市值报1.95万亿美元。",
+      "firstSeenAt": "2026-12-23T15:52:58.162Z",
+      "lastSeenAt": "2026-12-23T19:04:32.494Z",
+      "latestItemPublishedAt": "2026-12-23T14:55:14.000Z",
+      "primaryItemId": "news_e132518a0946",
+      "evidenceItemIds": [
+        "news_e132518a0946",
+        "news_cc3c9a5a266d"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_d658ae050ab5",
+      "clusterVersion": 2,
+      "title": "华海清科、芯源微等4只半导体股同日公告：获科创半导体ETF华夏继续加仓",
+      "firstSeenAt": "2026-12-23T15:52:58.162Z",
+      "lastSeenAt": "2026-12-23T19:04:32.494Z",
+      "latestItemPublishedAt": "2026-12-23T11:58:23.000Z",
+      "primaryItemId": "news_3f757e8024a9",
+      "evidenceItemIds": [
+        "news_3f757e8024a9",
+        "news_6ab69f8dbb9d"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_e08046bf3749",
+      "clusterVersion": 2,
+      "title": "隆达股份：实控人提议公司5000万元—1亿元回购股份",
+      "firstSeenAt": "2026-12-23T15:52:58.162Z",
+      "lastSeenAt": "2026-12-23T19:04:32.494Z",
+      "latestItemPublishedAt": "2026-12-23T11:47:09.000Z",
+      "primaryItemId": "news_31a472883008",
+      "evidenceItemIds": [
+        "news_31a472883008",
+        "news_e6583cf307ec"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_5673b225e162",
+      "clusterVersion": 2,
+      "title": "财联社12月24日电，上期所原油期货夜盘收跌4.41%，报572元/桶。沪金主力合约收涨0.22%，报781元/克，沪银",
+      "firstSeenAt": "2026-12-22T19:25:14.841Z",
+      "lastSeenAt": "2026-12-23T19:04:32.494Z",
+      "latestItemPublishedAt": "2026-12-23T18:30:26.000Z",
+      "primaryItemId": "news_9aa10738b9b9",
+      "evidenceItemIds": [
+        "news_253f3d264c7e",
+        "news_aa7f78823435",
+        "news_9aa10738b9b9"
+      ],
+      "status": "developing",
+      "summary": "上期所夜盘原油涨2.96%报598元/桶，沪金、沪银主力合约收跌。",
+      "latestProgress": "沪金主力跌0.83%报778元/克，沪银跌1.84%报9859元/千克。"
+    },
+    {
+      "eventId": "event_ab2541363e99",
+      "clusterVersion": 2,
+      "title": "财联社12月24日电，美联储周三隔夜逆回购协议（RRP）使用规模为14.15亿美元。",
+      "firstSeenAt": "2026-12-22T19:25:14.841Z",
+      "lastSeenAt": "2026-12-23T19:04:32.494Z",
+      "latestItemPublishedAt": "2026-12-23T18:16:25.000Z",
+      "primaryItemId": "news_37e9a9ddd816",
+      "evidenceItemIds": [
+        "news_780597e6e26f",
+        "news_8405e62ae373",
+        "news_37e9a9ddd816"
+      ],
+      "status": "developing",
+      "summary": "美联储周二隔夜逆回购协议使用规模为2.62亿美元。",
+      "latestProgress": "财联社12月23日报道，美联储周二RRP使用规模为2.62亿美元。"
+    },
+    {
+      "eventId": "event_e059d8abd768",
+      "clusterVersion": 2,
+      "title": "【市场动态】从资金涌入到大举撤离 美国比特币现货ETF迈向首个净流出之年",
+      "firstSeenAt": "2026-12-22T06:39:32.936Z",
+      "lastSeenAt": "2026-12-23T19:04:32.494Z",
+      "latestItemPublishedAt": "2026-12-23T18:51:57.000Z",
+      "primaryItemId": "news_bab070fa216e",
+      "evidenceItemIds": [
+        "news_bab070fa216e",
+        "news_d5c891a7825c",
+        "news_ac1170c42bf7"
+      ],
+      "status": "developing",
+      "summary": "美国比特币现货ETF从资金涌入转向大举撤离，迈向首个净流出之年",
+      "latestProgress": "12月22日报道称，美国比特币现货ETF迈向首个净流出之年"
+    },
+    {
+      "eventId": "event_eb2c6ba1ed7c",
+      "clusterVersion": 2,
+      "title": "LME金属期货收盘涨跌不一",
+      "firstSeenAt": "2026-12-23T19:04:32.494Z",
+      "lastSeenAt": "2026-12-23T19:04:32.494Z",
+      "latestItemPublishedAt": "2026-12-23T17:56:18.000Z",
+      "primaryItemId": "news_9abd98da028f",
+      "evidenceItemIds": [
+        "news_9abd98da028f",
+        "news_5352d2b97631"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_6d37294e231b",
+      "clusterVersion": 2,
+      "title": "特朗普称仍在考虑是否否决国会通过的“芯片法案”，外交部回应",
+      "firstSeenAt": "2026-12-23T19:04:32.494Z",
+      "lastSeenAt": "2026-12-23T19:04:32.494Z",
+      "latestItemPublishedAt": "2026-12-23T07:26:40.000Z",
+      "primaryItemId": "news_e38af15926d8",
+      "evidenceItemIds": [
+        "news_e38af15926d8",
+        "news_7f795a2eae96",
+        "news_f062914af86f"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
     },
     {
       "eventId": "event_ab3226f0c9bc",
@@ -357,102 +539,6 @@
       "evidenceItemIds": [
         "news_3bb0e164f32d",
         "news_6e67110f27b1"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_1319b2c2ee84",
-      "clusterVersion": 2,
-      "title": "镇洋发展：公司已提出主动终止上市申请",
-      "firstSeenAt": "2026-12-23T11:29:04.352Z",
-      "lastSeenAt": "2026-12-23T15:52:58.162Z",
-      "latestItemPublishedAt": "2026-12-23T11:02:54.000Z",
-      "primaryItemId": "news_a0a06d944e15",
-      "evidenceItemIds": [
-        "news_a0a06d944e15",
-        "news_190dca9d78f0"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_3af4c6bad3bd",
-      "clusterVersion": 2,
-      "title": "普邦股份：拟3000万元—6000万元回购公司股份",
-      "firstSeenAt": "2026-12-23T11:29:04.352Z",
-      "lastSeenAt": "2026-12-23T15:52:58.162Z",
-      "latestItemPublishedAt": "2026-12-23T11:24:07.000Z",
-      "primaryItemId": "news_70902c4bbab5",
-      "evidenceItemIds": [
-        "news_70902c4bbab5",
-        "news_c86c23f09400"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_d7dbe8cfac1e",
-      "clusterVersion": 2,
-      "title": "美国11月核心PCE同比加速至3.4%，创三年新高！市场继续押注1月加息",
-      "firstSeenAt": "2026-12-23T15:52:58.162Z",
-      "lastSeenAt": "2026-12-23T15:52:58.162Z",
-      "latestItemPublishedAt": "2026-12-23T15:33:40.000Z",
-      "primaryItemId": "news_3f811e67772c",
-      "evidenceItemIds": [
-        "news_3f811e67772c",
-        "news_f6f131e2d54c"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_e8eb91df8bd3",
-      "clusterVersion": 2,
-      "title": "财联社12月23日电，Anthropic股价上涨6.8%，报147.225美元/股，总市值报1.95万亿美元。",
-      "firstSeenAt": "2026-12-23T15:52:58.162Z",
-      "lastSeenAt": "2026-12-23T15:52:58.162Z",
-      "latestItemPublishedAt": "2026-12-23T14:55:14.000Z",
-      "primaryItemId": "news_e132518a0946",
-      "evidenceItemIds": [
-        "news_e132518a0946",
-        "news_cc3c9a5a266d"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_d658ae050ab5",
-      "clusterVersion": 2,
-      "title": "华海清科、芯源微等4只半导体股同日公告：获科创半导体ETF华夏继续加仓",
-      "firstSeenAt": "2026-12-23T15:52:58.162Z",
-      "lastSeenAt": "2026-12-23T15:52:58.162Z",
-      "latestItemPublishedAt": "2026-12-23T11:58:23.000Z",
-      "primaryItemId": "news_3f757e8024a9",
-      "evidenceItemIds": [
-        "news_3f757e8024a9",
-        "news_6ab69f8dbb9d"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_e08046bf3749",
-      "clusterVersion": 2,
-      "title": "隆达股份：实控人提议公司5000万元—1亿元回购股份",
-      "firstSeenAt": "2026-12-23T15:52:58.162Z",
-      "lastSeenAt": "2026-12-23T15:52:58.162Z",
-      "latestItemPublishedAt": "2026-12-23T11:47:09.000Z",
-      "primaryItemId": "news_31a472883008",
-      "evidenceItemIds": [
-        "news_31a472883008",
-        "news_e6583cf307ec"
       ],
       "status": "developing",
       "summary": "",
@@ -557,38 +643,6 @@
       "status": "developing",
       "summary": "恒指期货夜盘收涨0.44%，报22286点，高水155点。",
       "latestProgress": "12月23日夜盘收涨0.44%至22286点，高水155点。"
-    },
-    {
-      "eventId": "event_5673b225e162",
-      "clusterVersion": 2,
-      "title": "财联社12月23日电，上期所原油期货夜盘收涨2.96%，报598元/桶。沪金主力合约收跌0.83%，报778元/克，沪银",
-      "firstSeenAt": "2026-12-22T19:25:14.841Z",
-      "lastSeenAt": "2026-12-23T11:29:04.352Z",
-      "latestItemPublishedAt": "2026-12-22T18:31:53.000Z",
-      "primaryItemId": "news_253f3d264c7e",
-      "evidenceItemIds": [
-        "news_253f3d264c7e",
-        "news_aa7f78823435"
-      ],
-      "status": "developing",
-      "summary": "上期所夜盘原油涨2.96%报598元/桶，沪金、沪银主力合约收跌。",
-      "latestProgress": "沪金主力跌0.83%报778元/克，沪银跌1.84%报9859元/千克。"
-    },
-    {
-      "eventId": "event_ab2541363e99",
-      "clusterVersion": 2,
-      "title": "财联社12月23日电，美联储周二隔夜逆回购协议（RRP）使用规模为2.62亿美元。",
-      "firstSeenAt": "2026-12-22T19:25:14.841Z",
-      "lastSeenAt": "2026-12-23T11:29:04.352Z",
-      "latestItemPublishedAt": "2026-12-22T18:16:53.000Z",
-      "primaryItemId": "news_780597e6e26f",
-      "evidenceItemIds": [
-        "news_780597e6e26f",
-        "news_8405e62ae373"
-      ],
-      "status": "developing",
-      "summary": "美联储周二隔夜逆回购协议使用规模为2.62亿美元。",
-      "latestProgress": "财联社12月23日报道，美联储周二RRP使用规模为2.62亿美元。"
     },
     {
       "eventId": "event_fdbacd4b720f",
@@ -832,22 +886,6 @@
       "status": "developing",
       "summary": "12月22日全国农产品批发市场猪肉均价15.32元/公斤，环比下降0.4%",
       "latestProgress": "12月22日猪肉批发均价15.32元/公斤，较前一日下降0.4%"
-    },
-    {
-      "eventId": "event_e059d8abd768",
-      "clusterVersion": 2,
-      "title": "【市场动态】从资金涌入到大举撤离 美国比特币现货ETF迈向首个净流出之年",
-      "firstSeenAt": "2026-12-22T06:39:32.936Z",
-      "lastSeenAt": "2026-12-22T11:35:56.919Z",
-      "latestItemPublishedAt": "2026-12-22T01:28:19.000Z",
-      "primaryItemId": "news_bab070fa216e",
-      "evidenceItemIds": [
-        "news_bab070fa216e",
-        "news_d5c891a7825c"
-      ],
-      "status": "developing",
-      "summary": "美国比特币现货ETF从资金涌入转向大举撤离，迈向首个净流出之年",
-      "latestProgress": "12月22日报道称，美国比特币现货ETF迈向首个净流出之年"
     },
     {
       "eventId": "event_c31defbc5dd6",

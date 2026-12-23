@@ -158,4 +158,24 @@ assert.ok(!slimFields.includes('scenarioScores'), '精简条目不得带上场�
   assert.ok(workflow.includes('data-health.js'), `${name} 必须提交 data-health.js`);
 });
 
+// === cached 复用：证据为空时不得渲染「未绑定原文依据」===
+// 复用上一轮正文时证据 id 已随条目轮换失效，后端会清空数组；此时再渲染那行字
+// 读起来就像页面出错。ids 给了却解析不出来才是真失败，必须保留告警。
+const evidenceStart = dailyHtml.indexOf('function renderEvidence(ids)');
+const evidenceSrc = dailyHtml.slice(evidenceStart, dailyHtml.indexOf('\n  }', evidenceStart) + 4);
+const renderEvidence = new Function(
+  'escapeHtml',
+  'itemById',
+  'safeHttpUrl',
+  `${evidenceSrc}; return renderEvidence;`,
+)(
+  value => String(value),
+  { ok: { sourceName: '新华社', title: '标题', sourceUrl: 'https://example.com/a' } },
+  value => (typeof value === 'string' && /^https?:/.test(value) ? value : ''),
+);
+assert.ok(renderEvidence(['ok']).includes('evidence-box'), '有依据时必须渲染链接');
+assert.strictEqual(renderEvidence([]), '', '空数组不得渲染任何东西');
+assert.strictEqual(renderEvidence(undefined), '', 'undefined 不得渲染任何东西');
+assert.ok(renderEvidence(['missing']).includes('未绑定原文依据'), '给了 id 却解析不出时必须保留告警');
+
 console.log('frontend tests passed');

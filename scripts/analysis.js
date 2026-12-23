@@ -373,10 +373,17 @@ function clipProse(value, maxLength) {
   return cut >= maxLength * 0.6 ? head.slice(0, cut + 1) : head;
 }
 
-function normalizeAIAnalysis(result, items, fallback, generatedBy, eventClusters) {
+function normalizeAIAnalysis(result, items, fallback, generatedBy, eventClusters, options) {
   const source = result && typeof result === 'object' ? result : {};
   const safeFallback = fallback && typeof fallback === 'object' ? fallback : {};
   const validIds = new Set(items.map(item => item.id));
+  // cached 复用路径专用。上一轮已通过证据校验的正文，证据 id 失效只是因为条目被
+  // 轮换出池（update 每 4 小时跑一次，实测存活率 26%~74%），并不是「模型编造了
+  // 无源结论」。这两种情况必须分开：前者保留正文、只把证据置空，后者必须整条丢弃。
+  // 不区分的话，条目池一轮换整份分析就被清空，而 generatedBy 仍标 llm ——
+  // 页面看不出失败，故障可以长期潜伏。
+  const keepUnsourced = Boolean(options && options.keepUnsourced);
+  let unsourcedKept = 0;
   const isFailureText = value => typeof value === 'string' && /^(生成失败|解析失败|调用失败|error|failed)$/i.test(value.trim());
   const section = (key, isUsable) => {
     const candidate = source[key] && typeof source[key] === 'object' ? source[key] : null;
@@ -395,7 +402,10 @@ function normalizeAIAnalysis(result, items, fallback, generatedBy, eventClusters
     const output = {};
     keys.forEach(([key, max]) => { output[key] = text(entry[key], max); });
     output.evidenceItemIds = evidence(entry.evidenceItemIds, validIds, []);
-    if (generatedBy === 'llm' && output.evidenceItemIds.length === 0) return null;
+    if (generatedBy === 'llm' && output.evidenceItemIds.length === 0) {
+      if (!keepUnsourced) return null;
+      unsourcedKept += 1;
+    }
     return output;
   };
   const quadrants = {};
@@ -417,10 +427,12 @@ function normalizeAIAnalysis(result, items, fallback, generatedBy, eventClusters
     : (takeawayRaw ? takeawayRaw.text : '');
   const takeawayBody = clipProse(takeawayText, 180);
   const takeawayEvidence = evidence(takeawayRaw && takeawayRaw.evidenceItemIds, validIds, []);
-  const dailyTakeaway = takeawayBody && (generatedBy !== 'llm' || takeawayEvidence.length > 0)
+  const takeawayNeedsEvidence = generatedBy === 'llm' && !keepUnsourced;
+  const dailyTakeaway = takeawayBody && (!takeawayNeedsEvidence || takeawayEvidence.length > 0)
     ? { text: takeawayBody, evidenceItemIds: takeawayEvidence }
     : null;
-  return {
+  if (dailyTakeaway && generatedBy === 'llm' && takeawayEvidence.length === 0) unsourcedKept += 1;
+  const normalized = {
     schemaVersion: '2.0',
     generatedBy: generatedBy === 'llm' ? 'llm' : 'rules',
     dailyTakeaway,
@@ -464,6 +476,10 @@ function normalizeAIAnalysis(result, items, fallback, generatedBy, eventClusters
       outlooks: normalizeList(outlook.outlooks, 4, entry => normalizeEvidenceObject(entry, [['topic', 80], ['content', 300]]), []),
     },
   };
+  // 诊断计数走不可枚举属性：调用方能读到，但不会被 JSON.stringify 带进 data.js，
+  // 前端与既有 schema 都不受影响。
+  Object.defineProperty(normalized, 'unsourcedKept', { value: unsourcedKept, enumerable: false });
+  return normalized;
 }
 
 module.exports = {

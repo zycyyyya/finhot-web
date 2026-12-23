@@ -106,6 +106,37 @@ const noEvidence = normalizeAIAnalysis({
 assert.deepStrictEqual(noEvidence.dailySummary.highlights, []);
 assert.deepStrictEqual(noEvidence.eventChain.chains, []);
 
+// === cached 复用：证据 id 失效 ≠ 结论无源 ===
+// update 每 4 小时跑一次，条目池实测换掉 26%~74%，上一轮已验证的证据 id 大量失效。
+// 旧实现按「新生成」的标准把这类条目整条丢掉，四轮后 dailyTakeaway 直接变 null，
+// 而 generatedBy 仍标 llm —— 页面看不出失败。复用路径必须保留正文、只清空依据。
+const reusedSource = {
+  dailyTakeaway: { text: '上一轮已验证的今日主线。', evidenceItemIds: ['rotated_out_1'] },
+  dailySummary: { highlights: [
+    { text: '证据已轮换的要点', evidenceItemIds: ['rotated_out_2'] },
+    { text: '证据仍在的要点', evidenceItemIds: ['news_a00000000001'] },
+  ] },
+  eventChain: { summary: '串联', chains: [{ title: '链', causalLink: '因', evidenceItemIds: ['rotated_out_3'] }] },
+};
+const reused = normalizeAIAnalysis(reusedSource, items, fallback, 'llm', undefined, { keepUnsourced: true });
+assert.strictEqual(reused.dailyTakeaway.text, '上一轮已验证的今日主线。', '复用时总评正文必须保留');
+assert.deepStrictEqual(reused.dailyTakeaway.evidenceItemIds, [], '失效依据必须清空，不能留死 id');
+assert.strictEqual(reused.dailySummary.highlights.length, 2, '复用时要点不得因证据失效被丢弃');
+assert.deepStrictEqual(reused.dailySummary.highlights[0].evidenceItemIds, []);
+assert.deepStrictEqual(reused.dailySummary.highlights[1].evidenceItemIds, ['news_a00000000001'], '仍有效的依据必须保留');
+assert.strictEqual(reused.eventChain.chains.length, 1);
+assert.strictEqual(reused.unsourcedKept, 3, '诊断计数应为 1 条总评 + 1 条失效要点 + 1 条失效链');
+
+// 不传 keepUnsourced 时行为必须与改动前完全一致：新生成的无源结论照旧丢弃。
+const strictAgain = normalizeAIAnalysis(reusedSource, items, fallback, 'llm');
+assert.strictEqual(strictAgain.dailyTakeaway, null, '新生成路径不得放宽');
+assert.strictEqual(strictAgain.dailySummary.highlights.length, 1, '新生成路径只保留有依据的要点');
+assert.strictEqual(strictAgain.eventChain.chains.length, 0);
+assert.strictEqual(strictAgain.unsourcedKept, 0);
+
+// 诊断计数不能被 JSON.stringify 带进 data.js，否则前端 schema 会被污染。
+assert.ok(!JSON.stringify(reused).includes('unsourcedKept'), '诊断字段必须不可枚举');
+
 const partialParseFailure = normalizeAIAnalysis({
   dailySummary: { highlights: [] },
   eventChain: { summary: '生成失败', chains: [] },

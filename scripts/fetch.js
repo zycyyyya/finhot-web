@@ -977,7 +977,15 @@ async function generateAIAnalysisWithFallback(items, eventClusters, cachedAnalys
   if (analysisMode === 'cached' && cachedAnalysis && typeof cachedAnalysis === 'object') {
     console.error('[llm] safety schedule: reusing validated AI text and refreshing evidence links');
     const cachedGeneratedBy = cachedAnalysis.sourceGeneratedBy === 'llm' || cachedAnalysis.generatedBy === 'llm' ? 'llm' : 'rules';
-    const normalized = normalizeAIAnalysis(cachedAnalysis, items, ruleBased, cachedGeneratedBy, eventClusters);
+    // keepUnsourced：复用上一轮已验证的正文时，证据 id 失效只说明条目被轮换出池，
+    // 不说明结论无源。旧实现按「新生成」的标准把这类条目整条丢掉，于是 update
+    // 每跑一次（条目池实测换掉 26%~74%）分析就少一批，四轮后 dailyTakeaway 直接
+    // 变 null，而 generatedBy 仍标 llm —— 页面看不出失败。
+    const normalized = normalizeAIAnalysis(cachedAnalysis, items, ruleBased, cachedGeneratedBy, eventClusters, { keepUnsourced: true });
+    const kept = normalized.unsourcedKept || 0;
+    if (kept > 0) {
+      console.error(`[llm] cached 复用：${kept} 条结论的原文依据已随条目轮换失效，保留正文并清空依据链接`);
+    }
     return { ...normalized, generatedBy: 'cached', sourceGeneratedBy: cachedGeneratedBy };
   }
   // 判据是「渠道链非空」而不是「DEEPSEEK_API_KEY 存在」：AI 分析已支持独立渠道，

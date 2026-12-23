@@ -65,6 +65,7 @@
   });
 
   function renderEvidence(ids) {
+    var hasIds = Array.isArray(ids) && ids.length > 0;
     var safeIds = Array.isArray(ids) ? ids.slice(0, 3) : [];
     var links = safeIds.map(function(id) {
       var item = itemById[id];
@@ -72,8 +73,12 @@
       if (!item || !href) return '';
       return '<a class="evidence-link" href="' + escapeHtml(href) + '" target="_blank" rel="noopener noreferrer">' + escapeHtml(item.sourceName || '原文') + '：' + escapeHtml((item.title || '').substring(0, 36)) + '</a>';
     }).filter(Boolean);
-    if (links.length === 0) return '<div class="evidence-empty">未绑定原文依据</div>';
-    return '<div class="evidence-box"><span class="evidence-label">原文依据</span>' + links.join('') + '</div>';
+    if (links.length > 0) return '<div class="evidence-box"><span class="evidence-label">原文依据</span>' + links.join('') + '</div>';
+    // 两种「没有链接」必须分开：ids 本来就是空的（cached 复用时原文已随条目轮换
+    // 出池，正文仍然有效）不该显示「未绑定原文依据」—— 那行字读起来像页面出错；
+    // ids 给了却一条都解析不出来才是真的绑定失败，保留告警。
+    if (!hasIds) return '';
+    return '<div class="evidence-empty">未绑定原文依据</div>';
   }
 
   if (!data || !data.aiAnalysis) {

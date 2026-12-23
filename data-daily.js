@@ -1,203 +1,177 @@
 // finhot auto-generated slim payload - do not edit by hand
-// Generated: 2026-12-21T08:14:06.393Z
+// Generated: 2026-12-22T19:25:14.841Z
 window.FINHOT_DATA = {
-  "date": "2026-12-21",
-  "generatedAt": "2026-12-21T08:14:06.393Z",
-  "lead": "今日新增 101 条，共 150 条精选资讯",
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-22T19:25:14.841Z",
+  "lead": "今日新增 108 条，共 150 条精选资讯",
   "aiAnalysis": {
     "schemaVersion": "2.0",
     "generatedBy": "cached",
-    "dailyTakeaway": {
-      "text": "监管层密集出招：证监会连环查处晶华微、天普股份财务造假，保险消费投诉新规同步落地打击退保黑产，合规压力向金融机构全面传导。香港三家券商同日曝网络安全事件，客户疑遭未授权交易，港证监紧急介入保障涉事款项。与此同时，2026年LPR全年未动收官，1年期维持3.0%、5年期3.5%，宽松货币环境延续，市场正消化宽信用与资产价格之间的张力。",
-      "evidenceItemIds": [
-        "news_334b3afbb478",
-        "news_934199bfac59",
-        "news_a2285acce0a7",
-        "news_0ea2d5956289"
-      ]
-    },
+    "dailyTakeaway": null,
     "eventClusters": [
       {
         "eventId": "event_b08feee93501",
-        "title": "亚洲股市追随美股反弹，韩股收涨2.7%，美元走弱，油价上涨",
-        "mainItemId": "news_45d5aa281f22",
+        "title": "美股异动 | 入指行情退潮 Anthropic(ANT.US)跌近5% 连续第二个交易日下挫",
+        "mainItemId": "news_53cc5067f743",
         "relatedItemIds": [
-          "news_108ce1d35bc6",
-          "news_8d34dc3501a5"
+          "news_89fb4f0bbbe2",
+          "news_a2d13b952e56",
+          "news_8ea4addc835a",
+          "news_2871d6c62d4b"
         ],
         "evidenceItemIds": [
-          "news_108ce1d35bc6",
-          "news_8d34dc3501a5",
-          "news_45d5aa281f22"
+          "news_53cc5067f743",
+          "news_89fb4f0bbbe2",
+          "news_a2d13b952e56",
+          "news_8ea4addc835a",
+          "news_2871d6c62d4b"
         ],
-        "historicalEvidenceCount": 46,
+        "historicalEvidenceCount": 45,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-21T08:14:06.393Z",
+        "lastSeenAt": "2026-12-22T19:25:14.841Z",
         "status": "developing",
-        "summary": "永丰金证券称美股AI产业增长未见顶但股价将分化，看好腾讯及阿里巴巴。",
-        "latestProgress": "12月21日亚洲股市追随美股反弹，韩股收涨2.7%，美元走弱，油价上涨。"
-      },
-      {
-        "eventId": "event_61a2e38e70ac",
-        "title": "中国证监会严肃查处中昊芯英、天普股份及相关主体重大违法案件",
-        "mainItemId": "news_a980443bbd52",
-        "relatedItemIds": [],
-        "evidenceItemIds": [
-          "news_a980443bbd52"
-        ],
-        "historicalEvidenceCount": 2,
-        "firstSeenAt": "2026-12-18T15:07:22.079Z",
-        "lastSeenAt": "2026-12-21T08:14:06.393Z",
-        "status": "developing",
-        "summary": "证监会严肃查处中昊芯英、天普股份及相关主体重大违法案件",
-        "latestProgress": "证监会通报查处中昊芯英、天普股份等重大违法案件"
+        "summary": "AI推动网络安全需求升温，美股网络安全ETF创历史新高",
+        "latestProgress": "美股网安指数年内涨47%，跑赢标普45个点，机构看好2027年盈利上修"
       },
       {
         "eventId": "event_296acd2143ce",
-        "title": "A股收评 | 沪指涨0.12%，网络安全与量子科技领涨",
-        "mainItemId": "news_f6344ed0b97f",
+        "title": "30家公司冲刺年末A股分红窗口，60多亿元“现金红包”将到账",
+        "mainItemId": "news_8dcb59ea5cb4",
         "relatedItemIds": [
-          "news_7cca13e38b87",
-          "news_b8923f959fb4",
-          "news_ebc645cb8a89",
-          "news_de959f0f982f"
+          "news_d0adb863d43f",
+          "news_0e28e9a7f6fd"
         ],
         "evidenceItemIds": [
-          "news_7cca13e38b87",
-          "news_b8923f959fb4",
-          "news_ebc645cb8a89",
-          "news_de959f0f982f",
-          "news_f6344ed0b97f"
+          "news_8dcb59ea5cb4",
+          "news_d0adb863d43f",
+          "news_0e28e9a7f6fd"
         ],
-        "historicalEvidenceCount": 28,
+        "historicalEvidenceCount": 40,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-21T08:14:06.393Z",
+        "lastSeenAt": "2026-12-22T19:25:14.841Z",
         "status": "developing",
-        "summary": "A股三大股指齐涨，网络安全掀涨停潮，生物科技拉升，恒科指涨2%，超4700股上涨。",
-        "latestProgress": "三大指数集体收涨，全市场超4700股上涨，网络安全板块掀涨停潮。"
+        "summary": "A股三大股指早盘小幅下跌，科创50跌0.5%，机器人拉升，算力硬件与科网股回落",
+        "latestProgress": "同日四大指数集体低开，减肥药、转基因概念股表现活跃"
       },
       {
         "eventId": "event_e18d06af4d92",
-        "title": "券商交易系统疑似被黑，港股一只“仙股”单日成交暴增逾2000倍",
-        "mainItemId": "news_eb4bef43cc2f",
-        "relatedItemIds": [
-          "news_4ba2afa1bece",
-          "news_ed2c826c973b",
-          "news_fb790a48f65c"
-        ],
-        "evidenceItemIds": [
-          "news_eb4bef43cc2f",
-          "news_4ba2afa1bece",
-          "news_ed2c826c973b",
-          "news_fb790a48f65c"
-        ],
-        "historicalEvidenceCount": 36,
-        "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-21T08:14:06.393Z",
-        "status": "developing",
-        "summary": "港股年度叙事生变：旧逻辑退潮，新变量浮现，IPO与板块表现分化",
-        "latestProgress": "同日天元医疗涨超110%，医疗医美股走强；芯天下等四家公司开启招股"
-      },
-      {
-        "eventId": "event_2dde0c4efbb5",
-        "title": "12月21日午间涨停分析",
-        "mainItemId": "news_d11af95ff835",
+        "title": "港股异动 | 曹操出行(02643)午后涨超17% Robotaxi启动阿布扎比封闭道路测试 海外业务进入实地验证",
+        "mainItemId": "news_7535e24f538f",
         "relatedItemIds": [],
         "evidenceItemIds": [
-          "news_d11af95ff835"
+          "news_7535e24f538f"
         ],
-        "historicalEvidenceCount": 2,
-        "firstSeenAt": "2026-12-18T05:13:08.180Z",
-        "lastSeenAt": "2026-12-21T08:14:06.393Z",
+        "historicalEvidenceCount": 49,
+        "firstSeenAt": "2026-12-15T09:51:44.409Z",
+        "lastSeenAt": "2026-12-22T19:25:14.841Z",
         "status": "developing",
-        "summary": "12月21日午间涨停分析发布，梳理当日涨停个股情况。",
-        "latestProgress": "最新报道为12月21日午间涨停分析，暂无后续更新。"
+        "summary": "港股叙事切换：AI硬件退潮，Robotaxi、重卡等新变量浮现",
+        "latestProgress": "12月22日港股AI硬件与PCB概念股集体下挫，多股跌逾10%"
       },
       {
         "eventId": "event_2cf05b913cd5",
-        "title": "美国CBO上调GDP和通胀预期，料明年Q2加息至4.5%，三年后利率仍高于4%",
-        "mainItemId": "news_13668afd5832",
+        "title": "美国12月消费者信心超预期大跌，超2/3受访者预计未来一年利率继续走高",
+        "mainItemId": "news_e1abef999f26",
         "relatedItemIds": [],
         "evidenceItemIds": [
-          "news_13668afd5832"
+          "news_e1abef999f26"
         ],
-        "historicalEvidenceCount": 7,
+        "historicalEvidenceCount": 9,
         "firstSeenAt": "2026-12-16T15:24:54.845Z",
-        "lastSeenAt": "2026-12-21T08:14:06.393Z",
+        "lastSeenAt": "2026-12-22T19:25:14.841Z",
         "status": "developing",
-        "summary": "CBO上调GDP与通胀预期，料明年Q2加息至4.5%，三年后利率仍高于4%",
-        "latestProgress": "富兰克林邓普顿策略师称周三PCE数据对判断利率路径十分关键"
+        "summary": "杰富瑞裁减美国利率与机构债券交易部门人员，涉及相关交易团队岗位调整。",
+        "latestProgress": "据2026年12月21日报道，杰富瑞已启动美国利率与机构债券交易部门裁员。"
       },
       {
-        "eventId": "event_8ccd164bc979",
-        "title": "强美元还能走多久",
-        "mainItemId": "news_81d30e9a4c45",
+        "eventId": "event_af14954dba79",
+        "title": "野村2027推演：美联储春季停手则AI行情续命，若加息拖到夏天，信用危机恐年内降临",
+        "mainItemId": "news_784f590fb353",
         "relatedItemIds": [
-          "news_6977628568d0"
+          "news_a2cb58a8514c"
         ],
         "evidenceItemIds": [
-          "news_81d30e9a4c45",
-          "news_6977628568d0"
+          "news_a2cb58a8514c",
+          "news_784f590fb353"
+        ],
+        "historicalEvidenceCount": 23,
+        "firstSeenAt": "2026-12-15T19:30:45.152Z",
+        "lastSeenAt": "2026-12-22T19:25:14.841Z",
+        "status": "developing",
+        "summary": "美联储一边加息一边购债，市场关注其对美元指数的影响",
+        "latestProgress": "富兰克林邓普顿预计2027年一季度末前美联储至少加息两次"
+      },
+      {
+        "eventId": "event_5dfc6f5d2bdd",
+        "title": "一波未平一波又起！三宗违规落袋，华龙证券接到央行罚单",
+        "mainItemId": "news_6d4b126b60ee",
+        "relatedItemIds": [],
+        "evidenceItemIds": [
+          "news_6d4b126b60ee"
+        ],
+        "historicalEvidenceCount": 38,
+        "firstSeenAt": "2026-12-15T09:51:44.409Z",
+        "lastSeenAt": "2026-12-22T19:25:14.841Z",
+        "status": "developing",
+        "summary": "英国央行官员呼吁提前加息，全球央行加息节奏分化",
+        "latestProgress": "12月20日报道：加息节奏分化，2027资产配置转向"
+      },
+      {
+        "eventId": "event_15eec56415fe",
+        "title": "不到半年估值增长近四成！德国无人机制造商Quantum Systems估值升至110亿美元",
+        "mainItemId": "news_88728b2309e0",
+        "relatedItemIds": [],
+        "evidenceItemIds": [
+          "news_88728b2309e0"
         ],
         "historicalEvidenceCount": 1,
-        "firstSeenAt": "2026-12-21T07:12:05.084Z",
-        "lastSeenAt": "2026-12-21T08:14:06.393Z",
+        "firstSeenAt": "2026-12-22T11:35:56.919Z",
+        "lastSeenAt": "2026-12-22T19:25:14.841Z",
         "status": "developing",
-        "summary": "陶冬撰文分析强美元还能走多久，探讨美元升势的持续性。",
-        "latestProgress": "最新报道中，陶冬就美元还能升多久给出分析判断。"
+        "summary": "",
+        "latestProgress": ""
       },
       {
-        "eventId": "event_1a4a0c6c2942",
-        "title": "报道：韩国股市稳定基金已启动，韩股涨超3%",
-        "mainItemId": "news_7bcd1c2a6e0c",
-        "relatedItemIds": [
-          "news_ef2847d45fb9"
-        ],
+        "eventId": "event_e4d32cc9e77c",
+        "title": "硅谷银行倒闭三年后，美国银行业流动性监管改革被曝搁浅",
+        "mainItemId": "news_a7d7794f5d45",
+        "relatedItemIds": [],
         "evidenceItemIds": [
-          "news_7bcd1c2a6e0c",
-          "news_ef2847d45fb9"
+          "news_a7d7794f5d45"
         ],
-        "historicalEvidenceCount": 0,
-        "firstSeenAt": "2026-12-21T07:12:05.084Z",
-        "lastSeenAt": "2026-12-21T08:14:06.393Z",
+        "historicalEvidenceCount": 10,
+        "firstSeenAt": "2026-12-15T19:30:45.152Z",
+        "lastSeenAt": "2026-12-22T19:25:14.841Z",
         "status": "developing",
-        "summary": "韩国股市稳定基金启动，韩股涨超3%",
-        "latestProgress": "韩方讨论将单一股票杠杆ETF退市"
+        "summary": "硅谷银行倒闭三年后，美国银行业流动性监管改革被曝搁浅",
+        "latestProgress": "截至2026年12月，该改革仍被曝搁浅，未见推进"
       },
       {
-        "eventId": "event_232aac293b46",
-        "title": "财联社12月21日电，日本40年期国债收益率上升3.5个基点至4.100%，日本30年期国债收益率上升3.5个基点至3.",
-        "mainItemId": "news_3024cfe933d8",
-        "relatedItemIds": [
-          "news_5ec9faecfc45",
-          "news_b032f4d19528"
-        ],
+        "eventId": "event_c2d27fa65716",
+        "title": "财联社12月23日电，恒指期货夜盘收涨0.44%，报22286点，高水155点。",
+        "mainItemId": "news_7a10451ced27",
+        "relatedItemIds": [],
         "evidenceItemIds": [
-          "news_5ec9faecfc45",
-          "news_b032f4d19528",
-          "news_3024cfe933d8"
+          "news_7a10451ced27"
         ],
-        "historicalEvidenceCount": 0,
-        "firstSeenAt": "2026-12-21T07:12:05.084Z",
-        "lastSeenAt": "2026-12-21T08:14:06.393Z",
+        "historicalEvidenceCount": 1,
+        "firstSeenAt": "2026-12-22T19:25:14.841Z",
+        "lastSeenAt": "2026-12-22T19:25:14.841Z",
         "status": "developing",
-        "summary": "日本超长期国债收益率普遍上行，40年期升至4.100%。",
-        "latestProgress": "40年期升3.5基点至4.100%，30年期至3.930%。"
+        "summary": "",
+        "latestProgress": ""
       },
       {
-        "eventId": "event_808d23b571b2",
-        "title": "三星半导体中国公司变更法定代表人",
-        "mainItemId": "news_b314e2a4bace",
-        "relatedItemIds": [
-          "news_0a6763d17faf"
-        ],
+        "eventId": "event_5673b225e162",
+        "title": "财联社12月23日电，上期所原油期货夜盘收涨2.96%，报598元/桶。沪金主力合约收跌0.83%，报778元/克，沪银",
+        "mainItemId": "news_253f3d264c7e",
+        "relatedItemIds": [],
         "evidenceItemIds": [
-          "news_b314e2a4bace",
-          "news_0a6763d17faf"
+          "news_253f3d264c7e"
         ],
-        "historicalEvidenceCount": 0,
-        "firstSeenAt": "2026-12-21T07:39:57.565Z",
-        "lastSeenAt": "2026-12-21T08:14:06.393Z",
+        "historicalEvidenceCount": 1,
+        "firstSeenAt": "2026-12-22T19:25:14.841Z",
+        "lastSeenAt": "2026-12-22T19:25:14.841Z",
         "status": "developing",
         "summary": "",
         "latestProgress": ""
@@ -206,480 +180,213 @@ window.FINHOT_DATA = {
     "dailySummary": {
       "highlights": [
         {
-          "text": "证监会分别对晶华微、天普股份/中昊芯英立案调查，均涉财务造假，欺诈发行与信息披露违规成重点打击对象",
+          "text": "[89] 投诉新规压实代销行责任，理财跨行代销面临两难，渠道深耕与定制成破局关键 — 财联社12月22日讯（编辑 杨斌）跨行代销是理财子公司扩大销售面的重要渠道，近年来持续扩张，并随着监管的持续完善。近日，",
           "evidenceItemIds": [
-            "news_334b3afbb478",
-            "news_a980443bbd52"
+            "news_490749f28f0b"
           ]
         },
         {
-          "text": "香港12月以来至少三家券商披露网络安全事故，港证监表态采取适当措施保障涉事款项",
+          "text": "[85] 普通家庭还要尽力续交重疾险吗? — 30万是底线，50万是南昌普通家庭的合理标配，年收入20万以上建议80—100万。 保额的核心功能是补偿确诊后3—5年的",
           "evidenceItemIds": [
-            "news_a2285acce0a7"
+            "news_9b0f1f63f13d"
           ]
         },
         {
-          "text": "金融消费投诉新规出炉，溯源约束第三方合作、排除不当投诉，险企考核机制同步纠偏",
+          "text": "[85] 现在理财保险还可以买吗? — 再加上3.5%最高投资假设给予的分红，70%比例分给客户，也就是0.7*（3.5%-1.75%）=1.225%，考虑费用",
           "evidenceItemIds": [
-            "news_934199bfac59"
+            "news_b5916174e053"
           ]
         },
         {
-          "text": "2026年LPR全年原地不动收官，1年期3.0%、5年期3.5%，市场预期总量工具使用频次和幅度下降",
+          "text": "[85] 保险理财的形势,真的越来越不好了 — 再加上3.5%最高投资假设给予的分红，70%比例分给客户，也就是0.7*（3.5%-1.75%）=1.225%，考虑费用",
           "evidenceItemIds": [
-            "news_0ea2d5956289"
+            "news_d486480be3b3"
           ]
         }
       ]
     },
     "eventChain": {
-      "summary": "监管收紧、市场安全与货币政策三条线交织：国内监管层同步强化财务造假查处与保险投诉治理，香港金融市场暴露网络安全短板，货币政策则维持宽松基调不变。",
-      "chains": [
-        {
-          "title": "财务造假查处升级",
-          "causalLink": "两案均由证监会立案调查并公开通报，反映监管层对欺诈发行和信息披露违规的持续高压态度",
-          "evidenceItemIds": [
-            "news_334b3afbb478",
-            "news_a980443bbd52"
-          ],
-          "nodes": [
-            "晶华微2022年虚增收入利润",
-            "证监会立案并作出行政处罚事先告知",
-            "中昊芯英/天普股份控制权变更交易违规被调查"
-          ]
-        },
-        {
-          "title": "保险投诉新规落地",
-          "causalLink": "新规通过约束第三方合作渠道和纠偏险企考核，直接压缩退保黑灰产生存空间",
-          "evidenceItemIds": [
-            "news_934199bfac59"
-          ],
-          "nodes": [
-            "退保黑灰产屡禁不止",
-            "金融消费投诉新规出台",
-            "溯源约束合作第三方并纠偏险企考核"
-          ]
-        },
-        {
-          "title": "香港券商网络安全事件",
-          "causalLink": "三家券商集中曝出安全事件后，港证监公开表态将保障投资者资金，但原文未明确其与每家券商的对应处置关系",
-          "evidenceItemIds": [
-            "news_a2285acce0a7"
-          ],
-          "nodes": [
-            "鸿昇证券、盈立证券、第一上海证券接连披露网络安全事故",
-            "客户疑遭未经授权交易",
-            "港证监介入并要求采取适当措施保障涉事款项"
-          ]
-        },
-        {
-          "title": "LPR全年未动",
-          "causalLink": "央行连续维持LPR不变，释放稳定预期信号，市场机构据此判断总量工具使用将更趋克制",
-          "evidenceItemIds": [
-            "news_0ea2d5956289"
-          ],
-          "nodes": [
-            "2026年1年期LPR维持3.0%",
-            "5年期以上LPR维持3.5%",
-            "市场预期总量工具使用频次和幅度下降"
-          ]
-        }
-      ]
+      "summary": "今日资讯呈现两条主线：一是AI资产定价分歧引发港股AI硬件板块连锁调整；二是网络攻击升级推动金融业网络安全监管收紧。",
+      "chains": []
     },
     "industryImpact": {
       "quadrants": {
         "insurance": {
           "level": "high",
-          "summary": "保险消费投诉新规直接冲击退保黑灰产，险企考核机制同步纠偏，行业投诉量有望进一步下降",
-          "items": [
-            {
-              "title": "金融消费投诉新规重磅出炉打击退保黑灰产排除不当投诉纠偏险企考核全行业投诉量有望进一步下降",
-              "impact": "溯源约束合作第三方将倒逼险企收紧代理渠道管理，考核纠偏后短期投诉处理成本上升但长期合规成本下降",
-              "suggestion": "关注新规对中小险企代理渠道合规成本的冲击，利好头部机构",
-              "evidenceItemIds": [
-                "news_934199bfac59"
-              ]
-            },
-            {
-              "title": "香港券商疑遭黑客入侵致客户\"被交易\" 港证监：采取适当措施保障涉事款项",
-              "impact": "香港金融机构网络安全事件频发，可能推动保监局加强对保险机构网络安全的信息披露要求",
-              "suggestion": "关注香港保险机构网络安全合规动态",
-              "evidenceItemIds": [
-                "news_a2285acce0a7"
-              ]
-            }
-          ]
+          "summary": "CAR-T疗法进医保大幅降价重塑医疗险定价基础，网络攻击风险上升推动保险机构关注网络安全责任险需求",
+          "items": []
         },
         "pe": {
           "level": "medium",
-          "summary": "韩国股市稳定基金启动反映全球市场对AI资产泡沫的担忧，普渡科技Pre-IPO老股折价转让显示一级市场估值承压",
-          "items": [
-            {
-              "title": "普渡科技筹备上市之际，美团、红杉6.5折卖老股",
-              "impact": "头部VC在IPO前折价退出，可能反映一级市场对硬科技标的估值分歧加大",
-              "suggestion": "关注后续硬科技Pre-IPO项目定价逻辑",
-              "evidenceItemIds": [
-                "news_9831460f3b93"
-              ]
-            },
-            {
-              "title": "韩国股市稳定基金已启动，正在讨论将单一股票杠杆ETF退市",
-              "impact": "韩国稳定基金启动及单一股票杠杆ETF退市讨论，反映全球对杠杆化AI资产风险的担忧",
-              "suggestion": "关注亚太市场对AI相关杠杆产品的监管动态",
-              "evidenceItemIds": [
-                "news_ef2847d45fb9"
-              ]
-            }
-          ]
+          "summary": "AI硬件板块估值分歧加大，港股AI概念股集体走弱，但洪灏提示海外AI投资降温可能给中国AI产业带来结构性机会",
+          "items": []
         },
         "banking": {
           "level": "medium",
-          "summary": "LPR全年未动确认宽松基调，人民币发行库管理办法征求意见强化央行对现金业务监管，网商银行等互联网银行需关注财税软件监管",
-          "items": [
-            {
-              "title": "LPR平稳收官！2026全年\"原地不动\"，2027年会降吗？",
-              "impact": "LPR连续维持不变，银行净息差承压态势延续，但稳定预期有利于信贷投放",
-              "suggestion": "关注银行负债端成本管理进展",
-              "evidenceItemIds": [
-                "news_0ea2d5956289"
-              ]
-            },
-            {
-              "title": "《银行业金融机构承办人民币发行库和办理交取现金业务管理办法（征求意见稿）》公开征求意见",
-              "impact": "央行收回现金业务管理权限，中小银行交取现金业务合规成本上升",
-              "suggestion": "关注中小银行现金业务外包需求",
-              "evidenceItemIds": [
-                "news_b98ca2cd11bf"
-              ]
-            }
-          ]
+          "summary": "红利指数调降银行股权重影响银行股被动配置需求，欧洲央行管委暗示可能进一步加息对银行息差影响有限",
+          "items": []
         },
         "trust": {
           "level": "low",
-          "summary": "香港券商网络安全事件对信托行业直接影响有限，但金融消费投诉新规中溯源约束原则可能适用于信托代理业务",
-          "items": [
-            {
-              "title": "香港券商疑遭黑客入侵致客户\"被交易\" 港证监：采取适当措施保障涉事款项",
-              "impact": "香港金融机构安全事件可能引发监管层对信托公司数字渠道安全的关注",
-              "suggestion": "关注信托行业网络安全合规动态",
-              "evidenceItemIds": [
-                "news_a2285acce0a7"
-              ]
-            }
-          ]
+          "summary": "网络攻击风险上升对信托公司信息安全提出更高要求，但直接业务影响有限",
+          "items": []
         }
       }
     },
     "weeklyTrends": {
-      "summary": "本周监管主线为财务造假高压查处与保险投诉治理，市场主线为LPR全年未动确认宽松预期，国际方面韩国启动股市稳定基金、全球对AI杠杆产品风险担忧上升。",
-      "trends": [
-        {
-          "topic": "财务造假监管高压",
-          "evidence": "证监会一周内分别对晶华微、天普股份/中昊芯英立案查处，均涉财务造假",
-          "evidenceItemIds": [
-            "news_334b3afbb478",
-            "news_a980443bbd52"
-          ],
-          "direction": "上升"
-        },
-        {
-          "topic": "保险投诉治理",
-          "evidence": "金融消费投诉新规落地，溯源约束第三方合作并纠偏险企考核",
-          "evidenceItemIds": [
-            "news_934199bfac59"
-          ],
-          "direction": "上升"
-        },
-        {
-          "topic": "LPR利率",
-          "evidence": "2026全年1年期LPR维持3.0%、5年期以上维持3.5%，市场预期总量工具使用频次下降",
-          "evidenceItemIds": [
-            "news_0ea2d5956289"
-          ],
-          "direction": "平稳"
-        },
-        {
-          "topic": "AI资产风险",
-          "evidence": "韩国启动股市稳定基金并讨论杠杆ETF退市，传奇空头剑指AI热潮称盈利仅暂时打兴奋剂",
-          "evidenceItemIds": [
-            "news_ef2847d45fb9",
-            "news_e1eab62b1e2d"
-          ],
-          "direction": "上升"
-        },
-        {
-          "topic": "金融机构网络安全",
-          "evidence": "香港12月以来至少三家券商披露网络安全事故，客户疑遭未授权交易",
-          "evidenceItemIds": [
-            "news_a2285acce0a7"
-          ],
-          "direction": "上升"
-        }
-      ]
+      "summary": "本周市场呈现AI估值分化、金融业网络安全风险上升、医疗价格机制改革三大趋势，资产价格波动加大。",
+      "trends": []
     },
     "insurancePlanner": {
-      "summary": "监管重拳打击财务造假与保险退保黑灰产，利率环境保持平稳，保险规划需更注重合规与风险提示。",
-      "talkingPoints": [
-        {
-          "topic": "财务造假风险警示",
-          "point": "证监会严肃查处晶华微、天普股份等财务造假案件，提醒客户上市公司信息披露存在风险，投资需关注底层资产质量。",
-          "action": "在推荐投资连结保险或基金产品时，主动说明底层资产筛选逻辑，强化客户对财务造假风险的认知。",
-          "evidenceItemIds": [
-            "news_334b3afbb478",
-            "news_a980443bbd52"
-          ]
-        },
-        {
-          "topic": "退保新规解读",
-          "point": "金融消费投诉新规重磅出炉，明确打击退保黑灰产，溯源约束合作第三方，客户通过非法代理退保将面临更大风险。",
-          "action": "主动向客户普及正规投诉渠道，提醒退保可能带来的保障缺失和经济损失，引导通过合法途径解决纠纷。",
-          "evidenceItemIds": [
-            "news_934199bfac59"
-          ]
-        },
-        {
-          "topic": "利率环境观察",
-          "point": "12月LPR报价连续多月保持不变，全年未调整，市场对总量工具预期趋于谨慎，利率下行空间存在不确定性。",
-          "action": "在客户沟通中，可结合当前利率环境，说明锁定长期利率的保险产品在当前时点的配置价值，但避免承诺收益。",
-          "evidenceItemIds": [
-            "news_0ea2d5956289"
-          ]
-        }
-      ]
+      "summary": "CAR-T天价药纳入医保后价格大幅下降，医疗保障体系持续完善；同时金融业网络安全风险上升，客户数据保护意识需加强。",
+      "talkingPoints": []
     },
     "peOperations": {
-      "summary": "监管趋严叠加市场风险事件频发，PE运营需强化尽职调查与资金安全监控，关注杠杆产品监管动态。",
+      "summary": "监管层对财务造假零容忍，ETF被动投资势力崛起，红利指数调仓释放银行板块配置信号。",
       "talkingPoints": [
         {
-          "topic": "财务造假联合查处",
-          "point": "证监会对天普股份收购案中财务造假、违规披露等行为立案调查，反映监管对上市公司控制权变更交易的全链条监管趋严。",
-          "action": "完善被投企业财务尽调流程，重点关注交易背景复杂的项目，建立财务异常预警机制。",
+          "topic": "监管重拳出击财务造假，合规风控须臾不可放松",
+          "point": "证监会近日对晶华微、天普股份等财务造假案件严肃查处，欺诈发行、虚假披露将被严惩。被投企业若存在财务不规范问题，不仅影响退出估值，更可能引发连带责任。建议对存量被投企业开展财务合规专项排查。",
+          "action": "建立被投企业财务健康度定期评估机制，在投后管理中加入合规审查环节，项目尽调阶段强化财务穿透核查。",
           "evidenceItemIds": [
             "news_334b3afbb478",
             "news_a980443bbd52"
-          ]
-        },
-        {
-          "topic": "杠杆产品监管动态",
-          "point": "韩国正在讨论将单一股票杠杆ETF退市，同时启动股市稳定基金，显示高波动杠杆产品在市场波动中面临监管压力。",
-          "action": "评估海外投资组合中杠杆类产品的风险敞口，及时调整策略以应对可能的监管变化。",
-          "evidenceItemIds": [
-            "news_ef2847d45fb9"
-          ]
-        },
-        {
-          "topic": "券商网络安全事件",
-          "point": "香港多家券商疑遭黑客入侵致客户被交易，暴露金融账户安全管理的脆弱性，对资金托管和交易安全提出更高要求。",
-          "action": "加强合作券商的安全资质审查，建议客户关注账户资金安全，定期核查交易记录。",
-          "evidenceItemIds": [
-            "news_a2285acce0a7"
           ]
         }
       ]
     },
     "marketOutlook": {
-      "summary": "全球监管趋严，利率环境稳定但面临下行压力，市场对高波动和财务不透明资产的容忍度降低。",
-      "outlooks": [
-        {
-          "topic": "利率走势展望",
-          "content": "LPR连续多月未调整，央行表示市场要降低对总量工具使用频次和幅度的预期，暗示未来货币政策更注重结构性工具，利率大幅下行可能性降低。",
-          "evidenceItemIds": [
-            "news_0ea2d5956289"
-          ]
-        },
-        {
-          "topic": "杠杆产品监管趋严",
-          "content": "韩国讨论单一股票杠杆ETF退市，叠加股市稳定基金启动，显示全球市场对高波动杠杆产品的监管态度趋于谨慎，相关产品可能面临更严格规范。",
-          "evidenceItemIds": [
-            "news_ef2847d45fb9"
-          ]
-        },
-        {
-          "topic": "财务造假监管强化",
-          "content": "证监会连续查处多起财务造假案件，覆盖欺诈发行、定期报告违规等，表明监管对资本市场信息质量的重视，长期利好市场诚信体系建设。",
-          "evidenceItemIds": [
-            "news_334b3afbb478",
-            "news_a980443bbd52"
-          ]
-        }
-      ]
+      "summary": "华尔街投行看多美股AI半导体板块，但AI投资泡沫争议持续；欧洲天然气价格大幅回落，全球市场波动中流动性仍是关键变量。",
+      "outlooks": []
     },
     "sourceGeneratedBy": "llm"
   },
   "items": [
     {
-      "id": "news_9831460f3b93",
-      "title": "普渡科技筹备上市之际，美团、红杉6.5折卖老股",
+      "id": "news_7a10451ced27",
+      "title": "财联社12月23日电，恒指期货夜盘收涨0.44%，报22286点，高水155点。",
       "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2567722"
+      "sourceUrl": "https://www.cls.cn/detail/2569539"
     },
     {
-      "id": "news_ed2c826c973b",
-      "title": "港股泡泡玛特持续走高，现涨超5％",
-      "sourceName": "36氪",
-      "sourceUrl": "https://www.36kr.com/newsflashes/4121655494971655"
+      "id": "news_e1abef999f26",
+      "title": "美国12月消费者信心超预期大跌，超2/3受访者预计未来一年利率继续走高",
+      "sourceName": "华尔街见闻",
+      "sourceUrl": "https://wallstreetcn.com/articles/3788705"
     },
     {
-      "id": "news_b98ca2cd11bf",
-      "title": "《银行业金融机构承办人民币发行库和办理交取现金业务管理办法（征求意见稿）》公开征求意见",
-      "sourceName": "36氪",
-      "sourceUrl": "https://www.36kr.com/newsflashes/4121653595836678"
+      "id": "news_253f3d264c7e",
+      "title": "财联社12月23日电，上期所原油期货夜盘收涨2.96%，报598元/桶。沪金主力合约收跌0.83%，报778元/克，沪银主力合约收跌1.84%，报9859元/千克。",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2569534"
     },
     {
-      "id": "news_6977628568d0",
-      "title": "陶冬：美元还能升多久",
+      "id": "news_a7d7794f5d45",
+      "title": "美国银行CEO称该行每季度用于防御网络攻击的支出比两个季度前多出2亿美元",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2569525"
+    },
+    {
+      "id": "news_d0adb863d43f",
+      "title": "未来20·2026 A股上市公司成长力年会：从价值发现迈向生态赋能，共探穿越周期新路径",
       "sourceName": "第一财经",
-      "sourceUrl": "https://www.yicai.com/news/103499499.html"
+      "sourceUrl": "https://www.yicai.com/news/103502293.html"
     },
     {
-      "id": "news_fb790a48f65c",
-      "title": "港股评级汇总：申万宏源维持和铂医药买入评级",
+      "id": "news_89fb4f0bbbe2",
+      "title": "财联社12月22日电，美股光通信板块下挫，Coherent跌超11%，Lumentum跌超8%，康宁跌超5%，迈威尔科技跌超7%。",
       "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2567694"
+      "sourceUrl": "https://www.cls.cn/detail/2569464"
     },
     {
-      "id": "news_de959f0f982f",
-      "title": "A股三大指数集体收涨，全市场超4700股上涨",
-      "sourceName": "36氪",
-      "sourceUrl": "https://www.36kr.com/newsflashes/4121632352473093"
-    },
-    {
-      "id": "news_7bcd1c2a6e0c",
-      "title": "报道：韩国股市稳定基金已启动，韩股涨超3%",
-      "sourceName": "华尔街见闻",
-      "sourceUrl": "https://wallstreetcn.com/articles/3788570"
-    },
-    {
-      "id": "news_4ba2afa1bece",
-      "title": "港股医疗医美股走强 仙股天元医疗涨超110%",
+      "id": "news_a2d13b952e56",
+      "title": "财联社12月22日电，美股AI云服务公司集体走弱，IREN、NEBIUS跌超6%，CoreWeave跌超4%，甲骨文跌超3%。",
       "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2567636"
+      "sourceUrl": "https://www.cls.cn/detail/2569463"
     },
     {
-      "id": "news_45d5aa281f22",
-      "title": "亚洲股市追随美股反弹，韩股收涨2.7%，美元走弱，油价上涨",
-      "sourceName": "华尔街见闻",
-      "sourceUrl": "https://wallstreetcn.com/articles/3788567"
-    },
-    {
-      "id": "news_ebc645cb8a89",
-      "title": "网络安全板块掀涨停潮，背后原因有哪些？",
+      "id": "news_8ea4addc835a",
+      "title": "美股纳指低开1.2% 芯片股遭抛售 英伟达跌近5%",
       "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2567606"
+      "sourceUrl": "https://www.cls.cn/detail/2569460"
     },
     {
-      "id": "news_ef2847d45fb9",
-      "title": "韩国股市稳定基金已启动，正在讨论将单一股票杠杆ETF退市",
-      "sourceName": "36氪",
-      "sourceUrl": "https://www.36kr.com/newsflashes/4121592093970690"
-    },
-    {
-      "id": "news_81d30e9a4c45",
-      "title": "强美元还能走多久",
-      "sourceName": "财新网",
-      "sourceUrl": "https://opinion.caixin.com/2026-12-21/102517501.html"
-    },
-    {
-      "id": "news_0a6763d17faf",
-      "title": "三星（中国）半导体有限公司变更法定代表人",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2567613"
-    },
-    {
-      "id": "news_b314e2a4bace",
-      "title": "三星半导体中国公司变更法定代表人",
-      "sourceName": "36氪",
-      "sourceUrl": "https://www.36kr.com/newsflashes/4121586422927620"
-    },
-    {
-      "id": "news_3024cfe933d8",
-      "title": "财联社12月21日电，日本40年期国债收益率上升3.5个基点至4.100%，日本30年期国债收益率上升3.5个基点至3.930%，日本20年期国债收益率上升3.0个基点至3.600%。",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2567611"
-    },
-    {
-      "id": "news_13668afd5832",
-      "title": "财联社12月21日电，富兰克林邓普顿投资研究所首席市场策略师克里斯·加利波指出，周三美国PCE数据对判断利率路径十分关键。调查显示，11月核心PCE物价指数预计同...",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2567557"
-    },
-    {
-      "id": "news_b032f4d19528",
-      "title": "财联社12月21日电，10年期日本国债收益率上升1.0个基点至2.700%。",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2567554"
-    },
-    {
-      "id": "news_108ce1d35bc6",
-      "title": "近5万张看跌期权堆在同一行权价，标普7250点或是2026年美股最后战场？",
-      "sourceName": "华尔街见闻",
-      "sourceUrl": "https://wallstreetcn.com/articles/3788556"
-    },
-    {
-      "id": "news_8d34dc3501a5",
-      "title": "财联社12月21日电，Anthropic美股夜盘交易中股价跌近4%。",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2567525"
-    },
-    {
-      "id": "news_a2285acce0a7",
-      "title": "香港券商疑遭黑客入侵致客户“被交易” 港证监：采取适当措施保障涉事款项",
-      "sourceName": "财新网",
-      "sourceUrl": "https://finance.caixin.com/2026-12-21/102517480.html"
-    },
-    {
-      "id": "news_5ec9faecfc45",
-      "title": "财联社12月21日电，日本20年期国债收益率上升1.5个基点，至3.585%。日本5年期国债收益率下跌1.5个基点，至2.125%。",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2567505"
-    },
-    {
-      "id": "news_7cca13e38b87",
-      "title": "A股三大股指早盘齐涨，创业板一度涨1%，网络安全爆发，生物科技拉升，恒科指涨2%，权重科网股反弹",
-      "sourceName": "华尔街见闻",
-      "sourceUrl": "https://wallstreetcn.com/articles/3788554"
-    },
-    {
-      "id": "news_eb4bef43cc2f",
-      "title": "港股回暖为何难挡沽空 联想集团本月被卖空股数独降2成",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2567485"
-    },
-    {
-      "id": "news_e1eab62b1e2d",
-      "title": "互联网泡沫重演？传奇大空头“剑指”AI热潮：当前盈利仅暂时打了“兴奋剂”！",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2567453"
-    },
-    {
-      "id": "news_d11af95ff835",
-      "title": "12月21日午间涨停分析",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2567490"
-    },
-    {
-      "id": "news_0ea2d5956289",
-      "title": "LPR平稳收官！2026全年“原地不动”，2027年会降吗？",
+      "id": "news_0e28e9a7f6fd",
+      "title": "未来20·A股上市公司企业家代表交流会顺利举办",
       "sourceName": "第一财经",
-      "sourceUrl": "https://www.yicai.com/news/103499161.html"
+      "sourceUrl": "https://www.yicai.com/news/103502181.html"
     },
     {
-      "id": "news_b8923f959fb4",
-      "title": "稳“鉴”成长·聚“星”同嘉，第三届“未来20·A股上市公司成长力年会”即将启幕",
+      "id": "news_2871d6c62d4b",
+      "title": "美股连涨势头被强行打断 AI产业链个股领跌 | 今夜看点",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2569423"
+    },
+    {
+      "id": "news_8dcb59ea5cb4",
+      "title": "30家公司冲刺年末A股分红窗口，60多亿元“现金红包”将到账",
       "sourceName": "第一财经",
-      "sourceUrl": "https://www.yicai.com/news/103499127.html"
+      "sourceUrl": "https://www.yicai.com/news/103502160.html"
     },
     {
-      "id": "news_934199bfac59",
-      "title": "金融消费投诉新规重磅出炉打击退保黑灰产排除不当投诉纠偏险企考核全行业投诉量有望进一步下降",
-      "sourceName": "慧保天下",
-      "sourceUrl": "http://www.huibaoxian.com.cn//htm/yc/20261221/6346.html"
+      "id": "news_7535e24f538f",
+      "title": "港股公告精选｜国银金租拟采购逾10亿元计算机设备 好孩子国际私有化告吹",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2569409"
     },
     {
-      "id": "news_f6344ed0b97f",
-      "title": "A股收评 | 沪指涨0.12%，网络安全与量子科技领涨",
+      "id": "news_9b0f1f63f13d",
+      "title": "普通家庭还要尽力续交重疾险吗?",
+      "sourceName": "知乎",
+      "sourceUrl": "https://www.zhihu.com/question/2059379369945180066/answer/2118805038009153044"
+    },
+    {
+      "id": "news_88728b2309e0",
+      "title": "德国无人机制造商Quantum Systems估值升至110亿美元",
+      "sourceName": "36氪",
+      "sourceUrl": "https://www.36kr.com/newsflashes/4123314034544648"
+    },
+    {
+      "id": "news_784f590fb353",
+      "title": "野村2027推演：美联储春季停手则AI行情续命，若加息拖到夏天，信用危机恐年内降临",
+      "sourceName": "华尔街见闻",
+      "sourceUrl": "https://wallstreetcn.com/articles/3788689"
+    },
+    {
+      "id": "news_6d4b126b60ee",
+      "title": "一波未平一波又起！三宗违规落袋，华龙证券接到央行罚单",
+      "sourceName": "华尔街见闻",
+      "sourceUrl": "https://wallstreetcn.com/articles/3788684"
+    },
+    {
+      "id": "news_a2cb58a8514c",
+      "title": "美联储加息加出三个时代？AI重演1997乐观，新云厂商重演2000融资困局，债市却在押注2019式转向",
+      "sourceName": "华尔街见闻",
+      "sourceUrl": "https://wallstreetcn.com/articles/3788675"
+    },
+    {
+      "id": "news_490749f28f0b",
+      "title": "投诉新规压实代销行责任，理财跨行代销面临两难，渠道深耕与定制成破局关键",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2569165"
+    },
+    {
+      "id": "news_b5916174e053",
+      "title": "现在理财保险还可以买吗?",
+      "sourceName": "知乎",
+      "sourceUrl": "https://www.zhihu.com/question/1946360830674318543/answer/2118769124381938919"
+    },
+    {
+      "id": "news_d486480be3b3",
+      "title": "保险理财的形势,真的越来越不好了",
+      "sourceName": "知乎",
+      "sourceUrl": "https://zhuanlan.zhihu.com/p/2118756569030582534"
+    },
+    {
+      "id": "news_53cc5067f743",
+      "title": "美股异动 | 入指行情退潮 Anthropic(ANT.US)跌近5% 连续第二个交易日下挫",
       "sourceName": "英为财情",
-      "sourceUrl": "https://cn.investing.com/news/stock-market-news/article-3722456"
+      "sourceUrl": "https://cn.investing.com/news/stock-market-news/article-3725123"
     },
     {
       "id": "news_a980443bbd52",

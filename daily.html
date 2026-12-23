@@ -344,5 +344,14 @@
 })();
 </script>
 
+<script>
+  // Service Worker：第二次起切换板块直接读本地缓存（详见 sw.js）。
+  // 放在 load 之后注册，避免预热请求与首屏资源抢带宽。
+  if ('serviceWorker' in navigator && location.protocol.indexOf('http') === 0) {
+    window.addEventListener('load', function () {
+      navigator.serviceWorker.register('sw.js').catch(function () {});
+    });
+  }
+</script>
 </body>
 </html>

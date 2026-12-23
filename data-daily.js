@@ -1,9 +1,9 @@
 // finhot auto-generated slim payload - do not edit by hand
-// Generated: 2026-12-22T19:25:14.841Z
+// Generated: 2026-12-23T05:54:34.610Z
 window.FINHOT_DATA = {
   "date": "2026-12-23",
-  "generatedAt": "2026-12-22T19:25:14.841Z",
-  "lead": "今日新增 108 条，共 150 条精选资讯",
+  "generatedAt": "2026-12-23T05:54:34.610Z",
+  "lead": "今日新增 146 条，共 150 条精选资讯",
   "aiAnalysis": {
     "schemaVersion": "2.0",
     "generatedBy": "cached",
@@ -11,24 +11,15 @@ window.FINHOT_DATA = {
     "eventClusters": [
       {
         "eventId": "event_b08feee93501",
-        "title": "美股异动 | 入指行情退潮 Anthropic(ANT.US)跌近5% 连续第二个交易日下挫",
-        "mainItemId": "news_53cc5067f743",
-        "relatedItemIds": [
-          "news_89fb4f0bbbe2",
-          "news_a2d13b952e56",
-          "news_8ea4addc835a",
-          "news_2871d6c62d4b"
-        ],
+        "title": "赤兔研究刘迪凡：AI硬件牛市收尾，美股2027或在“看空声”中平稳度劫｜Alpha峰会",
+        "mainItemId": "news_c67e61cdbff2",
+        "relatedItemIds": [],
         "evidenceItemIds": [
-          "news_53cc5067f743",
-          "news_89fb4f0bbbe2",
-          "news_a2d13b952e56",
-          "news_8ea4addc835a",
-          "news_2871d6c62d4b"
+          "news_c67e61cdbff2"
         ],
-        "historicalEvidenceCount": 45,
+        "historicalEvidenceCount": 49,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-22T19:25:14.841Z",
+        "lastSeenAt": "2026-12-23T05:54:34.610Z",
         "status": "developing",
         "summary": "AI推动网络安全需求升温，美股网络安全ETF创历史新高",
         "latestProgress": "美股网安指数年内涨47%，跑赢标普45个点，机构看好2027年盈利上修"
@@ -36,34 +27,37 @@ window.FINHOT_DATA = {
       {
         "eventId": "event_296acd2143ce",
         "title": "30家公司冲刺年末A股分红窗口，60多亿元“现金红包”将到账",
-        "mainItemId": "news_8dcb59ea5cb4",
+        "mainItemId": "news_d0adb863d43f",
         "relatedItemIds": [
-          "news_d0adb863d43f",
-          "news_0e28e9a7f6fd"
+          "news_4d6906ceddc6"
         ],
         "evidenceItemIds": [
-          "news_8dcb59ea5cb4",
           "news_d0adb863d43f",
-          "news_0e28e9a7f6fd"
+          "news_4d6906ceddc6"
         ],
-        "historicalEvidenceCount": 40,
+        "historicalEvidenceCount": 42,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-22T19:25:14.841Z",
+        "lastSeenAt": "2026-12-23T05:54:34.610Z",
         "status": "developing",
         "summary": "A股三大股指早盘小幅下跌，科创50跌0.5%，机器人拉升，算力硬件与科网股回落",
         "latestProgress": "同日四大指数集体低开，减肥药、转基因概念股表现活跃"
       },
       {
         "eventId": "event_e18d06af4d92",
-        "title": "港股异动 | 曹操出行(02643)午后涨超17% Robotaxi启动阿布扎比封闭道路测试 海外业务进入实地验证",
-        "mainItemId": "news_7535e24f538f",
-        "relatedItemIds": [],
-        "evidenceItemIds": [
-          "news_7535e24f538f"
+        "title": "港股的年度叙事：旧有逻辑退潮，新的变量浮现",
+        "mainItemId": "news_2aedadd5fc5a",
+        "relatedItemIds": [
+          "news_3d66f99eafa2",
+          "news_cc8e7316dcbf"
         ],
-        "historicalEvidenceCount": 49,
+        "evidenceItemIds": [
+          "news_2aedadd5fc5a",
+          "news_3d66f99eafa2",
+          "news_cc8e7316dcbf"
+        ],
+        "historicalEvidenceCount": 47,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-22T19:25:14.841Z",
+        "lastSeenAt": "2026-12-23T05:54:34.610Z",
         "status": "developing",
         "summary": "港股叙事切换：AI硬件退潮，Robotaxi、重卡等新变量浮现",
         "latestProgress": "12月22日港股AI硬件与PCB概念股集体下挫，多股跌逾10%"
@@ -78,25 +72,37 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 9,
         "firstSeenAt": "2026-12-16T15:24:54.845Z",
-        "lastSeenAt": "2026-12-22T19:25:14.841Z",
+        "lastSeenAt": "2026-12-23T05:54:34.610Z",
         "status": "developing",
         "summary": "杰富瑞裁减美国利率与机构债券交易部门人员，涉及相关交易团队岗位调整。",
         "latestProgress": "据2026年12月21日报道，杰富瑞已启动美国利率与机构债券交易部门裁员。"
       },
       {
-        "eventId": "event_af14954dba79",
-        "title": "野村2027推演：美联储春季停手则AI行情续命，若加息拖到夏天，信用危机恐年内降临",
-        "mainItemId": "news_784f590fb353",
-        "relatedItemIds": [
-          "news_a2cb58a8514c"
-        ],
+        "eventId": "event_1a4a0c6c2942",
+        "title": "报道：韩国股市稳定基金已启动，韩股涨超3%",
+        "mainItemId": "news_b4f26c7492fa",
+        "relatedItemIds": [],
         "evidenceItemIds": [
-          "news_a2cb58a8514c",
-          "news_784f590fb353"
+          "news_b4f26c7492fa"
         ],
-        "historicalEvidenceCount": 23,
+        "historicalEvidenceCount": 4,
+        "firstSeenAt": "2026-12-21T07:12:05.084Z",
+        "lastSeenAt": "2026-12-23T05:54:34.610Z",
+        "status": "developing",
+        "summary": "韩国启动股市稳定基金，韩股涨超3%，养老基金拟增配另类资产",
+        "latestProgress": "韩国百亿美元养老基金拟增配另类资产"
+      },
+      {
+        "eventId": "event_af14954dba79",
+        "title": "金价跌回3600美元下方后，黄金多头仍看“2027年底冲向5000”，前提是美联储先加息两次再被迫转向",
+        "mainItemId": "news_51e8514c3976",
+        "relatedItemIds": [],
+        "evidenceItemIds": [
+          "news_51e8514c3976"
+        ],
+        "historicalEvidenceCount": 25,
         "firstSeenAt": "2026-12-15T19:30:45.152Z",
-        "lastSeenAt": "2026-12-22T19:25:14.841Z",
+        "lastSeenAt": "2026-12-23T05:54:34.610Z",
         "status": "developing",
         "summary": "美联储一边加息一边购债，市场关注其对美元指数的影响",
         "latestProgress": "富兰克林邓普顿预计2027年一季度末前美联储至少加息两次"
@@ -104,32 +110,20 @@ window.FINHOT_DATA = {
       {
         "eventId": "event_5dfc6f5d2bdd",
         "title": "一波未平一波又起！三宗违规落袋，华龙证券接到央行罚单",
-        "mainItemId": "news_6d4b126b60ee",
-        "relatedItemIds": [],
-        "evidenceItemIds": [
-          "news_6d4b126b60ee"
+        "mainItemId": "news_a22b1f7af2ae",
+        "relatedItemIds": [
+          "news_9426f7128dcc"
         ],
-        "historicalEvidenceCount": 38,
+        "evidenceItemIds": [
+          "news_a22b1f7af2ae",
+          "news_9426f7128dcc"
+        ],
+        "historicalEvidenceCount": 39,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-22T19:25:14.841Z",
+        "lastSeenAt": "2026-12-23T05:54:34.610Z",
         "status": "developing",
         "summary": "英国央行官员呼吁提前加息，全球央行加息节奏分化",
         "latestProgress": "12月20日报道：加息节奏分化，2027资产配置转向"
-      },
-      {
-        "eventId": "event_15eec56415fe",
-        "title": "不到半年估值增长近四成！德国无人机制造商Quantum Systems估值升至110亿美元",
-        "mainItemId": "news_88728b2309e0",
-        "relatedItemIds": [],
-        "evidenceItemIds": [
-          "news_88728b2309e0"
-        ],
-        "historicalEvidenceCount": 1,
-        "firstSeenAt": "2026-12-22T11:35:56.919Z",
-        "lastSeenAt": "2026-12-22T19:25:14.841Z",
-        "status": "developing",
-        "summary": "",
-        "latestProgress": ""
       },
       {
         "eventId": "event_e4d32cc9e77c",
@@ -141,7 +135,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 10,
         "firstSeenAt": "2026-12-15T19:30:45.152Z",
-        "lastSeenAt": "2026-12-22T19:25:14.841Z",
+        "lastSeenAt": "2026-12-23T05:54:34.610Z",
         "status": "developing",
         "summary": "硅谷银行倒闭三年后，美国银行业流动性监管改革被曝搁浅",
         "latestProgress": "截至2026年12月，该改革仍被曝搁浅，未见推进"
@@ -156,7 +150,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 1,
         "firstSeenAt": "2026-12-22T19:25:14.841Z",
-        "lastSeenAt": "2026-12-22T19:25:14.841Z",
+        "lastSeenAt": "2026-12-23T05:54:34.610Z",
         "status": "developing",
         "summary": "",
         "latestProgress": ""
@@ -171,39 +165,14 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 1,
         "firstSeenAt": "2026-12-22T19:25:14.841Z",
-        "lastSeenAt": "2026-12-22T19:25:14.841Z",
+        "lastSeenAt": "2026-12-23T05:54:34.610Z",
         "status": "developing",
         "summary": "",
         "latestProgress": ""
       }
     ],
     "dailySummary": {
-      "highlights": [
-        {
-          "text": "[89] 投诉新规压实代销行责任，理财跨行代销面临两难，渠道深耕与定制成破局关键 — 财联社12月22日讯（编辑 杨斌）跨行代销是理财子公司扩大销售面的重要渠道，近年来持续扩张，并随着监管的持续完善。近日，",
-          "evidenceItemIds": [
-            "news_490749f28f0b"
-          ]
-        },
-        {
-          "text": "[85] 普通家庭还要尽力续交重疾险吗? — 30万是底线，50万是南昌普通家庭的合理标配，年收入20万以上建议80—100万。 保额的核心功能是补偿确诊后3—5年的",
-          "evidenceItemIds": [
-            "news_9b0f1f63f13d"
-          ]
-        },
-        {
-          "text": "[85] 现在理财保险还可以买吗? — 再加上3.5%最高投资假设给予的分红，70%比例分给客户，也就是0.7*（3.5%-1.75%）=1.225%，考虑费用",
-          "evidenceItemIds": [
-            "news_b5916174e053"
-          ]
-        },
-        {
-          "text": "[85] 保险理财的形势,真的越来越不好了 — 再加上3.5%最高投资假设给予的分红，70%比例分给客户，也就是0.7*（3.5%-1.75%）=1.225%，考虑费用",
-          "evidenceItemIds": [
-            "news_d486480be3b3"
-          ]
-        }
-      ]
+      "highlights": []
     },
     "eventChain": {
       "summary": "今日资讯呈现两条主线：一是AI资产定价分歧引发港股AI硬件板块连锁调整；二是网络攻击升级推动金融业网络安全监管收紧。",
@@ -263,6 +232,60 @@ window.FINHOT_DATA = {
   },
   "items": [
     {
+      "id": "news_a22b1f7af2ae",
+      "title": "从首尔搬到世宗？韩国央行硬刚李在明，酝酿史上首次大罢工",
+      "sourceName": "第一财经",
+      "sourceUrl": "https://www.yicai.com/news/103503055.html"
+    },
+    {
+      "id": "news_b4f26c7492fa",
+      "title": "韩国开始通过未来基金投资39万亿韩元",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2569977"
+    },
+    {
+      "id": "news_4d6906ceddc6",
+      "title": "A股三大股指早盘小幅下跌，光刻机逆势拉升，AI硬件承压，恒指、恒科指涨超1%，AI大模型股下挫、智谱跌超10%",
+      "sourceName": "华尔街见闻",
+      "sourceUrl": "https://wallstreetcn.com/articles/3788728"
+    },
+    {
+      "id": "news_51e8514c3976",
+      "title": "金价跌回3600美元下方后，黄金多头仍看“2027年底冲向5000”，前提是美联储先加息两次再被迫转向",
+      "sourceName": "华尔街见闻",
+      "sourceUrl": "https://wallstreetcn.com/articles/3788738"
+    },
+    {
+      "id": "news_2aedadd5fc5a",
+      "title": "港股的年度叙事：旧有逻辑退潮，新的变量浮现",
+      "sourceName": "华尔街见闻",
+      "sourceUrl": "https://wallstreetcn.com/member/articles/3788432"
+    },
+    {
+      "id": "news_3d66f99eafa2",
+      "title": "港股大型科网股走强 腾讯控股和阿里巴巴均涨超4%",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2569891"
+    },
+    {
+      "id": "news_c67e61cdbff2",
+      "title": "赤兔研究刘迪凡：AI硬件牛市收尾，美股2027或在“看空声”中平稳度劫｜Alpha峰会",
+      "sourceName": "华尔街见闻",
+      "sourceUrl": "https://wallstreetcn.com/articles/3788642"
+    },
+    {
+      "id": "news_cc8e7316dcbf",
+      "title": "港股AI应用股表现分化 深演智能近三日累计涨幅超200%",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2569793"
+    },
+    {
+      "id": "news_9426f7128dcc",
+      "title": "通胀已是最浅层威胁？全球央行明年将面临五大“夺命连环考”",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2569655"
+    },
+    {
       "id": "news_7a10451ced27",
       "title": "财联社12月23日电，恒指期货夜盘收涨0.44%，报22286点，高水155点。",
       "sourceName": "财联社",
@@ -291,102 +314,6 @@ window.FINHOT_DATA = {
       "title": "未来20·2026 A股上市公司成长力年会：从价值发现迈向生态赋能，共探穿越周期新路径",
       "sourceName": "第一财经",
       "sourceUrl": "https://www.yicai.com/news/103502293.html"
-    },
-    {
-      "id": "news_89fb4f0bbbe2",
-      "title": "财联社12月22日电，美股光通信板块下挫，Coherent跌超11%，Lumentum跌超8%，康宁跌超5%，迈威尔科技跌超7%。",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2569464"
-    },
-    {
-      "id": "news_a2d13b952e56",
-      "title": "财联社12月22日电，美股AI云服务公司集体走弱，IREN、NEBIUS跌超6%，CoreWeave跌超4%，甲骨文跌超3%。",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2569463"
-    },
-    {
-      "id": "news_8ea4addc835a",
-      "title": "美股纳指低开1.2% 芯片股遭抛售 英伟达跌近5%",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2569460"
-    },
-    {
-      "id": "news_0e28e9a7f6fd",
-      "title": "未来20·A股上市公司企业家代表交流会顺利举办",
-      "sourceName": "第一财经",
-      "sourceUrl": "https://www.yicai.com/news/103502181.html"
-    },
-    {
-      "id": "news_2871d6c62d4b",
-      "title": "美股连涨势头被强行打断 AI产业链个股领跌 | 今夜看点",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2569423"
-    },
-    {
-      "id": "news_8dcb59ea5cb4",
-      "title": "30家公司冲刺年末A股分红窗口，60多亿元“现金红包”将到账",
-      "sourceName": "第一财经",
-      "sourceUrl": "https://www.yicai.com/news/103502160.html"
-    },
-    {
-      "id": "news_7535e24f538f",
-      "title": "港股公告精选｜国银金租拟采购逾10亿元计算机设备 好孩子国际私有化告吹",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2569409"
-    },
-    {
-      "id": "news_9b0f1f63f13d",
-      "title": "普通家庭还要尽力续交重疾险吗?",
-      "sourceName": "知乎",
-      "sourceUrl": "https://www.zhihu.com/question/2059379369945180066/answer/2118805038009153044"
-    },
-    {
-      "id": "news_88728b2309e0",
-      "title": "德国无人机制造商Quantum Systems估值升至110亿美元",
-      "sourceName": "36氪",
-      "sourceUrl": "https://www.36kr.com/newsflashes/4123314034544648"
-    },
-    {
-      "id": "news_784f590fb353",
-      "title": "野村2027推演：美联储春季停手则AI行情续命，若加息拖到夏天，信用危机恐年内降临",
-      "sourceName": "华尔街见闻",
-      "sourceUrl": "https://wallstreetcn.com/articles/3788689"
-    },
-    {
-      "id": "news_6d4b126b60ee",
-      "title": "一波未平一波又起！三宗违规落袋，华龙证券接到央行罚单",
-      "sourceName": "华尔街见闻",
-      "sourceUrl": "https://wallstreetcn.com/articles/3788684"
-    },
-    {
-      "id": "news_a2cb58a8514c",
-      "title": "美联储加息加出三个时代？AI重演1997乐观，新云厂商重演2000融资困局，债市却在押注2019式转向",
-      "sourceName": "华尔街见闻",
-      "sourceUrl": "https://wallstreetcn.com/articles/3788675"
-    },
-    {
-      "id": "news_490749f28f0b",
-      "title": "投诉新规压实代销行责任，理财跨行代销面临两难，渠道深耕与定制成破局关键",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2569165"
-    },
-    {
-      "id": "news_b5916174e053",
-      "title": "现在理财保险还可以买吗?",
-      "sourceName": "知乎",
-      "sourceUrl": "https://www.zhihu.com/question/1946360830674318543/answer/2118769124381938919"
-    },
-    {
-      "id": "news_d486480be3b3",
-      "title": "保险理财的形势,真的越来越不好了",
-      "sourceName": "知乎",
-      "sourceUrl": "https://zhuanlan.zhihu.com/p/2118756569030582534"
-    },
-    {
-      "id": "news_53cc5067f743",
-      "title": "美股异动 | 入指行情退潮 Anthropic(ANT.US)跌近5% 连续第二个交易日下挫",
-      "sourceName": "英为财情",
-      "sourceUrl": "https://cn.investing.com/news/stock-market-news/article-3725123"
     },
     {
       "id": "news_a980443bbd52",

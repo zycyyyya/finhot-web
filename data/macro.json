@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-22T19:25:14.841Z",
+  "updatedAt": "2026-12-23T05:54:34.610Z",
   "note": "auto 指标由 scripts/macro.js 每日自动刷新；manual 指标为人工核实值，核实日期见 asOf。",
   "indicators": [
     {
@@ -58,19 +58,15 @@
       "name": "美债 10年期",
       "value": "5.02%",
       "numericValue": 5.02,
-      "note": "较12月18日 4.98% 上升",
-      "direction": "up",
-      "asOf": "2026-12-21",
+      "note": "较12月21日 5.02% 持平",
+      "direction": "flat",
+      "asOf": "2026-12-22",
       "source": "美国财政部",
       "mode": "auto",
-      "prevValue": "4.98%",
-      "prevNumericValue": 4.98,
-      "prevAsOf": "2026-12-18",
+      "prevValue": "5.02%",
+      "prevNumericValue": 5.02,
+      "prevAsOf": "2026-12-21",
       "series": [
-        {
-          "date": "2026-12-11",
-          "value": 4.88
-        },
         {
           "date": "2026-12-14",
           "value": 4.86
@@ -93,6 +89,10 @@
         },
         {
           "date": "2026-12-21",
+          "value": 5.02
+        },
+        {
+          "date": "2026-12-22",
           "value": 5.02
         }
       ]
@@ -155,16 +155,16 @@
     {
       "key": "gold",
       "name": "现货黄金",
-      "value": "$3,595",
-      "numericValue": 3594.649902,
-      "note": "较12月21日 $3,619 下降",
+      "value": "$3,590",
+      "numericValue": 3590.199951,
+      "note": "较12月22日 $3,595 下降",
       "direction": "down",
-      "asOf": "2026-12-22",
+      "asOf": "2026-12-23",
       "source": "gold-api.com",
       "mode": "auto",
-      "prevValue": "$3,619",
-      "prevNumericValue": 3619.310059,
-      "prevAsOf": "2026-12-21"
+      "prevValue": "$3,595",
+      "prevNumericValue": 3594.649902,
+      "prevAsOf": "2026-12-22"
     },
     {
       "key": "cngold",

@@ -1,19 +1,18 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-22T19:25:14.841Z",
+  "generatedAt": "2026-12-23T05:54:34.610Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
     {
       "eventId": "event_b08feee93501",
       "clusterVersion": 2,
-      "title": "美股异动 | 入指行情退潮 Anthropic(ANT.US)跌近5% 连续第二个交易日下挫",
+      "title": "赤兔研究刘迪凡：AI硬件牛市收尾，美股2027或在“看空声”中平稳度劫｜Alpha峰会",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-22T19:25:14.841Z",
-      "latestItemPublishedAt": "2026-12-22T14:33:39.000Z",
-      "primaryItemId": "news_53cc5067f743",
+      "lastSeenAt": "2026-12-23T05:54:34.610Z",
+      "latestItemPublishedAt": "2026-12-23T03:10:19.000Z",
+      "primaryItemId": "news_c67e61cdbff2",
       "evidenceItemIds": [
-        "news_c47139657451",
         "news_5bf5a1981c33",
         "news_42d49976679e",
         "news_bbe29ea8ecf2",
@@ -62,7 +61,8 @@
         "news_89fb4f0bbbe2",
         "news_a2d13b952e56",
         "news_8ea4addc835a",
-        "news_2871d6c62d4b"
+        "news_2871d6c62d4b",
+        "news_c67e61cdbff2"
       ],
       "status": "developing",
       "summary": "AI推动网络安全需求升温，美股网络安全ETF创历史新高",
@@ -73,8 +73,8 @@
       "clusterVersion": 2,
       "title": "30家公司冲刺年末A股分红窗口，60多亿元“现金红包”将到账",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-22T19:25:14.841Z",
-      "latestItemPublishedAt": "2026-12-22T15:46:16.000Z",
+      "lastSeenAt": "2026-12-23T05:54:34.610Z",
+      "latestItemPublishedAt": "2026-12-23T04:04:22.000Z",
       "primaryItemId": "news_8dcb59ea5cb4",
       "evidenceItemIds": [
         "news_8ce608438e99",
@@ -119,7 +119,8 @@
         "news_8dcb59ea5cb4",
         "news_d0adb863d43f",
         "news_0e28e9a7f6fd",
-        "news_197da7947100"
+        "news_197da7947100",
+        "news_4d6906ceddc6"
       ],
       "status": "developing",
       "summary": "A股三大股指早盘小幅下跌，科创50跌0.5%，机器人拉升，算力硬件与科网股回落",
@@ -128,14 +129,12 @@
     {
       "eventId": "event_e18d06af4d92",
       "clusterVersion": 2,
-      "title": "港股异动 | 曹操出行(02643)午后涨超17% Robotaxi启动阿布扎比封闭道路测试 海外业务进入实地验证",
+      "title": "港股的年度叙事：旧有逻辑退潮，新的变量浮现",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-22T19:25:14.841Z",
-      "latestItemPublishedAt": "2026-12-22T13:09:24.000Z",
-      "primaryItemId": "news_f4b66566bd64",
+      "lastSeenAt": "2026-12-23T05:54:34.610Z",
+      "latestItemPublishedAt": "2026-12-23T03:41:09.000Z",
+      "primaryItemId": "news_2aedadd5fc5a",
       "evidenceItemIds": [
-        "news_563438e6dcf4",
-        "news_e660b67e28cc",
         "news_fd3b816060a3",
         "news_fbe9907ed300",
         "news_14fee67d0ea8",
@@ -183,7 +182,9 @@
         "news_0bed04fb49d8",
         "news_e5bcaf7eb598",
         "news_d0ae64edbd0a",
-        "news_7535e24f538f"
+        "news_7535e24f538f",
+        "news_3d66f99eafa2",
+        "news_cc8e7316dcbf"
       ],
       "status": "developing",
       "summary": "港股叙事切换：AI硬件退潮，Robotaxi、重卡等新变量浮现",
@@ -194,7 +195,7 @@
       "clusterVersion": 2,
       "title": "美国12月消费者信心超预期大跌，超2/3受访者预计未来一年利率继续走高",
       "firstSeenAt": "2026-12-16T15:24:54.845Z",
-      "lastSeenAt": "2026-12-22T19:25:14.841Z",
+      "lastSeenAt": "2026-12-23T05:54:34.610Z",
       "latestItemPublishedAt": "2026-12-22T18:45:57.000Z",
       "primaryItemId": "news_e1abef999f26",
       "evidenceItemIds": [
@@ -216,16 +217,17 @@
     {
       "eventId": "event_1a4a0c6c2942",
       "clusterVersion": 2,
-      "title": "半年就退市？韩国单只股票杠杆ETF日交易额较高峰下跌98%",
+      "title": "报道：韩国股市稳定基金已启动，韩股涨超3%",
       "firstSeenAt": "2026-12-21T07:12:05.084Z",
-      "lastSeenAt": "2026-12-22T19:25:14.841Z",
-      "latestItemPublishedAt": "2026-12-22T09:11:14.000Z",
-      "primaryItemId": "news_ba70ef403847",
+      "lastSeenAt": "2026-12-23T05:54:34.610Z",
+      "latestItemPublishedAt": "2026-12-23T04:19:03.000Z",
+      "primaryItemId": "news_7bcd1c2a6e0c",
       "evidenceItemIds": [
         "news_7bcd1c2a6e0c",
         "news_ef2847d45fb9",
         "news_a869dc4e6e16",
-        "news_ba70ef403847"
+        "news_ba70ef403847",
+        "news_b4f26c7492fa"
       ],
       "status": "developing",
       "summary": "韩国启动股市稳定基金，韩股涨超3%，养老基金拟增配另类资产",
@@ -234,11 +236,11 @@
     {
       "eventId": "event_af14954dba79",
       "clusterVersion": 2,
-      "title": "野村2027推演：美联储春季停手则AI行情续命，若加息拖到夏天，信用危机恐年内降临",
+      "title": "金价跌回3600美元下方后，黄金多头仍看“2027年底冲向5000”，前提是美联储先加息两次再被迫转向",
       "firstSeenAt": "2026-12-15T19:30:45.152Z",
-      "lastSeenAt": "2026-12-22T19:25:14.841Z",
-      "latestItemPublishedAt": "2026-12-22T11:18:10.000Z",
-      "primaryItemId": "news_784f590fb353",
+      "lastSeenAt": "2026-12-23T05:54:34.610Z",
+      "latestItemPublishedAt": "2026-12-23T04:01:06.000Z",
+      "primaryItemId": "news_51e8514c3976",
       "evidenceItemIds": [
         "news_94c0a769282a",
         "news_d6d23da9c872",
@@ -264,7 +266,8 @@
         "news_41ed481c6974",
         "news_dd19b9d4df7f",
         "news_a2cb58a8514c",
-        "news_784f590fb353"
+        "news_784f590fb353",
+        "news_51e8514c3976"
       ],
       "status": "developing",
       "summary": "美联储一边加息一边购债，市场关注其对美元指数的影响",
@@ -275,8 +278,8 @@
       "clusterVersion": 2,
       "title": "一波未平一波又起！三宗违规落袋，华龙证券接到央行罚单",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-22T19:25:14.841Z",
-      "latestItemPublishedAt": "2026-12-22T10:49:35.000Z",
+      "lastSeenAt": "2026-12-23T05:54:34.610Z",
+      "latestItemPublishedAt": "2026-12-23T05:47:30.000Z",
       "primaryItemId": "news_6d4b126b60ee",
       "evidenceItemIds": [
         "news_76d461424627",
@@ -317,7 +320,9 @@
         "news_48bebe6853eb",
         "news_fd5491757bd0",
         "news_6d4b126b60ee",
-        "news_5bd1f22bba42"
+        "news_5bd1f22bba42",
+        "news_a22b1f7af2ae",
+        "news_9426f7128dcc"
       ],
       "status": "developing",
       "summary": "英国央行官员呼吁提前加息，全球央行加息节奏分化",
@@ -326,11 +331,11 @@
     {
       "eventId": "event_15eec56415fe",
       "clusterVersion": 2,
-      "title": "不到半年估值增长近四成！德国无人机制造商Quantum Systems估值升至110亿美元",
+      "title": "德国无人机制造商Quantum Systems估值升至110亿美元",
       "firstSeenAt": "2026-12-22T11:35:56.919Z",
-      "lastSeenAt": "2026-12-22T19:25:14.841Z",
+      "lastSeenAt": "2026-12-23T05:54:34.610Z",
       "latestItemPublishedAt": "2026-12-22T11:31:56.000Z",
-      "primaryItemId": "news_42733eef485b",
+      "primaryItemId": "news_88728b2309e0",
       "evidenceItemIds": [
         "news_42733eef485b",
         "news_88728b2309e0"
@@ -344,7 +349,7 @@
       "clusterVersion": 2,
       "title": "硅谷银行倒闭三年后，美国银行业流动性监管改革被曝搁浅",
       "firstSeenAt": "2026-12-15T19:30:45.152Z",
-      "lastSeenAt": "2026-12-22T19:25:14.841Z",
+      "lastSeenAt": "2026-12-23T05:54:34.610Z",
       "latestItemPublishedAt": "2026-12-22T17:46:55.000Z",
       "primaryItemId": "news_d5ae5d2fe218",
       "evidenceItemIds": [
@@ -369,7 +374,7 @@
       "clusterVersion": 2,
       "title": "财联社12月23日电，恒指期货夜盘收涨0.44%，报22286点，高水155点。",
       "firstSeenAt": "2026-12-22T19:25:14.841Z",
-      "lastSeenAt": "2026-12-22T19:25:14.841Z",
+      "lastSeenAt": "2026-12-23T05:54:34.610Z",
       "latestItemPublishedAt": "2026-12-22T19:01:08.000Z",
       "primaryItemId": "news_7a10451ced27",
       "evidenceItemIds": [
@@ -385,7 +390,7 @@
       "clusterVersion": 2,
       "title": "财联社12月23日电，上期所原油期货夜盘收涨2.96%，报598元/桶。沪金主力合约收跌0.83%，报778元/克，沪银",
       "firstSeenAt": "2026-12-22T19:25:14.841Z",
-      "lastSeenAt": "2026-12-22T19:25:14.841Z",
+      "lastSeenAt": "2026-12-23T05:54:34.610Z",
       "latestItemPublishedAt": "2026-12-22T18:31:53.000Z",
       "primaryItemId": "news_253f3d264c7e",
       "evidenceItemIds": [
@@ -401,12 +406,142 @@
       "clusterVersion": 2,
       "title": "财联社12月23日电，美联储周二隔夜逆回购协议（RRP）使用规模为2.62亿美元。",
       "firstSeenAt": "2026-12-22T19:25:14.841Z",
-      "lastSeenAt": "2026-12-22T19:25:14.841Z",
+      "lastSeenAt": "2026-12-23T05:54:34.610Z",
       "latestItemPublishedAt": "2026-12-22T18:16:53.000Z",
       "primaryItemId": "news_780597e6e26f",
       "evidenceItemIds": [
         "news_780597e6e26f",
         "news_8405e62ae373"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_2dde0c4efbb5",
+      "clusterVersion": 2,
+      "title": "12月23日午间涨停分析",
+      "firstSeenAt": "2026-12-18T05:13:08.180Z",
+      "lastSeenAt": "2026-12-23T05:54:34.610Z",
+      "latestItemPublishedAt": "2026-12-23T03:56:22.000Z",
+      "primaryItemId": "news_a454157211e6",
+      "evidenceItemIds": [
+        "news_5a890a9bcc39",
+        "news_130686765261",
+        "news_d11af95ff835",
+        "news_a454157211e6"
+      ],
+      "status": "developing",
+      "summary": "12月21日午间涨停分析发布，梳理当日涨停个股情况。",
+      "latestProgress": "最新报道为12月21日午间涨停分析，暂无后续更新。"
+    },
+    {
+      "eventId": "event_fdbacd4b720f",
+      "clusterVersion": 2,
+      "title": "超强厄尔尼诺的宏观“预警”",
+      "firstSeenAt": "2026-12-23T05:54:34.610Z",
+      "lastSeenAt": "2026-12-23T05:54:34.610Z",
+      "latestItemPublishedAt": "2026-12-23T04:31:24.000Z",
+      "primaryItemId": "news_89a64c994a0e",
+      "evidenceItemIds": [
+        "news_89a64c994a0e",
+        "news_d1b73c430fe1"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_e5183c9ee83f",
+      "clusterVersion": 2,
+      "title": "能源内参｜《电力法》30年来首次大修 推动建设新型电力系统；中国工程机械出口额再创新高 龙头企业加快海外制造布局",
+      "firstSeenAt": "2026-12-23T05:54:34.610Z",
+      "lastSeenAt": "2026-12-23T05:54:34.610Z",
+      "latestItemPublishedAt": "2026-12-23T03:32:10.000Z",
+      "primaryItemId": "news_ca448b0108e9",
+      "evidenceItemIds": [
+        "news_ca448b0108e9",
+        "news_b843f1244210"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_3022b76abe94",
+      "clusterVersion": 2,
+      "title": "2027年美元展望：加息结束未必是美元拐点",
+      "firstSeenAt": "2026-12-23T05:54:34.610Z",
+      "lastSeenAt": "2026-12-23T05:54:34.610Z",
+      "latestItemPublishedAt": "2026-12-23T02:23:15.000Z",
+      "primaryItemId": "news_2d7597356d54",
+      "evidenceItemIds": [
+        "news_2d7597356d54",
+        "news_b81e2b475d86"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_7ca2bbec9c72",
+      "clusterVersion": 2,
+      "title": "财联社12月23日电，瑞穗计划设立超过1万亿日元的收购融资基金。",
+      "firstSeenAt": "2026-12-23T05:54:34.610Z",
+      "lastSeenAt": "2026-12-23T05:54:34.610Z",
+      "latestItemPublishedAt": "2026-12-23T04:10:36.000Z",
+      "primaryItemId": "news_5fa390439dc0",
+      "evidenceItemIds": [
+        "news_5fa390439dc0",
+        "news_17d854a62497"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_ab3226f0c9bc",
+      "clusterVersion": 2,
+      "title": "机构：三星电子预计将在2027年以40%的份额领跑全球HBM出货量",
+      "firstSeenAt": "2026-12-23T05:54:34.610Z",
+      "lastSeenAt": "2026-12-23T05:54:34.610Z",
+      "latestItemPublishedAt": "2026-12-23T04:42:13.000Z",
+      "primaryItemId": "news_70bf6d0b8d1d",
+      "evidenceItemIds": [
+        "news_70bf6d0b8d1d",
+        "news_b0b6a212d250"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_fa55237d987e",
+      "clusterVersion": 2,
+      "title": "财联社12月23日午间新闻精选",
+      "firstSeenAt": "2026-12-23T05:54:34.610Z",
+      "lastSeenAt": "2026-12-23T05:54:34.610Z",
+      "latestItemPublishedAt": "2026-12-23T04:03:53.000Z",
+      "primaryItemId": "news_f213e7ba9a74",
+      "evidenceItemIds": [
+        "news_f213e7ba9a74",
+        "news_d320d606fdba"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_51ad93a775c1",
+      "clusterVersion": 2,
+      "title": "商务部新闻发言人就两起行政处罚案答记者问",
+      "firstSeenAt": "2026-12-23T05:54:34.610Z",
+      "lastSeenAt": "2026-12-23T05:54:34.610Z",
+      "latestItemPublishedAt": "2026-12-23T05:09:45.000Z",
+      "primaryItemId": "news_2038292e4c8c",
+      "evidenceItemIds": [
+        "news_2038292e4c8c",
+        "news_2dab7ceca6b8"
       ],
       "status": "developing",
       "summary": "",
@@ -648,23 +783,6 @@
       "status": "developing",
       "summary": "证监会严肃查处中昊芯英、天普股份及相关主体重大违法案件",
       "latestProgress": "证监会通报查处中昊芯英、天普股份等重大违法案件"
-    },
-    {
-      "eventId": "event_2dde0c4efbb5",
-      "clusterVersion": 2,
-      "title": "12月21日午间涨停分析",
-      "firstSeenAt": "2026-12-18T05:13:08.180Z",
-      "lastSeenAt": "2026-12-21T11:49:03.454Z",
-      "latestItemPublishedAt": "2026-12-21T03:49:52.000Z",
-      "primaryItemId": "news_d11af95ff835",
-      "evidenceItemIds": [
-        "news_5a890a9bcc39",
-        "news_130686765261",
-        "news_d11af95ff835"
-      ],
-      "status": "developing",
-      "summary": "12月21日午间涨停分析发布，梳理当日涨停个股情况。",
-      "latestProgress": "最新报道为12月21日午间涨停分析，暂无后续更新。"
     },
     {
       "eventId": "event_8ccd164bc979",

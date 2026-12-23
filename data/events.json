@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-23T11:29:04.352Z",
+  "generatedAt": "2026-12-23T15:52:58.162Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
@@ -9,14 +9,10 @@
       "clusterVersion": 2,
       "title": "美股“接盘力量”告急？家庭股票配置逼近五成，明年逾2万亿美元股票供给压境",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-23T11:29:04.352Z",
-      "latestItemPublishedAt": "2026-12-23T06:02:40.000Z",
+      "lastSeenAt": "2026-12-23T15:52:58.162Z",
+      "latestItemPublishedAt": "2026-12-23T15:05:07.000Z",
       "primaryItemId": "news_844560be2133",
       "evidenceItemIds": [
-        "news_42d49976679e",
-        "news_bbe29ea8ecf2",
-        "news_e3c751e75350",
-        "news_0cbae8767ae1",
         "news_4b771970e9ef",
         "news_251bc60e39a5",
         "news_ce29fcd7f310",
@@ -62,7 +58,11 @@
         "news_8ea4addc835a",
         "news_2871d6c62d4b",
         "news_c67e61cdbff2",
-        "news_844560be2133"
+        "news_844560be2133",
+        "news_e074e2483b7d",
+        "news_efa832fdb681",
+        "news_8760c30616da",
+        "news_66dbb8ff2bbe"
       ],
       "status": "developing",
       "summary": "刘迪凡称AI硬件牛市收尾，美股2027或在看空声中平稳度劫",
@@ -71,11 +71,11 @@
     {
       "eventId": "event_296acd2143ce",
       "clusterVersion": 2,
-      "title": "胜宏科技(02476)12月23日斥资约1499.8万元回购13.14万股A股",
+      "title": "聚焦成长新势力，未来20·2026A股上市公司成长力年度企业揭晓",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-23T11:29:04.352Z",
-      "latestItemPublishedAt": "2026-12-23T10:31:48.000Z",
-      "primaryItemId": "news_cb8dafc06358",
+      "lastSeenAt": "2026-12-23T15:52:58.162Z",
+      "latestItemPublishedAt": "2026-12-23T14:18:53.000Z",
+      "primaryItemId": "news_db2f091ce916",
       "evidenceItemIds": [
         "news_8ce608438e99",
         "news_15d1f71a9283",
@@ -123,7 +123,9 @@
         "news_4d6906ceddc6",
         "news_cb8dafc06358",
         "news_d13d7413a443",
-        "news_d7e176f51719"
+        "news_d7e176f51719",
+        "news_db2f091ce916",
+        "news_87b7ebcc1fe2"
       ],
       "status": "developing",
       "summary": "A股三大股指早盘小幅下跌，光刻机逆势拉升，AI硬件承压，恒指恒科指涨超1%。",
@@ -134,12 +136,10 @@
       "clusterVersion": 2,
       "title": "港股便宜归便宜，反转还要等什么？",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-23T11:29:04.352Z",
-      "latestItemPublishedAt": "2026-12-23T06:22:41.000Z",
+      "lastSeenAt": "2026-12-23T15:52:58.162Z",
+      "latestItemPublishedAt": "2026-12-23T13:26:22.000Z",
       "primaryItemId": "news_27efaa0eafbd",
       "evidenceItemIds": [
-        "news_fbe9907ed300",
-        "news_14fee67d0ea8",
         "news_45ce7b5f5cfe",
         "news_d537856f5ddd",
         "news_98ce6b3bc8aa",
@@ -187,63 +187,22 @@
         "news_7535e24f538f",
         "news_3d66f99eafa2",
         "news_cc8e7316dcbf",
-        "news_27efaa0eafbd"
+        "news_27efaa0eafbd",
+        "news_ef01928a9a44",
+        "news_8fe7e5903909"
       ],
       "status": "developing",
       "summary": "港股AI应用股表现分化，深演智能近三日累涨超200%，科网股走强",
       "latestProgress": "港股大型科网股走强，腾讯控股与阿里巴巴均涨超4%"
     },
     {
-      "eventId": "event_2cf05b913cd5",
-      "clusterVersion": 2,
-      "title": "美国12月消费者信心超预期大跌，超2/3受访者预计未来一年利率继续走高",
-      "firstSeenAt": "2026-12-16T15:24:54.845Z",
-      "lastSeenAt": "2026-12-23T11:29:04.352Z",
-      "latestItemPublishedAt": "2026-12-22T18:45:57.000Z",
-      "primaryItemId": "news_e1abef999f26",
-      "evidenceItemIds": [
-        "news_1f0380d956d4",
-        "news_79b6023a56da",
-        "news_5337486d9b5a",
-        "news_eac6deca3a40",
-        "news_054a2601ee4e",
-        "news_37953fef0822",
-        "news_b67cbafa31e7",
-        "news_13668afd5832",
-        "news_458d9e63835a",
-        "news_e1abef999f26"
-      ],
-      "status": "developing",
-      "summary": "美国12月消费者信心超预期大跌，超2/3受访者预计未来一年利率继续走高",
-      "latestProgress": "最新报道显示12月消费者信心指数大幅下滑，逾三分之二受访者看涨利率"
-    },
-    {
-      "eventId": "event_1a4a0c6c2942",
-      "clusterVersion": 2,
-      "title": "报道：韩国股市稳定基金已启动，韩股涨超3%",
-      "firstSeenAt": "2026-12-21T07:12:05.084Z",
-      "lastSeenAt": "2026-12-23T11:29:04.352Z",
-      "latestItemPublishedAt": "2026-12-23T04:19:03.000Z",
-      "primaryItemId": "news_7bcd1c2a6e0c",
-      "evidenceItemIds": [
-        "news_7bcd1c2a6e0c",
-        "news_ef2847d45fb9",
-        "news_a869dc4e6e16",
-        "news_ba70ef403847",
-        "news_b4f26c7492fa"
-      ],
-      "status": "developing",
-      "summary": "韩国启动股市稳定基金，韩股应声涨超3%",
-      "latestProgress": "韩国开始通过未来基金投资39万亿韩元"
-    },
-    {
       "eventId": "event_af14954dba79",
       "clusterVersion": 2,
-      "title": "金价跌回3600美元下方后，黄金多头仍看“2027年底冲向5000”，前提是美联储先加息两次再被迫转向",
+      "title": "爆表！美联储最青睐通胀指标创三年新高，黄金急跳水，1月加息概率升至85%",
       "firstSeenAt": "2026-12-15T19:30:45.152Z",
-      "lastSeenAt": "2026-12-23T11:29:04.352Z",
-      "latestItemPublishedAt": "2026-12-23T04:01:06.000Z",
-      "primaryItemId": "news_51e8514c3976",
+      "lastSeenAt": "2026-12-23T15:52:58.162Z",
+      "latestItemPublishedAt": "2026-12-23T15:14:37.000Z",
+      "primaryItemId": "news_9f59063dd64f",
       "evidenceItemIds": [
         "news_94c0a769282a",
         "news_d6d23da9c872",
@@ -270,7 +229,9 @@
         "news_dd19b9d4df7f",
         "news_a2cb58a8514c",
         "news_784f590fb353",
-        "news_51e8514c3976"
+        "news_51e8514c3976",
+        "news_9f59063dd64f",
+        "news_60de507694e9"
       ],
       "status": "developing",
       "summary": "金价跌破3600美元，多头仍看2027年底冲5000美元",
@@ -279,11 +240,11 @@
     {
       "eventId": "event_5dfc6f5d2bdd",
       "clusterVersion": 2,
-      "title": "从首尔搬到世宗？韩国央行硬刚李在明，酝酿史上首次大罢工",
+      "title": "AI“央行”要踩刹车了？英伟达明年或收紧投资",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-23T11:29:04.352Z",
-      "latestItemPublishedAt": "2026-12-23T10:24:30.000Z",
-      "primaryItemId": "news_a22b1f7af2ae",
+      "lastSeenAt": "2026-12-23T15:52:58.162Z",
+      "latestItemPublishedAt": "2026-12-23T12:30:30.000Z",
+      "primaryItemId": "news_66a7c3f1237b",
       "evidenceItemIds": [
         "news_76d461424627",
         "news_699756bafa17",
@@ -330,11 +291,231 @@
         "news_8f01f31c3c5c",
         "news_df51ac178dd0",
         "news_5835bd784a2b",
-        "news_d4eae74c1a98"
+        "news_d4eae74c1a98",
+        "news_66a7c3f1237b"
       ],
       "status": "developing",
       "summary": "华龙证券因三宗违规被央行处罚，罚单正式落地。",
       "latestProgress": "最新报道聚焦全球央行风险议题，未披露该罚单后续。"
+    },
+    {
+      "eventId": "event_ab3226f0c9bc",
+      "clusterVersion": 2,
+      "title": "机构：三星电子预计将在明年以40%份额领跑全球HBM出货量",
+      "firstSeenAt": "2026-12-23T05:54:34.610Z",
+      "lastSeenAt": "2026-12-23T15:52:58.162Z",
+      "latestItemPublishedAt": "2026-12-23T04:42:13.000Z",
+      "primaryItemId": "news_b0b6a212d250",
+      "evidenceItemIds": [
+        "news_70bf6d0b8d1d",
+        "news_b0b6a212d250"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_51ad93a775c1",
+      "clusterVersion": 2,
+      "title": "商务部新闻发言人就两起行政处罚案答记者问",
+      "firstSeenAt": "2026-12-23T05:54:34.610Z",
+      "lastSeenAt": "2026-12-23T15:52:58.162Z",
+      "latestItemPublishedAt": "2026-12-23T05:09:45.000Z",
+      "primaryItemId": "news_2038292e4c8c",
+      "evidenceItemIds": [
+        "news_2038292e4c8c",
+        "news_2dab7ceca6b8"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_2a5dcb3a10c6",
+      "clusterVersion": 2,
+      "title": "财联社12月23日电，日本10年期国债收益率上升2个基点至2.730%。",
+      "firstSeenAt": "2026-12-23T06:37:09.622Z",
+      "lastSeenAt": "2026-12-23T15:52:58.162Z",
+      "latestItemPublishedAt": "2026-12-23T05:16:49.000Z",
+      "primaryItemId": "news_a074dde21127",
+      "evidenceItemIds": [
+        "news_3e78d9386e51",
+        "news_a074dde21127"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_cc748e4db4b0",
+      "clusterVersion": 2,
+      "title": "商务部：两家在华日资企业规避中国出口管制措施，未经许可擅自大量出口管制物项金属镓",
+      "firstSeenAt": "2026-12-23T11:29:04.352Z",
+      "lastSeenAt": "2026-12-23T15:52:58.162Z",
+      "latestItemPublishedAt": "2026-12-23T06:53:20.000Z",
+      "primaryItemId": "news_3bb0e164f32d",
+      "evidenceItemIds": [
+        "news_3bb0e164f32d",
+        "news_6e67110f27b1"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_1319b2c2ee84",
+      "clusterVersion": 2,
+      "title": "镇洋发展：公司已提出主动终止上市申请",
+      "firstSeenAt": "2026-12-23T11:29:04.352Z",
+      "lastSeenAt": "2026-12-23T15:52:58.162Z",
+      "latestItemPublishedAt": "2026-12-23T11:02:54.000Z",
+      "primaryItemId": "news_a0a06d944e15",
+      "evidenceItemIds": [
+        "news_a0a06d944e15",
+        "news_190dca9d78f0"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_3af4c6bad3bd",
+      "clusterVersion": 2,
+      "title": "普邦股份：拟3000万元—6000万元回购公司股份",
+      "firstSeenAt": "2026-12-23T11:29:04.352Z",
+      "lastSeenAt": "2026-12-23T15:52:58.162Z",
+      "latestItemPublishedAt": "2026-12-23T11:24:07.000Z",
+      "primaryItemId": "news_70902c4bbab5",
+      "evidenceItemIds": [
+        "news_70902c4bbab5",
+        "news_c86c23f09400"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_d7dbe8cfac1e",
+      "clusterVersion": 2,
+      "title": "美国11月核心PCE同比加速至3.4%，创三年新高！市场继续押注1月加息",
+      "firstSeenAt": "2026-12-23T15:52:58.162Z",
+      "lastSeenAt": "2026-12-23T15:52:58.162Z",
+      "latestItemPublishedAt": "2026-12-23T15:33:40.000Z",
+      "primaryItemId": "news_3f811e67772c",
+      "evidenceItemIds": [
+        "news_3f811e67772c",
+        "news_f6f131e2d54c"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_e8eb91df8bd3",
+      "clusterVersion": 2,
+      "title": "财联社12月23日电，Anthropic股价上涨6.8%，报147.225美元/股，总市值报1.95万亿美元。",
+      "firstSeenAt": "2026-12-23T15:52:58.162Z",
+      "lastSeenAt": "2026-12-23T15:52:58.162Z",
+      "latestItemPublishedAt": "2026-12-23T14:55:14.000Z",
+      "primaryItemId": "news_e132518a0946",
+      "evidenceItemIds": [
+        "news_e132518a0946",
+        "news_cc3c9a5a266d"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_d658ae050ab5",
+      "clusterVersion": 2,
+      "title": "华海清科、芯源微等4只半导体股同日公告：获科创半导体ETF华夏继续加仓",
+      "firstSeenAt": "2026-12-23T15:52:58.162Z",
+      "lastSeenAt": "2026-12-23T15:52:58.162Z",
+      "latestItemPublishedAt": "2026-12-23T11:58:23.000Z",
+      "primaryItemId": "news_3f757e8024a9",
+      "evidenceItemIds": [
+        "news_3f757e8024a9",
+        "news_6ab69f8dbb9d"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_e08046bf3749",
+      "clusterVersion": 2,
+      "title": "隆达股份：实控人提议公司5000万元—1亿元回购股份",
+      "firstSeenAt": "2026-12-23T15:52:58.162Z",
+      "lastSeenAt": "2026-12-23T15:52:58.162Z",
+      "latestItemPublishedAt": "2026-12-23T11:47:09.000Z",
+      "primaryItemId": "news_31a472883008",
+      "evidenceItemIds": [
+        "news_31a472883008",
+        "news_e6583cf307ec"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_3645270648c9",
+      "clusterVersion": 2,
+      "title": "法国巴黎银行股价上涨，据报道拟将2030年回报率目标提升至15%以上",
+      "firstSeenAt": "2026-12-23T15:52:58.162Z",
+      "lastSeenAt": "2026-12-23T15:52:58.162Z",
+      "latestItemPublishedAt": "2026-12-23T07:08:13.000Z",
+      "primaryItemId": "news_ac725376ffba",
+      "evidenceItemIds": [
+        "news_ac725376ffba",
+        "news_b61f12622470"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_2cf05b913cd5",
+      "clusterVersion": 2,
+      "title": "美国12月消费者信心超预期大跌，超2/3受访者预计未来一年利率继续走高",
+      "firstSeenAt": "2026-12-16T15:24:54.845Z",
+      "lastSeenAt": "2026-12-23T11:29:04.352Z",
+      "latestItemPublishedAt": "2026-12-22T18:45:57.000Z",
+      "primaryItemId": "news_e1abef999f26",
+      "evidenceItemIds": [
+        "news_1f0380d956d4",
+        "news_79b6023a56da",
+        "news_5337486d9b5a",
+        "news_eac6deca3a40",
+        "news_054a2601ee4e",
+        "news_37953fef0822",
+        "news_b67cbafa31e7",
+        "news_13668afd5832",
+        "news_458d9e63835a",
+        "news_e1abef999f26"
+      ],
+      "status": "developing",
+      "summary": "美国12月消费者信心超预期大跌，超2/3受访者预计未来一年利率继续走高",
+      "latestProgress": "最新报道显示12月消费者信心指数大幅下滑，逾三分之二受访者看涨利率"
+    },
+    {
+      "eventId": "event_1a4a0c6c2942",
+      "clusterVersion": 2,
+      "title": "报道：韩国股市稳定基金已启动，韩股涨超3%",
+      "firstSeenAt": "2026-12-21T07:12:05.084Z",
+      "lastSeenAt": "2026-12-23T11:29:04.352Z",
+      "latestItemPublishedAt": "2026-12-23T04:19:03.000Z",
+      "primaryItemId": "news_7bcd1c2a6e0c",
+      "evidenceItemIds": [
+        "news_7bcd1c2a6e0c",
+        "news_ef2847d45fb9",
+        "news_a869dc4e6e16",
+        "news_ba70ef403847",
+        "news_b4f26c7492fa"
+      ],
+      "status": "developing",
+      "summary": "韩国启动股市稳定基金，韩股应声涨超3%",
+      "latestProgress": "韩国开始通过未来基金投资39万亿韩元"
     },
     {
       "eventId": "event_e4d32cc9e77c",
@@ -458,54 +639,6 @@
       "latestProgress": ""
     },
     {
-      "eventId": "event_ab3226f0c9bc",
-      "clusterVersion": 2,
-      "title": "机构：三星电子预计将在2027年以40%的份额领跑全球HBM出货量",
-      "firstSeenAt": "2026-12-23T05:54:34.610Z",
-      "lastSeenAt": "2026-12-23T11:29:04.352Z",
-      "latestItemPublishedAt": "2026-12-23T04:42:13.000Z",
-      "primaryItemId": "news_70bf6d0b8d1d",
-      "evidenceItemIds": [
-        "news_70bf6d0b8d1d",
-        "news_b0b6a212d250"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_51ad93a775c1",
-      "clusterVersion": 2,
-      "title": "商务部新闻发言人就两起行政处罚案答记者问",
-      "firstSeenAt": "2026-12-23T05:54:34.610Z",
-      "lastSeenAt": "2026-12-23T11:29:04.352Z",
-      "latestItemPublishedAt": "2026-12-23T05:09:45.000Z",
-      "primaryItemId": "news_2038292e4c8c",
-      "evidenceItemIds": [
-        "news_2038292e4c8c",
-        "news_2dab7ceca6b8"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_2a5dcb3a10c6",
-      "clusterVersion": 2,
-      "title": "财联社12月23日电，日本2年期国债收益率上涨1.5个基点，至1.880%。",
-      "firstSeenAt": "2026-12-23T06:37:09.622Z",
-      "lastSeenAt": "2026-12-23T11:29:04.352Z",
-      "latestItemPublishedAt": "2026-12-23T05:16:49.000Z",
-      "primaryItemId": "news_3e78d9386e51",
-      "evidenceItemIds": [
-        "news_3e78d9386e51",
-        "news_a074dde21127"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
       "eventId": "event_7ca2bbec9c72",
       "clusterVersion": 2,
       "title": "财联社12月23日电，国际货币基金组织称，执董会完成对乌克兰四年期扩展基金便利安排的审查，允许拨付约16亿美元。鉴于冲突",
@@ -533,54 +666,6 @@
         "news_2e1f8b2cd411",
         "news_a5416454257d",
         "news_9c67bc3bf9e3"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_cc748e4db4b0",
-      "clusterVersion": 2,
-      "title": "商务部：两家在华日资企业规避中国出口管制措施，未经许可擅自大量出口管制物项金属镓",
-      "firstSeenAt": "2026-12-23T11:29:04.352Z",
-      "lastSeenAt": "2026-12-23T11:29:04.352Z",
-      "latestItemPublishedAt": "2026-12-23T06:53:20.000Z",
-      "primaryItemId": "news_3bb0e164f32d",
-      "evidenceItemIds": [
-        "news_3bb0e164f32d",
-        "news_6e67110f27b1"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_1319b2c2ee84",
-      "clusterVersion": 2,
-      "title": "镇洋发展：公司已提出主动终止上市申请",
-      "firstSeenAt": "2026-12-23T11:29:04.352Z",
-      "lastSeenAt": "2026-12-23T11:29:04.352Z",
-      "latestItemPublishedAt": "2026-12-23T11:02:54.000Z",
-      "primaryItemId": "news_a0a06d944e15",
-      "evidenceItemIds": [
-        "news_a0a06d944e15",
-        "news_190dca9d78f0"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_3af4c6bad3bd",
-      "clusterVersion": 2,
-      "title": "普邦股份：拟3000万元—6000万元回购公司股份",
-      "firstSeenAt": "2026-12-23T11:29:04.352Z",
-      "lastSeenAt": "2026-12-23T11:29:04.352Z",
-      "latestItemPublishedAt": "2026-12-23T11:24:07.000Z",
-      "primaryItemId": "news_70902c4bbab5",
-      "evidenceItemIds": [
-        "news_70902c4bbab5",
-        "news_c86c23f09400"
       ],
       "status": "developing",
       "summary": "",

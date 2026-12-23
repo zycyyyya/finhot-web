@@ -1,17 +1,15 @@
 // finhot auto-generated slim payload - do not edit by hand
-// Generated: 2026-12-23T06:37:09.622Z
+// Generated: 2026-12-23T11:29:04.352Z
 window.FINHOT_DATA = {
   "date": "2026-12-23",
-  "generatedAt": "2026-12-23T06:37:09.622Z",
-  "lead": "今日新增 66 条，共 150 条精选资讯",
+  "generatedAt": "2026-12-23T11:29:04.352Z",
+  "lead": "今日新增 147 条，共 150 条精选资讯",
   "aiAnalysis": {
     "schemaVersion": "2.0",
-    "generatedBy": "llm",
+    "generatedBy": "cached",
     "dailyTakeaway": {
       "text": "港股科网股集体走强，恒生科技指数涨2.02%、腾讯涨5.63%，但韩国央行同日警告AI投资放缓及私营部门债务可能损害金融稳定，且外资今年抛售韩国半导体股占净卖出总额87%，市场对科技板块存在明显分歧。与此同时，证监会密集查处晶华微、中昊芯英等财务造假案，商务部对两家日企未经许可出口金属镓作出处罚，监管高压贯穿市场上涨周期。",
       "evidenceItemIds": [
-        "news_d37aed096b41",
-        "news_3d66f99eafa2",
         "news_0edbcd48c040",
         "news_334b3afbb478"
       ]
@@ -19,163 +17,178 @@ window.FINHOT_DATA = {
     "eventClusters": [
       {
         "eventId": "event_b08feee93501",
-        "title": "赤兔研究刘迪凡：AI硬件牛市收尾，美股2027或在“看空声”中平稳度劫｜Alpha峰会",
-        "mainItemId": "news_c67e61cdbff2",
+        "title": "美股“接盘力量”告急？家庭股票配置逼近五成，明年逾2万亿美元股票供给压境",
+        "mainItemId": "news_844560be2133",
         "relatedItemIds": [],
         "evidenceItemIds": [
-          "news_c67e61cdbff2"
+          "news_844560be2133"
         ],
         "historicalEvidenceCount": 49,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-23T06:37:09.622Z",
+        "lastSeenAt": "2026-12-23T11:29:04.352Z",
         "status": "developing",
         "summary": "刘迪凡称AI硬件牛市收尾，美股2027或在看空声中平稳度劫",
         "latestProgress": "刘迪凡在Alpha峰会判断AI硬件牛市收尾，美股2027平稳度劫"
       },
       {
         "eventId": "event_296acd2143ce",
-        "title": "A股三大股指早盘小幅下跌，光刻机逆势拉升，AI硬件承压，恒指、恒科指涨超1%，AI大模型股下挫、智谱跌超10%",
-        "mainItemId": "news_4d6906ceddc6",
-        "relatedItemIds": [],
+        "title": "胜宏科技(02476)12月23日斥资约1499.8万元回购13.14万股A股",
+        "mainItemId": "news_cb8dafc06358",
+        "relatedItemIds": [
+          "news_4d6906ceddc6",
+          "news_d13d7413a443",
+          "news_d7e176f51719"
+        ],
         "evidenceItemIds": [
-          "news_4d6906ceddc6"
+          "news_4d6906ceddc6",
+          "news_cb8dafc06358",
+          "news_d13d7413a443",
+          "news_d7e176f51719"
         ],
         "historicalEvidenceCount": 43,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-23T06:37:09.622Z",
+        "lastSeenAt": "2026-12-23T11:29:04.352Z",
         "status": "developing",
         "summary": "A股三大股指早盘小幅下跌，光刻机逆势拉升，AI硬件承压，恒指恒科指涨超1%。",
         "latestProgress": "12月23日早盘AI大模型股下挫，智谱跌超10%，光刻机逆势拉升。"
       },
       {
         "eventId": "event_e18d06af4d92",
-        "title": "港股AI应用股表现分化 深演智能近三日累计涨幅超200%",
-        "mainItemId": "news_cc8e7316dcbf",
-        "relatedItemIds": [
-          "news_2aedadd5fc5a",
-          "news_3d66f99eafa2"
-        ],
+        "title": "港股便宜归便宜，反转还要等什么？",
+        "mainItemId": "news_27efaa0eafbd",
+        "relatedItemIds": [],
         "evidenceItemIds": [
-          "news_2aedadd5fc5a",
-          "news_3d66f99eafa2",
-          "news_cc8e7316dcbf"
+          "news_27efaa0eafbd"
         ],
-        "historicalEvidenceCount": 47,
+        "historicalEvidenceCount": 49,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-23T06:37:09.622Z",
+        "lastSeenAt": "2026-12-23T11:29:04.352Z",
         "status": "developing",
         "summary": "港股AI应用股表现分化，深演智能近三日累涨超200%，科网股走强",
         "latestProgress": "港股大型科网股走强，腾讯控股与阿里巴巴均涨超4%"
       },
       {
-        "eventId": "event_2cf05b913cd5",
-        "title": "美国12月消费者信心超预期大跌，超2/3受访者预计未来一年利率继续走高",
-        "mainItemId": "news_e1abef999f26",
-        "relatedItemIds": [],
-        "evidenceItemIds": [
-          "news_e1abef999f26"
-        ],
-        "historicalEvidenceCount": 9,
-        "firstSeenAt": "2026-12-16T15:24:54.845Z",
-        "lastSeenAt": "2026-12-23T06:37:09.622Z",
-        "status": "developing",
-        "summary": "美国12月消费者信心超预期大跌，超2/3受访者预计未来一年利率继续走高",
-        "latestProgress": "最新报道显示12月消费者信心指数大幅下滑，逾三分之二受访者看涨利率"
-      },
-      {
-        "eventId": "event_1a4a0c6c2942",
-        "title": "报道：韩国股市稳定基金已启动，韩股涨超3%",
-        "mainItemId": "news_b4f26c7492fa",
-        "relatedItemIds": [],
-        "evidenceItemIds": [
-          "news_b4f26c7492fa"
-        ],
-        "historicalEvidenceCount": 4,
-        "firstSeenAt": "2026-12-21T07:12:05.084Z",
-        "lastSeenAt": "2026-12-23T06:37:09.622Z",
-        "status": "developing",
-        "summary": "韩国启动股市稳定基金，韩股应声涨超3%",
-        "latestProgress": "韩国开始通过未来基金投资39万亿韩元"
-      },
-      {
-        "eventId": "event_af14954dba79",
-        "title": "金价跌回3600美元下方后，黄金多头仍看“2027年底冲向5000”，前提是美联储先加息两次再被迫转向",
-        "mainItemId": "news_51e8514c3976",
-        "relatedItemIds": [],
-        "evidenceItemIds": [
-          "news_51e8514c3976"
-        ],
-        "historicalEvidenceCount": 25,
-        "firstSeenAt": "2026-12-15T19:30:45.152Z",
-        "lastSeenAt": "2026-12-23T06:37:09.622Z",
-        "status": "developing",
-        "summary": "金价跌破3600美元，多头仍看2027年底冲5000美元",
-        "latestProgress": "前提是美联储先加息两次再被迫转向"
-      },
-      {
         "eventId": "event_5dfc6f5d2bdd",
-        "title": "一波未平一波又起！三宗违规落袋，华龙证券接到央行罚单",
+        "title": "从首尔搬到世宗？韩国央行硬刚李在明，酝酿史上首次大罢工",
         "mainItemId": "news_a22b1f7af2ae",
         "relatedItemIds": [
-          "news_9426f7128dcc",
-          "news_0edbcd48c040"
+          "news_0edbcd48c040",
+          "news_8f01f31c3c5c",
+          "news_df51ac178dd0",
+          "news_5835bd784a2b"
         ],
         "evidenceItemIds": [
           "news_a22b1f7af2ae",
-          "news_9426f7128dcc",
-          "news_0edbcd48c040"
+          "news_0edbcd48c040",
+          "news_8f01f31c3c5c",
+          "news_df51ac178dd0",
+          "news_5835bd784a2b"
         ],
-        "historicalEvidenceCount": 39,
+        "historicalEvidenceCount": 41,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-23T06:37:09.622Z",
+        "lastSeenAt": "2026-12-23T11:29:04.352Z",
         "status": "developing",
         "summary": "华龙证券因三宗违规被央行处罚，罚单正式落地。",
         "latestProgress": "最新报道聚焦全球央行风险议题，未披露该罚单后续。"
       },
       {
-        "eventId": "event_e4d32cc9e77c",
-        "title": "硅谷银行倒闭三年后，美国银行业流动性监管改革被曝搁浅",
-        "mainItemId": "news_a7d7794f5d45",
+        "eventId": "event_ab3226f0c9bc",
+        "title": "机构：三星电子预计将在2027年以40%的份额领跑全球HBM出货量",
+        "mainItemId": "news_b0b6a212d250",
         "relatedItemIds": [],
         "evidenceItemIds": [
-          "news_a7d7794f5d45"
-        ],
-        "historicalEvidenceCount": 10,
-        "firstSeenAt": "2026-12-15T19:30:45.152Z",
-        "lastSeenAt": "2026-12-23T06:37:09.622Z",
-        "status": "developing",
-        "summary": "硅谷银行倒闭三年后，美国银行业流动性监管改革被曝搁浅",
-        "latestProgress": "美银CEO称季度网络安全防御支出较两季度前增2亿美元"
-      },
-      {
-        "eventId": "event_c2d27fa65716",
-        "title": "财联社12月23日电，恒指期货夜盘收涨0.44%，报22286点，高水155点。",
-        "mainItemId": "news_7a10451ced27",
-        "relatedItemIds": [],
-        "evidenceItemIds": [
-          "news_7a10451ced27"
+          "news_b0b6a212d250"
         ],
         "historicalEvidenceCount": 1,
-        "firstSeenAt": "2026-12-22T19:25:14.841Z",
-        "lastSeenAt": "2026-12-23T06:37:09.622Z",
+        "firstSeenAt": "2026-12-23T05:54:34.610Z",
+        "lastSeenAt": "2026-12-23T11:29:04.352Z",
         "status": "developing",
-        "summary": "恒指期货夜盘收涨0.44%，报22286点，高水155点。",
-        "latestProgress": "12月23日夜盘收涨0.44%至22286点，高水155点。"
+        "summary": "",
+        "latestProgress": ""
       },
       {
-        "eventId": "event_5673b225e162",
-        "title": "财联社12月23日电，上期所原油期货夜盘收涨2.96%，报598元/桶。沪金主力合约收跌0.83%，报778元/克，沪银",
-        "mainItemId": "news_253f3d264c7e",
+        "eventId": "event_51ad93a775c1",
+        "title": "商务部新闻发言人就两起行政处罚案答记者问",
+        "mainItemId": "news_2038292e4c8c",
+        "relatedItemIds": [
+          "news_2dab7ceca6b8"
+        ],
+        "evidenceItemIds": [
+          "news_2038292e4c8c",
+          "news_2dab7ceca6b8"
+        ],
+        "historicalEvidenceCount": 0,
+        "firstSeenAt": "2026-12-23T05:54:34.610Z",
+        "lastSeenAt": "2026-12-23T11:29:04.352Z",
+        "status": "developing",
+        "summary": "",
+        "latestProgress": ""
+      },
+      {
+        "eventId": "event_2a5dcb3a10c6",
+        "title": "财联社12月23日电，日本2年期国债收益率上涨1.5个基点，至1.880%。",
+        "mainItemId": "news_a074dde21127",
         "relatedItemIds": [],
         "evidenceItemIds": [
-          "news_253f3d264c7e"
+          "news_a074dde21127"
         ],
         "historicalEvidenceCount": 1,
-        "firstSeenAt": "2026-12-22T19:25:14.841Z",
-        "lastSeenAt": "2026-12-23T06:37:09.622Z",
+        "firstSeenAt": "2026-12-23T06:37:09.622Z",
+        "lastSeenAt": "2026-12-23T11:29:04.352Z",
         "status": "developing",
-        "summary": "上期所夜盘原油涨2.96%报598元/桶，沪金、沪银主力合约收跌。",
-        "latestProgress": "沪金主力跌0.83%报778元/克，沪银跌1.84%报9859元/千克。"
+        "summary": "",
+        "latestProgress": ""
+      },
+      {
+        "eventId": "event_510d40ad1ad3",
+        "title": "财联社12月23日电，印度国家证券存管有限公司(NSDL)数据显示，全球基金在前一个交易日净卖出224亿卢比的印度股票。",
+        "mainItemId": "news_9c67bc3bf9e3",
+        "relatedItemIds": [],
+        "evidenceItemIds": [
+          "news_9c67bc3bf9e3"
+        ],
+        "historicalEvidenceCount": 2,
+        "firstSeenAt": "2026-12-21T11:49:03.454Z",
+        "lastSeenAt": "2026-12-23T11:29:04.352Z",
+        "status": "developing",
+        "summary": "",
+        "latestProgress": ""
+      },
+      {
+        "eventId": "event_cc748e4db4b0",
+        "title": "商务部：两家在华日资企业规避中国出口管制措施，未经许可擅自大量出口管制物项金属镓",
+        "mainItemId": "news_3bb0e164f32d",
+        "relatedItemIds": [
+          "news_6e67110f27b1"
+        ],
+        "evidenceItemIds": [
+          "news_3bb0e164f32d",
+          "news_6e67110f27b1"
+        ],
+        "historicalEvidenceCount": 0,
+        "firstSeenAt": "2026-12-23T11:29:04.352Z",
+        "lastSeenAt": "2026-12-23T11:29:04.352Z",
+        "status": "developing",
+        "summary": "",
+        "latestProgress": ""
+      },
+      {
+        "eventId": "event_1319b2c2ee84",
+        "title": "镇洋发展：公司已提出主动终止上市申请",
+        "mainItemId": "news_a0a06d944e15",
+        "relatedItemIds": [
+          "news_190dca9d78f0"
+        ],
+        "evidenceItemIds": [
+          "news_a0a06d944e15",
+          "news_190dca9d78f0"
+        ],
+        "historicalEvidenceCount": 0,
+        "firstSeenAt": "2026-12-23T11:29:04.352Z",
+        "lastSeenAt": "2026-12-23T11:29:04.352Z",
+        "status": "developing",
+        "summary": "",
+        "latestProgress": ""
       }
     ],
     "dailySummary": {
@@ -183,8 +196,6 @@ window.FINHOT_DATA = {
         {
           "text": "港股科网股集体走强，恒生指数涨2.15%，腾讯涨5.63%，美团等跟涨，但韩国央行同日警示AI投资放缓与私营部门债务构成金融稳定风险",
           "evidenceItemIds": [
-            "news_d37aed096b41",
-            "news_3d66f99eafa2",
             "news_0edbcd48c040"
           ]
         },
@@ -198,10 +209,7 @@ window.FINHOT_DATA = {
         },
         {
           "text": "私募总规模站稳25万亿，新产品备案放量；黄金连续三个月月线下跌后报3594美元，华尔街共识认为回调只是牛市暂歇",
-          "evidenceItemIds": [
-            "news_9aa3f396f899",
-            "news_5727d9df7f1b"
-          ]
+          "evidenceItemIds": []
         }
       ]
     },
@@ -212,9 +220,7 @@ window.FINHOT_DATA = {
           "title": "科技板块分歧",
           "causalLink": "韩国央行将AI投资放缓列为金融稳定风险因素，与外资今年抛售韩国半导体股（占净卖出87%）形成呼应；港股科网股走强则体现区域市场间的短期乐观情绪差异",
           "evidenceItemIds": [
-            "news_d37aed096b41",
-            "news_0edbcd48c040",
-            "news_a70752657e79"
+            "news_0edbcd48c040"
           ],
           "nodes": [
             "港股科网股集体走强",
@@ -270,17 +276,13 @@ window.FINHOT_DATA = {
               "title": "私募总规模站稳25万亿，新产品备案放量，百亿量化私募领跑",
               "impact": "私募行业规模稳定，量化策略持续扩张，PE机构面临量化竞争加剧",
               "suggestion": "关注量化私募对主动管理策略的挤压效应",
-              "evidenceItemIds": [
-                "news_9aa3f396f899"
-              ]
+              "evidenceItemIds": []
             },
             {
               "title": "甲骨文说钱够了，但能不能收回来“要看OpenAI”",
               "impact": "AI数据中心投资回收依赖单一客户财务状况，PE机构投资AI基础设施需评估回款集中度风险",
               "suggestion": "对AI相关 investments 进行客户集中度压力测试",
-              "evidenceItemIds": [
-                "news_78b9b503716e"
-              ]
+              "evidenceItemIds": []
             }
           ]
         },
@@ -292,17 +294,13 @@ window.FINHOT_DATA = {
               "title": "美联储周二隔夜逆回购协议（RRP）使用规模为2.62亿美元",
               "impact": "RRP规模极低表明银行体系流动性充裕，货币市场利率可能面临下行压力",
               "suggestion": "关注流动性充裕对银行负债成本的影响",
-              "evidenceItemIds": [
-                "news_780597e6e26f"
-              ]
+              "evidenceItemIds": []
             },
             {
               "title": "美国12月消费者信心超预期大跌，超2/3受访者预计未来一年利率继续走高",
               "impact": "市场对利率路径预期鹰派，美债高收益率环境持续，银行持有美债浮亏压力加大",
               "suggestion": "评估美元资产久期风险敞口",
-              "evidenceItemIds": [
-                "news_e1abef999f26"
-              ]
+              "evidenceItemIds": []
             }
           ]
         },
@@ -314,17 +312,13 @@ window.FINHOT_DATA = {
               "title": "世茂集团：清盘呈请聆讯延期至2027年1月25日",
               "impact": "房地产企业债务重组周期延长，相关信托产品回收时间表需相应调整",
               "suggestion": "对世茂相关信托产品进行展期风险评估",
-              "evidenceItemIds": [
-                "news_dad0cd9483bf"
-              ]
+              "evidenceItemIds": []
             },
             {
               "title": "连续两天涨5% 贝壳彭永东央媒发文谈把握存量时期新机遇",
               "impact": "房地产向存量交易转型获政策层面认可，存量房相关信托产品或迎结构性机会",
               "suggestion": "关注存量地产产业链中的信托投资标的",
-              "evidenceItemIds": [
-                "news_570b5ac77ad0"
-              ]
+              "evidenceItemIds": []
             }
           ]
         }
@@ -336,10 +330,7 @@ window.FINHOT_DATA = {
         {
           "topic": "港股科网股反弹",
           "evidence": "恒生科技指数涨2.02%，腾讯涨5.63%，美团等跟涨，连续两日强势",
-          "evidenceItemIds": [
-            "news_d37aed096b41",
-            "news_3d66f99eafa2"
-          ],
+          "evidenceItemIds": [],
           "direction": "上升"
         },
         {
@@ -356,17 +347,14 @@ window.FINHOT_DATA = {
           "topic": "AI投资前景分歧",
           "evidence": "韩国央行将AI投资放缓列为金融稳定风险，外资抛售韩国半导体股创纪录占净卖出87%",
           "evidenceItemIds": [
-            "news_0edbcd48c040",
-            "news_a70752657e79"
+            "news_0edbcd48c040"
           ],
           "direction": "下降"
         },
         {
           "topic": "黄金中长期共识",
           "evidence": "华尔街共识认为回调只是牛市暂歇，明年目标重返5000美元，当前现货3594美元",
-          "evidenceItemIds": [
-            "news_5727d9df7f1b"
-          ],
+          "evidenceItemIds": [],
           "direction": "上升"
         }
       ]
@@ -397,8 +385,7 @@ window.FINHOT_DATA = {
           "point": "韩国央行提示网络威胁、AI投资放缓及私营部门债务可能损害金融稳定；美国消费者信心超预期大跌，超三分之二受访者预期未来一年利率继续走高。",
           "action": "引导客户关注长期利率锁定与现金流规划类保障安排。",
           "evidenceItemIds": [
-            "news_0edbcd48c040",
-            "news_e1abef999f26"
+            "news_0edbcd48c040"
           ]
         }
       ]
@@ -410,9 +397,7 @@ window.FINHOT_DATA = {
           "topic": "私募备案放量头部效应显现",
           "point": "私募存续总规模已站稳25万亿，新产品备案放量，百亿量化私募领跑，存量竞争下头部管理人优势明显。",
           "action": "优先关注管理规模稳定、备案节奏规范的头部管理人。",
-          "evidenceItemIds": [
-            "news_9aa3f396f899"
-          ]
+          "evidenceItemIds": []
         },
         {
           "topic": "并购交易财务合规风险上升",
@@ -427,10 +412,7 @@ window.FINHOT_DATA = {
           "topic": "AI基建融资与退出不确定性",
           "point": "甲骨文称已为AI数据中心扩建筹足资金，但投资回收取决于最大客户OpenAI的财务状况；SpaceX芯片抵押融资亦暴露评级机构对偿付顺序与资产回收判断的分歧。",
           "action": "投后管理重点关注AI相关底层资产的现金流与担保结构。",
-          "evidenceItemIds": [
-            "news_78b9b503716e",
-            "news_ea758e83763b"
-          ]
+          "evidenceItemIds": []
         }
       ]
     },
@@ -440,35 +422,94 @@ window.FINHOT_DATA = {
         {
           "topic": "黄金回调抑或牛市暂歇",
           "content": "华尔街共识认为本轮回调只是牛市暂歇，明年金价有望重返5000美元；但黄金已连续三个月月线下跌，12月可能延续跌势，需警惕短期波动。",
-          "evidenceItemIds": [
-            "news_5727d9df7f1b"
-          ]
+          "evidenceItemIds": []
         },
         {
           "topic": "加息结束未必是美元拐点",
           "content": "市场分析认为美元顶部更可能是平台而非尖顶，趋势性走弱需等待美国特有的冲击，或能源冲击消退后欧日经济真正修复。",
-          "evidenceItemIds": [
-            "news_2d7597356d54"
-          ]
+          "evidenceItemIds": []
         },
         {
           "topic": "港股走强与韩国市场承压",
           "content": "恒生科技指数与恒生指数午间均涨超2%，腾讯、阿里巴巴等科网股集体走强；与此同时外资今年抛售韩国股票规模创纪录，半导体股占净卖出总额87%，AI泡沫担忧拖累韩国市场。",
-          "evidenceItemIds": [
-            "news_d37aed096b41",
-            "news_3d66f99eafa2",
-            "news_a70752657e79"
-          ]
+          "evidenceItemIds": []
         }
       ]
-    }
+    },
+    "sourceGeneratedBy": "llm"
   },
   "items": [
+    {
+      "id": "news_a0a06d944e15",
+      "title": "镇洋发展：公司已提出主动终止上市申请",
+      "sourceName": "36氪",
+      "sourceUrl": "https://www.36kr.com/newsflashes/4124701078573318"
+    },
+    {
+      "id": "news_190dca9d78f0",
+      "title": "镇洋发展：提出主动终止上市申请",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2570651"
+    },
+    {
+      "id": "news_9c67bc3bf9e3",
+      "title": "财联社12月23日电，印度国家证券存管有限公司(NSDL)数据显示，全球基金在前一个交易日净卖出224亿卢比的印度股票。",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2570650"
+    },
+    {
+      "id": "news_d13d7413a443",
+      "title": "重庆钢铁：A股收盘价首次低于1元 可能触及交易类强制退市情形",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2570643"
+    },
+    {
+      "id": "news_8f01f31c3c5c",
+      "title": "央行：11月末银行间外汇市场人民币对美元汇率收盘价为6.6527，较上月末升值0.05%",
+      "sourceName": "36氪",
+      "sourceUrl": "https://www.36kr.com/newsflashes/4124663318073602"
+    },
+    {
+      "id": "news_df51ac178dd0",
+      "title": "央行：11月两市日均成交16601.8亿元，环比增加3.9%",
+      "sourceName": "36氪",
+      "sourceUrl": "https://www.36kr.com/newsflashes/4124658544939267"
+    },
+    {
+      "id": "news_5835bd784a2b",
+      "title": "央行：11月上海黄金交易所黄金成交7266.6吨，同比增加57.1%",
+      "sourceName": "36氪",
+      "sourceUrl": "https://www.36kr.com/newsflashes/4124658213801990"
+    },
     {
       "id": "news_4d6906ceddc6",
       "title": "A股三大股指早盘小幅下跌，光刻机逆势拉升，AI硬件承压，恒指、恒科指涨超1%，AI大模型股下挫、智谱跌超10%",
       "sourceName": "华尔街见闻",
       "sourceUrl": "https://wallstreetcn.com/articles/3788728"
+    },
+    {
+      "id": "news_d7e176f51719",
+      "title": "成都天锐星通启动A股IPO辅导 系毫米波有源相控阵厂商 浦东创投集团等投了",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2570208"
+    },
+    {
+      "id": "news_3bb0e164f32d",
+      "title": "商务部：两家在华日资企业规避中国出口管制措施，未经许可擅自大量出口管制物项金属镓",
+      "sourceName": "华尔街见闻",
+      "sourceUrl": "https://wallstreetcn.com/articles/3788745"
+    },
+    {
+      "id": "news_27efaa0eafbd",
+      "title": "港股便宜归便宜，反转还要等什么？",
+      "sourceName": "华尔街见闻",
+      "sourceUrl": "https://wallstreetcn.com/articles/3788741"
+    },
+    {
+      "id": "news_844560be2133",
+      "title": "美股“接盘力量”告急？家庭股票配置逼近五成，明年逾2万亿美元股票供给压境",
+      "sourceName": "华尔街见闻",
+      "sourceUrl": "https://wallstreetcn.com/articles/3788739"
     },
     {
       "id": "news_0edbcd48c040",
@@ -483,10 +524,22 @@ window.FINHOT_DATA = {
       "sourceUrl": "https://www.yicai.com/news/103503055.html"
     },
     {
+      "id": "news_a074dde21127",
+      "title": "财联社12月23日电，日本10年期国债收益率上升2个基点至2.730%。",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2570025"
+    },
+    {
       "id": "news_2dab7ceca6b8",
       "title": "商务部新闻发言人就两起对华日资企业行政处罚案答记者问",
       "sourceName": "财联社",
       "sourceUrl": "https://www.cls.cn/detail/2570014"
+    },
+    {
+      "id": "news_2038292e4c8c",
+      "title": "商务部新闻发言人就两起行政处罚案答记者问",
+      "sourceName": "36氪",
+      "sourceUrl": "https://www.36kr.com/newsflashes/4124349637939208"
     },
     {
       "id": "news_6e67110f27b1",
@@ -495,130 +548,16 @@ window.FINHOT_DATA = {
       "sourceUrl": "https://www.cls.cn/detail/2570010"
     },
     {
-      "id": "news_dad0cd9483bf",
-      "title": "世茂集团：清盘呈请聆讯延期至2027年1月25日",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2569980"
+      "id": "news_b0b6a212d250",
+      "title": "机构：三星电子预计将在明年以40%份额领跑全球HBM出货量",
+      "sourceName": "36氪",
+      "sourceUrl": "https://www.36kr.com/newsflashes/4124299482501378"
     },
     {
-      "id": "news_b4f26c7492fa",
-      "title": "韩国开始通过未来基金投资39万亿韩元",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2569977"
-    },
-    {
-      "id": "news_570b5ac77ad0",
-      "title": "连续两天涨5% 贝壳彭永东央媒发文谈把握存量时期新机遇",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2569952"
-    },
-    {
-      "id": "news_51e8514c3976",
-      "title": "金价跌回3600美元下方后，黄金多头仍看“2027年底冲向5000”，前提是美联储先加息两次再被迫转向",
-      "sourceName": "华尔街见闻",
-      "sourceUrl": "https://wallstreetcn.com/articles/3788738"
-    },
-    {
-      "id": "news_d37aed096b41",
-      "title": "截至午间收盘 恒生科技指数、恒生指数均涨超2%",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2569948"
-    },
-    {
-      "id": "news_2aedadd5fc5a",
-      "title": "港股的年度叙事：旧有逻辑退潮，新的变量浮现",
-      "sourceName": "华尔街见闻",
-      "sourceUrl": "https://wallstreetcn.com/member/articles/3788432"
-    },
-    {
-      "id": "news_3d66f99eafa2",
-      "title": "港股大型科网股走强 腾讯控股和阿里巴巴均涨超4%",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2569891"
-    },
-    {
-      "id": "news_5727d9df7f1b",
-      "title": "黄金明年重返5000美元？华尔街共识：本轮回调只是牛市暂歇",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2569859"
-    },
-    {
-      "id": "news_c67e61cdbff2",
-      "title": "赤兔研究刘迪凡：AI硬件牛市收尾，美股2027或在“看空声”中平稳度劫｜Alpha峰会",
-      "sourceName": "华尔街见闻",
-      "sourceUrl": "https://wallstreetcn.com/articles/3788642"
-    },
-    {
-      "id": "news_cc8e7316dcbf",
-      "title": "港股AI应用股表现分化 深演智能近三日累计涨幅超200%",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2569793"
-    },
-    {
-      "id": "news_a70752657e79",
-      "title": "外资今年抛售韩国股票规模创新纪录 半导体股占净卖出总额87%",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2569797"
-    },
-    {
-      "id": "news_2d7597356d54",
-      "title": "2027年美元展望：加息结束未必是美元拐点",
-      "sourceName": "财新网",
-      "sourceUrl": "https://opinion.caixin.com/2026-12-23/102518099.html"
-    },
-    {
-      "id": "news_ea758e83763b",
-      "title": "越安全反而越危险？如何给SpaceX债务评级",
-      "sourceName": "华尔街见闻",
-      "sourceUrl": "https://wallstreetcn.com/articles/3788724"
-    },
-    {
-      "id": "news_9aa3f396f899",
-      "title": "私募总规模站稳25万亿，新产品备案放量，百亿量化私募领跑",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2569745"
-    },
-    {
-      "id": "news_78b9b503716e",
-      "title": "甲骨文说钱够了，但能不能收回来“要看OpenAI”",
-      "sourceName": "华尔街见闻",
-      "sourceUrl": "https://wallstreetcn.com/articles/3788722"
-    },
-    {
-      "id": "news_9426f7128dcc",
-      "title": "通胀已是最浅层威胁？全球央行明年将面临五大“夺命连环考”",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2569655"
-    },
-    {
-      "id": "news_7a10451ced27",
-      "title": "财联社12月23日电，恒指期货夜盘收涨0.44%，报22286点，高水155点。",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2569539"
-    },
-    {
-      "id": "news_e1abef999f26",
-      "title": "美国12月消费者信心超预期大跌，超2/3受访者预计未来一年利率继续走高",
-      "sourceName": "华尔街见闻",
-      "sourceUrl": "https://wallstreetcn.com/articles/3788705"
-    },
-    {
-      "id": "news_253f3d264c7e",
-      "title": "财联社12月23日电，上期所原油期货夜盘收涨2.96%，报598元/桶。沪金主力合约收跌0.83%，报778元/克，沪银主力合约收跌1.84%，报9859元/千克。",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2569534"
-    },
-    {
-      "id": "news_780597e6e26f",
-      "title": "财联社12月23日电，美联储周二隔夜逆回购协议（RRP）使用规模为2.62亿美元。",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2569531"
-    },
-    {
-      "id": "news_a7d7794f5d45",
-      "title": "美国银行CEO称该行每季度用于防御网络攻击的支出比两个季度前多出2亿美元",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2569525"
+      "id": "news_cb8dafc06358",
+      "title": "胜宏科技(02476)12月23日斥资约1499.8万元回购13.14万股A股",
+      "sourceName": "英为财情",
+      "sourceUrl": "https://cn.investing.com/news/stock-market-news/article-3726265"
     },
     {
       "id": "news_a980443bbd52",

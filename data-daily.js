@@ -1,42 +1,40 @@
 // finhot auto-generated slim payload - do not edit by hand
-// Generated: 2026-12-24T05:57:47.816Z
+// Generated: 2026-12-24T06:53:35.748Z
 window.FINHOT_DATA = {
   "date": "2026-12-24",
-  "generatedAt": "2026-12-24T05:57:47.816Z",
-  "lead": "今日新增 159 条，共 150 条精选资讯",
+  "generatedAt": "2026-12-24T06:53:35.748Z",
+  "lead": "今日新增 85 条，共 150 条精选资讯",
   "aiAnalysis": {
     "schemaVersion": "2.0",
-    "generatedBy": "cached",
+    "generatedBy": "llm",
     "dailyTakeaway": {
-      "text": "港股科网股集体走强，恒生科技指数涨2.02%、腾讯涨5.63%，但韩国央行同日警告AI投资放缓及私营部门债务可能损害金融稳定，且外资今年抛售韩国半导体股占净卖出总额87%，市场对科技板块存在明显分歧。与此同时，证监会密集查处晶华微、中昊芯英等财务造假案，商务部对两家日企未经许可出口金属镓作出处罚，监管高压贯穿市场上涨周期。",
+      "text": "今日主线双线并行。国内制度与监管层面，全国住建工作会议部署稳妥实施销售制度改革、有力有序推进现房销售，证监会同步对晶华微、中昊芯英及天普股份的财务造假与信披违规作出查处，资本市场与房地产基础制度同时收紧。海外资产层面，美股道指重回50000点、10年期美债收益率报5.03%，但花旗指出美国计算机和电子设备订单增速回落，释放AI投资见顶的早期信号，叠加美国火线",
       "evidenceItemIds": [
-        "news_334b3afbb478"
+        "news_5ba874b5e8a3",
+        "news_334b3afbb478",
+        "news_1f9b5cefe49c",
+        "news_265ddcb22200"
       ]
     },
     "eventClusters": [
       {
         "eventId": "event_b08feee93501",
-        "title": "美股年末掀起税损收割潮，英伟达、谷歌成主要减仓对象",
-        "mainItemId": "news_e074e2483b7d",
-        "relatedItemIds": [
-          "news_2d5156dd0d6b",
-          "news_e689397c142a"
-        ],
+        "title": "美股异动 | 存储长协延至7年 美光(MU.US)、SK海力士(SKHY.US)开盘下跌",
+        "mainItemId": "news_e689397c142a",
+        "relatedItemIds": [],
         "evidenceItemIds": [
-          "news_e074e2483b7d",
-          "news_2d5156dd0d6b",
           "news_e689397c142a"
         ],
-        "historicalEvidenceCount": 47,
+        "historicalEvidenceCount": 49,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-24T05:57:47.816Z",
+        "lastSeenAt": "2026-12-24T06:53:35.748Z",
         "status": "developing",
-        "summary": "刘迪凡称AI硬件牛市收尾，美股2027或在看空声中平稳度劫",
-        "latestProgress": "刘迪凡在Alpha峰会判断AI硬件牛市收尾，美股2027平稳度劫"
+        "summary": "存储长协延至7年，美光、SK海力士开盘下跌",
+        "latestProgress": "散户集结柯达、施乐，押注其成“防AI神盾”"
       },
       {
         "eventId": "event_296acd2143ce",
-        "title": "聚焦成长新势力，未来20·2026A股上市公司成长力年度企业揭晓",
+        "title": "A股成长企业共议高质量增长路径，多元增长如何托举长期价值",
         "mainItemId": "news_c8990814ca55",
         "relatedItemIds": [
           "news_630411429be6"
@@ -47,47 +45,48 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 48,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-24T05:57:47.816Z",
+        "lastSeenAt": "2026-12-24T06:53:35.748Z",
         "status": "developing",
-        "summary": "A股三大股指早盘小幅下跌，光刻机逆势拉升，AI硬件承压，恒指恒科指涨超1%。",
-        "latestProgress": "12月23日早盘AI大模型股下挫，智谱跌超10%，光刻机逆势拉升。"
+        "summary": "未来20·2026A股上市公司成长力年度企业揭晓，成长企业共议高质量增长路径。",
+        "latestProgress": "12月24日，A股成长企业共议高质量增长路径，探讨多元增长托举长期价值。"
       },
       {
         "eventId": "event_e18d06af4d92",
-        "title": "港股便宜归便宜，反转还要等什么？",
-        "mainItemId": "news_c99e7dae69b9",
-        "relatedItemIds": [],
-        "evidenceItemIds": [
+        "title": "交银国际：港股未来的潜在升幅值得期待",
+        "mainItemId": "news_fb28d3ba31ec",
+        "relatedItemIds": [
           "news_c99e7dae69b9"
         ],
-        "historicalEvidenceCount": 49,
+        "evidenceItemIds": [
+          "news_c99e7dae69b9",
+          "news_fb28d3ba31ec"
+        ],
+        "historicalEvidenceCount": 48,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-24T05:57:47.816Z",
+        "lastSeenAt": "2026-12-24T06:53:35.748Z",
         "status": "developing",
-        "summary": "港股AI应用股表现分化，深演智能近三日累涨超200%，科网股走强",
-        "latestProgress": "港股大型科网股走强，腾讯控股与阿里巴巴均涨超4%"
+        "summary": "交银国际看好港股未来潜在升幅，市场关注度提升。",
+        "latestProgress": "恒生指数单周涨超3%，物理AI概念股表现居前。"
       },
       {
         "eventId": "event_af14954dba79",
         "title": "爆表！美联储最青睐通胀指标创三年新高，黄金急跳水，1月加息概率升至85%",
-        "mainItemId": "news_9f59063dd64f",
+        "mainItemId": "news_b6ee0794f852",
         "relatedItemIds": [
-          "news_b6ee0794f852",
           "news_ac6ddf8f2062",
           "news_b430943ef959"
         ],
         "evidenceItemIds": [
-          "news_9f59063dd64f",
           "news_b6ee0794f852",
           "news_ac6ddf8f2062",
           "news_b430943ef959"
         ],
-        "historicalEvidenceCount": 27,
+        "historicalEvidenceCount": 28,
         "firstSeenAt": "2026-12-15T19:30:45.152Z",
-        "lastSeenAt": "2026-12-24T05:57:47.816Z",
+        "lastSeenAt": "2026-12-24T06:53:35.748Z",
         "status": "developing",
-        "summary": "金价跌破3600美元，多头仍看2027年底冲5000美元",
-        "latestProgress": "前提是美联储先加息两次再被迫转向"
+        "summary": "美国PCE通胀创三年新高，黄金跳水，1月加息概率升至85%",
+        "latestProgress": "美债窄幅波动，PCE强化加息预期；前顾问预计2027年加息三次"
       },
       {
         "eventId": "event_5dfc6f5d2bdd",
@@ -102,40 +101,10 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 47,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-24T05:57:47.816Z",
+        "lastSeenAt": "2026-12-24T06:53:35.748Z",
         "status": "developing",
-        "summary": "华龙证券因三宗违规被央行处罚，罚单正式落地。",
-        "latestProgress": "最新报道聚焦全球央行风险议题，未披露该罚单后续。"
-      },
-      {
-        "eventId": "event_d7dbe8cfac1e",
-        "title": "美国11月核心PCE同比加速至3.4%，创三年新高！市场继续押注1月加息",
-        "mainItemId": "news_3f811e67772c",
-        "relatedItemIds": [],
-        "evidenceItemIds": [
-          "news_3f811e67772c"
-        ],
-        "historicalEvidenceCount": 1,
-        "firstSeenAt": "2026-12-23T15:52:58.162Z",
-        "lastSeenAt": "2026-12-24T05:57:47.816Z",
-        "status": "developing",
-        "summary": "",
-        "latestProgress": ""
-      },
-      {
-        "eventId": "event_e8eb91df8bd3",
-        "title": "财联社12月23日电，Anthropic股价上涨6.8%，报147.225美元/股，总市值报1.95万亿美元。",
-        "mainItemId": "news_e132518a0946",
-        "relatedItemIds": [],
-        "evidenceItemIds": [
-          "news_e132518a0946"
-        ],
-        "historicalEvidenceCount": 1,
-        "firstSeenAt": "2026-12-23T15:52:58.162Z",
-        "lastSeenAt": "2026-12-24T05:57:47.816Z",
-        "status": "developing",
-        "summary": "",
-        "latestProgress": ""
+        "summary": "加拿大央行称通胀前景改善，塞尔维亚央行前行长获总理提名",
+        "latestProgress": "加拿大央行不再预计2026年通胀继续上升"
       },
       {
         "eventId": "event_e08046bf3749",
@@ -147,25 +116,10 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 2,
         "firstSeenAt": "2026-12-23T15:52:58.162Z",
-        "lastSeenAt": "2026-12-24T05:57:47.816Z",
+        "lastSeenAt": "2026-12-24T06:53:35.748Z",
         "status": "developing",
-        "summary": "",
-        "latestProgress": ""
-      },
-      {
-        "eventId": "event_5673b225e162",
-        "title": "财联社12月24日电，上期所原油期货夜盘收跌4.41%，报572元/桶。沪金主力合约收涨0.22%，报781元/克，沪银",
-        "mainItemId": "news_9aa10738b9b9",
-        "relatedItemIds": [],
-        "evidenceItemIds": [
-          "news_9aa10738b9b9"
-        ],
-        "historicalEvidenceCount": 2,
-        "firstSeenAt": "2026-12-22T19:25:14.841Z",
-        "lastSeenAt": "2026-12-24T05:57:47.816Z",
-        "status": "developing",
-        "summary": "上期所夜盘原油涨2.96%报598元/桶，沪金、沪银主力合约收跌。",
-        "latestProgress": "沪金主力跌0.83%报778元/克，沪银跌1.84%报9859元/千克。"
+        "summary": "永泰能源董事长提议以5000万元至1亿元回购公司股份。",
+        "latestProgress": "2026年12月24日，董事长提议以5000万至1亿元回购股份。"
       },
       {
         "eventId": "event_ab2541363e99",
@@ -177,55 +131,124 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 2,
         "firstSeenAt": "2026-12-22T19:25:14.841Z",
-        "lastSeenAt": "2026-12-24T05:57:47.816Z",
+        "lastSeenAt": "2026-12-24T06:53:35.748Z",
         "status": "developing",
-        "summary": "美联储周二隔夜逆回购协议使用规模为2.62亿美元。",
-        "latestProgress": "财联社12月23日报道，美联储周二RRP使用规模为2.62亿美元。"
+        "summary": "美联储隔夜逆回购协议（RRP）使用规模为14.15亿美元。",
+        "latestProgress": "12月24日披露，美联储RRP使用规模为14.15亿美元。"
+      },
+      {
+        "eventId": "event_2cf05b913cd5",
+        "title": "【市场动态】策略师对日元2027年反弹前景尚无共识 美国利率走向等因素是潜在阻力",
+        "mainItemId": "news_159cf3170252",
+        "relatedItemIds": [],
+        "evidenceItemIds": [
+          "news_159cf3170252"
+        ],
+        "historicalEvidenceCount": 10,
+        "firstSeenAt": "2026-12-16T15:24:54.845Z",
+        "lastSeenAt": "2026-12-24T06:53:35.748Z",
+        "status": "developing",
+        "summary": "策略师对日元2027年反弹前景看法分歧，美国利率走向等构成阻力",
+        "latestProgress": "最新报道显示，市场对日元2027年反弹仍无共识，美利率走向为关键变量"
+      },
+      {
+        "eventId": "event_fe12f1a2aa91",
+        "title": "全国住房城乡建设工作会议：努力稳住房地产市场",
+        "mainItemId": "news_9afb4a4f69c3",
+        "relatedItemIds": [
+          "news_b0b4d011f229",
+          "news_5204e9fe1a6b",
+          "news_3d76491f004e"
+        ],
+        "evidenceItemIds": [
+          "news_b0b4d011f229",
+          "news_9afb4a4f69c3",
+          "news_5204e9fe1a6b",
+          "news_3d76491f004e"
+        ],
+        "historicalEvidenceCount": 0,
+        "firstSeenAt": "2026-12-24T05:57:47.816Z",
+        "lastSeenAt": "2026-12-24T06:53:35.748Z",
+        "status": "developing",
+        "summary": "全国住房城乡建设工作会议在京召开，部署城市更新与房地产高质量发展",
+        "latestProgress": "会议明确2027年努力稳住房地产市场，推进适老化改造"
+      },
+      {
+        "eventId": "event_13485da0f2a2",
+        "title": "保险纠纷中的举证责任分配:拒赔理由只提除外责任怎么办",
+        "mainItemId": "news_979c55158ef5",
+        "relatedItemIds": [],
+        "evidenceItemIds": [
+          "news_979c55158ef5"
+        ],
+        "historicalEvidenceCount": 1,
+        "firstSeenAt": "2026-12-24T06:53:35.748Z",
+        "lastSeenAt": "2026-12-24T06:53:35.748Z",
+        "status": "developing",
+        "summary": "",
+        "latestProgress": ""
       }
     ],
     "dailySummary": {
       "highlights": [
         {
-          "text": "港股科网股集体走强，恒生指数涨2.15%，腾讯涨5.63%，美团等跟涨，但韩国央行同日警示AI投资放缓与私营部门债务构成金融稳定风险",
-          "evidenceItemIds": []
-        },
-        {
-          "text": "监管高压态势延续：证监会对晶华微、中昊芯英/天普股份财务造假作出行政处罚，商务部对两家日企未经许可出口管制物项金属镓作出处罚",
+          "text": "证监会查处晶华微2022年虚增收入和利润，涉嫌欺诈发行与定期报告违规；天普股份控制权变更交易中涉嫌财务造假、未按规定披露",
           "evidenceItemIds": [
             "news_334b3afbb478",
             "news_a980443bbd52"
           ]
         },
         {
-          "text": "私募总规模站稳25万亿，新产品备案放量；黄金连续三个月月线下跌后报3594美元，华尔街共识认为回调只是牛市暂歇",
-          "evidenceItemIds": []
+          "text": "全国住建工作会议要求抓项目公司独立运行、稳妥实施销售制度改革，有力有序推进现房销售",
+          "evidenceItemIds": [
+            "news_5ba874b5e8a3"
+          ]
+        },
+        {
+          "text": "美股道指重回50000点、纳指收复25000点，10年期美债收益率站稳5%（12月23日5.03%），但花旗提示AI投资放缓早期信号",
+          "evidenceItemIds": [
+            "news_0b0a287c263b",
+            "news_1f9b5cefe49c"
+          ]
         }
       ]
     },
     "eventChain": {
-      "summary": "市场对科技板块存在分歧：港股短期乐观与韩国央行长期警示并存，同时监管执法与跨境资本流动构成宏观背景。",
+      "summary": "本周资讯沿三条线索展开：监管执法收紧、AI产业链预期转弱、跨境财富管理产品兑付风险暴露，三条线索分别对应资本市场制度、科技产业资本开支与居民财富安全。",
       "chains": [
         {
-          "title": "科技板块分歧",
-          "causalLink": "韩国央行将AI投资放缓列为金融稳定风险因素，与外资今年抛售韩国半导体股（占净卖出87%）形成呼应；港股科网股走强则体现区域市场间的短期乐观情绪差异",
-          "evidenceItemIds": [],
-          "nodes": [
-            "港股科网股集体走强",
-            "韩国央行警告AI投资放缓",
-            "外资抛售韩国半导体股创纪录"
-          ]
-        },
-        {
-          "title": "监管执法链条",
-          "causalLink": "国内资本市场财务造假监管与跨境出口管制执法同步推进，体现监管高压态势贯穿不同领域",
+          "title": "财务造假执法与信息披露监管",
+          "causalLink": "两案均为证监会针对上市公司财务造假与信息未按规定披露的执法行动，共同指向信息披露监管趋严",
           "evidenceItemIds": [
             "news_334b3afbb478",
             "news_a980443bbd52"
           ],
           "nodes": [
-            "证监会查处晶华微财务造假",
-            "证监会查处中昊芯英/天普股份",
-            "商务部对日企镓出口处罚"
+            "晶华微2022年披露文件虚增收入和利润被作出行政处罚事先告知",
+            "天普股份及收购人中昊芯英在控制权变更交易中涉嫌财务造假、未按规定披露被立案调查"
+          ]
+        },
+        {
+          "title": "AI产业链的需求与供给两端变化",
+          "causalLink": "两条分别反映需求端订单放缓与供给端管制收紧，共同构成AI投资热度可能回落的信号，并可能推高中国企业获取算力成本",
+          "evidenceItemIds": [
+            "news_1f9b5cefe49c",
+            "news_265ddcb22200"
+          ],
+          "nodes": [
+            "花旗研究认为美国计算机和电子设备订单与出货增速回落，释放AI投资见顶早期信号",
+            "美国火线收紧AI产业链出口管制，短期加大全球AI产业链价格下行压力"
+          ]
+        },
+        {
+          "title": "房地产销售模式过渡",
+          "causalLink": "同一次会议部署的两项内容，指向商品房销售制度由现行模式向现房销售过渡",
+          "evidenceItemIds": [
+            "news_5ba874b5e8a3"
+          ],
+          "nodes": [
+            "全国住房城乡建设工作会议提出抓销售制度改革的稳妥实施",
+            "会议提出有力有序推进现房销售"
           ]
         }
       ]
@@ -234,92 +257,116 @@ window.FINHOT_DATA = {
       "quadrants": {
         "insurance": {
           "level": "medium",
-          "summary": "韩国央行警示私营部门债务风险及AI投资放缓，对险企海外投资头寸构成潜在压力；监管趋严利好行业合规环境。",
+          "summary": "保险纠纷举证责任规则被系统梳理，数字金融纠纷向小额化集中，理赔与线上展业合规压力上升。",
           "items": [
             {
-              "title": "韩国央行：网络威胁、AI投资放缓和私营部门债务可能带来金融稳定风险",
-              "impact": "险企若持有韩国资产或科技板块敞口，需关注AI投资放缓带来的估值回调风险",
-              "suggestion": "评估海外投资组合中科技板块及韩国市场的集中度",
-              "evidenceItemIds": []
+              "title": "保险纠纷中的举证责任分配",
+              "impact": "明确保险事故发生、损失范围由被保险人/受益人举证，免责事由由保险公司举证，免责条款须经提示说明才生效，直接影响理赔争议裁判结果",
+              "suggestion": "insurer应留存免责条款提示说明与投保确认的完整证据链",
+              "evidenceItemIds": [
+                "news_979c55158ef5"
+              ]
             },
             {
-              "title": "中国证监会严肃查处晶华微财务造假案件",
-              "impact": "监管高压趋严，险企需加强持仓公司财务真实性尽调",
-              "suggestion": "完善持仓公司财务健康度动态筛查机制",
+              "title": "数字金融纠纷多发：小额超过六成，银行信贷最多",
+              "impact": "数字金融纠纷小额占比超六成、银行信贷类最多，反映线上签约与信息披露环节是争议高发点",
+              "suggestion": "优化线上投保与理赔流程中的告知与留痕，降低小额纠纷发生率",
               "evidenceItemIds": [
-                "news_334b3afbb478"
+                "news_088af4cb2e4c"
               ]
             }
           ]
         },
         "pe": {
           "level": "medium",
-          "summary": "私募总规模站稳25万亿，百亿量化私募领跑；但AI领域投资回报不确定性上升，甲骨文称资金回收依赖OpenAI财务状况。",
+          "summary": "财务造假与控制权变更交易监管趋严抬高合规成本，产业资本则向精密制造上游延伸。",
           "items": [
             {
-              "title": "私募总规模站稳25万亿，新产品备案放量，百亿量化私募领跑",
-              "impact": "私募行业规模稳定，量化策略持续扩张，PE机构面临量化竞争加剧",
-              "suggestion": "关注量化私募对主动管理策略的挤压效应",
-              "evidenceItemIds": []
+              "title": "中国证监会严肃查处晶华微财务造假案件",
+              "impact": "虚增收入利润、涉嫌欺诈发行被作出行政处罚事先告知，拟上市及已上市公司财务合规成本上升",
+              "suggestion": "投资尽调中强化收入与利润的真实性核查，关注申报期财务异常",
+              "evidenceItemIds": [
+                "news_334b3afbb478"
+              ]
             },
             {
-              "title": "甲骨文说钱够了，但能不能收回来“要看OpenAI”",
-              "impact": "AI数据中心投资回收依赖单一客户财务状况，PE机构投资AI基础设施需评估回款集中度风险",
-              "suggestion": "对AI相关 investments 进行客户集中度压力测试",
-              "evidenceItemIds": []
+              "title": "中国证监会严肃查处中昊芯英、天普股份及相关主体重大违法案件",
+              "impact": "上市公司控制权变更交易中的财务造假与信披违规被立案调查，并购重组交易结构合规要求提高",
+              "suggestion": "交易文件中增设信披承诺与违规责任条款，前置核查标的公司财务",
+              "evidenceItemIds": [
+                "news_a980443bbd52"
+              ]
+            },
+            {
+              "title": "马斯克为什么要买一家亏损的德国机床厂？",
+              "impact": "特斯拉拟收购陷入经营困境的德国机床商EMAG相关资产，获取机器人执行器所需精密加工技术，显示产业资本向上游精密制造延伸",
+              "suggestion": "关注具备精密加工技术但经营困境的标的整合机会",
+              "evidenceItemIds": [
+                "news_acffc6f25904"
+              ]
             }
           ]
         },
         "banking": {
           "level": "medium",
-          "summary": "美联储隔夜逆回购仅2.62亿美元，流动性边际收紧；美债10年期5.02%与我国10年期1.71%利差显著，跨境资本流动压力加大。",
+          "summary": "美国家庭资产向股市高度集中、AI资本开支现放缓信号，银行资产质量与负债成本面临双向变化。",
           "items": [
             {
-              "title": "美联储周二隔夜逆回购协议（RRP）使用规模为2.62亿美元",
-              "impact": "RRP规模极低表明银行体系流动性充裕，货币市场利率可能面临下行压力",
-              "suggestion": "关注流动性充裕对银行负债成本的影响",
-              "evidenceItemIds": []
+              "title": "数字金融纠纷多发：小额超过六成，银行信贷最多",
+              "impact": "银行信贷类纠纷在数字金融纠纷中占比最高，线上信贷业务合规与消保压力上升",
+              "suggestion": "强化线上信贷产品信息披露与适当性管理",
+              "evidenceItemIds": [
+                "news_088af4cb2e4c"
+              ]
             },
             {
-              "title": "美国12月消费者信心超预期大跌，超2/3受访者预计未来一年利率继续走高",
-              "impact": "市场对利率路径预期鹰派，美债高收益率环境持续，银行持有美债浮亏压力加大",
-              "suggestion": "评估美元资产久期风险敞口",
-              "evidenceItemIds": []
+              "title": "美国居民股票持仓规模，已经超过互联网泡沫时期",
+              "impact": "美国股票占美国家庭资产54%、家庭股票持仓相当于GDP的231%，居民资产负债表对市场波动更敏感",
+              "suggestion": "关注美股波动向居民消费与信用风险的传导",
+              "evidenceItemIds": [
+                "news_637887350f21"
+              ]
+            },
+            {
+              "title": "花旗看到AI投资放缓早期信号：美国计算机和电子设备订单增速回落",
+              "impact": "AI相关商业投资支撑力度减弱，若延续可能影响银行对科技相关企业的授信与资产质量判断",
+              "suggestion": "对AI产业链客户授信设置动态复核机制",
+              "evidenceItemIds": [
+                "news_1f9b5cefe49c"
+              ]
             }
           ]
         },
         "trust": {
-          "level": "medium",
-          "summary": "世茂集团清盘呈请延期至2027年1月，房地产信托风险处置周期拉长；贝壳管理层在央媒发声谈存量地产机遇，行业转型信号明确。",
+          "level": "high",
+          "summary": "跨境家族办公室渠道出现\"假存单\"兑付危机，投资者集体维权，跨境财富管理信任基础受损。",
           "items": [
             {
-              "title": "世茂集团：清盘呈请聆讯延期至2027年1月25日",
-              "impact": "房地产企业债务重组周期延长，相关信托产品回收时间表需相应调整",
-              "suggestion": "对世茂相关信托产品进行展期风险评估",
-              "evidenceItemIds": []
+              "title": "香港又现跨境投资者集体维权 家办涉\"假存单\"陷兑付危机",
+              "impact": "产品被包装为\"大额存单\"承诺高息稳定回报，实际陷入兑付危机并引发集体维权，跨境财富管理产品真实性风险暴露",
+              "suggestion": "对跨境\"存单\"类产品核实发行主体、监管资质与底层资产，避免仅凭高息承诺配置",
+              "evidenceItemIds": [
+                "news_81c0725ab3ef"
+              ]
             },
             {
-              "title": "连续两天涨5% 贝壳彭永东央媒发文谈把握存量时期新机遇",
-              "impact": "房地产向存量交易转型获政策层面认可，存量房相关信托产品或迎结构性机会",
-              "suggestion": "关注存量地产产业链中的信托投资标的",
-              "evidenceItemIds": []
+              "title": "美国居民股票持仓规模，已经超过互联网泡沫时期",
+              "impact": "美国家庭资产中股票占比达54%，财富管理配置结构进一步向权益倾斜，波动风险同步放大",
+              "suggestion": "在跨境资产配置中重新评估权益仓位与流动性安排",
+              "evidenceItemIds": [
+                "news_637887350f21"
+              ]
             }
           ]
         }
       }
     },
     "weeklyTrends": {
-      "summary": "本周市场呈现科技板块区域分化、监管高压持续、贵金属回调后共识看涨三大主线。",
+      "summary": "本周资讯集中在三条主线：监管执法持续收紧、AI产业链预期转弱、跨境财富管理兑付风险暴露，同时房地产销售制度改革进入推进阶段。",
       "trends": [
         {
-          "topic": "港股科网股反弹",
-          "evidence": "恒生科技指数涨2.02%，腾讯涨5.63%，美团等跟涨，连续两日强势",
-          "evidenceItemIds": [],
-          "direction": "上升"
-        },
-        {
-          "topic": "监管执法趋严",
-          "evidence": "证监会密集查处财务造假案，商务部对日企镓出口处罚，监管覆盖面扩大",
+          "topic": "上市公司财务造假执法力度",
+          "evidence": "证监会分别对晶华微作出行政处罚事先告知、对天普股份及中昊芯英立案调查，均涉财务造假与信披违规",
           "evidenceItemIds": [
             "news_334b3afbb478",
             "news_a980443bbd52"
@@ -327,94 +374,134 @@ window.FINHOT_DATA = {
           "direction": "上升"
         },
         {
-          "topic": "AI投资前景分歧",
-          "evidence": "韩国央行将AI投资放缓列为金融稳定风险，外资抛售韩国半导体股创纪录占净卖出87%",
-          "evidenceItemIds": [],
+          "topic": "AI投资与产业链管制",
+          "evidence": "花旗指出美国计算机和电子设备订单与出货增速回落，美国同时收紧AI产业链出口管制",
+          "evidenceItemIds": [
+            "news_1f9b5cefe49c",
+            "news_265ddcb22200"
+          ],
           "direction": "下降"
         },
         {
-          "topic": "黄金中长期共识",
-          "evidence": "华尔街共识认为回调只是牛市暂歇，明年目标重返5000美元，当前现货3594美元",
-          "evidenceItemIds": [],
+          "topic": "跨境财富管理产品兑付",
+          "evidence": "香港家办\"港湾尊享\"产品被包装为大额存单却陷兑付危机，引发跨境投资者集体维权",
+          "evidenceItemIds": [
+            "news_81c0725ab3ef"
+          ],
+          "direction": "下降"
+        },
+        {
+          "topic": "金融消费纠纷与举证合规",
+          "evidence": "保险纠纷举证责任分配规则被梳理，数字金融纠纷中小额占比超六成、银行信贷类最多",
+          "evidenceItemIds": [
+            "news_979c55158ef5",
+            "news_088af4cb2e4c"
+          ],
           "direction": "上升"
         }
       ]
     },
     "insurancePlanner": {
-      "summary": "监管处罚高频、跨境合规与利率风险并存，建议从合规披露、资产隔离与长期利率锁定三方面与客户沟通。",
+      "summary": "强化免责条款说明与跨境产品风险教育，规范销售行为",
       "talkingPoints": [
         {
-          "topic": "财务造假查处敲响合规警钟",
-          "point": "证监会近期对晶华微、天普股份等财务造假及违规披露行为作出处罚，提示客户优选信披规范、治理健全的金融机构与产品。",
-          "action": "与客户沟通时主动说明合作机构的合规资质与信息披露机制。",
+          "topic": "保险纠纷中免责条款的提示与明确说明义务",
+          "point": "根据公开裁判规则，保险公司若未能充分履行免责条款的提示和明确说明义务，免责主张通常难以获得支持，这将直接影响公司赔付成本与声誉。",
+          "action": "检视现有保单的销售录音录像、投保提示书等留痕材料，在后续规划中主动向客户明确说明免责范围。",
+          "evidenceItemIds": [
+            "news_979c55158ef5"
+          ]
+        },
+        {
+          "topic": "数字金融纠纷高发的风险提示",
+          "point": "当前数字金融纠纷呈现小额化特征且多涉及银行信贷，提示我们在为客户配置线上金融产品时需更加审慎。",
+          "action": "在客户沟通中重点强调合同条款确认与保留交易记录的重要性，尤其对老年客户加强风险教育。",
+          "evidenceItemIds": [
+            "news_088af4cb2e4c"
+          ]
+        },
+        {
+          "topic": "跨境理财产品的合规性核查",
+          "point": "近期香港跨境投资者集体维权且涉及“假存单”兑付危机，提醒我们非持牌跨境金融产品存在极大兑付风险。",
+          "action": "严格禁止向客户推介任何未获批准的境外理财产品，对客户主动询问的跨境投资需求进行合规引导。",
+          "evidenceItemIds": [
+            "news_81c0725ab3ef"
+          ]
+        }
+      ]
+    },
+    "peOperations": {
+      "summary": "关注房地产与AI产业政策变动，加强被投企业合规审查",
+      "talkingPoints": [
+        {
+          "topic": "房地产销售制度改革带来的现金流影响",
+          "point": "监管层正稳妥推进现房销售制度，从预售向现售转型将显著拉长房地产开发企业的资金回笼周期。",
+          "action": "评估被投房地产企业的存货去化能力与现金流压力，完善项目公司的独立运行方案。",
+          "evidenceItemIds": [
+            "news_5ba874b5e8a3"
+          ]
+        },
+        {
+          "topic": "加强被投企业财务真实性审查",
+          "point": "监管部门持续高压打击欺诈发行与财务造假，若被投企业存在信披违规将面临重大退市及赔偿责任风险。",
+          "action": "要求被投企业完善内控制度，定期聘请第三方审计机构对核心财务数据进行专项复核。",
           "evidenceItemIds": [
             "news_334b3afbb478",
             "news_a980443bbd52"
           ]
         },
         {
-          "topic": "跨境经营合规风险上升",
-          "point": "商务部对两家在华日资企业未经许可擅自大量出口管制物项金属镓作出行政处罚，跨境业务需高度关注出口管制合规。",
-          "action": "对有跨境资产配置需求的客户，提前提示政策与合规风险。",
-          "evidenceItemIds": []
-        },
-        {
-          "topic": "利率与金融稳定风险需前置管理",
-          "point": "韩国央行提示网络威胁、AI投资放缓及私营部门债务可能损害金融稳定；美国消费者信心超预期大跌，超三分之二受访者预期未来一年利率继续走高。",
-          "action": "引导客户关注长期利率锁定与现金流规划类保障安排。",
-          "evidenceItemIds": []
-        }
-      ]
-    },
-    "peOperations": {
-      "summary": "私募备案放量、AI基建融资与并购合规成为PE运营关注重点，建议在募资、投后管理与退出环节强化合规与现金流判断。",
-      "talkingPoints": [
-        {
-          "topic": "私募备案放量头部效应显现",
-          "point": "私募存续总规模已站稳25万亿，新产品备案放量，百亿量化私募领跑，存量竞争下头部管理人优势明显。",
-          "action": "优先关注管理规模稳定、备案节奏规范的头部管理人。",
-          "evidenceItemIds": []
-        },
-        {
-          "topic": "并购交易财务合规风险上升",
-          "point": "证监会对天普股份控制权变更交易中涉嫌财务造假、未按规定披露等行为立案调查，并购重组信披与财务真实性监管趋严。",
-          "action": "在并购交易中强化标的财务尽调与信披合规审查。",
+          "topic": "美国家庭杠杆与全球资产配置风险",
+          "point": "美国家庭股票持仓占资产比例已攀升至高位，潜在的资产价格波动可能反噬全球私募股权基金的退出收益。",
+          "action": "在配置跨境资产时，需提前对冲汇率与权益市场回调风险，优化资产组合结构。",
           "evidenceItemIds": [
-            "news_a980443bbd52",
-            "news_334b3afbb478"
+            "news_637887350f21"
           ]
-        },
-        {
-          "topic": "AI基建融资与退出不确定性",
-          "point": "甲骨文称已为AI数据中心扩建筹足资金，但投资回收取决于最大客户OpenAI的财务状况；SpaceX芯片抵押融资亦暴露评级机构对偿付顺序与资产回收判断的分歧。",
-          "action": "投后管理重点关注AI相关底层资产的现金流与担保结构。",
-          "evidenceItemIds": []
         }
       ]
     },
     "marketOutlook": {
-      "summary": "全球宏观与市场波动加大，黄金、美元、港股及韩国市场走势分化，建议关注回调中的配置机会与外部风险。",
+      "summary": "AI投资增速存疑与贸易管制加剧，关注结构性机会",
       "outlooks": [
         {
-          "topic": "黄金回调抑或牛市暂歇",
-          "content": "华尔街共识认为本轮回调只是牛市暂歇，明年金价有望重返5000美元；但黄金已连续三个月月线下跌，12月可能延续跌势，需警惕短期波动。",
-          "evidenceItemIds": []
+          "topic": "AI产业链投资增速面临放缓信号",
+          "content": "",
+          "evidenceItemIds": [
+            "news_1f9b5cefe49c",
+            "news_265ddcb22200"
+          ]
         },
         {
-          "topic": "加息结束未必是美元拐点",
-          "content": "市场分析认为美元顶部更可能是平台而非尖顶，趋势性走弱需等待美国特有的冲击，或能源冲击消退后欧日经济真正修复。",
-          "evidenceItemIds": []
+          "topic": "美股持仓高位下的潜在回调风险",
+          "content": "",
+          "evidenceItemIds": [
+            "news_637887350f21"
+          ]
         },
         {
-          "topic": "港股走强与韩国市场承压",
-          "content": "恒生科技指数与恒生指数午间均涨超2%，腾讯、阿里巴巴等科网股集体走强；与此同时外资今年抛售韩国股票规模创纪录，半导体股占净卖出总额87%，AI泡沫担忧拖累韩国市场。",
-          "evidenceItemIds": []
+          "topic": "房地产新模式与地方经济结构转型",
+          "content": "",
+          "evidenceItemIds": [
+            "news_5ba874b5e8a3",
+            "news_6d5d6bf5d45c"
+          ]
         }
       ]
-    },
-    "sourceGeneratedBy": "llm"
+    }
   },
   "items": [
+    {
+      "id": "news_979c55158ef5",
+      "title": "保险纠纷中的举证责任分配:",
+      "sourceName": "知乎",
+      "sourceUrl": "https://zhuanlan.zhihu.com/p/2119435269946528880"
+    },
+    {
+      "id": "news_6d5d6bf5d45c",
+      "title": "财联社12月24日电，韩国总统李在明敦促所有公共机构配合搬迁工作，表示搬迁是实现区域均衡增长的关键，必须摆脱以首尔为中心的增长模式。",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2571431"
+    },
     {
       "id": "news_6c1ed9836215",
       "title": "永泰能源：董事长提议以5000万元-1亿元回购股份",
@@ -434,6 +521,48 @@ window.FINHOT_DATA = {
       "sourceUrl": "https://www.yicai.com/news/103504960.html"
     },
     {
+      "id": "news_088af4cb2e4c",
+      "title": "数字金融纠纷多发：小额超过六成，银行信贷最多",
+      "sourceName": "第一财经",
+      "sourceUrl": "https://www.yicai.com/news/103504940.html"
+    },
+    {
+      "id": "news_b0b4d011f229",
+      "title": "全国住房城乡建设工作会议：2027年努力稳住房地产市场",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2571386"
+    },
+    {
+      "id": "news_9afb4a4f69c3",
+      "title": "全国住房城乡建设工作会议：努力稳住房地产市场",
+      "sourceName": "36氪",
+      "sourceUrl": "https://www.36kr.com/newsflashes/4125719177679361"
+    },
+    {
+      "id": "news_5ba874b5e8a3",
+      "title": "全国住房城乡建设工作会议：抓销售制度改革的稳妥实施，有力有序推进现房销售",
+      "sourceName": "36氪",
+      "sourceUrl": "https://www.36kr.com/newsflashes/4125718839399172"
+    },
+    {
+      "id": "news_5204e9fe1a6b",
+      "title": "全国住房城乡建设工作会议：2027年以适老化、无障碍改造为重点 鼓励居民开展既有住房装修和更新改造",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2571385"
+    },
+    {
+      "id": "news_3d76491f004e",
+      "title": "全国住房城乡建设工作会议在京召开：以更大力度高质量推进城市更新，推动房地产高质量发展",
+      "sourceName": "36氪",
+      "sourceUrl": "https://www.36kr.com/newsflashes/4125718213808647"
+    },
+    {
+      "id": "news_1f9b5cefe49c",
+      "title": "花旗看到AI投资放缓早期信号：美国计算机和电子设备订单增速回落",
+      "sourceName": "华尔街见闻",
+      "sourceUrl": "https://wallstreetcn.com/articles/3788815"
+    },
+    {
       "id": "news_b430943ef959",
       "title": "特朗普再次炮轰美联储：是美国最大问题，加息举措很荒谬！",
       "sourceName": "财联社",
@@ -446,10 +575,34 @@ window.FINHOT_DATA = {
       "sourceUrl": "https://database.caixin.com/2026-12-24/102518472.html"
     },
     {
+      "id": "news_637887350f21",
+      "title": "美国居民股票持仓规模，已经超过互联网泡沫时期",
+      "sourceName": "华尔街见闻",
+      "sourceUrl": "https://wallstreetcn.com/articles/3788801"
+    },
+    {
+      "id": "news_81c0725ab3ef",
+      "title": "香港又现跨境投资者集体维权 家办涉“假存单”陷兑付危机",
+      "sourceName": "财新网",
+      "sourceUrl": "https://finance.caixin.com/2026-12-24/102518447.html"
+    },
+    {
+      "id": "news_159cf3170252",
+      "title": "【市场动态】策略师对日元2027年反弹前景尚无共识 美国利率走向等因素是潜在阻力",
+      "sourceName": "财新网",
+      "sourceUrl": "https://database.caixin.com/2026-12-24/102518445.html"
+    },
+    {
       "id": "news_ac6ddf8f2062",
       "title": "【市场动态】美债窄幅波动 PCE通胀数据强化美联储进一步加息预期",
       "sourceName": "财新网",
       "sourceUrl": "https://database.caixin.com/2026-12-24/102518443.html"
+    },
+    {
+      "id": "news_265ddcb22200",
+      "title": "美国火线收紧AI产业链出口管制的含义",
+      "sourceName": "财新网",
+      "sourceUrl": "https://opinion.caixin.com/2026-12-24/102518440.html"
     },
     {
       "id": "news_630411429be6",
@@ -464,6 +617,24 @@ window.FINHOT_DATA = {
       "sourceUrl": "https://www.cls.cn/detail/2571175"
     },
     {
+      "id": "news_acffc6f25904",
+      "title": "马斯克为什么要买一家亏损的德国机床厂？",
+      "sourceName": "华尔街见闻",
+      "sourceUrl": "https://wallstreetcn.com/member/articles/3786959"
+    },
+    {
+      "id": "news_0b0a287c263b",
+      "title": "芯片股反攻，道指重回50000点！英伟达涨超4%，稀土板块上演过山车，金银V型反转，特朗普发声原油重挫3%",
+      "sourceName": "第一财经",
+      "sourceUrl": "https://www.yicai.com/news/103504217.html"
+    },
+    {
+      "id": "news_fb28d3ba31ec",
+      "title": "交银国际：港股未来的潜在升幅值得期待",
+      "sourceName": "英为财情",
+      "sourceUrl": "https://cn.investing.com/news/stock-market-news/article-3727297"
+    },
+    {
       "id": "news_dabc2cbd7970",
       "title": "塞尔维亚央行前行长绍什基奇被提名为总理候选人",
       "sourceName": "财联社",
@@ -476,46 +647,10 @@ window.FINHOT_DATA = {
       "sourceUrl": "https://www.cls.cn/detail/2571032"
     },
     {
-      "id": "news_9aa10738b9b9",
-      "title": "财联社12月24日电，上期所原油期货夜盘收跌4.41%，报572元/桶。沪金主力合约收涨0.22%，报781元/克，沪银主力合约收涨1.30%，报9981元/千克。",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2571031"
-    },
-    {
       "id": "news_37e9a9ddd816",
       "title": "财联社12月24日电，美联储周三隔夜逆回购协议（RRP）使用规模为14.15亿美元。",
       "sourceName": "财联社",
       "sourceUrl": "https://www.cls.cn/detail/2571029"
-    },
-    {
-      "id": "news_3f811e67772c",
-      "title": "美国11月核心PCE同比加速至3.4%，创三年新高！市场继续押注1月加息",
-      "sourceName": "华尔街见闻",
-      "sourceUrl": "https://wallstreetcn.com/articles/3788773"
-    },
-    {
-      "id": "news_9f59063dd64f",
-      "title": "爆表！美联储最青睐通胀指标创三年新高，黄金急跳水，1月加息概率升至85%",
-      "sourceName": "第一财经",
-      "sourceUrl": "https://www.yicai.com/news/103504138.html"
-    },
-    {
-      "id": "news_e074e2483b7d",
-      "title": "美股年末掀起税损收割潮，英伟达、谷歌成主要减仓对象",
-      "sourceName": "华尔街见闻",
-      "sourceUrl": "https://wallstreetcn.com/articles/3788772"
-    },
-    {
-      "id": "news_e132518a0946",
-      "title": "财联社12月23日电，Anthropic股价上涨6.8%，报147.225美元/股，总市值报1.95万亿美元。",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2570943"
-    },
-    {
-      "id": "news_2d5156dd0d6b",
-      "title": "嘉信理财对2027年美股持中性立场，盈利增长放缓叠加波动持续",
-      "sourceName": "英为财情",
-      "sourceUrl": "https://cn.investing.com/news/stock-market-news/article-3726666"
     },
     {
       "id": "news_a980443bbd52",

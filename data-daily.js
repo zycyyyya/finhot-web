@@ -1,9 +1,9 @@
 // finhot auto-generated slim payload - do not edit by hand
-// Generated: 2026-12-24T11:28:57.703Z
+// Generated: 2026-12-24T15:46:36.269Z
 window.FINHOT_DATA = {
   "date": "2026-12-24",
-  "generatedAt": "2026-12-24T11:28:57.703Z",
-  "lead": "今日新增 164 条，共 150 条精选资讯",
+  "generatedAt": "2026-12-24T15:46:36.269Z",
+  "lead": "今日新增 133 条，共 150 条精选资讯",
   "aiAnalysis": {
     "schemaVersion": "2.0",
     "generatedBy": "cached",
@@ -16,35 +16,39 @@ window.FINHOT_DATA = {
     "eventClusters": [
       {
         "eventId": "event_b08feee93501",
-        "title": "2027年美股科技股有哪些投资机会?Belpointe策略师点名这三只标的",
-        "mainItemId": "news_19e432cfeb1f",
-        "relatedItemIds": [],
-        "evidenceItemIds": [
-          "news_19e432cfeb1f"
+        "title": "美股异动 | 长协延至7年提振 存储股低开高走 闪迪(SNDK.US)涨近4%",
+        "mainItemId": "news_488c414208d4",
+        "relatedItemIds": [
+          "news_19e432cfeb1f",
+          "news_e08769406c40",
+          "news_a1a8b62bb68a",
+          "news_70388fc417b7"
         ],
-        "historicalEvidenceCount": 49,
+        "evidenceItemIds": [
+          "news_19e432cfeb1f",
+          "news_488c414208d4",
+          "news_e08769406c40",
+          "news_a1a8b62bb68a",
+          "news_70388fc417b7"
+        ],
+        "historicalEvidenceCount": 45,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-24T11:28:57.703Z",
+        "lastSeenAt": "2026-12-24T15:46:36.269Z",
         "status": "developing",
         "summary": "存储长协延至7年，美光、SK海力士开盘下跌",
         "latestProgress": "散户集结柯达、施乐，押注其成“防AI神盾”"
       },
       {
         "eventId": "event_296acd2143ce",
-        "title": "多家A股上市公司扎堆布局武汉“光芯存”",
-        "mainItemId": "news_5de386a6af82",
-        "relatedItemIds": [
-          "news_4872095d2194",
-          "news_e55ae9f60d3d"
-        ],
+        "title": "主力资金净流出、ETF持续吸筹，A股资金分化释放何种信号",
+        "mainItemId": "news_af74c9a0832f",
+        "relatedItemIds": [],
         "evidenceItemIds": [
-          "news_5de386a6af82",
-          "news_4872095d2194",
-          "news_e55ae9f60d3d"
+          "news_af74c9a0832f"
         ],
-        "historicalEvidenceCount": 47,
+        "historicalEvidenceCount": 49,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-24T11:28:57.703Z",
+        "lastSeenAt": "2026-12-24T15:46:36.269Z",
         "status": "developing",
         "summary": "未来20·2026A股上市公司成长力年度企业揭晓，成长企业共议高质量增长路径。",
         "latestProgress": "12月24日，A股成长企业共议高质量增长路径，探讨多元增长托举长期价值。"
@@ -52,17 +56,14 @@ window.FINHOT_DATA = {
       {
         "eventId": "event_e18d06af4d92",
         "title": "高盛2027年中国股市展望：上调港股至超配，AI以外的机会正在浮现",
-        "mainItemId": "news_ce8d4a08181f",
-        "relatedItemIds": [
-          "news_6595e8563c5f"
-        ],
+        "mainItemId": "news_39035fc9fbcc",
+        "relatedItemIds": [],
         "evidenceItemIds": [
-          "news_ce8d4a08181f",
-          "news_6595e8563c5f"
+          "news_39035fc9fbcc"
         ],
-        "historicalEvidenceCount": 48,
+        "historicalEvidenceCount": 49,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-24T11:28:57.703Z",
+        "lastSeenAt": "2026-12-24T15:46:36.269Z",
         "status": "developing",
         "summary": "交银国际看好港股未来潜在升幅，市场关注度提升。",
         "latestProgress": "恒生指数单周涨超3%，物理AI概念股表现居前。"
@@ -71,79 +72,19 @@ window.FINHOT_DATA = {
         "eventId": "event_5dfc6f5d2bdd",
         "title": "AI“央行”要踩刹车了？英伟达明年或收紧投资",
         "mainItemId": "news_f145aafc4e77",
-        "relatedItemIds": [],
-        "evidenceItemIds": [
-          "news_f145aafc4e77"
+        "relatedItemIds": [
+          "news_28f5f3e2e543"
         ],
-        "historicalEvidenceCount": 49,
+        "evidenceItemIds": [
+          "news_f145aafc4e77",
+          "news_28f5f3e2e543"
+        ],
+        "historicalEvidenceCount": 48,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-24T11:28:57.703Z",
+        "lastSeenAt": "2026-12-24T15:46:36.269Z",
         "status": "developing",
         "summary": "加拿大央行称通胀前景改善，塞尔维亚央行前行长获总理提名",
         "latestProgress": "加拿大央行不再预计2026年通胀继续上升"
-      },
-      {
-        "eventId": "event_fe12f1a2aa91",
-        "title": "全国住房城乡建设工作会议：2027年努力稳住房地产市场，有力有序推进现房销售",
-        "mainItemId": "news_b4797d844bdd",
-        "relatedItemIds": [],
-        "evidenceItemIds": [
-          "news_b4797d844bdd"
-        ],
-        "historicalEvidenceCount": 4,
-        "firstSeenAt": "2026-12-24T05:57:47.816Z",
-        "lastSeenAt": "2026-12-24T11:28:57.703Z",
-        "status": "developing",
-        "summary": "全国住房城乡建设工作会议在京召开，部署城市更新与房地产高质量发展",
-        "latestProgress": "会议明确2027年努力稳住房地产市场，推进适老化改造"
-      },
-      {
-        "eventId": "event_13485da0f2a2",
-        "title": "保险纠纷中的举证责任分配:拒赔理由只提除外责任怎么办",
-        "mainItemId": "news_979c55158ef5",
-        "relatedItemIds": [],
-        "evidenceItemIds": [
-          "news_979c55158ef5"
-        ],
-        "historicalEvidenceCount": 1,
-        "firstSeenAt": "2026-12-24T06:53:35.748Z",
-        "lastSeenAt": "2026-12-24T11:28:57.703Z",
-        "status": "developing",
-        "summary": "",
-        "latestProgress": ""
-      },
-      {
-        "eventId": "event_0c2c4fc8da6a",
-        "title": "欧洲央行管委斯图纳拉斯：下次会议很可能暂停加息",
-        "mainItemId": "news_81a0bd1663a2",
-        "relatedItemIds": [],
-        "evidenceItemIds": [
-          "news_81a0bd1663a2"
-        ],
-        "historicalEvidenceCount": 2,
-        "firstSeenAt": "2026-12-22T06:39:32.936Z",
-        "lastSeenAt": "2026-12-24T11:28:57.703Z",
-        "status": "developing",
-        "summary": "卡扎克斯称大部分紧缩已落地，后续政策取决于通胀与经济数据，未来或需进一步加息。",
-        "latestProgress": "卡扎克斯称未来可能需要进一步加息，政策仍取决于通胀与经济数据。"
-      },
-      {
-        "eventId": "event_cef048a890cf",
-        "title": "日本央行行长：AI是判断后续加息时机与步伐的重要因素，短期推高通胀、中长期或压低通胀",
-        "mainItemId": "news_f262e522432f",
-        "relatedItemIds": [
-          "news_6db77b7634b7"
-        ],
-        "evidenceItemIds": [
-          "news_f262e522432f",
-          "news_6db77b7634b7"
-        ],
-        "historicalEvidenceCount": 9,
-        "firstSeenAt": "2026-12-17T15:11:59.946Z",
-        "lastSeenAt": "2026-12-24T11:28:57.703Z",
-        "status": "developing",
-        "summary": "美联储鹰派立场叠加日元跌至四十年低点，日本央行政策陷入两难。",
-        "latestProgress": "截至12月18日，日本央行尚未给出明确应对方案，难题才刚开始。"
       },
       {
         "eventId": "event_05a291b03fe8",
@@ -164,22 +105,85 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 0,
         "firstSeenAt": "2026-12-24T11:28:57.703Z",
-        "lastSeenAt": "2026-12-24T11:28:57.703Z",
+        "lastSeenAt": "2026-12-24T15:46:36.269Z",
         "status": "developing",
         "summary": "",
         "latestProgress": ""
       },
       {
-        "eventId": "event_84362a99d0dd",
-        "title": "安联首席警示：AI热潮明年或突然停滞",
-        "mainItemId": "news_65c183480b5c",
+        "eventId": "event_d7dbe8cfac1e",
+        "title": "财联社12月24日电，美股稀土股回落，美国稀土公司盘初下跌9.1%，Critical Metals股价下跌10%，Mp ",
+        "mainItemId": "news_0f7231d2fbe4",
         "relatedItemIds": [],
         "evidenceItemIds": [
-          "news_65c183480b5c"
+          "news_0f7231d2fbe4"
+        ],
+        "historicalEvidenceCount": 3,
+        "firstSeenAt": "2026-12-23T15:52:58.162Z",
+        "lastSeenAt": "2026-12-24T15:46:36.269Z",
+        "status": "developing",
+        "summary": "美国11月核心PCE同比升至3.4%，创三年新高",
+        "latestProgress": "市场继续押注美联储1月加息"
+      },
+      {
+        "eventId": "event_fa55237d987e",
+        "title": "财联社12月24日晚间新闻精选",
+        "mainItemId": "news_977b37f7665a",
+        "relatedItemIds": [],
+        "evidenceItemIds": [
+          "news_977b37f7665a"
+        ],
+        "historicalEvidenceCount": 2,
+        "firstSeenAt": "2026-12-23T05:54:34.610Z",
+        "lastSeenAt": "2026-12-24T15:46:36.269Z",
+        "status": "developing",
+        "summary": "",
+        "latestProgress": ""
+      },
+      {
+        "eventId": "event_8f6bb816243e",
+        "title": "财联社12月24日电，纳斯达克中国金龙指数涨幅扩大，现涨0.5%，最新报5530.18点。",
+        "mainItemId": "news_c94235d6394d",
+        "relatedItemIds": [],
+        "evidenceItemIds": [
+          "news_c94235d6394d"
         ],
         "historicalEvidenceCount": 1,
-        "firstSeenAt": "2026-12-24T06:53:35.748Z",
-        "lastSeenAt": "2026-12-24T06:53:35.748Z",
+        "firstSeenAt": "2026-12-24T15:46:36.269Z",
+        "lastSeenAt": "2026-12-24T15:46:36.269Z",
+        "status": "developing",
+        "summary": "",
+        "latestProgress": ""
+      },
+      {
+        "eventId": "event_5cf8c8cc0bca",
+        "title": "利弗莫尔中概股龙头指数盘初上涨0.34%",
+        "mainItemId": "news_dd276698e873",
+        "relatedItemIds": [],
+        "evidenceItemIds": [
+          "news_dd276698e873"
+        ],
+        "historicalEvidenceCount": 1,
+        "firstSeenAt": "2026-12-24T15:46:36.269Z",
+        "lastSeenAt": "2026-12-24T15:46:36.269Z",
+        "status": "developing",
+        "summary": "",
+        "latestProgress": ""
+      },
+      {
+        "eventId": "event_5fb9b71b95c2",
+        "title": "农业银行：公司向特定对象发行A股股票已完成，募集资金总额1600亿元",
+        "mainItemId": "news_262b80f2cd66",
+        "relatedItemIds": [
+          "news_725bd1313bf3"
+        ],
+        "evidenceItemIds": [
+          "news_262b80f2cd66",
+          "news_725bd1313bf3"
+        ],
+        "historicalEvidenceCount": 0,
+        "firstSeenAt": "2026-12-24T15:46:36.269Z",
+        "lastSeenAt": "2026-12-24T15:46:36.269Z",
         "status": "developing",
         "summary": "",
         "latestProgress": ""
@@ -249,9 +253,7 @@ window.FINHOT_DATA = {
               "title": "保险纠纷中的举证责任分配",
               "impact": "明确保险事故发生、损失范围由被保险人/受益人举证，免责事由由保险公司举证，免责条款须经提示说明才生效，直接影响理赔争议裁判结果",
               "suggestion": "insurer应留存免责条款提示说明与投保确认的完整证据链",
-              "evidenceItemIds": [
-                "news_979c55158ef5"
-              ]
+              "evidenceItemIds": []
             },
             {
               "title": "数字金融纠纷多发：小额超过六成，银行信贷最多",
@@ -360,9 +362,7 @@ window.FINHOT_DATA = {
         {
           "topic": "金融消费纠纷与举证合规",
           "evidence": "保险纠纷举证责任分配规则被梳理，数字金融纠纷中小额占比超六成、银行信贷类最多",
-          "evidenceItemIds": [
-            "news_979c55158ef5"
-          ],
+          "evidenceItemIds": [],
           "direction": "上升"
         }
       ]
@@ -374,9 +374,7 @@ window.FINHOT_DATA = {
           "topic": "保险纠纷中免责条款的提示与明确说明义务",
           "point": "根据公开裁判规则，保险公司若未能充分履行免责条款的提示和明确说明义务，免责主张通常难以获得支持，这将直接影响公司赔付成本与声誉。",
           "action": "检视现有保单的销售录音录像、投保提示书等留痕材料，在后续规划中主动向客户明确说明免责范围。",
-          "evidenceItemIds": [
-            "news_979c55158ef5"
-          ]
+          "evidenceItemIds": []
         },
         {
           "topic": "数字金融纠纷高发的风险提示",
@@ -442,10 +440,76 @@ window.FINHOT_DATA = {
   },
   "items": [
     {
-      "id": "news_81a0bd1663a2",
-      "title": "欧洲央行管委斯图纳拉斯：下次会议很可能暂停加息",
+      "id": "news_c94235d6394d",
+      "title": "财联社12月24日电，纳斯达克中国金龙指数涨幅扩大，现涨0.5%，最新报5530.18点。",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2572229"
+    },
+    {
+      "id": "news_e08769406c40",
+      "title": "财联社12月24日电，美股存储板块走高，闪迪涨超3%，美光科技涨超1%。",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2572228"
+    },
+    {
+      "id": "news_a1a8b62bb68a",
+      "title": "财联社12月24日电，美股光通信股盘初普跌，迈威尔科技、康宁、Coherent、Applied Optoelectronics跌超1%。",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2572226"
+    },
+    {
+      "id": "news_0f7231d2fbe4",
+      "title": "财联社12月24日电，美股稀土股回落，美国稀土公司盘初下跌9.1%，Critical Metals股价下跌10%，Mp Materials下跌6.6%。",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2572225"
+    },
+    {
+      "id": "news_dd276698e873",
+      "title": "利弗莫尔中概股龙头指数盘初上涨0.34%",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2572223"
+    },
+    {
+      "id": "news_70388fc417b7",
+      "title": "美股纳指高开0.3% 微软、特斯拉涨超1%",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2572219"
+    },
+    {
+      "id": "news_977b37f7665a",
+      "title": "财联社12月24日晚间新闻精选",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2572206"
+    },
+    {
+      "id": "news_28f5f3e2e543",
+      "title": "央行将开展2000亿元MLF操作 跨年资金面将如何演绎？",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2572149"
+    },
+    {
+      "id": "news_262b80f2cd66",
+      "title": "农业银行：公司向特定对象发行A股股票已完成，募集资金总额1600亿元",
       "sourceName": "36氪",
-      "sourceUrl": "https://www.36kr.com/newsflashes/4126089886028547"
+      "sourceUrl": "https://www.36kr.com/newsflashes/4126150437722630"
+    },
+    {
+      "id": "news_af74c9a0832f",
+      "title": "主力资金净流出、ETF持续吸筹，A股资金分化释放何种信号",
+      "sourceName": "第一财经",
+      "sourceUrl": "https://www.yicai.com/news/103505892.html"
+    },
+    {
+      "id": "news_725bd1313bf3",
+      "title": "工商银行：向特定对象发行A股股票完成，募集资金总额1000亿元",
+      "sourceName": "36氪",
+      "sourceUrl": "https://www.36kr.com/newsflashes/4126161625733640"
+    },
+    {
+      "id": "news_39035fc9fbcc",
+      "title": "港股公告精选｜中国儒意与腾讯订立AI影视服务协议 北控水务获约7亿元特许经营终止补偿",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2572086"
     },
     {
       "id": "news_f145aafc4e77",
@@ -484,70 +548,16 @@ window.FINHOT_DATA = {
       "sourceUrl": "https://www.cls.cn/detail/2572003"
     },
     {
-      "id": "news_4872095d2194",
-      "title": "一图看懂 | 机构研判2027年A股：行情宽度将拓宽，市场“击球区”有望在上半年出现",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2571869"
-    },
-    {
-      "id": "news_ce8d4a08181f",
-      "title": "高盛2027年中国股市展望：上调港股至超配，AI以外的机会正在浮现",
-      "sourceName": "华尔街见闻",
-      "sourceUrl": "https://wallstreetcn.com/articles/3788833"
-    },
-    {
-      "id": "news_5de386a6af82",
-      "title": "多家A股上市公司扎堆布局武汉“光芯存”",
-      "sourceName": "第一财经",
-      "sourceUrl": "https://www.yicai.com/news/103505390.html"
-    },
-    {
-      "id": "news_f262e522432f",
-      "title": "日本央行行长：AI是判断后续加息时机与步伐的重要因素，短期推高通胀、中长期或压低通胀",
-      "sourceName": "华尔街见闻",
-      "sourceUrl": "https://wallstreetcn.com/articles/3788834"
-    },
-    {
-      "id": "news_6db77b7634b7",
-      "title": "事关日本央行加息时机与步伐？植田和男研判：AI正成为关键变量！",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2571727"
-    },
-    {
-      "id": "news_979c55158ef5",
-      "title": "保险纠纷中的举证责任分配:",
-      "sourceName": "知乎",
-      "sourceUrl": "https://zhuanlan.zhihu.com/p/2119435269946528880"
-    },
-    {
-      "id": "news_65c183480b5c",
-      "title": "安联首席警示：AI热潮明年或突然停滞",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2571463"
-    },
-    {
-      "id": "news_b4797d844bdd",
-      "title": "全国住房城乡建设工作会议：2027年努力稳住房地产市场，有力有序推进现房销售",
-      "sourceName": "华尔街见闻",
-      "sourceUrl": "https://wallstreetcn.com/articles/3788822"
+      "id": "news_488c414208d4",
+      "title": "美股异动 | 长协延至7年提振 存储股低开高走 闪迪(SNDK.US)涨近4%",
+      "sourceName": "英为财情",
+      "sourceUrl": "https://cn.investing.com/news/stock-market-news/article-3727919"
     },
     {
       "id": "news_19e432cfeb1f",
       "title": "2027年美股科技股有哪些投资机会?Belpointe策略师点名这三只标的",
       "sourceName": "英为财情",
       "sourceUrl": "https://cn.investing.com/news/stock-market-news/article-3727654"
-    },
-    {
-      "id": "news_6595e8563c5f",
-      "title": "智通港股通活跃成交|12月24日",
-      "sourceName": "英为财情",
-      "sourceUrl": "https://cn.investing.com/news/stock-market-news/article-3727648"
-    },
-    {
-      "id": "news_e55ae9f60d3d",
-      "title": "兆易创新(03986)获董事长朱一明累计增持约10.11亿元的A股股份 增持计划已实施完毕",
-      "sourceName": "英为财情",
-      "sourceUrl": "https://cn.investing.com/news/stock-market-news/article-3727651"
     },
     {
       "id": "news_a980443bbd52",

@@ -1,22 +1,18 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-24T11:28:57.703Z",
+  "generatedAt": "2026-12-24T15:46:36.269Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
     {
       "eventId": "event_b08feee93501",
       "clusterVersion": 2,
-      "title": "2027年美股科技股有哪些投资机会?Belpointe策略师点名这三只标的",
+      "title": "美股异动 | 长协延至7年提振 存储股低开高走 闪迪(SNDK.US)涨近4%",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-24T11:28:57.703Z",
-      "latestItemPublishedAt": "2026-12-24T03:20:06.000Z",
-      "primaryItemId": "news_19e432cfeb1f",
+      "lastSeenAt": "2026-12-24T15:46:36.269Z",
+      "latestItemPublishedAt": "2026-12-24T14:37:46.000Z",
+      "primaryItemId": "news_488c414208d4",
       "evidenceItemIds": [
-        "news_014113eae1bf",
-        "news_83b4fe42903d",
-        "news_4e17949eaa28",
-        "news_97be6581e21e",
         "news_e62fcf14bb82",
         "news_4d7311c808f5",
         "news_c7a674cdd16d",
@@ -62,7 +58,11 @@
         "news_2d5156dd0d6b",
         "news_e689397c142a",
         "news_db48486b2093",
-        "news_19e432cfeb1f"
+        "news_19e432cfeb1f",
+        "news_488c414208d4",
+        "news_e08769406c40",
+        "news_a1a8b62bb68a",
+        "news_70388fc417b7"
       ],
       "status": "developing",
       "summary": "存储长协延至7年，美光、SK海力士开盘下跌",
@@ -71,13 +71,12 @@
     {
       "eventId": "event_296acd2143ce",
       "clusterVersion": 2,
-      "title": "多家A股上市公司扎堆布局武汉“光芯存”",
+      "title": "主力资金净流出、ETF持续吸筹，A股资金分化释放何种信号",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-24T11:28:57.703Z",
-      "latestItemPublishedAt": "2026-12-24T08:57:17.000Z",
-      "primaryItemId": "news_5de386a6af82",
+      "lastSeenAt": "2026-12-24T15:46:36.269Z",
+      "latestItemPublishedAt": "2026-12-24T12:31:50.000Z",
+      "primaryItemId": "news_af74c9a0832f",
       "evidenceItemIds": [
-        "news_1f1541868e28",
         "news_286aac5c8d7b",
         "news_99e0a604b8b2",
         "news_d0a120b7095e",
@@ -126,7 +125,8 @@
         "news_630411429be6",
         "news_5de386a6af82",
         "news_4872095d2194",
-        "news_e55ae9f60d3d"
+        "news_e55ae9f60d3d",
+        "news_af74c9a0832f"
       ],
       "status": "developing",
       "summary": "未来20·2026A股上市公司成长力年度企业揭晓，成长企业共议高质量增长路径。",
@@ -137,11 +137,10 @@
       "clusterVersion": 2,
       "title": "高盛2027年中国股市展望：上调港股至超配，AI以外的机会正在浮现",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-24T11:28:57.703Z",
-      "latestItemPublishedAt": "2026-12-24T08:54:34.000Z",
+      "lastSeenAt": "2026-12-24T15:46:36.269Z",
+      "latestItemPublishedAt": "2026-12-24T11:51:48.000Z",
       "primaryItemId": "news_ce8d4a08181f",
       "evidenceItemIds": [
-        "news_459ebc089397",
         "news_8dc3a73148b0",
         "news_bbe6766c4cd9",
         "news_cc157d7d9af8",
@@ -190,67 +189,22 @@
         "news_c99e7dae69b9",
         "news_fb28d3ba31ec",
         "news_ce8d4a08181f",
-        "news_6595e8563c5f"
+        "news_6595e8563c5f",
+        "news_39035fc9fbcc"
       ],
       "status": "developing",
       "summary": "交银国际看好港股未来潜在升幅，市场关注度提升。",
       "latestProgress": "恒生指数单周涨超3%，物理AI概念股表现居前。"
     },
     {
-      "eventId": "event_af14954dba79",
-      "clusterVersion": 2,
-      "title": "【市场动态】美债窄幅波动 PCE通胀数据强化美联储进一步加息预期",
-      "firstSeenAt": "2026-12-15T19:30:45.152Z",
-      "lastSeenAt": "2026-12-24T11:28:57.703Z",
-      "latestItemPublishedAt": "2026-12-24T02:57:55.000Z",
-      "primaryItemId": "news_ac6ddf8f2062",
-      "evidenceItemIds": [
-        "news_94c0a769282a",
-        "news_d6d23da9c872",
-        "news_3ca1db121ea3",
-        "news_9d0898aac181",
-        "news_56a3c7f2a31a",
-        "news_64dc5e573917",
-        "news_88f61ce158af",
-        "news_be3db164abc2",
-        "news_dbf36da4d8c5",
-        "news_555441ba4b82",
-        "news_7f69fa9fbac1",
-        "news_90a1bce4c959",
-        "news_59b7089996b9",
-        "news_306a5664e378",
-        "news_26e3c29b659a",
-        "news_fd7313f2827f",
-        "news_923abd5afca6",
-        "news_828bd4b39e2f",
-        "news_79ab71072baa",
-        "news_20c4876ac1e6",
-        "news_7c8a6d2248ed",
-        "news_41ed481c6974",
-        "news_dd19b9d4df7f",
-        "news_a2cb58a8514c",
-        "news_784f590fb353",
-        "news_51e8514c3976",
-        "news_9f59063dd64f",
-        "news_60de507694e9",
-        "news_b6ee0794f852",
-        "news_ac6ddf8f2062",
-        "news_b430943ef959"
-      ],
-      "status": "developing",
-      "summary": "美国PCE通胀创三年新高，黄金跳水，1月加息概率升至85%",
-      "latestProgress": "美债窄幅波动，PCE强化加息预期；前顾问预计2027年加息三次"
-    },
-    {
       "eventId": "event_5dfc6f5d2bdd",
       "clusterVersion": 2,
       "title": "AI“央行”要踩刹车了？英伟达明年或收紧投资",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-24T11:28:57.703Z",
-      "latestItemPublishedAt": "2026-12-24T10:37:58.000Z",
+      "lastSeenAt": "2026-12-24T15:46:36.269Z",
+      "latestItemPublishedAt": "2026-12-24T12:58:05.000Z",
       "primaryItemId": "news_66a7c3f1237b",
       "evidenceItemIds": [
-        "news_76d461424627",
         "news_699756bafa17",
         "news_3ec0c84e3b33",
         "news_a964d498cd6b",
@@ -299,11 +253,235 @@
         "news_66a7c3f1237b",
         "news_dabc2cbd7970",
         "news_78acf9b29804",
-        "news_f145aafc4e77"
+        "news_f145aafc4e77",
+        "news_28f5f3e2e543"
       ],
       "status": "developing",
       "summary": "加拿大央行称通胀前景改善，塞尔维亚央行前行长获总理提名",
       "latestProgress": "加拿大央行不再预计2026年通胀继续上升"
+    },
+    {
+      "eventId": "event_fe12f1a2aa91",
+      "clusterVersion": 2,
+      "title": "全国住房城乡建设工作会议：2027年努力稳住房地产市场，有力有序推进现房销售",
+      "firstSeenAt": "2026-12-24T05:57:47.816Z",
+      "lastSeenAt": "2026-12-24T15:46:36.269Z",
+      "latestItemPublishedAt": "2026-12-24T05:41:24.000Z",
+      "primaryItemId": "news_b4797d844bdd",
+      "evidenceItemIds": [
+        "news_b0b4d011f229",
+        "news_9afb4a4f69c3",
+        "news_5204e9fe1a6b",
+        "news_3d76491f004e",
+        "news_b4797d844bdd"
+      ],
+      "status": "developing",
+      "summary": "全国住房城乡建设工作会议在京召开，部署城市更新与房地产高质量发展",
+      "latestProgress": "会议明确2027年努力稳住房地产市场，推进适老化改造"
+    },
+    {
+      "eventId": "event_13485da0f2a2",
+      "clusterVersion": 2,
+      "title": "保险纠纷中的举证责任分配:拒赔理由只提除外责任怎么办",
+      "firstSeenAt": "2026-12-24T06:53:35.748Z",
+      "lastSeenAt": "2026-12-24T15:46:36.269Z",
+      "latestItemPublishedAt": "2026-12-24T06:12:26.000Z",
+      "primaryItemId": "news_b40f4f93e3f5",
+      "evidenceItemIds": [
+        "news_b40f4f93e3f5",
+        "news_979c55158ef5"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_cef048a890cf",
+      "clusterVersion": 2,
+      "title": "日本央行行长：AI是判断后续加息时机与步伐的重要因素，短期推高通胀、中长期或压低通胀",
+      "firstSeenAt": "2026-12-17T15:11:59.946Z",
+      "lastSeenAt": "2026-12-24T15:46:36.269Z",
+      "latestItemPublishedAt": "2026-12-24T08:26:57.000Z",
+      "primaryItemId": "news_f262e522432f",
+      "evidenceItemIds": [
+        "news_a23e18759c00",
+        "news_1534fa1797d6",
+        "news_ed4bdc4111f6",
+        "news_ec01ecac9cf6",
+        "news_37d638a0dc46",
+        "news_44497c39dda5",
+        "news_43308d0913b0",
+        "news_673923a7aa81",
+        "news_a7d4773b0421",
+        "news_f262e522432f",
+        "news_6db77b7634b7"
+      ],
+      "status": "developing",
+      "summary": "美联储鹰派立场叠加日元跌至四十年低点，日本央行政策陷入两难。",
+      "latestProgress": "截至12月18日，日本央行尚未给出明确应对方案，难题才刚开始。"
+    },
+    {
+      "eventId": "event_05a291b03fe8",
+      "clusterVersion": 2,
+      "title": "财联社12月24日电，标普500ETF国泰(159612)将于2026年12月25日开市起停牌，自2026年12月25日",
+      "firstSeenAt": "2026-12-24T11:28:57.703Z",
+      "lastSeenAt": "2026-12-24T15:46:36.269Z",
+      "latestItemPublishedAt": "2026-12-24T10:20:45.000Z",
+      "primaryItemId": "news_0c30b3522469",
+      "evidenceItemIds": [
+        "news_0c30b3522469",
+        "news_79b549fa3a78",
+        "news_7506b54a1dd6",
+        "news_63aea77044b6",
+        "news_b6fa0c3bb664"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_d7dbe8cfac1e",
+      "clusterVersion": 2,
+      "title": "财联社12月24日电，美股稀土股回落，美国稀土公司盘初下跌9.1%，Critical Metals股价下跌10%，Mp ",
+      "firstSeenAt": "2026-12-23T15:52:58.162Z",
+      "lastSeenAt": "2026-12-24T15:46:36.269Z",
+      "latestItemPublishedAt": "2026-12-24T14:32:32.000Z",
+      "primaryItemId": "news_0f7231d2fbe4",
+      "evidenceItemIds": [
+        "news_3f811e67772c",
+        "news_f6f131e2d54c",
+        "news_0f7231d2fbe4",
+        "news_b59aef2a0556"
+      ],
+      "status": "developing",
+      "summary": "美国11月核心PCE同比升至3.4%，创三年新高",
+      "latestProgress": "市场继续押注美联储1月加息"
+    },
+    {
+      "eventId": "event_fa55237d987e",
+      "clusterVersion": 2,
+      "title": "财联社12月24日晚间新闻精选",
+      "firstSeenAt": "2026-12-23T05:54:34.610Z",
+      "lastSeenAt": "2026-12-24T15:46:36.269Z",
+      "latestItemPublishedAt": "2026-12-24T13:53:09.000Z",
+      "primaryItemId": "news_977b37f7665a",
+      "evidenceItemIds": [
+        "news_f213e7ba9a74",
+        "news_d320d606fdba",
+        "news_977b37f7665a"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_48bdb232da4a",
+      "clusterVersion": 2,
+      "title": "伍戈：货币政策如何适度宽松",
+      "firstSeenAt": "2026-12-24T15:46:36.269Z",
+      "lastSeenAt": "2026-12-24T15:46:36.269Z",
+      "latestItemPublishedAt": "2026-12-24T09:29:22.000Z",
+      "primaryItemId": "news_1f89a679dce9",
+      "evidenceItemIds": [
+        "news_1f89a679dce9",
+        "news_fb4918125d9a"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_8f6bb816243e",
+      "clusterVersion": 2,
+      "title": "财联社12月24日电，纳斯达克中国金龙指数涨幅扩大，现涨0.5%，最新报5530.18点。",
+      "firstSeenAt": "2026-12-24T15:46:36.269Z",
+      "lastSeenAt": "2026-12-24T15:46:36.269Z",
+      "latestItemPublishedAt": "2026-12-24T14:43:46.000Z",
+      "primaryItemId": "news_c94235d6394d",
+      "evidenceItemIds": [
+        "news_c94235d6394d",
+        "news_4a192c3f9f01"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_5cf8c8cc0bca",
+      "clusterVersion": 2,
+      "title": "利弗莫尔中概股龙头指数盘初上涨0.34%",
+      "firstSeenAt": "2026-12-24T15:46:36.269Z",
+      "lastSeenAt": "2026-12-24T15:46:36.269Z",
+      "latestItemPublishedAt": "2026-12-24T14:31:55.000Z",
+      "primaryItemId": "news_dd276698e873",
+      "evidenceItemIds": [
+        "news_dd276698e873",
+        "news_df64ff8ed1a8"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_5fb9b71b95c2",
+      "clusterVersion": 2,
+      "title": "农业银行：公司向特定对象发行A股股票已完成，募集资金总额1600亿元",
+      "firstSeenAt": "2026-12-24T15:46:36.269Z",
+      "lastSeenAt": "2026-12-24T15:46:36.269Z",
+      "latestItemPublishedAt": "2026-12-24T12:39:57.000Z",
+      "primaryItemId": "news_262b80f2cd66",
+      "evidenceItemIds": [
+        "news_262b80f2cd66",
+        "news_725bd1313bf3"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_af14954dba79",
+      "clusterVersion": 2,
+      "title": "【市场动态】美债窄幅波动 PCE通胀数据强化美联储进一步加息预期",
+      "firstSeenAt": "2026-12-15T19:30:45.152Z",
+      "lastSeenAt": "2026-12-24T11:28:57.703Z",
+      "latestItemPublishedAt": "2026-12-24T02:57:55.000Z",
+      "primaryItemId": "news_ac6ddf8f2062",
+      "evidenceItemIds": [
+        "news_94c0a769282a",
+        "news_d6d23da9c872",
+        "news_3ca1db121ea3",
+        "news_9d0898aac181",
+        "news_56a3c7f2a31a",
+        "news_64dc5e573917",
+        "news_88f61ce158af",
+        "news_be3db164abc2",
+        "news_dbf36da4d8c5",
+        "news_555441ba4b82",
+        "news_7f69fa9fbac1",
+        "news_90a1bce4c959",
+        "news_59b7089996b9",
+        "news_306a5664e378",
+        "news_26e3c29b659a",
+        "news_fd7313f2827f",
+        "news_923abd5afca6",
+        "news_828bd4b39e2f",
+        "news_79ab71072baa",
+        "news_20c4876ac1e6",
+        "news_7c8a6d2248ed",
+        "news_41ed481c6974",
+        "news_dd19b9d4df7f",
+        "news_a2cb58a8514c",
+        "news_784f590fb353",
+        "news_51e8514c3976",
+        "news_9f59063dd64f",
+        "news_60de507694e9",
+        "news_b6ee0794f852",
+        "news_ac6ddf8f2062",
+        "news_b430943ef959"
+      ],
+      "status": "developing",
+      "summary": "美国PCE通胀创三年新高，黄金跳水，1月加息概率升至85%",
+      "latestProgress": "美债窄幅波动，PCE强化加息预期；前顾问预计2027年加息三次"
     },
     {
       "eventId": "event_e08046bf3749",
@@ -365,41 +543,6 @@
       "latestProgress": "最新报道显示，市场对日元2027年反弹仍无共识，美利率走向为关键变量"
     },
     {
-      "eventId": "event_fe12f1a2aa91",
-      "clusterVersion": 2,
-      "title": "全国住房城乡建设工作会议：2027年努力稳住房地产市场，有力有序推进现房销售",
-      "firstSeenAt": "2026-12-24T05:57:47.816Z",
-      "lastSeenAt": "2026-12-24T11:28:57.703Z",
-      "latestItemPublishedAt": "2026-12-24T05:41:24.000Z",
-      "primaryItemId": "news_b4797d844bdd",
-      "evidenceItemIds": [
-        "news_b0b4d011f229",
-        "news_9afb4a4f69c3",
-        "news_5204e9fe1a6b",
-        "news_3d76491f004e",
-        "news_b4797d844bdd"
-      ],
-      "status": "developing",
-      "summary": "全国住房城乡建设工作会议在京召开，部署城市更新与房地产高质量发展",
-      "latestProgress": "会议明确2027年努力稳住房地产市场，推进适老化改造"
-    },
-    {
-      "eventId": "event_13485da0f2a2",
-      "clusterVersion": 2,
-      "title": "保险纠纷中的举证责任分配:拒赔理由只提除外责任怎么办",
-      "firstSeenAt": "2026-12-24T06:53:35.748Z",
-      "lastSeenAt": "2026-12-24T11:28:57.703Z",
-      "latestItemPublishedAt": "2026-12-24T06:12:26.000Z",
-      "primaryItemId": "news_b40f4f93e3f5",
-      "evidenceItemIds": [
-        "news_b40f4f93e3f5",
-        "news_979c55158ef5"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
       "eventId": "event_0c2c4fc8da6a",
       "clusterVersion": 2,
       "title": "欧洲央行管委斯图纳拉斯：下次会议很可能暂停加息",
@@ -415,66 +558,6 @@
       "status": "developing",
       "summary": "卡扎克斯称大部分紧缩已落地，后续政策取决于通胀与经济数据，未来或需进一步加息。",
       "latestProgress": "卡扎克斯称未来可能需要进一步加息，政策仍取决于通胀与经济数据。"
-    },
-    {
-      "eventId": "event_cef048a890cf",
-      "clusterVersion": 2,
-      "title": "日本央行行长：AI是判断后续加息时机与步伐的重要因素，短期推高通胀、中长期或压低通胀",
-      "firstSeenAt": "2026-12-17T15:11:59.946Z",
-      "lastSeenAt": "2026-12-24T11:28:57.703Z",
-      "latestItemPublishedAt": "2026-12-24T08:26:57.000Z",
-      "primaryItemId": "news_f262e522432f",
-      "evidenceItemIds": [
-        "news_a23e18759c00",
-        "news_1534fa1797d6",
-        "news_ed4bdc4111f6",
-        "news_ec01ecac9cf6",
-        "news_37d638a0dc46",
-        "news_44497c39dda5",
-        "news_43308d0913b0",
-        "news_673923a7aa81",
-        "news_a7d4773b0421",
-        "news_f262e522432f",
-        "news_6db77b7634b7"
-      ],
-      "status": "developing",
-      "summary": "美联储鹰派立场叠加日元跌至四十年低点，日本央行政策陷入两难。",
-      "latestProgress": "截至12月18日，日本央行尚未给出明确应对方案，难题才刚开始。"
-    },
-    {
-      "eventId": "event_05a291b03fe8",
-      "clusterVersion": 2,
-      "title": "财联社12月24日电，标普500ETF国泰(159612)将于2026年12月25日开市起停牌，自2026年12月25日",
-      "firstSeenAt": "2026-12-24T11:28:57.703Z",
-      "lastSeenAt": "2026-12-24T11:28:57.703Z",
-      "latestItemPublishedAt": "2026-12-24T10:20:45.000Z",
-      "primaryItemId": "news_0c30b3522469",
-      "evidenceItemIds": [
-        "news_0c30b3522469",
-        "news_79b549fa3a78",
-        "news_7506b54a1dd6",
-        "news_63aea77044b6",
-        "news_b6fa0c3bb664"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_d7dbe8cfac1e",
-      "clusterVersion": 2,
-      "title": "美国11月核心PCE同比加速至3.4%，创三年新高！市场继续押注1月加息",
-      "firstSeenAt": "2026-12-23T15:52:58.162Z",
-      "lastSeenAt": "2026-12-24T06:53:35.748Z",
-      "latestItemPublishedAt": "2026-12-23T15:33:40.000Z",
-      "primaryItemId": "news_3f811e67772c",
-      "evidenceItemIds": [
-        "news_3f811e67772c",
-        "news_f6f131e2d54c"
-      ],
-      "status": "developing",
-      "summary": "美国11月核心PCE同比升至3.4%，创三年新高",
-      "latestProgress": "市场继续押注美联储1月加息"
     },
     {
       "eventId": "event_e8eb91df8bd3",
@@ -1005,22 +1088,6 @@
       "status": "developing",
       "summary": "12月21日午间涨停分析发布，梳理当日涨停个股情况。",
       "latestProgress": "最新报道为12月21日午间涨停分析，暂无后续更新。"
-    },
-    {
-      "eventId": "event_fa55237d987e",
-      "clusterVersion": 2,
-      "title": "财联社12月23日午间新闻精选",
-      "firstSeenAt": "2026-12-23T05:54:34.610Z",
-      "lastSeenAt": "2026-12-23T05:54:34.610Z",
-      "latestItemPublishedAt": "2026-12-23T04:03:53.000Z",
-      "primaryItemId": "news_f213e7ba9a74",
-      "evidenceItemIds": [
-        "news_f213e7ba9a74",
-        "news_d320d606fdba"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
     },
     {
       "eventId": "event_adedde307556",

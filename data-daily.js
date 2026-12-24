@@ -1,174 +1,98 @@
 // finhot auto-generated slim payload - do not edit by hand
-// Generated: 2026-12-24T06:53:35.748Z
+// Generated: 2026-12-24T11:28:57.703Z
 window.FINHOT_DATA = {
   "date": "2026-12-24",
-  "generatedAt": "2026-12-24T06:53:35.748Z",
-  "lead": "今日新增 85 条，共 150 条精选资讯",
+  "generatedAt": "2026-12-24T11:28:57.703Z",
+  "lead": "今日新增 164 条，共 150 条精选资讯",
   "aiAnalysis": {
     "schemaVersion": "2.0",
-    "generatedBy": "llm",
+    "generatedBy": "cached",
     "dailyTakeaway": {
       "text": "今日主线双线并行。国内制度与监管层面，全国住建工作会议部署稳妥实施销售制度改革、有力有序推进现房销售，证监会同步对晶华微、中昊芯英及天普股份的财务造假与信披违规作出查处，资本市场与房地产基础制度同时收紧。海外资产层面，美股道指重回50000点、10年期美债收益率报5.03%，但花旗指出美国计算机和电子设备订单增速回落，释放AI投资见顶的早期信号，叠加美国火线",
       "evidenceItemIds": [
-        "news_5ba874b5e8a3",
-        "news_334b3afbb478",
-        "news_1f9b5cefe49c",
-        "news_265ddcb22200"
+        "news_334b3afbb478"
       ]
     },
     "eventClusters": [
       {
         "eventId": "event_b08feee93501",
-        "title": "美股异动 | 存储长协延至7年 美光(MU.US)、SK海力士(SKHY.US)开盘下跌",
-        "mainItemId": "news_e689397c142a",
+        "title": "2027年美股科技股有哪些投资机会?Belpointe策略师点名这三只标的",
+        "mainItemId": "news_19e432cfeb1f",
         "relatedItemIds": [],
         "evidenceItemIds": [
-          "news_e689397c142a"
+          "news_19e432cfeb1f"
         ],
         "historicalEvidenceCount": 49,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-24T06:53:35.748Z",
+        "lastSeenAt": "2026-12-24T11:28:57.703Z",
         "status": "developing",
         "summary": "存储长协延至7年，美光、SK海力士开盘下跌",
         "latestProgress": "散户集结柯达、施乐，押注其成“防AI神盾”"
       },
       {
         "eventId": "event_296acd2143ce",
-        "title": "A股成长企业共议高质量增长路径，多元增长如何托举长期价值",
-        "mainItemId": "news_c8990814ca55",
+        "title": "多家A股上市公司扎堆布局武汉“光芯存”",
+        "mainItemId": "news_5de386a6af82",
         "relatedItemIds": [
-          "news_630411429be6"
+          "news_4872095d2194",
+          "news_e55ae9f60d3d"
         ],
         "evidenceItemIds": [
-          "news_c8990814ca55",
-          "news_630411429be6"
+          "news_5de386a6af82",
+          "news_4872095d2194",
+          "news_e55ae9f60d3d"
         ],
-        "historicalEvidenceCount": 48,
+        "historicalEvidenceCount": 47,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-24T06:53:35.748Z",
+        "lastSeenAt": "2026-12-24T11:28:57.703Z",
         "status": "developing",
         "summary": "未来20·2026A股上市公司成长力年度企业揭晓，成长企业共议高质量增长路径。",
         "latestProgress": "12月24日，A股成长企业共议高质量增长路径，探讨多元增长托举长期价值。"
       },
       {
         "eventId": "event_e18d06af4d92",
-        "title": "交银国际：港股未来的潜在升幅值得期待",
-        "mainItemId": "news_fb28d3ba31ec",
+        "title": "高盛2027年中国股市展望：上调港股至超配，AI以外的机会正在浮现",
+        "mainItemId": "news_ce8d4a08181f",
         "relatedItemIds": [
-          "news_c99e7dae69b9"
+          "news_6595e8563c5f"
         ],
         "evidenceItemIds": [
-          "news_c99e7dae69b9",
-          "news_fb28d3ba31ec"
+          "news_ce8d4a08181f",
+          "news_6595e8563c5f"
         ],
         "historicalEvidenceCount": 48,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-24T06:53:35.748Z",
+        "lastSeenAt": "2026-12-24T11:28:57.703Z",
         "status": "developing",
         "summary": "交银国际看好港股未来潜在升幅，市场关注度提升。",
         "latestProgress": "恒生指数单周涨超3%，物理AI概念股表现居前。"
       },
       {
-        "eventId": "event_af14954dba79",
-        "title": "爆表！美联储最青睐通胀指标创三年新高，黄金急跳水，1月加息概率升至85%",
-        "mainItemId": "news_b6ee0794f852",
-        "relatedItemIds": [
-          "news_ac6ddf8f2062",
-          "news_b430943ef959"
-        ],
-        "evidenceItemIds": [
-          "news_b6ee0794f852",
-          "news_ac6ddf8f2062",
-          "news_b430943ef959"
-        ],
-        "historicalEvidenceCount": 28,
-        "firstSeenAt": "2026-12-15T19:30:45.152Z",
-        "lastSeenAt": "2026-12-24T06:53:35.748Z",
-        "status": "developing",
-        "summary": "美国PCE通胀创三年新高，黄金跳水，1月加息概率升至85%",
-        "latestProgress": "美债窄幅波动，PCE强化加息预期；前顾问预计2027年加息三次"
-      },
-      {
         "eventId": "event_5dfc6f5d2bdd",
         "title": "AI“央行”要踩刹车了？英伟达明年或收紧投资",
-        "mainItemId": "news_dabc2cbd7970",
-        "relatedItemIds": [
-          "news_78acf9b29804"
-        ],
+        "mainItemId": "news_f145aafc4e77",
+        "relatedItemIds": [],
         "evidenceItemIds": [
-          "news_dabc2cbd7970",
-          "news_78acf9b29804"
+          "news_f145aafc4e77"
         ],
-        "historicalEvidenceCount": 47,
+        "historicalEvidenceCount": 49,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-24T06:53:35.748Z",
+        "lastSeenAt": "2026-12-24T11:28:57.703Z",
         "status": "developing",
         "summary": "加拿大央行称通胀前景改善，塞尔维亚央行前行长获总理提名",
         "latestProgress": "加拿大央行不再预计2026年通胀继续上升"
       },
       {
-        "eventId": "event_e08046bf3749",
-        "title": "永泰能源：董事长提议以5000万元-1亿元回购股份",
-        "mainItemId": "news_6c1ed9836215",
-        "relatedItemIds": [],
-        "evidenceItemIds": [
-          "news_6c1ed9836215"
-        ],
-        "historicalEvidenceCount": 2,
-        "firstSeenAt": "2026-12-23T15:52:58.162Z",
-        "lastSeenAt": "2026-12-24T06:53:35.748Z",
-        "status": "developing",
-        "summary": "永泰能源董事长提议以5000万元至1亿元回购公司股份。",
-        "latestProgress": "2026年12月24日，董事长提议以5000万至1亿元回购股份。"
-      },
-      {
-        "eventId": "event_ab2541363e99",
-        "title": "财联社12月24日电，美联储周三隔夜逆回购协议（RRP）使用规模为14.15亿美元。",
-        "mainItemId": "news_37e9a9ddd816",
-        "relatedItemIds": [],
-        "evidenceItemIds": [
-          "news_37e9a9ddd816"
-        ],
-        "historicalEvidenceCount": 2,
-        "firstSeenAt": "2026-12-22T19:25:14.841Z",
-        "lastSeenAt": "2026-12-24T06:53:35.748Z",
-        "status": "developing",
-        "summary": "美联储隔夜逆回购协议（RRP）使用规模为14.15亿美元。",
-        "latestProgress": "12月24日披露，美联储RRP使用规模为14.15亿美元。"
-      },
-      {
-        "eventId": "event_2cf05b913cd5",
-        "title": "【市场动态】策略师对日元2027年反弹前景尚无共识 美国利率走向等因素是潜在阻力",
-        "mainItemId": "news_159cf3170252",
-        "relatedItemIds": [],
-        "evidenceItemIds": [
-          "news_159cf3170252"
-        ],
-        "historicalEvidenceCount": 10,
-        "firstSeenAt": "2026-12-16T15:24:54.845Z",
-        "lastSeenAt": "2026-12-24T06:53:35.748Z",
-        "status": "developing",
-        "summary": "策略师对日元2027年反弹前景看法分歧，美国利率走向等构成阻力",
-        "latestProgress": "最新报道显示，市场对日元2027年反弹仍无共识，美利率走向为关键变量"
-      },
-      {
         "eventId": "event_fe12f1a2aa91",
-        "title": "全国住房城乡建设工作会议：努力稳住房地产市场",
-        "mainItemId": "news_9afb4a4f69c3",
-        "relatedItemIds": [
-          "news_b0b4d011f229",
-          "news_5204e9fe1a6b",
-          "news_3d76491f004e"
-        ],
+        "title": "全国住房城乡建设工作会议：2027年努力稳住房地产市场，有力有序推进现房销售",
+        "mainItemId": "news_b4797d844bdd",
+        "relatedItemIds": [],
         "evidenceItemIds": [
-          "news_b0b4d011f229",
-          "news_9afb4a4f69c3",
-          "news_5204e9fe1a6b",
-          "news_3d76491f004e"
+          "news_b4797d844bdd"
         ],
-        "historicalEvidenceCount": 0,
+        "historicalEvidenceCount": 4,
         "firstSeenAt": "2026-12-24T05:57:47.816Z",
-        "lastSeenAt": "2026-12-24T06:53:35.748Z",
+        "lastSeenAt": "2026-12-24T11:28:57.703Z",
         "status": "developing",
         "summary": "全国住房城乡建设工作会议在京召开，部署城市更新与房地产高质量发展",
         "latestProgress": "会议明确2027年努力稳住房地产市场，推进适老化改造"
@@ -180,6 +104,78 @@ window.FINHOT_DATA = {
         "relatedItemIds": [],
         "evidenceItemIds": [
           "news_979c55158ef5"
+        ],
+        "historicalEvidenceCount": 1,
+        "firstSeenAt": "2026-12-24T06:53:35.748Z",
+        "lastSeenAt": "2026-12-24T11:28:57.703Z",
+        "status": "developing",
+        "summary": "",
+        "latestProgress": ""
+      },
+      {
+        "eventId": "event_0c2c4fc8da6a",
+        "title": "欧洲央行管委斯图纳拉斯：下次会议很可能暂停加息",
+        "mainItemId": "news_81a0bd1663a2",
+        "relatedItemIds": [],
+        "evidenceItemIds": [
+          "news_81a0bd1663a2"
+        ],
+        "historicalEvidenceCount": 2,
+        "firstSeenAt": "2026-12-22T06:39:32.936Z",
+        "lastSeenAt": "2026-12-24T11:28:57.703Z",
+        "status": "developing",
+        "summary": "卡扎克斯称大部分紧缩已落地，后续政策取决于通胀与经济数据，未来或需进一步加息。",
+        "latestProgress": "卡扎克斯称未来可能需要进一步加息，政策仍取决于通胀与经济数据。"
+      },
+      {
+        "eventId": "event_cef048a890cf",
+        "title": "日本央行行长：AI是判断后续加息时机与步伐的重要因素，短期推高通胀、中长期或压低通胀",
+        "mainItemId": "news_f262e522432f",
+        "relatedItemIds": [
+          "news_6db77b7634b7"
+        ],
+        "evidenceItemIds": [
+          "news_f262e522432f",
+          "news_6db77b7634b7"
+        ],
+        "historicalEvidenceCount": 9,
+        "firstSeenAt": "2026-12-17T15:11:59.946Z",
+        "lastSeenAt": "2026-12-24T11:28:57.703Z",
+        "status": "developing",
+        "summary": "美联储鹰派立场叠加日元跌至四十年低点，日本央行政策陷入两难。",
+        "latestProgress": "截至12月18日，日本央行尚未给出明确应对方案，难题才刚开始。"
+      },
+      {
+        "eventId": "event_05a291b03fe8",
+        "title": "财联社12月24日电，标普500ETF国泰(159612)将于2026年12月25日开市起停牌，自2026年12月25日",
+        "mainItemId": "news_0c30b3522469",
+        "relatedItemIds": [
+          "news_79b549fa3a78",
+          "news_7506b54a1dd6",
+          "news_63aea77044b6",
+          "news_b6fa0c3bb664"
+        ],
+        "evidenceItemIds": [
+          "news_0c30b3522469",
+          "news_79b549fa3a78",
+          "news_7506b54a1dd6",
+          "news_63aea77044b6",
+          "news_b6fa0c3bb664"
+        ],
+        "historicalEvidenceCount": 0,
+        "firstSeenAt": "2026-12-24T11:28:57.703Z",
+        "lastSeenAt": "2026-12-24T11:28:57.703Z",
+        "status": "developing",
+        "summary": "",
+        "latestProgress": ""
+      },
+      {
+        "eventId": "event_84362a99d0dd",
+        "title": "安联首席警示：AI热潮明年或突然停滞",
+        "mainItemId": "news_65c183480b5c",
+        "relatedItemIds": [],
+        "evidenceItemIds": [
+          "news_65c183480b5c"
         ],
         "historicalEvidenceCount": 1,
         "firstSeenAt": "2026-12-24T06:53:35.748Z",
@@ -200,16 +196,11 @@ window.FINHOT_DATA = {
         },
         {
           "text": "全国住建工作会议要求抓项目公司独立运行、稳妥实施销售制度改革，有力有序推进现房销售",
-          "evidenceItemIds": [
-            "news_5ba874b5e8a3"
-          ]
+          "evidenceItemIds": []
         },
         {
           "text": "美股道指重回50000点、纳指收复25000点，10年期美债收益率站稳5%（12月23日5.03%），但花旗提示AI投资放缓早期信号",
-          "evidenceItemIds": [
-            "news_0b0a287c263b",
-            "news_1f9b5cefe49c"
-          ]
+          "evidenceItemIds": []
         }
       ]
     },
@@ -231,10 +222,7 @@ window.FINHOT_DATA = {
         {
           "title": "AI产业链的需求与供给两端变化",
           "causalLink": "两条分别反映需求端订单放缓与供给端管制收紧，共同构成AI投资热度可能回落的信号，并可能推高中国企业获取算力成本",
-          "evidenceItemIds": [
-            "news_1f9b5cefe49c",
-            "news_265ddcb22200"
-          ],
+          "evidenceItemIds": [],
           "nodes": [
             "花旗研究认为美国计算机和电子设备订单与出货增速回落，释放AI投资见顶早期信号",
             "美国火线收紧AI产业链出口管制，短期加大全球AI产业链价格下行压力"
@@ -243,9 +231,7 @@ window.FINHOT_DATA = {
         {
           "title": "房地产销售模式过渡",
           "causalLink": "同一次会议部署的两项内容，指向商品房销售制度由现行模式向现房销售过渡",
-          "evidenceItemIds": [
-            "news_5ba874b5e8a3"
-          ],
+          "evidenceItemIds": [],
           "nodes": [
             "全国住房城乡建设工作会议提出抓销售制度改革的稳妥实施",
             "会议提出有力有序推进现房销售"
@@ -271,9 +257,7 @@ window.FINHOT_DATA = {
               "title": "数字金融纠纷多发：小额超过六成，银行信贷最多",
               "impact": "数字金融纠纷小额占比超六成、银行信贷类最多，反映线上签约与信息披露环节是争议高发点",
               "suggestion": "优化线上投保与理赔流程中的告知与留痕，降低小额纠纷发生率",
-              "evidenceItemIds": [
-                "news_088af4cb2e4c"
-              ]
+              "evidenceItemIds": []
             }
           ]
         },
@@ -301,9 +285,7 @@ window.FINHOT_DATA = {
               "title": "马斯克为什么要买一家亏损的德国机床厂？",
               "impact": "特斯拉拟收购陷入经营困境的德国机床商EMAG相关资产，获取机器人执行器所需精密加工技术，显示产业资本向上游精密制造延伸",
               "suggestion": "关注具备精密加工技术但经营困境的标的整合机会",
-              "evidenceItemIds": [
-                "news_acffc6f25904"
-              ]
+              "evidenceItemIds": []
             }
           ]
         },
@@ -315,25 +297,19 @@ window.FINHOT_DATA = {
               "title": "数字金融纠纷多发：小额超过六成，银行信贷最多",
               "impact": "银行信贷类纠纷在数字金融纠纷中占比最高，线上信贷业务合规与消保压力上升",
               "suggestion": "强化线上信贷产品信息披露与适当性管理",
-              "evidenceItemIds": [
-                "news_088af4cb2e4c"
-              ]
+              "evidenceItemIds": []
             },
             {
               "title": "美国居民股票持仓规模，已经超过互联网泡沫时期",
               "impact": "美国股票占美国家庭资产54%、家庭股票持仓相当于GDP的231%，居民资产负债表对市场波动更敏感",
               "suggestion": "关注美股波动向居民消费与信用风险的传导",
-              "evidenceItemIds": [
-                "news_637887350f21"
-              ]
+              "evidenceItemIds": []
             },
             {
               "title": "花旗看到AI投资放缓早期信号：美国计算机和电子设备订单增速回落",
               "impact": "AI相关商业投资支撑力度减弱，若延续可能影响银行对科技相关企业的授信与资产质量判断",
               "suggestion": "对AI产业链客户授信设置动态复核机制",
-              "evidenceItemIds": [
-                "news_1f9b5cefe49c"
-              ]
+              "evidenceItemIds": []
             }
           ]
         },
@@ -345,17 +321,13 @@ window.FINHOT_DATA = {
               "title": "香港又现跨境投资者集体维权 家办涉\"假存单\"陷兑付危机",
               "impact": "产品被包装为\"大额存单\"承诺高息稳定回报，实际陷入兑付危机并引发集体维权，跨境财富管理产品真实性风险暴露",
               "suggestion": "对跨境\"存单\"类产品核实发行主体、监管资质与底层资产，避免仅凭高息承诺配置",
-              "evidenceItemIds": [
-                "news_81c0725ab3ef"
-              ]
+              "evidenceItemIds": []
             },
             {
               "title": "美国居民股票持仓规模，已经超过互联网泡沫时期",
               "impact": "美国家庭资产中股票占比达54%，财富管理配置结构进一步向权益倾斜，波动风险同步放大",
               "suggestion": "在跨境资产配置中重新评估权益仓位与流动性安排",
-              "evidenceItemIds": [
-                "news_637887350f21"
-              ]
+              "evidenceItemIds": []
             }
           ]
         }
@@ -376,26 +348,20 @@ window.FINHOT_DATA = {
         {
           "topic": "AI投资与产业链管制",
           "evidence": "花旗指出美国计算机和电子设备订单与出货增速回落，美国同时收紧AI产业链出口管制",
-          "evidenceItemIds": [
-            "news_1f9b5cefe49c",
-            "news_265ddcb22200"
-          ],
+          "evidenceItemIds": [],
           "direction": "下降"
         },
         {
           "topic": "跨境财富管理产品兑付",
           "evidence": "香港家办\"港湾尊享\"产品被包装为大额存单却陷兑付危机，引发跨境投资者集体维权",
-          "evidenceItemIds": [
-            "news_81c0725ab3ef"
-          ],
+          "evidenceItemIds": [],
           "direction": "下降"
         },
         {
           "topic": "金融消费纠纷与举证合规",
           "evidence": "保险纠纷举证责任分配规则被梳理，数字金融纠纷中小额占比超六成、银行信贷类最多",
           "evidenceItemIds": [
-            "news_979c55158ef5",
-            "news_088af4cb2e4c"
+            "news_979c55158ef5"
           ],
           "direction": "上升"
         }
@@ -416,17 +382,13 @@ window.FINHOT_DATA = {
           "topic": "数字金融纠纷高发的风险提示",
           "point": "当前数字金融纠纷呈现小额化特征且多涉及银行信贷，提示我们在为客户配置线上金融产品时需更加审慎。",
           "action": "在客户沟通中重点强调合同条款确认与保留交易记录的重要性，尤其对老年客户加强风险教育。",
-          "evidenceItemIds": [
-            "news_088af4cb2e4c"
-          ]
+          "evidenceItemIds": []
         },
         {
           "topic": "跨境理财产品的合规性核查",
           "point": "近期香港跨境投资者集体维权且涉及“假存单”兑付危机，提醒我们非持牌跨境金融产品存在极大兑付风险。",
           "action": "严格禁止向客户推介任何未获批准的境外理财产品，对客户主动询问的跨境投资需求进行合规引导。",
-          "evidenceItemIds": [
-            "news_81c0725ab3ef"
-          ]
+          "evidenceItemIds": []
         }
       ]
     },
@@ -437,9 +399,7 @@ window.FINHOT_DATA = {
           "topic": "房地产销售制度改革带来的现金流影响",
           "point": "监管层正稳妥推进现房销售制度，从预售向现售转型将显著拉长房地产开发企业的资金回笼周期。",
           "action": "评估被投房地产企业的存货去化能力与现金流压力，完善项目公司的独立运行方案。",
-          "evidenceItemIds": [
-            "news_5ba874b5e8a3"
-          ]
+          "evidenceItemIds": []
         },
         {
           "topic": "加强被投企业财务真实性审查",
@@ -454,9 +414,7 @@ window.FINHOT_DATA = {
           "topic": "美国家庭杠杆与全球资产配置风险",
           "point": "美国家庭股票持仓占资产比例已攀升至高位，潜在的资产价格波动可能反噬全球私募股权基金的退出收益。",
           "action": "在配置跨境资产时，需提前对冲汇率与权益市场回调风险，优化资产组合结构。",
-          "evidenceItemIds": [
-            "news_637887350f21"
-          ]
+          "evidenceItemIds": []
         }
       ]
     },
@@ -466,30 +424,95 @@ window.FINHOT_DATA = {
         {
           "topic": "AI产业链投资增速面临放缓信号",
           "content": "",
-          "evidenceItemIds": [
-            "news_1f9b5cefe49c",
-            "news_265ddcb22200"
-          ]
+          "evidenceItemIds": []
         },
         {
           "topic": "美股持仓高位下的潜在回调风险",
           "content": "",
-          "evidenceItemIds": [
-            "news_637887350f21"
-          ]
+          "evidenceItemIds": []
         },
         {
           "topic": "房地产新模式与地方经济结构转型",
           "content": "",
-          "evidenceItemIds": [
-            "news_5ba874b5e8a3",
-            "news_6d5d6bf5d45c"
-          ]
+          "evidenceItemIds": []
         }
       ]
-    }
+    },
+    "sourceGeneratedBy": "llm"
   },
   "items": [
+    {
+      "id": "news_81a0bd1663a2",
+      "title": "欧洲央行管委斯图纳拉斯：下次会议很可能暂停加息",
+      "sourceName": "36氪",
+      "sourceUrl": "https://www.36kr.com/newsflashes/4126089886028547"
+    },
+    {
+      "id": "news_f145aafc4e77",
+      "title": "韩国国民年金公团将与韩国央行的战略性外汇对冲协议延长至2027年底",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2572027"
+    },
+    {
+      "id": "news_0c30b3522469",
+      "title": "财联社12月24日电，标普500ETF国泰(159612)将于2026年12月25日开市起停牌，自2026年12月25日10:30起复牌。",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2572000"
+    },
+    {
+      "id": "news_79b549fa3a78",
+      "title": "财联社12月24日电，纳指ETF广发(159941)将于2026年12月25日开市起停牌，自2026年12月25日10:30起复牌。",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2571999"
+    },
+    {
+      "id": "news_7506b54a1dd6",
+      "title": "财联社12月24日电，纳指ETF易方达(159696)将于2026年12月25日开市起停牌，自2026年12月25日10:30起复牌。",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2571998"
+    },
+    {
+      "id": "news_63aea77044b6",
+      "title": "财联社12月24日电，纳指ETF汇添富(159660)将于2026年12月25日开市起停牌，自2026年12月25日10:30起复牌。",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2572002"
+    },
+    {
+      "id": "news_b6fa0c3bb664",
+      "title": "财联社12月24日电，纳斯达克100ETF大成(159513)将于2026年12月25日开市起停牌，自2026年12月25日10:30起复牌。",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2572003"
+    },
+    {
+      "id": "news_4872095d2194",
+      "title": "一图看懂 | 机构研判2027年A股：行情宽度将拓宽，市场“击球区”有望在上半年出现",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2571869"
+    },
+    {
+      "id": "news_ce8d4a08181f",
+      "title": "高盛2027年中国股市展望：上调港股至超配，AI以外的机会正在浮现",
+      "sourceName": "华尔街见闻",
+      "sourceUrl": "https://wallstreetcn.com/articles/3788833"
+    },
+    {
+      "id": "news_5de386a6af82",
+      "title": "多家A股上市公司扎堆布局武汉“光芯存”",
+      "sourceName": "第一财经",
+      "sourceUrl": "https://www.yicai.com/news/103505390.html"
+    },
+    {
+      "id": "news_f262e522432f",
+      "title": "日本央行行长：AI是判断后续加息时机与步伐的重要因素，短期推高通胀、中长期或压低通胀",
+      "sourceName": "华尔街见闻",
+      "sourceUrl": "https://wallstreetcn.com/articles/3788834"
+    },
+    {
+      "id": "news_6db77b7634b7",
+      "title": "事关日本央行加息时机与步伐？植田和男研判：AI正成为关键变量！",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2571727"
+    },
     {
       "id": "news_979c55158ef5",
       "title": "保险纠纷中的举证责任分配:",
@@ -497,160 +520,34 @@ window.FINHOT_DATA = {
       "sourceUrl": "https://zhuanlan.zhihu.com/p/2119435269946528880"
     },
     {
-      "id": "news_6d5d6bf5d45c",
-      "title": "财联社12月24日电，韩国总统李在明敦促所有公共机构配合搬迁工作，表示搬迁是实现区域均衡增长的关键，必须摆脱以首尔为中心的增长模式。",
+      "id": "news_65c183480b5c",
+      "title": "安联首席警示：AI热潮明年或突然停滞",
       "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2571431"
+      "sourceUrl": "https://www.cls.cn/detail/2571463"
     },
     {
-      "id": "news_6c1ed9836215",
-      "title": "永泰能源：董事长提议以5000万元-1亿元回购股份",
-      "sourceName": "36氪",
-      "sourceUrl": "https://www.36kr.com/newsflashes/4125779386454789"
-    },
-    {
-      "id": "news_c99e7dae69b9",
-      "title": "港股收盘 | 恒生指数单周涨超3% 物理AI概念股表现居前",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2571390"
-    },
-    {
-      "id": "news_c8990814ca55",
-      "title": "A股成长企业共议高质量增长路径，多元增长如何托举长期价值",
-      "sourceName": "第一财经",
-      "sourceUrl": "https://www.yicai.com/news/103504960.html"
-    },
-    {
-      "id": "news_088af4cb2e4c",
-      "title": "数字金融纠纷多发：小额超过六成，银行信贷最多",
-      "sourceName": "第一财经",
-      "sourceUrl": "https://www.yicai.com/news/103504940.html"
-    },
-    {
-      "id": "news_b0b4d011f229",
-      "title": "全国住房城乡建设工作会议：2027年努力稳住房地产市场",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2571386"
-    },
-    {
-      "id": "news_9afb4a4f69c3",
-      "title": "全国住房城乡建设工作会议：努力稳住房地产市场",
-      "sourceName": "36氪",
-      "sourceUrl": "https://www.36kr.com/newsflashes/4125719177679361"
-    },
-    {
-      "id": "news_5ba874b5e8a3",
-      "title": "全国住房城乡建设工作会议：抓销售制度改革的稳妥实施，有力有序推进现房销售",
-      "sourceName": "36氪",
-      "sourceUrl": "https://www.36kr.com/newsflashes/4125718839399172"
-    },
-    {
-      "id": "news_5204e9fe1a6b",
-      "title": "全国住房城乡建设工作会议：2027年以适老化、无障碍改造为重点 鼓励居民开展既有住房装修和更新改造",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2571385"
-    },
-    {
-      "id": "news_3d76491f004e",
-      "title": "全国住房城乡建设工作会议在京召开：以更大力度高质量推进城市更新，推动房地产高质量发展",
-      "sourceName": "36氪",
-      "sourceUrl": "https://www.36kr.com/newsflashes/4125718213808647"
-    },
-    {
-      "id": "news_1f9b5cefe49c",
-      "title": "花旗看到AI投资放缓早期信号：美国计算机和电子设备订单增速回落",
+      "id": "news_b4797d844bdd",
+      "title": "全国住房城乡建设工作会议：2027年努力稳住房地产市场，有力有序推进现房销售",
       "sourceName": "华尔街见闻",
-      "sourceUrl": "https://wallstreetcn.com/articles/3788815"
+      "sourceUrl": "https://wallstreetcn.com/articles/3788822"
     },
     {
-      "id": "news_b430943ef959",
-      "title": "特朗普再次炮轰美联储：是美国最大问题，加息举措很荒谬！",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2571276"
-    },
-    {
-      "id": "news_b6ee0794f852",
-      "title": "【华尔街原声】白宫前经济顾问：美联储2027年或加息三次",
-      "sourceName": "财新网",
-      "sourceUrl": "https://database.caixin.com/2026-12-24/102518472.html"
-    },
-    {
-      "id": "news_637887350f21",
-      "title": "美国居民股票持仓规模，已经超过互联网泡沫时期",
-      "sourceName": "华尔街见闻",
-      "sourceUrl": "https://wallstreetcn.com/articles/3788801"
-    },
-    {
-      "id": "news_81c0725ab3ef",
-      "title": "香港又现跨境投资者集体维权 家办涉“假存单”陷兑付危机",
-      "sourceName": "财新网",
-      "sourceUrl": "https://finance.caixin.com/2026-12-24/102518447.html"
-    },
-    {
-      "id": "news_159cf3170252",
-      "title": "【市场动态】策略师对日元2027年反弹前景尚无共识 美国利率走向等因素是潜在阻力",
-      "sourceName": "财新网",
-      "sourceUrl": "https://database.caixin.com/2026-12-24/102518445.html"
-    },
-    {
-      "id": "news_ac6ddf8f2062",
-      "title": "【市场动态】美债窄幅波动 PCE通胀数据强化美联储进一步加息预期",
-      "sourceName": "财新网",
-      "sourceUrl": "https://database.caixin.com/2026-12-24/102518443.html"
-    },
-    {
-      "id": "news_265ddcb22200",
-      "title": "美国火线收紧AI产业链出口管制的含义",
-      "sourceName": "财新网",
-      "sourceUrl": "https://opinion.caixin.com/2026-12-24/102518440.html"
-    },
-    {
-      "id": "news_630411429be6",
-      "title": "A股四大指数开盘多数上涨，通信设备、网络安全等板块表现活跃",
-      "sourceName": "第一财经",
-      "sourceUrl": "https://www.yicai.com/news/103504512.html"
-    },
-    {
-      "id": "news_e689397c142a",
-      "title": "从“夕阳产业”到“防AI神盾”？美股散户集结柯达和施乐！",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2571175"
-    },
-    {
-      "id": "news_acffc6f25904",
-      "title": "马斯克为什么要买一家亏损的德国机床厂？",
-      "sourceName": "华尔街见闻",
-      "sourceUrl": "https://wallstreetcn.com/member/articles/3786959"
-    },
-    {
-      "id": "news_0b0a287c263b",
-      "title": "芯片股反攻，道指重回50000点！英伟达涨超4%，稀土板块上演过山车，金银V型反转，特朗普发声原油重挫3%",
-      "sourceName": "第一财经",
-      "sourceUrl": "https://www.yicai.com/news/103504217.html"
-    },
-    {
-      "id": "news_fb28d3ba31ec",
-      "title": "交银国际：港股未来的潜在升幅值得期待",
+      "id": "news_19e432cfeb1f",
+      "title": "2027年美股科技股有哪些投资机会?Belpointe策略师点名这三只标的",
       "sourceName": "英为财情",
-      "sourceUrl": "https://cn.investing.com/news/stock-market-news/article-3727297"
+      "sourceUrl": "https://cn.investing.com/news/stock-market-news/article-3727654"
     },
     {
-      "id": "news_dabc2cbd7970",
-      "title": "塞尔维亚央行前行长绍什基奇被提名为总理候选人",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2571034"
+      "id": "news_6595e8563c5f",
+      "title": "智通港股通活跃成交|12月24日",
+      "sourceName": "英为财情",
+      "sourceUrl": "https://cn.investing.com/news/stock-market-news/article-3727648"
     },
     {
-      "id": "news_78acf9b29804",
-      "title": "财联社12月24日电，加拿大央行不再预计通胀将在2026年继续上升。加拿大央行表示，自10月货币政策报告发布以来，近期通胀前景有所改善。",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2571032"
-    },
-    {
-      "id": "news_37e9a9ddd816",
-      "title": "财联社12月24日电，美联储周三隔夜逆回购协议（RRP）使用规模为14.15亿美元。",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2571029"
+      "id": "news_e55ae9f60d3d",
+      "title": "兆易创新(03986)获董事长朱一明累计增持约10.11亿元的A股股份 增持计划已实施完毕",
+      "sourceName": "英为财情",
+      "sourceUrl": "https://cn.investing.com/news/stock-market-news/article-3727651"
     },
     {
       "id": "news_a980443bbd52",

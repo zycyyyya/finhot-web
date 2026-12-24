@@ -1,19 +1,18 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-24T06:53:35.748Z",
+  "generatedAt": "2026-12-24T11:28:57.703Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
     {
       "eventId": "event_b08feee93501",
       "clusterVersion": 2,
-      "title": "美股异动 | 存储长协延至7年 美光(MU.US)、SK海力士(SKHY.US)开盘下跌",
+      "title": "2027年美股科技股有哪些投资机会?Belpointe策略师点名这三只标的",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-24T06:53:35.748Z",
-      "latestItemPublishedAt": "2026-12-24T01:25:53.000Z",
-      "primaryItemId": "news_db48486b2093",
+      "lastSeenAt": "2026-12-24T11:28:57.703Z",
+      "latestItemPublishedAt": "2026-12-24T03:20:06.000Z",
+      "primaryItemId": "news_19e432cfeb1f",
       "evidenceItemIds": [
-        "news_dbfe973ae515",
         "news_014113eae1bf",
         "news_83b4fe42903d",
         "news_4e17949eaa28",
@@ -62,7 +61,8 @@
         "news_66dbb8ff2bbe",
         "news_2d5156dd0d6b",
         "news_e689397c142a",
-        "news_db48486b2093"
+        "news_db48486b2093",
+        "news_19e432cfeb1f"
       ],
       "status": "developing",
       "summary": "存储长协延至7年，美光、SK海力士开盘下跌",
@@ -71,15 +71,12 @@
     {
       "eventId": "event_296acd2143ce",
       "clusterVersion": 2,
-      "title": "A股成长企业共议高质量增长路径，多元增长如何托举长期价值",
+      "title": "多家A股上市公司扎堆布局武汉“光芯存”",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-24T06:53:35.748Z",
-      "latestItemPublishedAt": "2026-12-24T04:32:18.000Z",
-      "primaryItemId": "news_c8990814ca55",
+      "lastSeenAt": "2026-12-24T11:28:57.703Z",
+      "latestItemPublishedAt": "2026-12-24T08:57:17.000Z",
+      "primaryItemId": "news_5de386a6af82",
       "evidenceItemIds": [
-        "news_15d1f71a9283",
-        "news_141a37541ace",
-        "news_96df039dd5f7",
         "news_1f1541868e28",
         "news_286aac5c8d7b",
         "news_99e0a604b8b2",
@@ -126,7 +123,10 @@
         "news_db2f091ce916",
         "news_87b7ebcc1fe2",
         "news_c8990814ca55",
-        "news_630411429be6"
+        "news_630411429be6",
+        "news_5de386a6af82",
+        "news_4872095d2194",
+        "news_e55ae9f60d3d"
       ],
       "status": "developing",
       "summary": "未来20·2026A股上市公司成长力年度企业揭晓，成长企业共议高质量增长路径。",
@@ -135,14 +135,12 @@
     {
       "eventId": "event_e18d06af4d92",
       "clusterVersion": 2,
-      "title": "交银国际：港股未来的潜在升幅值得期待",
+      "title": "高盛2027年中国股市展望：上调港股至超配，AI以外的机会正在浮现",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-24T06:53:35.748Z",
-      "latestItemPublishedAt": "2026-12-24T04:37:10.000Z",
-      "primaryItemId": "news_fb28d3ba31ec",
+      "lastSeenAt": "2026-12-24T11:28:57.703Z",
+      "latestItemPublishedAt": "2026-12-24T08:54:34.000Z",
+      "primaryItemId": "news_ce8d4a08181f",
       "evidenceItemIds": [
-        "news_98ce6b3bc8aa",
-        "news_e798e573f835",
         "news_459ebc089397",
         "news_8dc3a73148b0",
         "news_bbe6766c4cd9",
@@ -190,7 +188,9 @@
         "news_ef01928a9a44",
         "news_8fe7e5903909",
         "news_c99e7dae69b9",
-        "news_fb28d3ba31ec"
+        "news_fb28d3ba31ec",
+        "news_ce8d4a08181f",
+        "news_6595e8563c5f"
       ],
       "status": "developing",
       "summary": "交银国际看好港股未来潜在升幅，市场关注度提升。",
@@ -199,11 +199,11 @@
     {
       "eventId": "event_af14954dba79",
       "clusterVersion": 2,
-      "title": "爆表！美联储最青睐通胀指标创三年新高，黄金急跳水，1月加息概率升至85%",
+      "title": "【市场动态】美债窄幅波动 PCE通胀数据强化美联储进一步加息预期",
       "firstSeenAt": "2026-12-15T19:30:45.152Z",
-      "lastSeenAt": "2026-12-24T06:53:35.748Z",
-      "latestItemPublishedAt": "2026-12-24T02:40:30.000Z",
-      "primaryItemId": "news_9f59063dd64f",
+      "lastSeenAt": "2026-12-24T11:28:57.703Z",
+      "latestItemPublishedAt": "2026-12-24T02:57:55.000Z",
+      "primaryItemId": "news_ac6ddf8f2062",
       "evidenceItemIds": [
         "news_94c0a769282a",
         "news_d6d23da9c872",
@@ -246,8 +246,8 @@
       "clusterVersion": 2,
       "title": "AI“央行”要踩刹车了？英伟达明年或收紧投资",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-24T06:53:35.748Z",
-      "latestItemPublishedAt": "2026-12-23T18:48:20.000Z",
+      "lastSeenAt": "2026-12-24T11:28:57.703Z",
+      "latestItemPublishedAt": "2026-12-24T10:37:58.000Z",
       "primaryItemId": "news_66a7c3f1237b",
       "evidenceItemIds": [
         "news_76d461424627",
@@ -298,11 +298,167 @@
         "news_d4eae74c1a98",
         "news_66a7c3f1237b",
         "news_dabc2cbd7970",
-        "news_78acf9b29804"
+        "news_78acf9b29804",
+        "news_f145aafc4e77"
       ],
       "status": "developing",
       "summary": "加拿大央行称通胀前景改善，塞尔维亚央行前行长获总理提名",
       "latestProgress": "加拿大央行不再预计2026年通胀继续上升"
+    },
+    {
+      "eventId": "event_e08046bf3749",
+      "clusterVersion": 2,
+      "title": "永泰能源：董事长提议以5000万元-1亿元回购股份",
+      "firstSeenAt": "2026-12-23T15:52:58.162Z",
+      "lastSeenAt": "2026-12-24T11:28:57.703Z",
+      "latestItemPublishedAt": "2026-12-24T05:19:49.000Z",
+      "primaryItemId": "news_6c1ed9836215",
+      "evidenceItemIds": [
+        "news_31a472883008",
+        "news_e6583cf307ec",
+        "news_6c1ed9836215"
+      ],
+      "status": "developing",
+      "summary": "永泰能源董事长提议以5000万元至1亿元回购公司股份。",
+      "latestProgress": "2026年12月24日，董事长提议以5000万至1亿元回购股份。"
+    },
+    {
+      "eventId": "event_ab2541363e99",
+      "clusterVersion": 2,
+      "title": "财联社12月24日电，美联储周三隔夜逆回购协议（RRP）使用规模为14.15亿美元。",
+      "firstSeenAt": "2026-12-22T19:25:14.841Z",
+      "lastSeenAt": "2026-12-24T11:28:57.703Z",
+      "latestItemPublishedAt": "2026-12-23T18:16:25.000Z",
+      "primaryItemId": "news_37e9a9ddd816",
+      "evidenceItemIds": [
+        "news_780597e6e26f",
+        "news_8405e62ae373",
+        "news_37e9a9ddd816"
+      ],
+      "status": "developing",
+      "summary": "美联储隔夜逆回购协议（RRP）使用规模为14.15亿美元。",
+      "latestProgress": "12月24日披露，美联储RRP使用规模为14.15亿美元。"
+    },
+    {
+      "eventId": "event_2cf05b913cd5",
+      "clusterVersion": 2,
+      "title": "【市场动态】策略师对日元2027年反弹前景尚无共识 美国利率走向等因素是潜在阻力",
+      "firstSeenAt": "2026-12-16T15:24:54.845Z",
+      "lastSeenAt": "2026-12-24T11:28:57.703Z",
+      "latestItemPublishedAt": "2026-12-24T01:48:57.000Z",
+      "primaryItemId": "news_159cf3170252",
+      "evidenceItemIds": [
+        "news_1f0380d956d4",
+        "news_79b6023a56da",
+        "news_5337486d9b5a",
+        "news_eac6deca3a40",
+        "news_054a2601ee4e",
+        "news_37953fef0822",
+        "news_b67cbafa31e7",
+        "news_13668afd5832",
+        "news_458d9e63835a",
+        "news_e1abef999f26",
+        "news_159cf3170252"
+      ],
+      "status": "developing",
+      "summary": "策略师对日元2027年反弹前景看法分歧，美国利率走向等构成阻力",
+      "latestProgress": "最新报道显示，市场对日元2027年反弹仍无共识，美利率走向为关键变量"
+    },
+    {
+      "eventId": "event_fe12f1a2aa91",
+      "clusterVersion": 2,
+      "title": "全国住房城乡建设工作会议：2027年努力稳住房地产市场，有力有序推进现房销售",
+      "firstSeenAt": "2026-12-24T05:57:47.816Z",
+      "lastSeenAt": "2026-12-24T11:28:57.703Z",
+      "latestItemPublishedAt": "2026-12-24T05:41:24.000Z",
+      "primaryItemId": "news_b4797d844bdd",
+      "evidenceItemIds": [
+        "news_b0b4d011f229",
+        "news_9afb4a4f69c3",
+        "news_5204e9fe1a6b",
+        "news_3d76491f004e",
+        "news_b4797d844bdd"
+      ],
+      "status": "developing",
+      "summary": "全国住房城乡建设工作会议在京召开，部署城市更新与房地产高质量发展",
+      "latestProgress": "会议明确2027年努力稳住房地产市场，推进适老化改造"
+    },
+    {
+      "eventId": "event_13485da0f2a2",
+      "clusterVersion": 2,
+      "title": "保险纠纷中的举证责任分配:拒赔理由只提除外责任怎么办",
+      "firstSeenAt": "2026-12-24T06:53:35.748Z",
+      "lastSeenAt": "2026-12-24T11:28:57.703Z",
+      "latestItemPublishedAt": "2026-12-24T06:12:26.000Z",
+      "primaryItemId": "news_b40f4f93e3f5",
+      "evidenceItemIds": [
+        "news_b40f4f93e3f5",
+        "news_979c55158ef5"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_0c2c4fc8da6a",
+      "clusterVersion": 2,
+      "title": "欧洲央行管委斯图纳拉斯：下次会议很可能暂停加息",
+      "firstSeenAt": "2026-12-22T06:39:32.936Z",
+      "lastSeenAt": "2026-12-24T11:28:57.703Z",
+      "latestItemPublishedAt": "2026-12-24T11:09:25.000Z",
+      "primaryItemId": "news_81a0bd1663a2",
+      "evidenceItemIds": [
+        "news_52c276b3ddc6",
+        "news_640a4d99940a",
+        "news_81a0bd1663a2"
+      ],
+      "status": "developing",
+      "summary": "卡扎克斯称大部分紧缩已落地，后续政策取决于通胀与经济数据，未来或需进一步加息。",
+      "latestProgress": "卡扎克斯称未来可能需要进一步加息，政策仍取决于通胀与经济数据。"
+    },
+    {
+      "eventId": "event_cef048a890cf",
+      "clusterVersion": 2,
+      "title": "日本央行行长：AI是判断后续加息时机与步伐的重要因素，短期推高通胀、中长期或压低通胀",
+      "firstSeenAt": "2026-12-17T15:11:59.946Z",
+      "lastSeenAt": "2026-12-24T11:28:57.703Z",
+      "latestItemPublishedAt": "2026-12-24T08:26:57.000Z",
+      "primaryItemId": "news_f262e522432f",
+      "evidenceItemIds": [
+        "news_a23e18759c00",
+        "news_1534fa1797d6",
+        "news_ed4bdc4111f6",
+        "news_ec01ecac9cf6",
+        "news_37d638a0dc46",
+        "news_44497c39dda5",
+        "news_43308d0913b0",
+        "news_673923a7aa81",
+        "news_a7d4773b0421",
+        "news_f262e522432f",
+        "news_6db77b7634b7"
+      ],
+      "status": "developing",
+      "summary": "美联储鹰派立场叠加日元跌至四十年低点，日本央行政策陷入两难。",
+      "latestProgress": "截至12月18日，日本央行尚未给出明确应对方案，难题才刚开始。"
+    },
+    {
+      "eventId": "event_05a291b03fe8",
+      "clusterVersion": 2,
+      "title": "财联社12月24日电，标普500ETF国泰(159612)将于2026年12月25日开市起停牌，自2026年12月25日",
+      "firstSeenAt": "2026-12-24T11:28:57.703Z",
+      "lastSeenAt": "2026-12-24T11:28:57.703Z",
+      "latestItemPublishedAt": "2026-12-24T10:20:45.000Z",
+      "primaryItemId": "news_0c30b3522469",
+      "evidenceItemIds": [
+        "news_0c30b3522469",
+        "news_79b549fa3a78",
+        "news_7506b54a1dd6",
+        "news_63aea77044b6",
+        "news_b6fa0c3bb664"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
     },
     {
       "eventId": "event_d7dbe8cfac1e",
@@ -337,83 +493,6 @@
       "latestProgress": "12月23日Anthropic股价上涨6.8%，总市值1.95万亿美元"
     },
     {
-      "eventId": "event_e08046bf3749",
-      "clusterVersion": 2,
-      "title": "永泰能源：董事长提议以5000万元-1亿元回购股份",
-      "firstSeenAt": "2026-12-23T15:52:58.162Z",
-      "lastSeenAt": "2026-12-24T06:53:35.748Z",
-      "latestItemPublishedAt": "2026-12-24T05:19:49.000Z",
-      "primaryItemId": "news_6c1ed9836215",
-      "evidenceItemIds": [
-        "news_31a472883008",
-        "news_e6583cf307ec",
-        "news_6c1ed9836215"
-      ],
-      "status": "developing",
-      "summary": "永泰能源董事长提议以5000万元至1亿元回购公司股份。",
-      "latestProgress": "2026年12月24日，董事长提议以5000万至1亿元回购股份。"
-    },
-    {
-      "eventId": "event_ab2541363e99",
-      "clusterVersion": 2,
-      "title": "财联社12月24日电，美联储周三隔夜逆回购协议（RRP）使用规模为14.15亿美元。",
-      "firstSeenAt": "2026-12-22T19:25:14.841Z",
-      "lastSeenAt": "2026-12-24T06:53:35.748Z",
-      "latestItemPublishedAt": "2026-12-23T18:16:25.000Z",
-      "primaryItemId": "news_37e9a9ddd816",
-      "evidenceItemIds": [
-        "news_780597e6e26f",
-        "news_8405e62ae373",
-        "news_37e9a9ddd816"
-      ],
-      "status": "developing",
-      "summary": "美联储隔夜逆回购协议（RRP）使用规模为14.15亿美元。",
-      "latestProgress": "12月24日披露，美联储RRP使用规模为14.15亿美元。"
-    },
-    {
-      "eventId": "event_2cf05b913cd5",
-      "clusterVersion": 2,
-      "title": "【市场动态】策略师对日元2027年反弹前景尚无共识 美国利率走向等因素是潜在阻力",
-      "firstSeenAt": "2026-12-16T15:24:54.845Z",
-      "lastSeenAt": "2026-12-24T06:53:35.748Z",
-      "latestItemPublishedAt": "2026-12-24T01:48:57.000Z",
-      "primaryItemId": "news_159cf3170252",
-      "evidenceItemIds": [
-        "news_1f0380d956d4",
-        "news_79b6023a56da",
-        "news_5337486d9b5a",
-        "news_eac6deca3a40",
-        "news_054a2601ee4e",
-        "news_37953fef0822",
-        "news_b67cbafa31e7",
-        "news_13668afd5832",
-        "news_458d9e63835a",
-        "news_e1abef999f26",
-        "news_159cf3170252"
-      ],
-      "status": "developing",
-      "summary": "策略师对日元2027年反弹前景看法分歧，美国利率走向等构成阻力",
-      "latestProgress": "最新报道显示，市场对日元2027年反弹仍无共识，美利率走向为关键变量"
-    },
-    {
-      "eventId": "event_fe12f1a2aa91",
-      "clusterVersion": 2,
-      "title": "全国住房城乡建设工作会议：努力稳住房地产市场",
-      "firstSeenAt": "2026-12-24T05:57:47.816Z",
-      "lastSeenAt": "2026-12-24T06:53:35.748Z",
-      "latestItemPublishedAt": "2026-12-24T04:18:34.000Z",
-      "primaryItemId": "news_9afb4a4f69c3",
-      "evidenceItemIds": [
-        "news_b0b4d011f229",
-        "news_9afb4a4f69c3",
-        "news_5204e9fe1a6b",
-        "news_3d76491f004e"
-      ],
-      "status": "developing",
-      "summary": "全国住房城乡建设工作会议在京召开，部署城市更新与房地产高质量发展",
-      "latestProgress": "会议明确2027年努力稳住房地产市场，推进适老化改造"
-    },
-    {
       "eventId": "event_39aecec1da52",
       "clusterVersion": 2,
       "title": "2027上海杨浦区人身保险纠纷,为何建议咨询律师蒋明君?",
@@ -428,22 +507,6 @@
       "status": "developing",
       "summary": "上海杨浦人身保险纠纷增多，律师蒋明君解析理赔关键并建议咨询。",
       "latestProgress": "最新报道建议杨浦区人身保险纠纷当事人咨询律师蒋明君。"
-    },
-    {
-      "eventId": "event_13485da0f2a2",
-      "clusterVersion": 2,
-      "title": "保险纠纷中的举证责任分配:拒赔理由只提除外责任怎么办",
-      "firstSeenAt": "2026-12-24T06:53:35.748Z",
-      "lastSeenAt": "2026-12-24T06:53:35.748Z",
-      "latestItemPublishedAt": "2026-12-24T06:12:26.000Z",
-      "primaryItemId": "news_b40f4f93e3f5",
-      "evidenceItemIds": [
-        "news_b40f4f93e3f5",
-        "news_979c55158ef5"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
     },
     {
       "eventId": "event_84362a99d0dd",
@@ -960,22 +1023,6 @@
       "latestProgress": ""
     },
     {
-      "eventId": "event_0c2c4fc8da6a",
-      "clusterVersion": 2,
-      "title": "财联社12月22日电，欧洲央行管委卡扎克斯表示，大部分紧缩措施已经落地，后续政策仍将取决于通胀与经济数据表现。",
-      "firstSeenAt": "2026-12-22T06:39:32.936Z",
-      "lastSeenAt": "2026-12-22T15:58:02.597Z",
-      "latestItemPublishedAt": "2026-12-22T06:37:38.000Z",
-      "primaryItemId": "news_52c276b3ddc6",
-      "evidenceItemIds": [
-        "news_52c276b3ddc6",
-        "news_640a4d99940a"
-      ],
-      "status": "developing",
-      "summary": "卡扎克斯称大部分紧缩已落地，后续政策取决于通胀与经济数据，未来或需进一步加息。",
-      "latestProgress": "卡扎克斯称未来可能需要进一步加息，政策仍取决于通胀与经济数据。"
-    },
-    {
       "eventId": "event_adedde307556",
       "clusterVersion": 2,
       "title": "12月22日全国农产品批发市场猪肉平均价格为15.32元/公斤 比昨天下降0.4%",
@@ -1123,29 +1170,6 @@
       "status": "developing",
       "summary": "",
       "latestProgress": ""
-    },
-    {
-      "eventId": "event_cef048a890cf",
-      "clusterVersion": 2,
-      "title": "鹰派美联储遇上四十年低点日元：日本央行的难题才刚开始",
-      "firstSeenAt": "2026-12-17T15:11:59.946Z",
-      "lastSeenAt": "2026-12-21T17:59:28.541Z",
-      "latestItemPublishedAt": "2026-12-21T10:01:00.000Z",
-      "primaryItemId": "news_673923a7aa81",
-      "evidenceItemIds": [
-        "news_a23e18759c00",
-        "news_1534fa1797d6",
-        "news_ed4bdc4111f6",
-        "news_ec01ecac9cf6",
-        "news_37d638a0dc46",
-        "news_44497c39dda5",
-        "news_43308d0913b0",
-        "news_673923a7aa81",
-        "news_a7d4773b0421"
-      ],
-      "status": "developing",
-      "summary": "美联储鹰派立场叠加日元跌至四十年低点，日本央行政策陷入两难。",
-      "latestProgress": "截至12月18日，日本央行尚未给出明确应对方案，难题才刚开始。"
     },
     {
       "eventId": "event_61a2e38e70ac",

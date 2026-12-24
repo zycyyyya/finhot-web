@@ -1,9 +1,9 @@
 // finhot auto-generated slim payload - do not edit by hand
-// Generated: 2026-12-24T15:46:36.269Z
+// Generated: 2026-12-24T18:51:29.068Z
 window.FINHOT_DATA = {
-  "date": "2026-12-24",
-  "generatedAt": "2026-12-24T15:46:36.269Z",
-  "lead": "今日新增 133 条，共 150 条精选资讯",
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-24T18:51:29.068Z",
+  "lead": "今日新增 96 条，共 150 条精选资讯",
   "aiAnalysis": {
     "schemaVersion": "2.0",
     "generatedBy": "cached",
@@ -19,21 +19,21 @@ window.FINHOT_DATA = {
         "title": "美股异动 | 长协延至7年提振 存储股低开高走 闪迪(SNDK.US)涨近4%",
         "mainItemId": "news_488c414208d4",
         "relatedItemIds": [
-          "news_19e432cfeb1f",
           "news_e08769406c40",
           "news_a1a8b62bb68a",
-          "news_70388fc417b7"
+          "news_70388fc417b7",
+          "news_745c86751e07"
         ],
         "evidenceItemIds": [
-          "news_19e432cfeb1f",
           "news_488c414208d4",
           "news_e08769406c40",
           "news_a1a8b62bb68a",
-          "news_70388fc417b7"
+          "news_70388fc417b7",
+          "news_745c86751e07"
         ],
         "historicalEvidenceCount": 45,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-24T15:46:36.269Z",
+        "lastSeenAt": "2026-12-24T18:51:29.068Z",
         "status": "developing",
         "summary": "存储长协延至7年，美光、SK海力士开盘下跌",
         "latestProgress": "散户集结柯达、施乐，押注其成“防AI神盾”"
@@ -48,7 +48,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 49,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-24T15:46:36.269Z",
+        "lastSeenAt": "2026-12-24T18:51:29.068Z",
         "status": "developing",
         "summary": "未来20·2026A股上市公司成长力年度企业揭晓，成长企业共议高质量增长路径。",
         "latestProgress": "12月24日，A股成长企业共议高质量增长路径，探讨多元增长托举长期价值。"
@@ -63,7 +63,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 49,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-24T15:46:36.269Z",
+        "lastSeenAt": "2026-12-24T18:51:29.068Z",
         "status": "developing",
         "summary": "交银国际看好港股未来潜在升幅，市场关注度提升。",
         "latestProgress": "恒生指数单周涨超3%，物理AI概念股表现居前。"
@@ -81,34 +81,10 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 48,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-24T15:46:36.269Z",
+        "lastSeenAt": "2026-12-24T18:51:29.068Z",
         "status": "developing",
         "summary": "加拿大央行称通胀前景改善，塞尔维亚央行前行长获总理提名",
         "latestProgress": "加拿大央行不再预计2026年通胀继续上升"
-      },
-      {
-        "eventId": "event_05a291b03fe8",
-        "title": "财联社12月24日电，标普500ETF国泰(159612)将于2026年12月25日开市起停牌，自2026年12月25日",
-        "mainItemId": "news_0c30b3522469",
-        "relatedItemIds": [
-          "news_79b549fa3a78",
-          "news_7506b54a1dd6",
-          "news_63aea77044b6",
-          "news_b6fa0c3bb664"
-        ],
-        "evidenceItemIds": [
-          "news_0c30b3522469",
-          "news_79b549fa3a78",
-          "news_7506b54a1dd6",
-          "news_63aea77044b6",
-          "news_b6fa0c3bb664"
-        ],
-        "historicalEvidenceCount": 0,
-        "firstSeenAt": "2026-12-24T11:28:57.703Z",
-        "lastSeenAt": "2026-12-24T15:46:36.269Z",
-        "status": "developing",
-        "summary": "",
-        "latestProgress": ""
       },
       {
         "eventId": "event_d7dbe8cfac1e",
@@ -120,7 +96,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 3,
         "firstSeenAt": "2026-12-23T15:52:58.162Z",
-        "lastSeenAt": "2026-12-24T15:46:36.269Z",
+        "lastSeenAt": "2026-12-24T18:51:29.068Z",
         "status": "developing",
         "summary": "美国11月核心PCE同比升至3.4%，创三年新高",
         "latestProgress": "市场继续押注美联储1月加息"
@@ -135,7 +111,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 2,
         "firstSeenAt": "2026-12-23T05:54:34.610Z",
-        "lastSeenAt": "2026-12-24T15:46:36.269Z",
+        "lastSeenAt": "2026-12-24T18:51:29.068Z",
         "status": "developing",
         "summary": "",
         "latestProgress": ""
@@ -150,22 +126,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 1,
         "firstSeenAt": "2026-12-24T15:46:36.269Z",
-        "lastSeenAt": "2026-12-24T15:46:36.269Z",
-        "status": "developing",
-        "summary": "",
-        "latestProgress": ""
-      },
-      {
-        "eventId": "event_5cf8c8cc0bca",
-        "title": "利弗莫尔中概股龙头指数盘初上涨0.34%",
-        "mainItemId": "news_dd276698e873",
-        "relatedItemIds": [],
-        "evidenceItemIds": [
-          "news_dd276698e873"
-        ],
-        "historicalEvidenceCount": 1,
-        "firstSeenAt": "2026-12-24T15:46:36.269Z",
-        "lastSeenAt": "2026-12-24T15:46:36.269Z",
+        "lastSeenAt": "2026-12-24T18:51:29.068Z",
         "status": "developing",
         "summary": "",
         "latestProgress": ""
@@ -182,6 +143,36 @@ window.FINHOT_DATA = {
           "news_725bd1313bf3"
         ],
         "historicalEvidenceCount": 0,
+        "firstSeenAt": "2026-12-24T15:46:36.269Z",
+        "lastSeenAt": "2026-12-24T18:51:29.068Z",
+        "status": "developing",
+        "summary": "",
+        "latestProgress": ""
+      },
+      {
+        "eventId": "event_2cf05b913cd5",
+        "title": "【市场动态】策略师对日元2027年反弹前景尚无共识 美国利率走向等因素是潜在阻力",
+        "mainItemId": "news_ff1a37b0a1ed",
+        "relatedItemIds": [],
+        "evidenceItemIds": [
+          "news_ff1a37b0a1ed"
+        ],
+        "historicalEvidenceCount": 11,
+        "firstSeenAt": "2026-12-16T15:24:54.845Z",
+        "lastSeenAt": "2026-12-24T18:51:29.068Z",
+        "status": "developing",
+        "summary": "策略师对日元2027年反弹前景看法分歧，美国利率走向等构成阻力",
+        "latestProgress": "最新报道显示，市场对日元2027年反弹仍无共识，美利率走向为关键变量"
+      },
+      {
+        "eventId": "event_5cf8c8cc0bca",
+        "title": "利弗莫尔中概股龙头指数盘初上涨0.34%",
+        "mainItemId": "news_dd276698e873",
+        "relatedItemIds": [],
+        "evidenceItemIds": [
+          "news_dd276698e873"
+        ],
+        "historicalEvidenceCount": 1,
         "firstSeenAt": "2026-12-24T15:46:36.269Z",
         "lastSeenAt": "2026-12-24T15:46:36.269Z",
         "status": "developing",
@@ -440,6 +431,18 @@ window.FINHOT_DATA = {
   },
   "items": [
     {
+      "id": "news_ff1a37b0a1ed",
+      "title": "财联社12月25日电，据美国住宅贷款抵押公司房地美，截至12月24日当周，美国30年期固定利率抵押贷款平均利率为7.21%，前一周为7.15%。",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2572269"
+    },
+    {
+      "id": "news_745c86751e07",
+      "title": "财联社12月24日电，美股AI云服务公司转涨，IREN涨超7%，NEBIUS、甲骨文、CoreWeave涨超1%。",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2572240"
+    },
+    {
       "id": "news_c94235d6394d",
       "title": "财联社12月24日电，纳斯达克中国金龙指数涨幅扩大，现涨0.5%，最新报5530.18点。",
       "sourceName": "财联社",
@@ -518,46 +521,10 @@ window.FINHOT_DATA = {
       "sourceUrl": "https://www.cls.cn/detail/2572027"
     },
     {
-      "id": "news_0c30b3522469",
-      "title": "财联社12月24日电，标普500ETF国泰(159612)将于2026年12月25日开市起停牌，自2026年12月25日10:30起复牌。",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2572000"
-    },
-    {
-      "id": "news_79b549fa3a78",
-      "title": "财联社12月24日电，纳指ETF广发(159941)将于2026年12月25日开市起停牌，自2026年12月25日10:30起复牌。",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2571999"
-    },
-    {
-      "id": "news_7506b54a1dd6",
-      "title": "财联社12月24日电，纳指ETF易方达(159696)将于2026年12月25日开市起停牌，自2026年12月25日10:30起复牌。",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2571998"
-    },
-    {
-      "id": "news_63aea77044b6",
-      "title": "财联社12月24日电，纳指ETF汇添富(159660)将于2026年12月25日开市起停牌，自2026年12月25日10:30起复牌。",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2572002"
-    },
-    {
-      "id": "news_b6fa0c3bb664",
-      "title": "财联社12月24日电，纳斯达克100ETF大成(159513)将于2026年12月25日开市起停牌，自2026年12月25日10:30起复牌。",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2572003"
-    },
-    {
       "id": "news_488c414208d4",
       "title": "美股异动 | 长协延至7年提振 存储股低开高走 闪迪(SNDK.US)涨近4%",
       "sourceName": "英为财情",
       "sourceUrl": "https://cn.investing.com/news/stock-market-news/article-3727919"
-    },
-    {
-      "id": "news_19e432cfeb1f",
-      "title": "2027年美股科技股有哪些投资机会?Belpointe策略师点名这三只标的",
-      "sourceName": "英为财情",
-      "sourceUrl": "https://cn.investing.com/news/stock-market-news/article-3727654"
     },
     {
       "id": "news_a980443bbd52",

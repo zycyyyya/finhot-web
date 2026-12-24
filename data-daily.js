@@ -1,9 +1,9 @@
 // finhot auto-generated slim payload - do not edit by hand
-// Generated: 2026-12-23T19:04:32.494Z
+// Generated: 2026-12-24T05:57:47.816Z
 window.FINHOT_DATA = {
   "date": "2026-12-24",
-  "generatedAt": "2026-12-23T19:04:32.494Z",
-  "lead": "今日新增 109 条，共 150 条精选资讯",
+  "generatedAt": "2026-12-24T05:57:47.816Z",
+  "lead": "今日新增 159 条，共 150 条精选资讯",
   "aiAnalysis": {
     "schemaVersion": "2.0",
     "generatedBy": "cached",
@@ -19,21 +19,17 @@ window.FINHOT_DATA = {
         "title": "美股年末掀起税损收割潮，英伟达、谷歌成主要减仓对象",
         "mainItemId": "news_e074e2483b7d",
         "relatedItemIds": [
-          "news_efa832fdb681",
-          "news_8760c30616da",
-          "news_66dbb8ff2bbe",
-          "news_2d5156dd0d6b"
+          "news_2d5156dd0d6b",
+          "news_e689397c142a"
         ],
         "evidenceItemIds": [
           "news_e074e2483b7d",
-          "news_efa832fdb681",
-          "news_8760c30616da",
-          "news_66dbb8ff2bbe",
-          "news_2d5156dd0d6b"
+          "news_2d5156dd0d6b",
+          "news_e689397c142a"
         ],
-        "historicalEvidenceCount": 45,
+        "historicalEvidenceCount": 47,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-23T19:04:32.494Z",
+        "lastSeenAt": "2026-12-24T05:57:47.816Z",
         "status": "developing",
         "summary": "刘迪凡称AI硬件牛市收尾，美股2027或在看空声中平稳度劫",
         "latestProgress": "刘迪凡在Alpha峰会判断AI硬件牛市收尾，美股2027平稳度劫"
@@ -41,17 +37,17 @@ window.FINHOT_DATA = {
       {
         "eventId": "event_296acd2143ce",
         "title": "聚焦成长新势力，未来20·2026A股上市公司成长力年度企业揭晓",
-        "mainItemId": "news_db2f091ce916",
+        "mainItemId": "news_c8990814ca55",
         "relatedItemIds": [
-          "news_d13d7413a443"
+          "news_630411429be6"
         ],
         "evidenceItemIds": [
-          "news_d13d7413a443",
-          "news_db2f091ce916"
+          "news_c8990814ca55",
+          "news_630411429be6"
         ],
-        "historicalEvidenceCount": 47,
+        "historicalEvidenceCount": 48,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-23T19:04:32.494Z",
+        "lastSeenAt": "2026-12-24T05:57:47.816Z",
         "status": "developing",
         "summary": "A股三大股指早盘小幅下跌，光刻机逆势拉升，AI硬件承压，恒指恒科指涨超1%。",
         "latestProgress": "12月23日早盘AI大模型股下挫，智谱跌超10%，光刻机逆势拉升。"
@@ -59,17 +55,14 @@ window.FINHOT_DATA = {
       {
         "eventId": "event_e18d06af4d92",
         "title": "港股便宜归便宜，反转还要等什么？",
-        "mainItemId": "news_ef01928a9a44",
-        "relatedItemIds": [
-          "news_8fe7e5903909"
-        ],
+        "mainItemId": "news_c99e7dae69b9",
+        "relatedItemIds": [],
         "evidenceItemIds": [
-          "news_ef01928a9a44",
-          "news_8fe7e5903909"
+          "news_c99e7dae69b9"
         ],
-        "historicalEvidenceCount": 48,
+        "historicalEvidenceCount": 49,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-23T19:04:32.494Z",
+        "lastSeenAt": "2026-12-24T05:57:47.816Z",
         "status": "developing",
         "summary": "港股AI应用股表现分化，深演智能近三日累涨超200%，科网股走强",
         "latestProgress": "港股大型科网股走强，腾讯控股与阿里巴巴均涨超4%"
@@ -78,13 +71,20 @@ window.FINHOT_DATA = {
         "eventId": "event_af14954dba79",
         "title": "爆表！美联储最青睐通胀指标创三年新高，黄金急跳水，1月加息概率升至85%",
         "mainItemId": "news_9f59063dd64f",
-        "relatedItemIds": [],
+        "relatedItemIds": [
+          "news_b6ee0794f852",
+          "news_ac6ddf8f2062",
+          "news_b430943ef959"
+        ],
         "evidenceItemIds": [
-          "news_9f59063dd64f"
+          "news_9f59063dd64f",
+          "news_b6ee0794f852",
+          "news_ac6ddf8f2062",
+          "news_b430943ef959"
         ],
         "historicalEvidenceCount": 27,
         "firstSeenAt": "2026-12-15T19:30:45.152Z",
-        "lastSeenAt": "2026-12-23T19:04:32.494Z",
+        "lastSeenAt": "2026-12-24T05:57:47.816Z",
         "status": "developing",
         "summary": "金价跌破3600美元，多头仍看2027年底冲5000美元",
         "latestProgress": "前提是美联储先加息两次再被迫转向"
@@ -92,55 +92,20 @@ window.FINHOT_DATA = {
       {
         "eventId": "event_5dfc6f5d2bdd",
         "title": "AI“央行”要踩刹车了？英伟达明年或收紧投资",
-        "mainItemId": "news_66a7c3f1237b",
+        "mainItemId": "news_dabc2cbd7970",
         "relatedItemIds": [
-          "news_dabc2cbd7970",
           "news_78acf9b29804"
         ],
         "evidenceItemIds": [
-          "news_66a7c3f1237b",
           "news_dabc2cbd7970",
           "news_78acf9b29804"
         ],
-        "historicalEvidenceCount": 46,
+        "historicalEvidenceCount": 47,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-23T19:04:32.494Z",
+        "lastSeenAt": "2026-12-24T05:57:47.816Z",
         "status": "developing",
         "summary": "华龙证券因三宗违规被央行处罚，罚单正式落地。",
         "latestProgress": "最新报道聚焦全球央行风险议题，未披露该罚单后续。"
-      },
-      {
-        "eventId": "event_1319b2c2ee84",
-        "title": "镇洋发展：公司已提出主动终止上市申请",
-        "mainItemId": "news_a0a06d944e15",
-        "relatedItemIds": [
-          "news_190dca9d78f0"
-        ],
-        "evidenceItemIds": [
-          "news_a0a06d944e15",
-          "news_190dca9d78f0"
-        ],
-        "historicalEvidenceCount": 0,
-        "firstSeenAt": "2026-12-23T11:29:04.352Z",
-        "lastSeenAt": "2026-12-23T19:04:32.494Z",
-        "status": "developing",
-        "summary": "",
-        "latestProgress": ""
-      },
-      {
-        "eventId": "event_3af4c6bad3bd",
-        "title": "普邦股份：拟3000万元—6000万元回购公司股份",
-        "mainItemId": "news_70902c4bbab5",
-        "relatedItemIds": [],
-        "evidenceItemIds": [
-          "news_70902c4bbab5"
-        ],
-        "historicalEvidenceCount": 1,
-        "firstSeenAt": "2026-12-23T11:29:04.352Z",
-        "lastSeenAt": "2026-12-23T19:04:32.494Z",
-        "status": "developing",
-        "summary": "",
-        "latestProgress": ""
       },
       {
         "eventId": "event_d7dbe8cfac1e",
@@ -152,7 +117,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 1,
         "firstSeenAt": "2026-12-23T15:52:58.162Z",
-        "lastSeenAt": "2026-12-23T19:04:32.494Z",
+        "lastSeenAt": "2026-12-24T05:57:47.816Z",
         "status": "developing",
         "summary": "",
         "latestProgress": ""
@@ -161,34 +126,61 @@ window.FINHOT_DATA = {
         "eventId": "event_e8eb91df8bd3",
         "title": "财联社12月23日电，Anthropic股价上涨6.8%，报147.225美元/股，总市值报1.95万亿美元。",
         "mainItemId": "news_e132518a0946",
-        "relatedItemIds": [
-          "news_cc3c9a5a266d"
-        ],
+        "relatedItemIds": [],
         "evidenceItemIds": [
-          "news_e132518a0946",
-          "news_cc3c9a5a266d"
+          "news_e132518a0946"
         ],
-        "historicalEvidenceCount": 0,
+        "historicalEvidenceCount": 1,
         "firstSeenAt": "2026-12-23T15:52:58.162Z",
-        "lastSeenAt": "2026-12-23T19:04:32.494Z",
+        "lastSeenAt": "2026-12-24T05:57:47.816Z",
         "status": "developing",
         "summary": "",
         "latestProgress": ""
       },
       {
-        "eventId": "event_d658ae050ab5",
-        "title": "华海清科、芯源微等4只半导体股同日公告：获科创半导体ETF华夏继续加仓",
-        "mainItemId": "news_3f757e8024a9",
+        "eventId": "event_e08046bf3749",
+        "title": "永泰能源：董事长提议以5000万元-1亿元回购股份",
+        "mainItemId": "news_6c1ed9836215",
         "relatedItemIds": [],
         "evidenceItemIds": [
-          "news_3f757e8024a9"
+          "news_6c1ed9836215"
         ],
-        "historicalEvidenceCount": 1,
+        "historicalEvidenceCount": 2,
         "firstSeenAt": "2026-12-23T15:52:58.162Z",
-        "lastSeenAt": "2026-12-23T19:04:32.494Z",
+        "lastSeenAt": "2026-12-24T05:57:47.816Z",
         "status": "developing",
         "summary": "",
         "latestProgress": ""
+      },
+      {
+        "eventId": "event_5673b225e162",
+        "title": "财联社12月24日电，上期所原油期货夜盘收跌4.41%，报572元/桶。沪金主力合约收涨0.22%，报781元/克，沪银",
+        "mainItemId": "news_9aa10738b9b9",
+        "relatedItemIds": [],
+        "evidenceItemIds": [
+          "news_9aa10738b9b9"
+        ],
+        "historicalEvidenceCount": 2,
+        "firstSeenAt": "2026-12-22T19:25:14.841Z",
+        "lastSeenAt": "2026-12-24T05:57:47.816Z",
+        "status": "developing",
+        "summary": "上期所夜盘原油涨2.96%报598元/桶，沪金、沪银主力合约收跌。",
+        "latestProgress": "沪金主力跌0.83%报778元/克，沪银跌1.84%报9859元/千克。"
+      },
+      {
+        "eventId": "event_ab2541363e99",
+        "title": "财联社12月24日电，美联储周三隔夜逆回购协议（RRP）使用规模为14.15亿美元。",
+        "mainItemId": "news_37e9a9ddd816",
+        "relatedItemIds": [],
+        "evidenceItemIds": [
+          "news_37e9a9ddd816"
+        ],
+        "historicalEvidenceCount": 2,
+        "firstSeenAt": "2026-12-22T19:25:14.841Z",
+        "lastSeenAt": "2026-12-24T05:57:47.816Z",
+        "status": "developing",
+        "summary": "美联储周二隔夜逆回购协议使用规模为2.62亿美元。",
+        "latestProgress": "财联社12月23日报道，美联储周二RRP使用规模为2.62亿美元。"
       }
     ],
     "dailySummary": {
@@ -424,6 +416,54 @@ window.FINHOT_DATA = {
   },
   "items": [
     {
+      "id": "news_6c1ed9836215",
+      "title": "永泰能源：董事长提议以5000万元-1亿元回购股份",
+      "sourceName": "36氪",
+      "sourceUrl": "https://www.36kr.com/newsflashes/4125779386454789"
+    },
+    {
+      "id": "news_c99e7dae69b9",
+      "title": "港股收盘 | 恒生指数单周涨超3% 物理AI概念股表现居前",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2571390"
+    },
+    {
+      "id": "news_c8990814ca55",
+      "title": "A股成长企业共议高质量增长路径，多元增长如何托举长期价值",
+      "sourceName": "第一财经",
+      "sourceUrl": "https://www.yicai.com/news/103504960.html"
+    },
+    {
+      "id": "news_b430943ef959",
+      "title": "特朗普再次炮轰美联储：是美国最大问题，加息举措很荒谬！",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2571276"
+    },
+    {
+      "id": "news_b6ee0794f852",
+      "title": "【华尔街原声】白宫前经济顾问：美联储2027年或加息三次",
+      "sourceName": "财新网",
+      "sourceUrl": "https://database.caixin.com/2026-12-24/102518472.html"
+    },
+    {
+      "id": "news_ac6ddf8f2062",
+      "title": "【市场动态】美债窄幅波动 PCE通胀数据强化美联储进一步加息预期",
+      "sourceName": "财新网",
+      "sourceUrl": "https://database.caixin.com/2026-12-24/102518443.html"
+    },
+    {
+      "id": "news_630411429be6",
+      "title": "A股四大指数开盘多数上涨，通信设备、网络安全等板块表现活跃",
+      "sourceName": "第一财经",
+      "sourceUrl": "https://www.yicai.com/news/103504512.html"
+    },
+    {
+      "id": "news_e689397c142a",
+      "title": "从“夕阳产业”到“防AI神盾”？美股散户集结柯达和施乐！",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2571175"
+    },
+    {
       "id": "news_dabc2cbd7970",
       "title": "塞尔维亚央行前行长绍什基奇被提名为总理候选人",
       "sourceName": "财联社",
@@ -434,6 +474,18 @@ window.FINHOT_DATA = {
       "title": "财联社12月24日电，加拿大央行不再预计通胀将在2026年继续上升。加拿大央行表示，自10月货币政策报告发布以来，近期通胀前景有所改善。",
       "sourceName": "财联社",
       "sourceUrl": "https://www.cls.cn/detail/2571032"
+    },
+    {
+      "id": "news_9aa10738b9b9",
+      "title": "财联社12月24日电，上期所原油期货夜盘收跌4.41%，报572元/桶。沪金主力合约收涨0.22%，报781元/克，沪银主力合约收涨1.30%，报9981元/千克。",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2571031"
+    },
+    {
+      "id": "news_37e9a9ddd816",
+      "title": "财联社12月24日电，美联储周三隔夜逆回购协议（RRP）使用规模为14.15亿美元。",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2571029"
     },
     {
       "id": "news_3f811e67772c",
@@ -458,84 +510,6 @@ window.FINHOT_DATA = {
       "title": "财联社12月23日电，Anthropic股价上涨6.8%，报147.225美元/股，总市值报1.95万亿美元。",
       "sourceName": "财联社",
       "sourceUrl": "https://www.cls.cn/detail/2570943"
-    },
-    {
-      "id": "news_cc3c9a5a266d",
-      "title": "财联社12月23日电，Anthropic股价盘初上涨4%，报143.370美元/股，总市值报1.90万亿美元。",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2570925"
-    },
-    {
-      "id": "news_efa832fdb681",
-      "title": "财联社12月23日电，美股AI云服务公司盘初下挫，IREN跌超3%，CoreWeave、NEBIUS跌超1%。",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2570921"
-    },
-    {
-      "id": "news_8760c30616da",
-      "title": "财联社12月23日电，美股光通信板块盘初普跌，Coherent跌超3%，迈威尔科技、Lumentum跌超2%。",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2570917"
-    },
-    {
-      "id": "news_66dbb8ff2bbe",
-      "title": "美股纳指低开0.2% 芯片股普跌",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2570911"
-    },
-    {
-      "id": "news_db2f091ce916",
-      "title": "聚焦成长新势力，未来20·2026A股上市公司成长力年度企业揭晓",
-      "sourceName": "第一财经",
-      "sourceUrl": "https://www.yicai.com/news/103504052.html"
-    },
-    {
-      "id": "news_ef01928a9a44",
-      "title": "港股公告精选｜京能清洁能源年内收到近50亿元补贴 中船防务拟募资建设数智化提升项目",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2570840"
-    },
-    {
-      "id": "news_8fe7e5903909",
-      "title": "港股风向标｜AI交易逆风压制市场风偏 多空谨慎恒指延续震荡",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2570809"
-    },
-    {
-      "id": "news_66a7c3f1237b",
-      "title": "AI“央行”要踩刹车了？英伟达明年或收紧投资",
-      "sourceName": "华尔街见闻",
-      "sourceUrl": "https://wallstreetcn.com/articles/3788769"
-    },
-    {
-      "id": "news_3f757e8024a9",
-      "title": "华海清科、芯源微等4只半导体股同日公告：获科创半导体ETF华夏继续加仓",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2570740"
-    },
-    {
-      "id": "news_70902c4bbab5",
-      "title": "普邦股份：拟3000万元—6000万元回购公司股份",
-      "sourceName": "36氪",
-      "sourceUrl": "https://www.36kr.com/newsflashes/4124721937830658"
-    },
-    {
-      "id": "news_a0a06d944e15",
-      "title": "镇洋发展：公司已提出主动终止上市申请",
-      "sourceName": "36氪",
-      "sourceUrl": "https://www.36kr.com/newsflashes/4124701078573318"
-    },
-    {
-      "id": "news_190dca9d78f0",
-      "title": "镇洋发展：提出主动终止上市申请",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2570651"
-    },
-    {
-      "id": "news_d13d7413a443",
-      "title": "重庆钢铁：A股收盘价首次低于1元 可能触及交易类强制退市情形",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2570643"
     },
     {
       "id": "news_2d5156dd0d6b",

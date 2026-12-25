@@ -1,17 +1,17 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-25T05:52:52.142Z",
+  "generatedAt": "2026-12-25T07:06:24.438Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
     {
       "eventId": "event_b08feee93501",
       "clusterVersion": 2,
-      "title": "对于2027年的美股，华尔街多头和空头分歧很大",
+      "title": "美股圣诞行情“虽迟但到”",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-25T05:52:52.142Z",
+      "lastSeenAt": "2026-12-25T07:06:24.438Z",
       "latestItemPublishedAt": "2026-12-25T01:46:27.000Z",
-      "primaryItemId": "news_174798faf68a",
+      "primaryItemId": "news_99bd913e910b",
       "evidenceItemIds": [
         "news_2d6d8a20554d",
         "news_9087470ca3d6",
@@ -65,19 +65,18 @@
         "news_99bd913e910b"
       ],
       "status": "developing",
-      "summary": "存储长协延至7年，美光、SK海力士开盘下跌",
-      "latestProgress": "散户集结柯达、施乐，押注其成“防AI神盾”"
+      "summary": "美股圣诞行情虽迟但到，AI云服务股转涨，2027年多空分歧大。",
+      "latestProgress": "12月25日报道称圣诞行情虽迟但到，2027年美股多空分歧大。"
     },
     {
       "eventId": "event_296acd2143ce",
       "clusterVersion": 2,
       "title": "主力资金净流出、ETF持续吸筹，A股资金分化释放何种信号",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-25T05:52:52.142Z",
-      "latestItemPublishedAt": "2026-12-25T04:03:49.000Z",
+      "lastSeenAt": "2026-12-25T07:06:24.438Z",
+      "latestItemPublishedAt": "2026-12-25T06:11:56.000Z",
       "primaryItemId": "news_af74c9a0832f",
       "evidenceItemIds": [
-        "news_5ceebe5e225f",
         "news_d1470ec62489",
         "news_f257a5838c9f",
         "news_30d0b7e34873",
@@ -126,18 +125,19 @@
         "news_16e75a21b561",
         "news_3458f10f2628",
         "news_6aa70ceed532",
-        "news_d8da01e45e62"
+        "news_d8da01e45e62",
+        "news_07da435a09e0"
       ],
       "status": "developing",
-      "summary": "未来20·2026A股上市公司成长力年度企业揭晓，成长企业共议高质量增长路径。",
-      "latestProgress": "12月24日，A股成长企业共议高质量增长路径，探讨多元增长托举长期价值。"
+      "summary": "主力资金净流出而ETF持续吸筹，A股资金分化显现。",
+      "latestProgress": "25日三大指数低开震荡下跌，科创50走低，AI硬件承压，大金融、稀土逆势拉升。"
     },
     {
       "eventId": "event_e18d06af4d92",
       "clusterVersion": 2,
       "title": "高盛2027年中国股市展望：上调港股至超配，AI以外的机会正在浮现",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-25T05:52:52.142Z",
+      "lastSeenAt": "2026-12-25T07:06:24.438Z",
       "latestItemPublishedAt": "2026-12-25T03:22:00.000Z",
       "primaryItemId": "news_ce8d4a08181f",
       "evidenceItemIds": [
@@ -193,8 +193,245 @@
         "news_f1a19756b29e"
       ],
       "status": "developing",
-      "summary": "交银国际看好港股未来潜在升幅，市场关注度提升。",
-      "latestProgress": "恒生指数单周涨超3%，物理AI概念股表现居前。"
+      "summary": "高盛2027年中国股市展望上调港股至超配，认为AI以外机会浮现",
+      "latestProgress": "港股AI算力硬件股较年内高点回撤五至八成，业绩兑现估值反受压"
+    },
+    {
+      "eventId": "event_13485da0f2a2",
+      "clusterVersion": 2,
+      "title": "保险纠纷中的举证责任分配:拒赔理由只提除外责任怎么办",
+      "firstSeenAt": "2026-12-24T06:53:35.748Z",
+      "lastSeenAt": "2026-12-25T07:06:24.438Z",
+      "latestItemPublishedAt": "2026-12-24T06:12:26.000Z",
+      "primaryItemId": "news_b40f4f93e3f5",
+      "evidenceItemIds": [
+        "news_b40f4f93e3f5",
+        "news_979c55158ef5"
+      ],
+      "status": "developing",
+      "summary": "保险纠纷中拒赔仅提除外责任时，举证责任如何分配。",
+      "latestProgress": "最新报道聚焦拒赔理由仅涉除外责任时的举证责任分配。"
+    },
+    {
+      "eventId": "event_cef048a890cf",
+      "clusterVersion": 2,
+      "title": "东京核心通胀升至3.1%创一年半新高，日本央行加息预期升温",
+      "firstSeenAt": "2026-12-17T15:11:59.946Z",
+      "lastSeenAt": "2026-12-25T07:06:24.438Z",
+      "latestItemPublishedAt": "2026-12-25T06:28:49.000Z",
+      "primaryItemId": "news_b49f6731fb6f",
+      "evidenceItemIds": [
+        "news_a23e18759c00",
+        "news_1534fa1797d6",
+        "news_ed4bdc4111f6",
+        "news_ec01ecac9cf6",
+        "news_37d638a0dc46",
+        "news_44497c39dda5",
+        "news_43308d0913b0",
+        "news_673923a7aa81",
+        "news_a7d4773b0421",
+        "news_f262e522432f",
+        "news_6db77b7634b7",
+        "news_e837ac73b05e",
+        "news_0ac4f11bde44",
+        "news_469e978fe355",
+        "news_b49f6731fb6f"
+      ],
+      "status": "developing",
+      "summary": "东京核心通胀升至3.1%创一年半新高，日本央行加息预期升温。",
+      "latestProgress": "植田和男称AI是决定加息时机和步伐的关键因素。"
+    },
+    {
+      "eventId": "event_fa55237d987e",
+      "clusterVersion": 2,
+      "title": "财联社12月25日午间新闻精选",
+      "firstSeenAt": "2026-12-23T05:54:34.610Z",
+      "lastSeenAt": "2026-12-25T07:06:24.438Z",
+      "latestItemPublishedAt": "2026-12-25T04:00:09.000Z",
+      "primaryItemId": "news_fd0481269114",
+      "evidenceItemIds": [
+        "news_f213e7ba9a74",
+        "news_d320d606fdba",
+        "news_977b37f7665a",
+        "news_fd0481269114"
+      ],
+      "status": "developing",
+      "summary": "财联社12月25日午间发布新闻精选汇总",
+      "latestProgress": "该精选为当日午间汇总，暂无后续更新"
+    },
+    {
+      "eventId": "event_5fb9b71b95c2",
+      "clusterVersion": 2,
+      "title": "2600亿到账！工商银行、农业银行成功定向增发，财政部注资2000亿",
+      "firstSeenAt": "2026-12-24T15:46:36.269Z",
+      "lastSeenAt": "2026-12-25T07:06:24.438Z",
+      "latestItemPublishedAt": "2026-12-25T01:28:48.000Z",
+      "primaryItemId": "news_630e354ec4e3",
+      "evidenceItemIds": [
+        "news_262b80f2cd66",
+        "news_725bd1313bf3",
+        "news_630e354ec4e3"
+      ],
+      "status": "developing",
+      "summary": "工商银行、农业银行完成定向增发，2600亿元到账，财政部注资2000亿",
+      "latestProgress": "两家大行定向增发落地，2600亿元资金已到账"
+    },
+    {
+      "eventId": "event_2cf05b913cd5",
+      "clusterVersion": 2,
+      "title": "连续14周高于7%，美国30年期房贷利率回升至7.21%，高利率或延续至明年9月",
+      "firstSeenAt": "2026-12-16T15:24:54.845Z",
+      "lastSeenAt": "2026-12-25T07:06:24.438Z",
+      "latestItemPublishedAt": "2026-12-25T00:50:46.000Z",
+      "primaryItemId": "news_fce4c7f04362",
+      "evidenceItemIds": [
+        "news_1f0380d956d4",
+        "news_79b6023a56da",
+        "news_5337486d9b5a",
+        "news_eac6deca3a40",
+        "news_054a2601ee4e",
+        "news_37953fef0822",
+        "news_b67cbafa31e7",
+        "news_13668afd5832",
+        "news_458d9e63835a",
+        "news_e1abef999f26",
+        "news_159cf3170252",
+        "news_ff1a37b0a1ed",
+        "news_fce4c7f04362",
+        "news_8f6fc15d3275"
+      ],
+      "status": "developing",
+      "summary": "美国30年期房贷利率升至7.21%，连续14周高于7%，高利率或延续至明年9月",
+      "latestProgress": "截至12月24日当周，房地美30年期固定利率均值7.21%，较前一周7.15%回升"
+    },
+    {
+      "eventId": "event_02c9e9e5d842",
+      "clusterVersion": 2,
+      "title": "财政部详解明年财政政策：扩大支出规模，提高资金使用效益",
+      "firstSeenAt": "2026-12-25T05:52:52.142Z",
+      "lastSeenAt": "2026-12-25T07:06:24.438Z",
+      "latestItemPublishedAt": "2026-12-25T04:04:56.000Z",
+      "primaryItemId": "news_740b557c144f",
+      "evidenceItemIds": [
+        "news_740b557c144f",
+        "news_f0ce2747114d",
+        "news_c18e5bd00d0b"
+      ],
+      "status": "developing",
+      "summary": "财政部详解2027年财政政策，将扩大支出规模并提高资金使用效益。",
+      "latestProgress": "财政部表示将持续深化财税体制改革，研究完善新产业、新业态相关税收政策。"
+    },
+    {
+      "eventId": "event_fbc622882f6a",
+      "clusterVersion": 2,
+      "title": "高盛：AI通胀影响或明年见顶 存储价格2028年明显回落",
+      "firstSeenAt": "2026-12-25T05:52:52.142Z",
+      "lastSeenAt": "2026-12-25T07:06:24.438Z",
+      "latestItemPublishedAt": "2026-12-25T05:43:18.000Z",
+      "primaryItemId": "news_c1b2b052acbc",
+      "evidenceItemIds": [
+        "news_c1b2b052acbc",
+        "news_fc279c734bdd"
+      ],
+      "status": "developing",
+      "summary": "高盛预计AI通胀影响明年见顶，存储价格2028年明显回落",
+      "latestProgress": "高盛最新报告称AI涨价潮或将退去，存储价格2028年明显回落"
+    },
+    {
+      "eventId": "event_39aecec1da52",
+      "clusterVersion": 2,
+      "title": "2027上海杨浦区人身保险纠纷,为何建议咨询律师蒋明君?",
+      "firstSeenAt": "2026-12-23T06:37:09.622Z",
+      "lastSeenAt": "2026-12-25T07:06:24.438Z",
+      "latestItemPublishedAt": "2026-12-23T01:33:56.000Z",
+      "primaryItemId": "news_c7809feeda14",
+      "evidenceItemIds": [
+        "news_c7809feeda14",
+        "news_5e4d9d876e3f"
+      ],
+      "status": "developing",
+      "summary": "2027年杨浦区人身保险纠纷，律师蒋明君解析理赔关键",
+      "latestProgress": "12月23日报道建议遇此类纠纷咨询律师蒋明君"
+    },
+    {
+      "eventId": "event_8eb3ff8dc1bf",
+      "clusterVersion": 2,
+      "title": "财联社12月25日电，集运指数欧线期货连续主力合约日内跌6%，现报2412点。",
+      "firstSeenAt": "2026-12-25T07:06:24.438Z",
+      "lastSeenAt": "2026-12-25T07:06:24.438Z",
+      "latestItemPublishedAt": "2026-12-25T05:33:35.000Z",
+      "primaryItemId": "news_929f2a534a1c",
+      "evidenceItemIds": [
+        "news_929f2a534a1c",
+        "news_802f24fdebb0"
+      ],
+      "status": "developing",
+      "summary": "集运指数欧线期货主力合约日内跌6%，报2412点。",
+      "latestProgress": "12月25日，该合约日内跌6%，现报2412点。"
+    },
+    {
+      "eventId": "event_d79d84e1a7d4",
+      "clusterVersion": 2,
+      "title": "贝恩资本与LINE雅虎拟提高每股价格至3850日元，收购日本价格比较网站Kakaku.com",
+      "firstSeenAt": "2026-12-25T07:06:24.438Z",
+      "lastSeenAt": "2026-12-25T07:06:24.438Z",
+      "latestItemPublishedAt": "2026-12-25T05:31:30.000Z",
+      "primaryItemId": "news_eb3d67de78a2",
+      "evidenceItemIds": [
+        "news_eb3d67de78a2",
+        "news_1672972ad741"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_22ed3916439d",
+      "clusterVersion": 2,
+      "title": "当年靠做空美国楼市一战成名，如今“大空头”伯里押注英国楼市复苏",
+      "firstSeenAt": "2026-12-25T07:06:24.438Z",
+      "lastSeenAt": "2026-12-25T07:06:24.438Z",
+      "latestItemPublishedAt": "2026-12-25T02:02:46.000Z",
+      "primaryItemId": "news_fc0bc5e7c74f",
+      "evidenceItemIds": [
+        "news_fc0bc5e7c74f",
+        "news_9c5871123728"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_4e3a0f824b72",
+      "clusterVersion": 2,
+      "title": "知名科技投资人：AI攻击激增，网络安全成2027年顶级投资主题",
+      "firstSeenAt": "2026-12-25T07:06:24.438Z",
+      "lastSeenAt": "2026-12-25T07:06:24.438Z",
+      "latestItemPublishedAt": "2026-12-25T01:20:53.000Z",
+      "primaryItemId": "news_2dd12aa4d410",
+      "evidenceItemIds": [
+        "news_2dd12aa4d410",
+        "news_12b2858e92fb"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_54b9d3b9168f",
+      "clusterVersion": 2,
+      "title": "纳斯达克中国金龙指数涨幅超3% 热门中概股普涨",
+      "firstSeenAt": "2026-12-25T07:06:24.438Z",
+      "lastSeenAt": "2026-12-25T07:06:24.438Z",
+      "latestItemPublishedAt": "2026-12-24T16:59:13.000Z",
+      "primaryItemId": "news_9ce16db54d97",
+      "evidenceItemIds": [
+        "news_9ce16db54d97",
+        "news_7491e9e01ee5"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
     },
     {
       "eventId": "event_5dfc6f5d2bdd",
@@ -261,50 +498,6 @@
       "latestProgress": "加拿大央行不再预计2026年通胀继续上升"
     },
     {
-      "eventId": "event_13485da0f2a2",
-      "clusterVersion": 2,
-      "title": "保险纠纷中的举证责任分配:拒赔理由只提除外责任怎么办",
-      "firstSeenAt": "2026-12-24T06:53:35.748Z",
-      "lastSeenAt": "2026-12-25T05:52:52.142Z",
-      "latestItemPublishedAt": "2026-12-24T06:12:26.000Z",
-      "primaryItemId": "news_b40f4f93e3f5",
-      "evidenceItemIds": [
-        "news_b40f4f93e3f5",
-        "news_979c55158ef5"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_cef048a890cf",
-      "clusterVersion": 2,
-      "title": "【市场动态】日本央行行长植田和男称AI是决定加息时机和步伐的一个关键因素",
-      "firstSeenAt": "2026-12-17T15:11:59.946Z",
-      "lastSeenAt": "2026-12-25T05:52:52.142Z",
-      "latestItemPublishedAt": "2026-12-25T03:15:14.000Z",
-      "primaryItemId": "news_e837ac73b05e",
-      "evidenceItemIds": [
-        "news_a23e18759c00",
-        "news_1534fa1797d6",
-        "news_ed4bdc4111f6",
-        "news_ec01ecac9cf6",
-        "news_37d638a0dc46",
-        "news_44497c39dda5",
-        "news_43308d0913b0",
-        "news_673923a7aa81",
-        "news_a7d4773b0421",
-        "news_f262e522432f",
-        "news_6db77b7634b7",
-        "news_e837ac73b05e",
-        "news_0ac4f11bde44",
-        "news_469e978fe355"
-      ],
-      "status": "developing",
-      "summary": "美联储鹰派立场叠加日元跌至四十年低点，日本央行政策陷入两难。",
-      "latestProgress": "截至12月18日，日本央行尚未给出明确应对方案，难题才刚开始。"
-    },
-    {
       "eventId": "event_d7dbe8cfac1e",
       "clusterVersion": 2,
       "title": "财联社12月24日电，美股稀土股回落，美国稀土公司盘初下跌9.1%，Critical Metals股价下跌10%，Mp ",
@@ -323,23 +516,6 @@
       "latestProgress": "市场继续押注美联储1月加息"
     },
     {
-      "eventId": "event_fa55237d987e",
-      "clusterVersion": 2,
-      "title": "财联社12月24日晚间新闻精选",
-      "firstSeenAt": "2026-12-23T05:54:34.610Z",
-      "lastSeenAt": "2026-12-25T05:52:52.142Z",
-      "latestItemPublishedAt": "2026-12-24T13:53:09.000Z",
-      "primaryItemId": "news_977b37f7665a",
-      "evidenceItemIds": [
-        "news_f213e7ba9a74",
-        "news_d320d606fdba",
-        "news_977b37f7665a"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
       "eventId": "event_8f6bb816243e",
       "clusterVersion": 2,
       "title": "财联社12月24日电，纳斯达克中国金龙指数涨幅扩大，现涨0.5%，最新报5530.18点。",
@@ -356,51 +532,6 @@
       "latestProgress": ""
     },
     {
-      "eventId": "event_5fb9b71b95c2",
-      "clusterVersion": 2,
-      "title": "2600亿到账！工商银行、农业银行成功定向增发，财政部注资2000亿",
-      "firstSeenAt": "2026-12-24T15:46:36.269Z",
-      "lastSeenAt": "2026-12-25T05:52:52.142Z",
-      "latestItemPublishedAt": "2026-12-25T01:28:48.000Z",
-      "primaryItemId": "news_630e354ec4e3",
-      "evidenceItemIds": [
-        "news_262b80f2cd66",
-        "news_725bd1313bf3",
-        "news_630e354ec4e3"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_2cf05b913cd5",
-      "clusterVersion": 2,
-      "title": "连续14周高于7%，美国30年期房贷利率回升至7.21%，高利率或延续至明年9月",
-      "firstSeenAt": "2026-12-16T15:24:54.845Z",
-      "lastSeenAt": "2026-12-25T05:52:52.142Z",
-      "latestItemPublishedAt": "2026-12-25T00:50:46.000Z",
-      "primaryItemId": "news_fce4c7f04362",
-      "evidenceItemIds": [
-        "news_1f0380d956d4",
-        "news_79b6023a56da",
-        "news_5337486d9b5a",
-        "news_eac6deca3a40",
-        "news_054a2601ee4e",
-        "news_37953fef0822",
-        "news_b67cbafa31e7",
-        "news_13668afd5832",
-        "news_458d9e63835a",
-        "news_e1abef999f26",
-        "news_159cf3170252",
-        "news_ff1a37b0a1ed",
-        "news_fce4c7f04362",
-        "news_8f6fc15d3275"
-      ],
-      "status": "developing",
-      "summary": "策略师对日元2027年反弹前景看法分歧，美国利率走向等构成阻力",
-      "latestProgress": "最新报道显示，市场对日元2027年反弹仍无共识，美利率走向为关键变量"
-    },
-    {
       "eventId": "event_7616ff9b4bf3",
       "clusterVersion": 2,
       "title": "全国财政工作会议：2027年财政政策更加积极有效",
@@ -411,38 +542,6 @@
       "evidenceItemIds": [
         "news_46eb4023b8db",
         "news_c18e5bd00d0b"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_02c9e9e5d842",
-      "clusterVersion": 2,
-      "title": "财政部详解明年财政政策：扩大支出规模，提高资金使用效益",
-      "firstSeenAt": "2026-12-25T05:52:52.142Z",
-      "lastSeenAt": "2026-12-25T05:52:52.142Z",
-      "latestItemPublishedAt": "2026-12-25T04:04:56.000Z",
-      "primaryItemId": "news_740b557c144f",
-      "evidenceItemIds": [
-        "news_740b557c144f",
-        "news_f0ce2747114d"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_fbc622882f6a",
-      "clusterVersion": 2,
-      "title": "高盛：AI通胀影响或明年见顶 存储价格2028年明显回落",
-      "firstSeenAt": "2026-12-25T05:52:52.142Z",
-      "lastSeenAt": "2026-12-25T05:52:52.142Z",
-      "latestItemPublishedAt": "2026-12-25T05:43:18.000Z",
-      "primaryItemId": "news_c1b2b052acbc",
-      "evidenceItemIds": [
-        "news_c1b2b052acbc",
-        "news_fc279c734bdd"
       ],
       "status": "developing",
       "summary": "",
@@ -629,22 +728,6 @@
       "status": "developing",
       "summary": "Anthropic股价涨6.8%至147.225美元，市值1.95万亿美元",
       "latestProgress": "12月23日Anthropic股价上涨6.8%，总市值1.95万亿美元"
-    },
-    {
-      "eventId": "event_39aecec1da52",
-      "clusterVersion": 2,
-      "title": "2027上海杨浦区人身保险纠纷,为何建议咨询律师蒋明君?",
-      "firstSeenAt": "2026-12-23T06:37:09.622Z",
-      "lastSeenAt": "2026-12-24T06:53:35.748Z",
-      "latestItemPublishedAt": "2026-12-23T01:33:56.000Z",
-      "primaryItemId": "news_c7809feeda14",
-      "evidenceItemIds": [
-        "news_c7809feeda14",
-        "news_5e4d9d876e3f"
-      ],
-      "status": "developing",
-      "summary": "上海杨浦人身保险纠纷增多，律师蒋明君解析理赔关键并建议咨询。",
-      "latestProgress": "最新报道建议杨浦区人身保险纠纷当事人咨询律师蒋明君。"
     },
     {
       "eventId": "event_84362a99d0dd",

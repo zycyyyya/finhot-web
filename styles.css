@@ -544,6 +544,18 @@ a {
   line-height: 1.6;
 }
 
+/* 数据截至时间：与日期同色但更轻，避免和正文抢注意力。 */
+.report-stamp {
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--text-dim);
+  margin-top: 4px;
+}
+
+.report-stamp:empty {
+  display: none;
+}
+
 .divider {
   width: 100%;
   height: 1px;

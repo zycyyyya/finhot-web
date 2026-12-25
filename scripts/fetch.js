@@ -114,6 +114,19 @@ const DATA_FILE = path.resolve(__dirname, '..', 'data.js');
  */
 const DAILY_FILE = path.resolve(__dirname, '..', 'data-daily.js');
 const HEALTH_FILE = path.resolve(__dirname, '..', 'data-health.js');
+/**
+ * 首页专用的精简载荷。
+ *
+ * 首页是唯一还在吃全量 data.js 的页面，而它实际只读 20 个条目字段。
+ * 全量 data.js 里的 aiAnalysis、sourceHealth、keywordIndex、KEYWORD_INDEX
+ * 以及条目上的采集/评分留档字段（fetchedAt、evidenceBreakdown、llmScores 等）
+ * 首页一个字节都用不到，却要一起下载 —— 实测国内访问 GitHub Pages 首字节
+ * 1–8s、吞吐 0.4–9 KB/s，多传的就是多等的。
+ *
+ * data.js 本身必须保留全量：fetch.js 的 loadExisting() 要从它读回 items 和
+ * aiAnalysis 做增量去重与 cached 复用，裁剪它会直接破坏采集链路。
+ */
+const HOME_FILE = path.resolve(__dirname, '..', 'data-home.js');
 const REPORT_DIR = path.resolve(__dirname, '..', 'reports');
 const HEALTH_REPORT_FILE = path.join(REPORT_DIR, 'source-health.json');
 const FETCH_TIMEOUT = 15000; // 15s per request
@@ -1436,6 +1449,59 @@ function slimDailyItems(output) {
     }));
 }
 
+/**
+ * 首页条目的字段白名单。
+ *
+ * 逐字段对照 index.html 的实际读取点得出，一条不多一条不少：
+ * - createCard：sourceUrl / category / tags / sourceTierLabel / sourceTier /
+ *   why / scoreBreakdown / tierGate / noiseCaps / score / scoreLabel /
+ *   scenarioScores / primaryScene / publishedAt / sourceName / title / summary
+ * - isFeatured / contentMatches：selectedForFeatured / contentTags /
+ *   evidenceType / tier
+ *
+ * 刻意不带 id：首页不按 id 渲染任何东西，而 evidenceItemIds 只在日报页用。
+ */
+const HOME_ITEM_FIELDS = [
+  'title',
+  'sourceUrl',
+  'publishedAt',
+  'summary',
+  'sourceName',
+  'category',
+  'tags',
+  'contentTags',
+  'evidenceType',
+  'tier',
+  'sourceTier',
+  'sourceTierLabel',
+  'score',
+  'scoreLabel',
+  'scoreBreakdown',
+  'noiseCaps',
+  'tierGate',
+  'why',
+  'scenarioScores',
+  'primaryScene',
+  'selectedForFeatured',
+];
+
+/**
+ * 首页条目：只保留 index.html 真正读取的字段。
+ *
+ * 用白名单而不是「删掉几个已知没用的大字段」：后者会随管线新增字段不断失效，
+ * 新加的留档字段会静默混进首页载荷，直到某天有人发现体积又涨回去了。
+ */
+function slimHomeItems(output) {
+  return ((output && output.items) || []).map(item => {
+    const slim = {};
+    if (!item || typeof item !== 'object') return slim;
+    for (const field of HOME_ITEM_FIELDS) {
+      if (item[field] !== undefined) slim[field] = item[field];
+    }
+    return slim;
+  });
+}
+
 // === Main ===
 async function main() {
   const phase = createPhaseTimer();
@@ -1778,14 +1844,16 @@ async function main() {
   lines.push(`// Practitioner value scoring: relevance(30) + impact(25) + evidence(20) + recency(15) + actionability(10)`);
   lines.push(`// Source tier decides the selection gate only (S0 50 / S1 55 / S2 60 / S3 70), not the score.`);
   lines.push(`// P1 model selection: full mode double-scores via LLM (both passes >= FINHOT_LLM_GATE, default 60; displayed = average); any failure falls back to heuristic.\n`);
-  lines.push(`window.CATEGORIES = ${JSON.stringify([
+  // 三个导航常量同时被 data.js 与 data-home.js 写出：抽成变量避免两处各写一份，
+  // 否则以后改标签只改一处，首页就会静默用上旧文案。
+  const navCategories = [
     { slug: 'featured', label: '\u4eca\u65e5\u7cbe\u9009' },
     { slug: 'insurance', label: '\u4fdd\u9669' },
     { slug: 'privateFundSales', label: '\u79c1\u52df' },
     { slug: 'marketEducation', label: '\u6295\u6559' },
     { slug: 'all', label: '\u5168\u90e8' },
-  ], null, 2)};\n`);
-  lines.push(`window.CONTENT_FILTERS = ${JSON.stringify([
+  ];
+  const navContentFilters = [
     { slug: 'all', label: '\u5168\u90e8\u5185\u5bb9' },
     { slug: 'official', label: '\u5b98\u65b9\u76d1\u7ba1' },
     { slug: 'products', label: '\u4ea7\u54c1\u52a8\u6001' },
@@ -1794,14 +1862,17 @@ async function main() {
     { slug: 'flash', label: '\u5feb\u8baf' },
     { slug: 'insights', label: '\u89c2\u70b9' },
     { slug: 'authoritative', label: '\u4ec5\u770b\u6743\u5a01\u6e90' },
-  ], null, 2)};\n`);
-  lines.push(`window.CATEGORY_CONFIG = ${JSON.stringify({
+  ];
+  const navCategoryConfig = {
     regulatory: { slug: 'regulatory', label: '监管政策', tagClass: 'tag-regulatory', accentClass: 'accent-regulatory' },
     products:   { slug: 'products',   label: '产品发布/更新', tagClass: 'tag-products',   accentClass: 'accent-products' },
     industry:   { slug: 'industry',   label: '行业动态',   tagClass: 'tag-industry',   accentClass: 'accent-industry' },
     research:   { slug: 'research',   label: '研究报告',   tagClass: 'tag-research',   accentClass: 'accent-research' },
     insights:   { slug: 'insights',   label: '观点', tagClass: 'tag-insights',   accentClass: 'accent-insights' },
-  }, null, 2)};\n`);
+  };
+  lines.push(`window.CATEGORIES = ${JSON.stringify(navCategories, null, 2)};\n`);
+  lines.push(`window.CONTENT_FILTERS = ${JSON.stringify(navContentFilters, null, 2)};\n`);
+  lines.push(`window.CATEGORY_CONFIG = ${JSON.stringify(navCategoryConfig, null, 2)};\n`);
   lines.push(`window.FINHOT_DATA = ${JSON.stringify(output, null, 2)};`);
   // Extract keywordIndex for convenient global access
   lines.push(`window.KEYWORD_INDEX = ${JSON.stringify(output.keywordIndex, null, 2)};`);
@@ -1841,9 +1912,24 @@ async function main() {
     generatedAt: output.generatedAt,
     sourceHealth: output.sourceHealth,
   };
+  // 首页载荷必须自带三个导航常量：index.html 从全局读它们，
+  // 而首页已经不再加载全量 data.js。
+  const homeLines = [
+    slimHeader,
+    `window.CATEGORIES = ${JSON.stringify(navCategories, null, 2)};`,
+    `window.CONTENT_FILTERS = ${JSON.stringify(navContentFilters, null, 2)};`,
+    `window.CATEGORY_CONFIG = ${JSON.stringify(navCategoryConfig, null, 2)};`,
+    `window.FINHOT_DATA = ${JSON.stringify({
+      date: output.date,
+      generatedAt: output.generatedAt,
+      macro: output.macro,
+      items: slimHomeItems(output),
+    }, null, 2)};`,
+  ];
   fs.writeFileSync(DAILY_FILE, `${slimHeader}\nwindow.FINHOT_DATA = ${JSON.stringify(dailyPayload, null, 2)};\n`, 'utf8');
   fs.writeFileSync(HEALTH_FILE, `${slimHeader}\nwindow.FINHOT_DATA = ${JSON.stringify(healthPayload, null, 2)};\n`, 'utf8');
-  console.error(`[write] data-daily.js ${(fs.statSync(DAILY_FILE).size / 1024).toFixed(1)}KB，data-health.js ${(fs.statSync(HEALTH_FILE).size / 1024).toFixed(1)}KB`);
+  fs.writeFileSync(HOME_FILE, `${homeLines.join('\n')}\n`, 'utf8');
+  console.error(`[write] data-daily.js ${(fs.statSync(DAILY_FILE).size / 1024).toFixed(1)}KB，data-health.js ${(fs.statSync(HEALTH_FILE).size / 1024).toFixed(1)}KB，data-home.js ${(fs.statSync(HOME_FILE).size / 1024).toFixed(1)}KB`);
   fs.writeFileSync(DATA_FILE, lines.join('\n') + '\n', 'utf8');
   phase.lap('write');
   writeHealthReport({

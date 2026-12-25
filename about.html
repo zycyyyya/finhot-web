@@ -7,6 +7,7 @@
   <link rel="stylesheet" href="styles.css">
   <script src="data-health.js" defer></script>
   <script src="scripts/health-view.js" defer></script>
+  <script src="scripts/data-refresh.js" defer></script>
 </head>
 <body>
 
@@ -198,6 +199,20 @@
       navigator.serviceWorker.register('sw.js').catch(function () {});
     });
   }
+
+  // Service Worker 后台拿到新数据时通知本页，由 data-refresh.js 重新执行数据脚本。
+  //
+  // 必须等 defer 脚本执行完：data-health.js / health-view.js / data-refresh.js 都是
+  // defer，而本段是普通内联脚本，会先于它们执行 —— 直接读 window.FinhotDataRefresh
+  // 只会拿到 undefined，监听被静默跳过，页面永远不会自动更新。
+  window.addEventListener('DOMContentLoaded', function () {
+    if (window.FinhotDataRefresh && window.HealthBoard) {
+      window.FinhotDataRefresh.listen({
+        file: 'data-health.js',
+        onData: function () { window.HealthBoard.render(window.FINHOT_DATA); }
+      });
+    }
+  });
 </script>
 </body>
 </html>

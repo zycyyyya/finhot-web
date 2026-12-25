@@ -23,6 +23,7 @@ const TESTS_DIR = path.join(ROOT, 'tests');
 // 用 path.join(root, 'data', 'macro.json') 这种写法也能命中 'data'。
 const GENERATED_PATTERNS = [
   /data\.js/,
+  /data-home\.js/,
   /data-daily\.js/,
   /data-health\.js/,
   /['"]data['"]/,

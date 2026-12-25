@@ -17,21 +17,26 @@ const path = require('path');
 const root = path.resolve(__dirname, '..');
 const swSource = fs.readFileSync(path.join(root, 'sw.js'), 'utf8');
 const BASE = 'https://zycyyyya.github.io/finhot-web/';
-const CACHE_NAME = 'finhot-shell-v1';
+const CACHE_NAME = 'finhot-shell-v2';
 
 const SHELL_NAMES = [
   'index.html', 'daily.html', 'about.html', 'styles.css',
-  'data.js', 'data-daily.js', 'data-health.js',
-  'scripts/macro-view.js', 'scripts/health-view.js',
+  'data-home.js', 'data-daily.js', 'data-health.js',
+  'scripts/macro-view.js', 'scripts/health-view.js', 'scripts/data-refresh.js',
 ];
+
+const DATA_NAMES = ['data-home.js', 'data-daily.js', 'data-health.js'];
+const NETWORK_FIRST_NAMES = ['data-daily.js', 'data-health.js'];
 
 /** 构造一个最小 SW 运行时，返回事件派发器。 */
 function loadServiceWorker(options = {}) {
   const { fetchImpl, store = new Map() } = options;
   const handlers = {};
-  const state = { skipped: false, claimed: false, fetches: [] };
+  const state = { skipped: false, claimed: false, fetches: [], messages: [] };
 
-  const network = fetchImpl || (async () => new Response('ok', { status: 200 }));
+  // 网络实现必须可热替换：预热阶段要正常，安装之后才换成「永不返回」的慢链路。
+  // 若把慢实现直接传给 loadServiceWorker，安装预热会永久挂住。
+  let network = fetchImpl || (async () => new Response('ok', { status: 200 }));
 
   const caches = {
     async open(name) {
@@ -55,7 +60,12 @@ function loadServiceWorker(options = {}) {
     location: new URL(BASE + 'sw.js'),
     addEventListener(type, fn) { handlers[type] = fn; },
     async skipWaiting() { state.skipped = true; },
-    clients: { async claim() { state.claimed = true; } },
+    clients: {
+      async claim() { state.claimed = true; },
+      async matchAll() {
+        return [{ postMessage(payload) { state.messages.push(payload); } }];
+      },
+    },
   };
 
   const trackedFetch = (input) => {
@@ -84,6 +94,8 @@ function loadServiceWorker(options = {}) {
     state,
     store,
     bucket(name = CACHE_NAME) { return store.get(name); },
+    /** 热替换网络实现：装完之后再换成慢链路，避免预热阶段永久挂住。 */
+    setNetwork(impl) { network = impl; },
     /** 读缓存里的正文。必须 clone：真实 Cache 里的响应不会被「读掉」。 */
     cachedText(name) {
       const hit = this.bucket().get(BASE + name);
@@ -99,17 +111,23 @@ function loadServiceWorker(options = {}) {
       handlers.activate(event);
       await Promise.all(event.waits);
     },
-    /** 派发一次 fetch，返回 { intercepted, response }（后台任务已等待完成）。 */
-    async fetch(request) {
+    /**
+     * 派发一次 fetch，返回 { intercepted, response }。
+     *
+     * 后台任务默认一并等待，但 slowBackground=true 时只等响应本身：
+     * 「网络永不返回」这类用例里后台校验会永久挂住，等它等于让整个测试进程
+     * 因为事件循环清空而提前以 0 退出 —— 表现为「没报错也没输出通过标记」的假通过。
+     */
+    async fetch(request, { waitBackground = true } = {}) {
       const event = makeEvent(request);
       handlers.fetch(event);
-      const background = Promise.all(event.waits);
+      const background = Promise.all(event.waits).then(() => {}, () => {});
       if (!event.responded) {
         await background;
         return { intercepted: false, response: null };
       }
       const response = await event.responded;
-      await background;
+      if (waitBackground) await background;
       return { intercepted: true, response };
     },
   };
@@ -147,12 +165,12 @@ async function main() {
   {
     const sw = loadServiceWorker({
       fetchImpl: async (request) => {
-        if (String(request.url).endsWith('data.js')) return new Response('boom', { status: 404 });
+        if (String(request.url).endsWith('data-home.js')) return new Response('boom', { status: 404 });
         return new Response('ok', { status: 200 });
       },
     });
     await sw.install(); // 不抛错即通过
-    assert.ok(!sw.bucket().has(BASE + 'data.js'), '404 响应不得进缓存');
+    assert.ok(!sw.bucket().has(BASE + 'data-home.js'), '404 响应不得进缓存');
     assert.ok(sw.bucket().has(BASE + 'daily.html'), '其它资源仍应预热成功');
   }
 
@@ -179,8 +197,8 @@ async function main() {
     const sw = loadServiceWorker({});
     await sw.install();
     const cases = [
-      ['POST', { method: 'POST', url: BASE + 'data.js', mode: 'cors' }],
-      ['跨域资源', get('https://example.com/data.js')],
+      ['POST', { method: 'POST', url: BASE + 'data-home.js', mode: 'cors' }],
+      ['跨域资源', get('https://example.com/data-home.js')],
       // 跨域根路径导航是最危险的一条：它会命中「pathname 以 / 结尾」的分支，
       // 若没有同源护栏，就会把我们自己的 index.html 喂给外部站点。
       ['跨域根路径导航', get('https://example.com/', 'navigate')],
@@ -344,6 +362,199 @@ async function main() {
   {
     assert.ok(!/fetch\(\s*request\s*[,)]/.test(swSource), '不得直接 fetch 原始 request');
     assert.ok(!/fetch\(\s*event\.request/.test(swSource), '不得直接 fetch event.request');
+  }
+
+  // === 数据更新通知：后台校验发现内容变了，必须 postMessage 告诉页面 ===
+  // 这是「关机第二天打开还是旧数据」的根因修复：没有它，新内容只静静躺在缓存里，
+  // 页面永远停在打开那一刻的旧内容，只能靠强制刷新。
+  {
+    const { counter, impl } = countingNetwork();
+    const sw = loadServiceWorker({ fetchImpl: impl });
+    await sw.install();
+    assert.strictEqual(sw.state.messages.length, 0, '安装预热不应发通知：页面还没打开');
+
+    await sw.fetch(get(BASE + 'data-home.js'));
+    const notified = sw.state.messages.filter(m => m.type === 'finhot-data-updated');
+    assert.strictEqual(notified.length, 1, '数据文件内容变化必须通知页面');
+    assert.strictEqual(notified[0].url, BASE + 'data-home.js', '通知必须带上变化的文件 URL');
+    assert.ok(counter.n > 0);
+  }
+
+  // === 内容没变就不该通知：否则每次后台校验都会让页面白重渲染一次 ===
+  {
+    const sw = loadServiceWorker({
+      fetchImpl: async () => new Response('same-body', { status: 200 }),
+    });
+    await sw.install();
+    await sw.fetch(get(BASE + 'data-home.js'));
+    assert.strictEqual(sw.state.messages.length, 0, '内容未变化时不得通知页面');
+  }
+
+  // === 非数据文件不得通知：页面外壳变了不需要重渲染数据 ===
+  {
+    const { impl } = countingNetwork();
+    const sw = loadServiceWorker({ fetchImpl: impl });
+    await sw.install();
+    await sw.fetch(get(BASE + 'styles.css'));
+    await sw.fetch(get(BASE + 'index.html', 'navigate'));
+    assert.strictEqual(sw.state.messages.length, 0, '样式与页面外壳变化不得触发数据更新通知');
+  }
+
+  // === 首次访问（缓存里没有旧内容）不得通知：页面拿到的就是这份新数据 ===
+  {
+    const { impl } = countingNetwork();
+    const sw = loadServiceWorker({ fetchImpl: impl });
+    await sw.install();
+    sw.bucket().clear();
+    await sw.fetch(get(BASE + 'data-home.js'));
+    assert.strictEqual(sw.state.messages.length, 0, '无旧内容可比对时不得通知');
+  }
+
+  // === 小数据载荷：缓存够新时必须秒开，不能为了「拿新的」让用户等网络 ===
+  {
+    const { counter, impl } = countingNetwork();
+    const sw = loadServiceWorker({ fetchImpl: impl });
+    await sw.install();
+    // 预热写进去的响应没有 Date 头，等价于「年龄无限大」，必须先补一个新鲜的。
+    sw.bucket().set(
+      BASE + 'data-daily.js',
+      new Response('fresh-cached', { status: 200, headers: { date: new Date().toUTCString() } }),
+    );
+    const before = counter.n;
+    const result = await sw.fetch(get(BASE + 'data-daily.js'));
+    assert.strictEqual(await result.response.text(), 'fresh-cached',
+      '缓存够新时必须立刻返回缓存，不能等网络');
+    assert.strictEqual(counter.n, before + 1, '后台仍应校验一次');
+  }
+
+  // === 小数据载荷：缓存陈旧时先等网络，隔夜打开直接是新的 ===
+  {
+    const sw = loadServiceWorker({
+      fetchImpl: async () => new Response('from-network', { status: 200 }),
+    });
+    await sw.install();
+    sw.bucket().set(
+      BASE + 'data-daily.js',
+      new Response('stale-cached', {
+        status: 200,
+        headers: { date: new Date(Date.now() - 24 * 3600000).toUTCString() },
+      }),
+    );
+    const result = await sw.fetch(get(BASE + 'data-daily.js'));
+    assert.strictEqual(await result.response.text(), 'from-network',
+      '缓存陈旧时必须优先网络，隔夜打开才能直接拿到新数据');
+  }
+
+  // === 缓存拿不到 Date 头时必须当陈旧处理 ===
+  // 判据不能反过来：拿不到时间戳就当新鲜，等于永远喂旧数据，
+  // 正是「关机第二天打开还是昨天内容」的那种故障。
+  {
+    const sw = loadServiceWorker({
+      fetchImpl: async () => new Response('from-network', { status: 200 }),
+    });
+    await sw.install();
+    sw.bucket().set(BASE + 'data-daily.js', new Response('no-date-cached', { status: 200 }));
+    const result = await sw.fetch(get(BASE + 'data-daily.js'));
+    assert.strictEqual(await result.response.text(), 'from-network',
+      '缓存缺 Date 头时必须走网络，不能当新鲜缓存直接返回');
+  }
+
+  // === 小数据载荷：网络赢下时不得再通知页面重渲染（页面已拿到新内容） ===
+  {
+    const sw = loadServiceWorker({
+      fetchImpl: async () => new Response('from-network', { status: 200 }),
+    });
+    await sw.install();
+    sw.bucket().set(
+      BASE + 'data-health.js',
+      new Response('stale-cached', {
+        status: 200,
+        headers: { date: new Date(Date.now() - 24 * 3600000).toUTCString() },
+      }),
+    );
+    await sw.fetch(get(BASE + 'data-health.js'));
+    assert.strictEqual(sw.state.messages.length, 0,
+      '网络已赢下时不得通知：页面手里就是新内容，再通知只会让它白渲染一遍');
+  }
+
+  // === 小数据载荷：网络超时必须回退缓存，绝不能让用户干等 ===
+  // 实测这条链路出现过 6KB 文件等 124s，让用户等网络等于把「打开快」退回去。
+  {
+    const sw = loadServiceWorker({});
+    await sw.install();
+    sw.bucket().set(
+      BASE + 'data-daily.js',
+      new Response('stale-cached', {
+        status: 200,
+        headers: { date: new Date(Date.now() - 24 * 3600000).toUTCString() },
+      }),
+    );
+    // 装完之后才换成永不返回的慢链路：预热阶段就用它会让安装永久挂住。
+    sw.setNetwork(async () => new Promise(() => {}));
+
+    const started = Date.now();
+    const result = await sw.fetch(get(BASE + 'data-daily.js'), { waitBackground: false });
+    const elapsed = Date.now() - started;
+    assert.strictEqual(await result.response.text(), 'stale-cached', '超时必须回退缓存');
+    assert.ok(elapsed < 4000, `超时上限应约 2.5s，实际 ${elapsed}ms`);
+  }
+
+  // === 大载荷（data-home.js）不得走网络优先：73KB 在慢链路上等不起 ===
+  {
+    const sw = loadServiceWorker({});
+    await sw.install();
+    sw.setNetwork(async () => new Promise(() => {}));
+
+    const started = Date.now();
+    const result = await sw.fetch(get(BASE + 'data-home.js'), { waitBackground: false });
+    const elapsed = Date.now() - started;
+    assert.strictEqual(await result.response.text(), 'ok', '大载荷必须立刻返回缓存');
+    assert.ok(elapsed < 1000, `大载荷必须秒开，实际 ${elapsed}ms`);
+  }
+
+  // === 通知失败不得连累后台校验：clients 不可用时仍要正常写回缓存 ===
+  {
+    const { impl } = countingNetwork();
+    const sw = loadServiceWorker({ fetchImpl: impl });
+    await sw.install();
+    // 把 clients.matchAll 换成会抛错的实现。
+    const handlers = {};
+    const brokenSelf = {
+      location: new URL(BASE + 'sw.js'),
+      addEventListener(type, fn) { handlers[type] = fn; },
+      async skipWaiting() {},
+      clients: {
+        async claim() {},
+        async matchAll() { throw new Error('clients unavailable'); },
+      },
+    };
+    const store = sw.store;
+    // eslint-disable-next-line no-new-func
+    new Function('self', 'caches', 'fetch', 'Request', 'Response', 'URL', 'console',
+      swSource)(brokenSelf, {
+        async open(name) {
+          if (!store.has(name)) store.set(name, new Map());
+          const bucket = store.get(name);
+          return {
+            async put(key, response) { bucket.set(key, response); },
+            async match(key) { const hit = bucket.get(key); return hit ? hit.clone() : undefined; },
+          };
+        },
+        async keys() { return [...store.keys()]; },
+        async delete(name) { return store.delete(name); },
+      }, impl, Request, Response, URL, console);
+
+    const waits = [];
+    const event = {
+      request: get(BASE + 'data-home.js'),
+      waitUntil(p) { waits.push(p); },
+      respondWith(p) { event.responded = p; },
+      responded: null,
+    };
+    handlers.fetch(event);
+    await event.responded;
+    await Promise.all(waits); // 不抛错即通过
+    assert.ok(store.get(CACHE_NAME).has(BASE + 'data-home.js'), '通知失败时仍必须写回缓存');
   }
 
   console.log('service worker tests passed');

@@ -123,40 +123,156 @@ assert.ok(styles.includes('.daily-takeaway-text'), 'takeaway needs its own typog
 // 实测国内访问 GitHub Pages 首字节 1–6s，每切一次板块都要为用不上的字段再等一遍。
 // 拆成两个小文件后：日报 gzip 约 7KB、关于页约 1KB。
 const aboutHtml = fs.readFileSync(path.join(root, 'about.html'), 'utf8');
+const healthViewScript = fs.readFileSync(path.join(root, 'scripts', 'health-view.js'), 'utf8');
 const enrichWorkflow = fs.readFileSync(path.join(root, '.github', 'workflows', 'enrich.yml'), 'utf8');
 const updateWorkflow = fs.readFileSync(path.join(root, '.github', 'workflows', 'update.yml'), 'utf8');
 
-// 首页仍然用全量数据，行为不变。
-assert.ok(indexHtml.includes('<script src="data.js"></script>'), '首页必须继续引用全量 data.js');
+// 首页必须改用专用精简载荷：全量 data.js 里的 aiAnalysis / sourceHealth /
+// keywordIndex 以及条目上的采集留档字段首页一个字节都用不到，
+// 而这条链路实测 6KB 文件能等 124s —— 多传的就是多等的。
+assert.ok(indexHtml.includes('<script src="data-home.js"></script>'), '首页必须引用 data-home.js');
+assert.ok(!indexHtml.includes('src="data.js"'), '首页不得再引用全量 data.js');
 // 日报与关于页必须改用各自的精简载荷，否则拆分等于没做。
 assert.ok(dailyHtml.includes('<script src="data-daily.js"></script>'), '日报必须引用 data-daily.js');
 assert.ok(!dailyHtml.includes('src="data.js"'), '日报不得再引用全量 data.js');
 assert.ok(aboutHtml.includes('src="data-health.js"'), '关于页必须引用 data-health.js');
 assert.ok(!aboutHtml.includes('src="data.js"'), '关于页不得再引用全量 data.js');
 
-// fetch.js 必须真的写出这两个文件，且日报条目按 evidenceItemIds 过滤、只带四个字段。
+// fetch.js 必须真的写出这三个文件。
+assert.ok(fetchScript.includes('data-home.js'), 'fetch.js 必须写出 data-home.js');
 assert.ok(fetchScript.includes('data-daily.js'), 'fetch.js 必须写出 data-daily.js');
 assert.ok(fetchScript.includes('data-health.js'), 'fetch.js 必须写出 data-health.js');
 assert.ok(fetchScript.includes('function slimDailyItems'), '日报条目必须走 slimDailyItems 过滤');
+assert.ok(fetchScript.includes('function slimHomeItems'), '首页条目必须走 slimHomeItems 过滤');
 assert.ok(fetchScript.includes("key === 'evidenceItemIds'"), '必须按 evidenceItemIds 收集被引用的条目');
 assert.ok(fetchScript.includes('const DAILY_FILE'), '必须声明 DAILY_FILE');
 assert.ok(fetchScript.includes('const HEALTH_FILE'), '必须声明 HEALTH_FILE');
+assert.ok(fetchScript.includes('const HOME_FILE'), '必须声明 HOME_FILE');
+
+// === 首页字段白名单必须与 index.html 的实际读取点严格一致 ===
+// 白名单少一个字段 = 首页渲染出空白；多一个字段 = 白传的字节。
+// 这条断言从 index.html 反向扫 item.xxx，两边任何一侧改动都会在这里暴露。
+{
+  const used = new Set();
+  for (const match of indexHtml.matchAll(/\bitem\.([a-zA-Z_][a-zA-Z0-9_]*)/g)) used.add(match[1]);
+  const homeFields = new Set();
+  const block = fetchScript.slice(
+    fetchScript.indexOf('const HOME_ITEM_FIELDS'),
+    fetchScript.indexOf('function slimHomeItems'),
+  );
+  for (const match of block.matchAll(/'([a-zA-Z_][a-zA-Z0-9_]*)'/g)) homeFields.add(match[1]);
+
+  assert.ok(used.size > 0, '应从 index.html 扫到 item 字段');
+  assert.ok(homeFields.size > 0, '应从 HOME_ITEM_FIELDS 扫到字段');
+  [...used].forEach(field => {
+    assert.ok(homeFields.has(field), `首页读取了 item.${field}，但 HOME_ITEM_FIELDS 未包含它`);
+  });
+  [...homeFields].forEach(field => {
+    assert.ok(used.has(field), `HOME_ITEM_FIELDS 带了 ${field}，但首页并不读取它`);
+  });
+}
+
+// 首页精简载荷必须自带三个导航常量：首页已不再加载全量 data.js，
+// 少了任何一个，index.html 的导航栏会直接退回内置默认值或整页报「数据加载失败」。
+// 必须对 homeLines 块切片断言：全文件 includes 会同时命中 data.js 的同名写入，
+// 把首页载荷里那一行删掉也照样通过 —— 这种断言等于没写。
+// 断言串里含 ${...}，必须用单引号普通字符串 —— 用模板字面量会被当成插值解析。
+{
+  const homeStart = fetchScript.indexOf('const homeLines = [');
+  const homeEnd = fetchScript.indexOf('];', homeStart);
+  assert.ok(homeStart > -1 && homeEnd > homeStart, '必须能定位到 homeLines 块');
+  const homeBlock = fetchScript.slice(homeStart, homeEnd);
+  assert.ok(homeBlock.includes('window.CATEGORIES = ${JSON.stringify(navCategories'),
+    '首页载荷必须写出 window.CATEGORIES');
+  assert.ok(homeBlock.includes('window.CONTENT_FILTERS = ${JSON.stringify(navContentFilters'),
+    '首页载荷必须写出 window.CONTENT_FILTERS');
+  assert.ok(homeBlock.includes('window.CATEGORY_CONFIG = ${JSON.stringify(navCategoryConfig'),
+    '首页载荷必须写出 window.CATEGORY_CONFIG');
+  // 首页载荷必须带 date / generatedAt / macro：缺 date 顶部时间会退回「今日」，
+  // 缺 generatedAt 数据截至时间会空掉，缺 macro 宏观看板会整个不渲染。
+  assert.ok(homeBlock.includes('date: output.date'), '首页载荷必须带 date');
+  assert.ok(homeBlock.includes('generatedAt: output.generatedAt'), '首页载荷必须带 generatedAt');
+  assert.ok(homeBlock.includes('macro: output.macro'), '首页载荷必须带 macro');
+  assert.ok(homeBlock.includes('items: slimHomeItems(output)'), '首页载荷的条目必须走 slimHomeItems');
+}
+
 // 只带渲染「原文依据」链接要用的四个字段，多带一个字段都是白传的字节。
-const slimFields = fetchScript.slice(
-  fetchScript.indexOf('function slimDailyItems'),
-  fetchScript.indexOf('// === Main ==='),
-);
+// 只截到函数自身的右花括号为止：再往后是 HOME_ITEM_FIELDS 的注释，
+// 那段注释里按设计列出了 scoreBreakdown 等字段名，截进来会误判成「精简条目带了它」。
+const dailyStart = fetchScript.indexOf('function slimDailyItems');
+const slimFields = fetchScript.slice(dailyStart, fetchScript.indexOf('\n}', dailyStart) + 2);
 ['id: item.id', 'title: item.title', 'sourceName: item.sourceName', 'sourceUrl: item.sourceUrl']
   .forEach(fragment => assert.ok(slimFields.includes(fragment), `精简条目缺少字段: ${fragment}`));
 assert.ok(!slimFields.includes('scoreBreakdown'), '精简条目不得带上评分明细');
 assert.ok(!slimFields.includes('scenarioScores'), '精简条目不得带上场景分');
 
-// 两个 workflow 都必须把新文件提交上去，否则线上页面会 404。
+// 三个 workflow 都必须把新文件提交上去，否则线上页面会 404。
 [enrichWorkflow, updateWorkflow].forEach((workflow, i) => {
   const name = i === 0 ? 'enrich.yml' : 'update.yml';
+  assert.ok(workflow.includes('data-home.js'), `${name} 必须提交 data-home.js`);
   assert.ok(workflow.includes('data-daily.js'), `${name} 必须提交 data-daily.js`);
   assert.ok(workflow.includes('data-health.js'), `${name} 必须提交 data-health.js`);
 });
+// data.js 仍必须提交：fetch.js 的 loadExisting() 要从它读回 items 与 aiAnalysis
+// 做增量去重和 cached 复用，裁剪或漏提交会直接破坏采集链路。
+[enrichWorkflow, updateWorkflow].forEach((workflow, i) => {
+  const name = i === 0 ? 'enrich.yml' : 'update.yml';
+  assert.ok(/data\.js/.test(workflow), `${name} 必须继续提交全量 data.js`);
+});
+
+// === 数据热更新：三个页面都必须监听 SW 通知并重渲染 ===
+// 缺了这一环，stale-while-revalidate 的新内容只会静静躺在缓存里，
+// 页面永远停在打开那一刻的旧数据 —— 正是「关机第二天打开还是昨天的内容、
+// 只能强制刷新」的根因。
+assert.ok(indexHtml.includes('scripts/data-refresh.js'), '首页必须引入 data-refresh.js');
+assert.ok(dailyHtml.includes('scripts/data-refresh.js'), '日报必须引入 data-refresh.js');
+assert.ok(aboutHtml.includes('scripts/data-refresh.js'), '关于页必须引入 data-refresh.js');
+
+assert.ok(indexHtml.includes("FinhotDataRefresh.listen({ file: 'data-home.js', onData: applyData })"),
+  '首页必须监听 data-home.js 的更新并重渲染');
+assert.ok(dailyHtml.includes("FinhotDataRefresh.listen({ file: 'data-daily.js', onData: applyData })"),
+  '日报必须监听 data-daily.js 的更新并重渲染');
+assert.ok(aboutHtml.includes("file: 'data-health.js'"), '关于页必须监听 data-health.js 的更新');
+assert.ok(aboutHtml.includes('window.HealthBoard.render(window.FINHOT_DATA)'),
+  '关于页重渲染必须走 HealthBoard.render');
+// 关于页的数据与渲染脚本都是 defer，而监听注册写在普通内联脚本里：
+// 不等 DOMContentLoaded 就直接读 window.FinhotDataRefresh 只会拿到 undefined，
+// 监听被静默跳过 —— 页面看起来一切正常，只是永远不会自动更新。
+assert.ok(aboutHtml.includes("window.addEventListener('DOMContentLoaded'"),
+  '关于页的监听注册必须等 defer 脚本执行完（DOMContentLoaded）');
+
+// 三个页面的渲染入口都必须是可重入的函数，不能是只跑一次的 IIFE：
+// 数据脚本重新执行后要能再渲染一遍。
+assert.ok(indexHtml.includes('function applyData()'), '首页必须有可重入的 applyData');
+assert.ok(dailyHtml.includes('function applyData()'), '日报必须有可重入的 applyData');
+assert.ok(healthViewScript.includes('window.HealthBoard = { render }'),
+  'health-view.js 必须暴露可重入的 render');
+
+// 重渲染必须重建条目索引：日报的「原文依据」按 id 查条目，
+// 沿用旧索引会让新数据的证据链接全部解析失败。
+assert.ok(dailyHtml.includes('function rebuildItemIndex()'), '日报重渲染必须重建 id → 条目索引');
+assert.ok(dailyHtml.includes('rebuildItemIndex();'), 'applyData 必须调用 rebuildItemIndex');
+// 重渲染必须清空容器，否则新旧两份内容会叠在一起。
+assert.ok(dailyHtml.includes('container.innerHTML = totalHtml;'),
+  '日报重渲染必须整体替换容器内容，不能只在内有内容时写入');
+
+// 首页重渲染要保留已展开的分页，否则用户往下读时内容会被挤回第一页。
+assert.ok(indexHtml.includes('var pagesLoaded = currentPage;'), '首页重渲染必须记住已展开的分页数');
+assert.ok(indexHtml.includes('for (var p = 1; p < pagesLoaded; p++) renderFeed(true);'),
+  '首页重渲染必须把已展开的分页补回来');
+
+// === 数据截至时间必须常驻显示 ===
+// 缓存可能先给旧内容，没有时间戳用户无从判断眼前数据是新的还是隔夜的。
+assert.ok(indexHtml.includes('id="dataStamp"'), '首页必须有数据截至时间容器');
+assert.ok(indexHtml.includes('function renderDataStamp()'), '首页必须实现 renderDataStamp');
+assert.ok(indexHtml.includes('renderDataStamp();'), 'applyData 必须调用 renderDataStamp');
+assert.ok(dailyHtml.includes('id="reportStamp"'), '日报必须有数据截至时间容器');
+assert.ok(dailyHtml.includes('function renderStamp()'), '日报必须实现 renderStamp');
+assert.ok(dailyHtml.includes('renderStamp();'), 'applyData 必须调用 renderStamp');
+assert.ok(styles.includes('.report-stamp'), '日报数据时间需要样式');
+// 时间必须按北京时间展示，与站点整体口径一致。
+assert.ok(dailyHtml.includes("timeZone: 'Asia/Shanghai'"), '日报数据时间必须固定北京时间');
+assert.ok(indexHtml.includes('beijingParts(data.generatedAt)'), '首页数据时间必须走北京时间换算');
 
 // === cached 复用：证据为空时不得渲染「未绑定原文依据」===
 // 复用上一轮正文时证据 id 已随条目轮换失效，后端会清空数组；此时再渲染那行字

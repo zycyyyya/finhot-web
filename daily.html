@@ -24,6 +24,7 @@
       <h1 class="report-title">金融保险日报</h1>
       <p class="report-date" id="reportDate"></p>
       <p class="report-lead" id="reportLead"></p>
+      <p class="report-stamp" id="reportStamp"></p>
     </div>
     <div class="divider"></div>
     <div id="takeawayArea"></div>
@@ -34,9 +35,11 @@
 </div>
 
 <script src="data-daily.js"></script>
+<script src="scripts/data-refresh.js"></script>
 <script>
 (function() {
-  const data = window.FINHOT_DATA;
+  var data = window.FINHOT_DATA;
+  var itemById = {};
 
   // XSS protection
   function escapeHtml(str) {
@@ -59,10 +62,12 @@
     }
   }
 
-  var itemById = {};
-  (data && Array.isArray(data.items) ? data.items : []).forEach(function(item) {
-    if (item && item.id) itemById[item.id] = item;
-  });
+  function rebuildItemIndex() {
+    itemById = {};
+    (data && Array.isArray(data.items) ? data.items : []).forEach(function(item) {
+      if (item && item.id) itemById[item.id] = item;
+    });
+  }
 
   function renderEvidence(ids) {
     var hasIds = Array.isArray(ids) && ids.length > 0;
@@ -81,23 +86,34 @@
     return '<div class="evidence-empty">未绑定原文依据</div>';
   }
 
-  if (!data || !data.aiAnalysis) {
-    document.getElementById('reportDate').textContent = '数据加载失败';
-    document.getElementById('reportLead').textContent = '日报数据不可用，请稍后刷新页面。';
-    return;
+  // 数据截至时间常驻显示：缓存可能先给旧内容，没有时间戳用户无从判断新旧。
+  function renderStamp() {
+    var stamp = document.getElementById('reportStamp');
+    if (!stamp) return;
+    var value = data && data.generatedAt ? new Date(data.generatedAt) : null;
+    stamp.textContent = value && !Number.isNaN(value.getTime())
+      ? '数据截至 ' + new Intl.DateTimeFormat('zh-CN', {
+          timeZone: 'Asia/Shanghai',
+          month: '2-digit',
+          day: '2-digit',
+          hour: '2-digit',
+          minute: '2-digit',
+          hour12: false,
+        }).format(value)
+      : '';
   }
 
-  var reportDate = new Date(data.date);
-  document.getElementById('reportDate').textContent = Number.isNaN(reportDate.getTime())
-    ? (data.date || '日期未知')
-    : reportDate.toLocaleDateString('zh-CN', { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' });
-
-  document.getElementById('reportLead').textContent = data.lead || '';
+  function showLoadFailure() {
+    document.getElementById('reportDate').textContent = '数据加载失败';
+    document.getElementById('reportLead').textContent = '日报数据不可用，请稍后刷新页面。';
+    var stamp = document.getElementById('reportStamp');
+    if (stamp) stamp.textContent = '';
+  }
 
   // === 今日主线（每日一条，串联当日多条资讯）===
   // 只有拿到 LLM 写出且带原文支撑的正文才渲染：这块最像「分析」，
   // 也最容易被套话糊弄，宁可空着也不放拼接文案。
-  (function renderTakeaway(analysis) {
+  function renderTakeaway(analysis) {
     var area = document.getElementById('takeawayArea');
     if (!area) return;
     var takeaway = analysis && analysis.dailyTakeaway;
@@ -112,10 +128,10 @@
     html += renderEvidence(takeaway.evidenceItemIds);
     html += '</div>';
     area.innerHTML = html;
-  })(data.aiAnalysis);
+  }
 
   // === Daily Summary (3-line takeaways) ===
-  (function renderSummary(analysis) {
+  function renderSummary(analysis) {
     var highlights = (analysis.dailySummary && analysis.dailySummary.highlights) ? analysis.dailySummary.highlights : [];
     if (highlights.length === 0) {
       document.getElementById('dailySummaryArea').innerHTML = '';
@@ -129,10 +145,10 @@
     });
     html += '</div>';
     document.getElementById('dailySummaryArea').innerHTML = html;
-  })(data.aiAnalysis);
+  }
 
   // === AI Analysis Sections ===
-  (function renderAIAnalysis(analysis) {
+  function renderAIAnalysis(analysis) {
     if (!analysis) return;
 
     var sections = [
@@ -195,7 +211,7 @@
       if (!secData) return;
 
       var html = '';
-      
+
       if (sec.type === 'eventChain') {
         var chains = secData.chains || [];
         if (chains.length === 0) return;
@@ -342,10 +358,44 @@
       }
     });
 
-    if (totalHtml) {
-      container.innerHTML = totalHtml;
+    // 重渲染时必须先清空：上一版内容可能来自缓存，不清会叠出两份。
+    container.innerHTML = totalHtml;
+  }
+
+  /**
+   * 读取全局数据并整页重渲染。
+   *
+   * 必须能重入：Service Worker 后台校验发现日报数据变了会通知本页，
+   * 页面重新执行数据脚本后要拿新数据再渲染一遍。
+   */
+  function applyData() {
+    data = window.FINHOT_DATA;
+    rebuildItemIndex();
+
+    if (!data || !data.aiAnalysis) {
+      showLoadFailure();
+      return;
     }
-  })(data.aiAnalysis);
+
+    var reportDate = new Date(data.date);
+    document.getElementById('reportDate').textContent = Number.isNaN(reportDate.getTime())
+      ? (data.date || '日期未知')
+      : reportDate.toLocaleDateString('zh-CN', { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' });
+
+    document.getElementById('reportLead').textContent = data.lead || '';
+    renderStamp();
+
+    renderTakeaway(data.aiAnalysis);
+    renderSummary(data.aiAnalysis);
+    renderAIAnalysis(data.aiAnalysis);
+  }
+
+  applyData();
+
+  // Service Worker 后台拿到新数据时通知本页，由 data-refresh.js 重新执行数据脚本。
+  if (window.FinhotDataRefresh) {
+    window.FinhotDataRefresh.listen({ file: 'data-daily.js', onData: applyData });
+  }
 })();
 </script>
 

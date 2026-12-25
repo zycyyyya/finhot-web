@@ -1,71 +1,67 @@
 // finhot auto-generated slim payload - do not edit by hand
-// Generated: 2026-12-25T11:31:33.325Z
+// Generated: 2026-12-25T15:50:02.251Z
 window.FINHOT_DATA = {
   "date": "2026-12-25",
-  "generatedAt": "2026-12-25T11:31:33.325Z",
-  "lead": "今日新增 169 条，共 150 条精选资讯",
+  "generatedAt": "2026-12-25T15:50:02.251Z",
+  "lead": "今日新增 133 条，共 150 条精选资讯",
   "aiAnalysis": {
     "schemaVersion": "2.0",
     "generatedBy": "cached",
     "dailyTakeaway": {
       "text": "保险代理人资质分级考试将于2027年1月1日落地，销售分红险需至少160学时培训并通过两次测试，行业准入门槛抬升。同日，互联网保险纠纷裁判规则引发关注，七旬老人贷款购买880万保险案例再揭销售适当性难题。另一边，大行非银存款单月流失约1.1万亿元，中小行年末降息揽存，而财政部明确2027年财政政策更加积极有效、扩大支出规模，资金面与监管环境同步收紧，金融机构",
       "evidenceItemIds": [
-        "news_03e0098803b6",
-        "news_7cd90091a7b9"
+        "news_03e0098803b6"
       ]
     },
     "eventClusters": [
       {
         "eventId": "event_296acd2143ce",
-        "title": "全球市场份额第二，营收三年暴增近百倍！硅光芯片龙头登陆A股首日暴涨",
-        "mainItemId": "news_07da435a09e0",
-        "relatedItemIds": [
-          "news_16e75a21b561",
-          "news_8fc77f7dcd6a"
-        ],
+        "title": "全球流动性酝酿拐点、盈利增速下台阶、AI从硬件走向应用……十大券商一文展望2027年A股",
+        "mainItemId": "news_a3dd26995c91",
+        "relatedItemIds": [],
         "evidenceItemIds": [
-          "news_16e75a21b561",
-          "news_07da435a09e0",
-          "news_8fc77f7dcd6a"
+          "news_a3dd26995c91"
         ],
-        "historicalEvidenceCount": 47,
+        "historicalEvidenceCount": 49,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-25T11:31:33.325Z",
+        "lastSeenAt": "2026-12-25T15:50:02.251Z",
         "status": "developing",
         "summary": "主力资金净流出而ETF持续吸筹，A股资金分化显现。",
         "latestProgress": "25日三大指数低开震荡下跌，科创50走低，AI硬件承压，大金融、稀土逆势拉升。"
       },
       {
-        "eventId": "event_cef048a890cf",
-        "title": "东京核心通胀升至3.1%创一年半新高，日本央行加息预期升温",
-        "mainItemId": "news_b49f6731fb6f",
+        "eventId": "event_fa55237d987e",
+        "title": "财联社12月25日晚间新闻精选",
+        "mainItemId": "news_3b82954085e9",
         "relatedItemIds": [],
         "evidenceItemIds": [
-          "news_b49f6731fb6f"
+          "news_3b82954085e9"
         ],
-        "historicalEvidenceCount": 14,
-        "firstSeenAt": "2026-12-17T15:11:59.946Z",
-        "lastSeenAt": "2026-12-25T11:31:33.325Z",
+        "historicalEvidenceCount": 4,
+        "firstSeenAt": "2026-12-23T05:54:34.610Z",
+        "lastSeenAt": "2026-12-25T15:50:02.251Z",
         "status": "developing",
-        "summary": "东京核心通胀升至3.1%创一年半新高，日本央行加息预期升温。",
-        "latestProgress": "植田和男称AI是决定加息时机和步伐的关键因素。"
+        "summary": "财联社12月25日午间发布新闻精选汇总",
+        "latestProgress": "该精选为当日午间汇总，暂无后续更新"
       },
       {
         "eventId": "event_5dfc6f5d2bdd",
-        "title": "央行：要继续实施适度宽松的货币政策，加强宏观政策统筹协调，提高政策效能",
-        "mainItemId": "news_0d1baae0a6e1",
+        "title": "央行例会催生降准预期，紧盯债市非理性交易、完善资本市场稳市机制首现",
+        "mainItemId": "news_f72e55d56cd6",
         "relatedItemIds": [
+          "news_0d1baae0a6e1",
           "news_744d59d87a7f",
-          "news_eed082427ab2"
+          "news_b323d5416117"
         ],
         "evidenceItemIds": [
           "news_0d1baae0a6e1",
           "news_744d59d87a7f",
-          "news_eed082427ab2"
+          "news_f72e55d56cd6",
+          "news_b323d5416117"
         ],
-        "historicalEvidenceCount": 47,
+        "historicalEvidenceCount": 46,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-25T11:31:33.325Z",
+        "lastSeenAt": "2026-12-25T15:50:02.251Z",
         "status": "developing",
         "summary": "加拿大央行称通胀前景改善，塞尔维亚央行前行长获总理提名",
         "latestProgress": "加拿大央行不再预计2026年通胀继续上升"
@@ -80,7 +76,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 7,
         "firstSeenAt": "2026-12-24T11:28:57.703Z",
-        "lastSeenAt": "2026-12-25T11:31:33.325Z",
+        "lastSeenAt": "2026-12-25T15:50:02.251Z",
         "status": "developing",
         "summary": "",
         "latestProgress": ""
@@ -102,24 +98,9 @@ window.FINHOT_DATA = {
           "news_b3f1f01df7ac",
           "news_59529e3954ea"
         ],
-        "historicalEvidenceCount": 0,
-        "firstSeenAt": "2026-12-25T11:31:33.325Z",
-        "lastSeenAt": "2026-12-25T11:31:33.325Z",
-        "status": "developing",
-        "summary": "",
-        "latestProgress": ""
-      },
-      {
-        "eventId": "event_2701741b36ba",
-        "title": "前美联储高级经济学家胡捷：如何判断2027年美联储真实的利率路径？",
-        "mainItemId": "news_c0df335dd94e",
-        "relatedItemIds": [],
-        "evidenceItemIds": [
-          "news_c0df335dd94e"
-        ],
         "historicalEvidenceCount": 1,
         "firstSeenAt": "2026-12-25T11:31:33.325Z",
-        "lastSeenAt": "2026-12-25T11:31:33.325Z",
+        "lastSeenAt": "2026-12-25T15:50:02.251Z",
         "status": "developing",
         "summary": "",
         "latestProgress": ""
@@ -134,43 +115,81 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 1,
         "firstSeenAt": "2026-12-25T11:31:33.325Z",
-        "lastSeenAt": "2026-12-25T11:31:33.325Z",
+        "lastSeenAt": "2026-12-25T15:50:02.251Z",
         "status": "developing",
         "summary": "",
         "latestProgress": ""
       },
       {
-        "eventId": "event_1d5c24b66d13",
-        "title": "AI融资疑虑升温？软银搁置数据中心子公司SB Energy上市计划",
-        "mainItemId": "news_a793eee381be",
+        "eventId": "event_67d74575abbc",
+        "title": "商务部新闻发言人就美拟签署《2026年出口管制现代化法案》答记者问",
+        "mainItemId": "news_a13ce0d8ed71",
         "relatedItemIds": [
-          "news_4e93618a9484"
+          "news_6b6c7a9fa18f"
         ],
         "evidenceItemIds": [
-          "news_a793eee381be",
-          "news_4e93618a9484"
+          "news_a13ce0d8ed71",
+          "news_6b6c7a9fa18f"
         ],
         "historicalEvidenceCount": 0,
-        "firstSeenAt": "2026-12-25T11:31:33.325Z",
-        "lastSeenAt": "2026-12-25T11:31:33.325Z",
+        "firstSeenAt": "2026-12-25T15:50:02.251Z",
+        "lastSeenAt": "2026-12-25T15:50:02.251Z",
         "status": "developing",
         "summary": "",
         "latestProgress": ""
       },
       {
-        "eventId": "event_61a2e38e70ac",
-        "title": "中国证监会严肃查处中昊芯英、天普股份及相关主体重大违法案件",
-        "mainItemId": "news_a980443bbd52",
+        "eventId": "event_686138d3f8c6",
+        "title": "中国证监会就《加强资信评级机构从事证券评级业务备案管理的规定（征求意见稿）》公开征求意见",
+        "mainItemId": "news_ec2609d9fcb4",
+        "relatedItemIds": [
+          "news_a7bfa0deb410",
+          "news_200a213f4fef"
+        ],
+        "evidenceItemIds": [
+          "news_ec2609d9fcb4",
+          "news_a7bfa0deb410",
+          "news_200a213f4fef"
+        ],
+        "historicalEvidenceCount": 0,
+        "firstSeenAt": "2026-12-25T15:50:02.251Z",
+        "lastSeenAt": "2026-12-25T15:50:02.251Z",
+        "status": "developing",
+        "summary": "",
+        "latestProgress": ""
+      },
+      {
+        "eventId": "event_9037233ff3af",
+        "title": "天融信(002212.SZ)：公司暂未形成后量子密码相关产品收入",
+        "mainItemId": "news_c16b3faa99e9",
+        "relatedItemIds": [
+          "news_fc07e9cd8e86"
+        ],
+        "evidenceItemIds": [
+          "news_c16b3faa99e9",
+          "news_fc07e9cd8e86"
+        ],
+        "historicalEvidenceCount": 0,
+        "firstSeenAt": "2026-12-25T15:50:02.251Z",
+        "lastSeenAt": "2026-12-25T15:50:02.251Z",
+        "status": "developing",
+        "summary": "",
+        "latestProgress": ""
+      },
+      {
+        "eventId": "event_4e061a319a43",
+        "title": "七旬老人贷款买880万保险无力续保,家属称业务员曾借给老人114万当本金,这合规吗?巨额亏损能要回吗?",
+        "mainItemId": "news_076d8682671a",
         "relatedItemIds": [],
         "evidenceItemIds": [
-          "news_a980443bbd52"
+          "news_076d8682671a"
         ],
-        "historicalEvidenceCount": 2,
-        "firstSeenAt": "2026-12-18T15:07:22.079Z",
-        "lastSeenAt": "2026-12-21T11:49:03.454Z",
+        "historicalEvidenceCount": 1,
+        "firstSeenAt": "2026-12-25T15:50:02.251Z",
+        "lastSeenAt": "2026-12-25T15:50:02.251Z",
         "status": "developing",
-        "summary": "证监会严肃查处中昊芯英、天普股份及相关主体重大违法案件",
-        "latestProgress": "证监会通报查处中昊芯英、天普股份等重大违法案件"
+        "summary": "",
+        "latestProgress": ""
       }
     ],
     "dailySummary": {
@@ -187,9 +206,7 @@ window.FINHOT_DATA = {
         },
         {
           "text": "大行非银存款单月流失约1.1万亿，中小行年末降息、大额存单上新揽存",
-          "evidenceItemIds": [
-            "news_7cd90091a7b9"
-          ]
+          "evidenceItemIds": []
         },
         {
           "text": "财政部定调2027年财政政策更加积极有效，扩大支出规模并深化税制改革",
@@ -215,9 +232,7 @@ window.FINHOT_DATA = {
         {
           "title": "存款流失与银行揽存链",
           "causalLink": "存款非银化趋势推动中小行通过降息和大额存单产品争夺存款",
-          "evidenceItemIds": [
-            "news_7cd90091a7b9"
-          ],
+          "evidenceItemIds": [],
           "nodes": [
             "大行非银存款单月流失约1.1万亿",
             "中小行年末降息揽存",
@@ -280,9 +295,7 @@ window.FINHOT_DATA = {
               "title": "存款争夺战正酣，大行非银存款单月流失约1.1万亿",
               "impact": "存款非银化趋势下中小行竞争加剧，息差压力增大",
               "suggestion": "关注中小行大额存单利率动态及存款成本变化",
-              "evidenceItemIds": [
-                "news_7cd90091a7b9"
-              ]
+              "evidenceItemIds": []
             },
             {
               "title": "2600亿到账！工商银行、农业银行成功定向增发",
@@ -326,9 +339,7 @@ window.FINHOT_DATA = {
         {
           "topic": "财政与存款利率环境",
           "evidence": "2027年财政政策更加积极有效，LPR维持不变（1年期3.00%、5年期3.50%），中小行年末降息揽存",
-          "evidenceItemIds": [
-            "news_7cd90091a7b9"
-          ],
+          "evidenceItemIds": [],
           "direction": "平稳"
         }
       ]
@@ -394,23 +405,66 @@ window.FINHOT_DATA = {
         {
           "topic": "日本核心通胀升温推升央行加息预期",
           "content": "东京12月核心通胀升至3.1%创一年半新高，能源和电价上涨推动日本央行加息预期升温。",
-          "evidenceItemIds": [
-            "news_b49f6731fb6f"
-          ]
+          "evidenceItemIds": []
         },
         {
           "topic": "AI基础设施面临审批与出口管制约束",
           "content": "纽约州将大型数据中心审批暂停延至2027年底并降低适用门槛；特朗普拟签署出口管制；AI芯片格局面临调整。",
-          "evidenceItemIds": [
-            "news_2166c7105dcd",
-            "news_65cdbd9640c8"
-          ]
+          "evidenceItemIds": []
         }
       ]
     },
     "sourceGeneratedBy": "llm"
   },
   "items": [
+    {
+      "id": "news_f72e55d56cd6",
+      "title": "央行例会催生降准预期，紧盯债市非理性交易、完善资本市场稳市机制首现",
+      "sourceName": "第一财经",
+      "sourceUrl": "https://www.yicai.com/news/103507887.html"
+    },
+    {
+      "id": "news_3b82954085e9",
+      "title": "财联社12月25日晚间新闻精选",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2573321"
+    },
+    {
+      "id": "news_a3dd26995c91",
+      "title": "全球流动性酝酿拐点、盈利增速下台阶、AI从硬件走向应用……十大券商一文展望2027年A股",
+      "sourceName": "华尔街见闻",
+      "sourceUrl": "https://wallstreetcn.com/articles/3788913"
+    },
+    {
+      "id": "news_076d8682671a",
+      "title": "七旬老人贷款买880万保险无力续保,家属称业务员曾借给老人114万当本金,这合规吗?巨额亏损能要回吗?",
+      "sourceName": "知乎",
+      "sourceUrl": "https://www.zhihu.com/question/2119723078523556267/answer/2119897080831525601"
+    },
+    {
+      "id": "news_b323d5416117",
+      "title": "央行：完善资本市场稳市机制 提供充足流动性保障",
+      "sourceName": "财新网",
+      "sourceUrl": "https://finance.caixin.com/2026-12-25/102519107.html"
+    },
+    {
+      "id": "news_6b6c7a9fa18f",
+      "title": "商务部就美拟签署《2026年出口管制现代化法案》答记者问",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2573242"
+    },
+    {
+      "id": "news_a13ce0d8ed71",
+      "title": "商务部新闻发言人就美拟签署《2026年出口管制现代化法案》答记者问",
+      "sourceName": "华尔街见闻",
+      "sourceUrl": "https://wallstreetcn.com/articles/3788930"
+    },
+    {
+      "id": "news_a7bfa0deb410",
+      "title": "11类情形将注销！证监会强化评级监管，建立证券评级机构退出机制",
+      "sourceName": "第一财经",
+      "sourceUrl": "https://www.yicai.com/news/103507620.html"
+    },
     {
       "id": "news_5697d43b8d9d",
       "title": "中国证监会就资本市场改革发展稳定相关工作与中国人民银行、国务院国资委、金融监管总局等交流",
@@ -424,10 +478,22 @@ window.FINHOT_DATA = {
       "sourceUrl": "https://www.cls.cn/detail/2573220"
     },
     {
+      "id": "news_200a213f4fef",
+      "title": "评级机构将迎监管新规！证监会：虚高评级可注销备案",
+      "sourceName": "华尔街见闻",
+      "sourceUrl": "https://wallstreetcn.com/articles/3788922"
+    },
+    {
       "id": "news_59b52e7fef51",
       "title": "财联社12月25日电，纳斯达克ETF华夏(513300)将于2026年12月28日开市起至当日10:30停牌。",
       "sourceName": "财联社",
       "sourceUrl": "https://www.cls.cn/detail/2573211"
+    },
+    {
+      "id": "news_fc07e9cd8e86",
+      "title": "8天4板天融信：公司暂未形成后量子密码相关产品收入",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2573193"
     },
     {
       "id": "news_744d59d87a7f",
@@ -454,70 +520,10 @@ window.FINHOT_DATA = {
       "sourceUrl": "https://wallstreetcn.com/articles/3788916"
     },
     {
-      "id": "news_a793eee381be",
-      "title": "AI融资疑虑升温？软银搁置数据中心子公司SB Energy上市计划",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2573030"
-    },
-    {
-      "id": "news_c0df335dd94e",
-      "title": "前美联储高级经济学家胡捷：如何判断2027年美联储真实的利率路径？",
-      "sourceName": "第一财经",
-      "sourceUrl": "https://www.yicai.com/news/103507310.html"
-    },
-    {
-      "id": "news_eed082427ab2",
-      "title": "类平准基金与央行工具如何协同稳市？三级传导链条已成",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2573049"
-    },
-    {
-      "id": "news_16e75a21b561",
-      "title": "A股三大股指早盘震荡下跌，科创50再度走低，AI硬件承压，大金融、稀土逆势拉升",
-      "sourceName": "华尔街见闻",
-      "sourceUrl": "https://wallstreetcn.com/articles/3788878"
-    },
-    {
-      "id": "news_8fc77f7dcd6a",
-      "title": "2026年沪深A股“打新”复盘：一签平均收益6.75万元",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2572940"
-    },
-    {
-      "id": "news_2166c7105dcd",
-      "title": "特朗普称将签署出口管制措施 尽管该法案可能引发诸多问题",
-      "sourceName": "财新网",
-      "sourceUrl": "https://www.caixin.com/2026-12-25/102518860.html"
-    },
-    {
-      "id": "news_07da435a09e0",
-      "title": "全球市场份额第二，营收三年暴增近百倍！硅光芯片龙头登陆A股首日暴涨",
-      "sourceName": "华尔街见闻",
-      "sourceUrl": "https://wallstreetcn.com/articles/3788887"
-    },
-    {
-      "id": "news_65cdbd9640c8",
-      "title": "AI芯片格局明年要“变天”，博通何以成为华尔街“团宠”？一文读懂",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2572778"
-    },
-    {
-      "id": "news_b49f6731fb6f",
-      "title": "东京核心通胀升至3.1%创一年半新高，日本央行加息预期升温",
-      "sourceName": "华尔街见闻",
-      "sourceUrl": "https://wallstreetcn.com/articles/3788900"
-    },
-    {
-      "id": "news_7cd90091a7b9",
-      "title": "存款争夺战正酣，大行非银存款单月流失约1.1万亿，中小行年末降息、大额存单上新",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2572642"
-    },
-    {
-      "id": "news_4e93618a9484",
-      "title": "软银搁置AI数据中心子公司SB Energy上市计划",
-      "sourceName": "36氪",
-      "sourceUrl": "https://www.36kr.com/newsflashes/4127255587002884"
+      "id": "news_c16b3faa99e9",
+      "title": "天融信(002212.SZ)：公司暂未形成后量子密码相关产品收入",
+      "sourceName": "英为财情",
+      "sourceUrl": "https://cn.investing.com/news/stock-market-news/article-3728388"
     },
     {
       "id": "news_03e0098803b6",
@@ -530,6 +536,12 @@ window.FINHOT_DATA = {
       "title": "央行：要继续实施适度宽松的货币政策，加强宏观政策统筹协调，提高政策效能",
       "sourceName": "英为财情",
       "sourceUrl": "https://cn.investing.com/news/stock-market-news/article-3728296"
+    },
+    {
+      "id": "news_ec2609d9fcb4",
+      "title": "中国证监会就《加强资信评级机构从事证券评级业务备案管理的规定（征求意见稿）》公开征求意见",
+      "sourceName": "证监会",
+      "sourceUrl": "http://www.csrc.gov.cn/csrc/c100028/c7680149/content.shtml"
     },
     {
       "id": "news_a2af3fb05e89",

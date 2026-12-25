@@ -1,203 +1,176 @@
 // finhot auto-generated slim payload - do not edit by hand
-// Generated: 2026-12-25T07:06:24.438Z
+// Generated: 2026-12-25T11:31:33.325Z
 window.FINHOT_DATA = {
   "date": "2026-12-25",
-  "generatedAt": "2026-12-25T07:06:24.438Z",
-  "lead": "今日新增 89 条，共 150 条精选资讯",
+  "generatedAt": "2026-12-25T11:31:33.325Z",
+  "lead": "今日新增 169 条，共 150 条精选资讯",
   "aiAnalysis": {
     "schemaVersion": "2.0",
-    "generatedBy": "llm",
+    "generatedBy": "cached",
     "dailyTakeaway": {
       "text": "保险代理人资质分级考试将于2027年1月1日落地，销售分红险需至少160学时培训并通过两次测试，行业准入门槛抬升。同日，互联网保险纠纷裁判规则引发关注，七旬老人贷款购买880万保险案例再揭销售适当性难题。另一边，大行非银存款单月流失约1.1万亿元，中小行年末降息揽存，而财政部明确2027年财政政策更加积极有效、扩大支出规模，资金面与监管环境同步收紧，金融机构",
       "evidenceItemIds": [
         "news_03e0098803b6",
-        "news_7cd90091a7b9",
-        "news_46eb4023b8db",
-        "news_939a0ed08a43"
+        "news_7cd90091a7b9"
       ]
     },
     "eventClusters": [
       {
-        "eventId": "event_b08feee93501",
-        "title": "美股圣诞行情“虽迟但到”",
-        "mainItemId": "news_99bd913e910b",
-        "relatedItemIds": [
-          "news_174798faf68a"
-        ],
-        "evidenceItemIds": [
-          "news_174798faf68a",
-          "news_99bd913e910b"
-        ],
-        "historicalEvidenceCount": 48,
-        "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-25T07:06:24.438Z",
-        "status": "developing",
-        "summary": "美股圣诞行情虽迟但到，AI云服务股转涨，2027年多空分歧大。",
-        "latestProgress": "12月25日报道称圣诞行情虽迟但到，2027年美股多空分歧大。"
-      },
-      {
         "eventId": "event_296acd2143ce",
-        "title": "主力资金净流出、ETF持续吸筹，A股资金分化释放何种信号",
-        "mainItemId": "news_16e75a21b561",
+        "title": "全球市场份额第二，营收三年暴增近百倍！硅光芯片龙头登陆A股首日暴涨",
+        "mainItemId": "news_07da435a09e0",
         "relatedItemIds": [
-          "news_3458f10f2628",
-          "news_6aa70ceed532",
-          "news_07da435a09e0"
+          "news_16e75a21b561",
+          "news_8fc77f7dcd6a"
         ],
         "evidenceItemIds": [
           "news_16e75a21b561",
-          "news_3458f10f2628",
-          "news_6aa70ceed532",
-          "news_07da435a09e0"
+          "news_07da435a09e0",
+          "news_8fc77f7dcd6a"
         ],
-        "historicalEvidenceCount": 46,
+        "historicalEvidenceCount": 47,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-25T07:06:24.438Z",
+        "lastSeenAt": "2026-12-25T11:31:33.325Z",
         "status": "developing",
         "summary": "主力资金净流出而ETF持续吸筹，A股资金分化显现。",
         "latestProgress": "25日三大指数低开震荡下跌，科创50走低，AI硬件承压，大金融、稀土逆势拉升。"
       },
       {
-        "eventId": "event_e18d06af4d92",
-        "title": "高盛2027年中国股市展望：上调港股至超配，AI以外的机会正在浮现",
-        "mainItemId": "news_828d71f53c7e",
-        "relatedItemIds": [
-          "news_f1a19756b29e"
-        ],
-        "evidenceItemIds": [
-          "news_828d71f53c7e",
-          "news_f1a19756b29e"
-        ],
-        "historicalEvidenceCount": 48,
-        "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-25T07:06:24.438Z",
-        "status": "developing",
-        "summary": "高盛2027年中国股市展望上调港股至超配，认为AI以外机会浮现",
-        "latestProgress": "港股AI算力硬件股较年内高点回撤五至八成，业绩兑现估值反受压"
-      },
-      {
         "eventId": "event_cef048a890cf",
         "title": "东京核心通胀升至3.1%创一年半新高，日本央行加息预期升温",
         "mainItemId": "news_b49f6731fb6f",
-        "relatedItemIds": [
-          "news_e837ac73b05e",
-          "news_0ac4f11bde44"
-        ],
+        "relatedItemIds": [],
         "evidenceItemIds": [
-          "news_e837ac73b05e",
-          "news_0ac4f11bde44",
           "news_b49f6731fb6f"
         ],
-        "historicalEvidenceCount": 12,
+        "historicalEvidenceCount": 14,
         "firstSeenAt": "2026-12-17T15:11:59.946Z",
-        "lastSeenAt": "2026-12-25T07:06:24.438Z",
+        "lastSeenAt": "2026-12-25T11:31:33.325Z",
         "status": "developing",
         "summary": "东京核心通胀升至3.1%创一年半新高，日本央行加息预期升温。",
         "latestProgress": "植田和男称AI是决定加息时机和步伐的关键因素。"
       },
       {
-        "eventId": "event_fa55237d987e",
-        "title": "财联社12月25日午间新闻精选",
-        "mainItemId": "news_fd0481269114",
-        "relatedItemIds": [],
-        "evidenceItemIds": [
-          "news_fd0481269114"
+        "eventId": "event_5dfc6f5d2bdd",
+        "title": "央行：要继续实施适度宽松的货币政策，加强宏观政策统筹协调，提高政策效能",
+        "mainItemId": "news_0d1baae0a6e1",
+        "relatedItemIds": [
+          "news_744d59d87a7f",
+          "news_eed082427ab2"
         ],
-        "historicalEvidenceCount": 3,
-        "firstSeenAt": "2026-12-23T05:54:34.610Z",
-        "lastSeenAt": "2026-12-25T07:06:24.438Z",
+        "evidenceItemIds": [
+          "news_0d1baae0a6e1",
+          "news_744d59d87a7f",
+          "news_eed082427ab2"
+        ],
+        "historicalEvidenceCount": 47,
+        "firstSeenAt": "2026-12-15T09:51:44.409Z",
+        "lastSeenAt": "2026-12-25T11:31:33.325Z",
         "status": "developing",
-        "summary": "财联社12月25日午间发布新闻精选汇总",
-        "latestProgress": "该精选为当日午间汇总，暂无后续更新"
+        "summary": "加拿大央行称通胀前景改善，塞尔维亚央行前行长获总理提名",
+        "latestProgress": "加拿大央行不再预计2026年通胀继续上升"
       },
       {
-        "eventId": "event_5fb9b71b95c2",
-        "title": "2600亿到账！工商银行、农业银行成功定向增发，财政部注资2000亿",
-        "mainItemId": "news_630e354ec4e3",
+        "eventId": "event_05a291b03fe8",
+        "title": "财联社12月25日电，纳斯达克ETF华夏(513300)将于2026年12月28日开市起至当日10:30停牌。",
+        "mainItemId": "news_59b52e7fef51",
         "relatedItemIds": [],
         "evidenceItemIds": [
-          "news_630e354ec4e3"
+          "news_59b52e7fef51"
+        ],
+        "historicalEvidenceCount": 7,
+        "firstSeenAt": "2026-12-24T11:28:57.703Z",
+        "lastSeenAt": "2026-12-25T11:31:33.325Z",
+        "status": "developing",
+        "summary": "",
+        "latestProgress": ""
+      },
+      {
+        "eventId": "event_a37a468ae5bd",
+        "title": "中国人民银行行长潘功胜与中国证监会主席吴清举行会谈",
+        "mainItemId": "news_a2af3fb05e89",
+        "relatedItemIds": [
+          "news_5697d43b8d9d",
+          "news_c3390bc5320d",
+          "news_b3f1f01df7ac",
+          "news_59529e3954ea"
+        ],
+        "evidenceItemIds": [
+          "news_a2af3fb05e89",
+          "news_5697d43b8d9d",
+          "news_c3390bc5320d",
+          "news_b3f1f01df7ac",
+          "news_59529e3954ea"
+        ],
+        "historicalEvidenceCount": 0,
+        "firstSeenAt": "2026-12-25T11:31:33.325Z",
+        "lastSeenAt": "2026-12-25T11:31:33.325Z",
+        "status": "developing",
+        "summary": "",
+        "latestProgress": ""
+      },
+      {
+        "eventId": "event_2701741b36ba",
+        "title": "前美联储高级经济学家胡捷：如何判断2027年美联储真实的利率路径？",
+        "mainItemId": "news_c0df335dd94e",
+        "relatedItemIds": [],
+        "evidenceItemIds": [
+          "news_c0df335dd94e"
+        ],
+        "historicalEvidenceCount": 1,
+        "firstSeenAt": "2026-12-25T11:31:33.325Z",
+        "lastSeenAt": "2026-12-25T11:31:33.325Z",
+        "status": "developing",
+        "summary": "",
+        "latestProgress": ""
+      },
+      {
+        "eventId": "event_d920fb0e943b",
+        "title": "A股晚间热点 | 央行行长与证监会主席举行会谈 中美经贸安排延期",
+        "mainItemId": "news_5165bdd641bc",
+        "relatedItemIds": [],
+        "evidenceItemIds": [
+          "news_5165bdd641bc"
+        ],
+        "historicalEvidenceCount": 1,
+        "firstSeenAt": "2026-12-25T11:31:33.325Z",
+        "lastSeenAt": "2026-12-25T11:31:33.325Z",
+        "status": "developing",
+        "summary": "",
+        "latestProgress": ""
+      },
+      {
+        "eventId": "event_1d5c24b66d13",
+        "title": "AI融资疑虑升温？软银搁置数据中心子公司SB Energy上市计划",
+        "mainItemId": "news_a793eee381be",
+        "relatedItemIds": [
+          "news_4e93618a9484"
+        ],
+        "evidenceItemIds": [
+          "news_a793eee381be",
+          "news_4e93618a9484"
+        ],
+        "historicalEvidenceCount": 0,
+        "firstSeenAt": "2026-12-25T11:31:33.325Z",
+        "lastSeenAt": "2026-12-25T11:31:33.325Z",
+        "status": "developing",
+        "summary": "",
+        "latestProgress": ""
+      },
+      {
+        "eventId": "event_61a2e38e70ac",
+        "title": "中国证监会严肃查处中昊芯英、天普股份及相关主体重大违法案件",
+        "mainItemId": "news_a980443bbd52",
+        "relatedItemIds": [],
+        "evidenceItemIds": [
+          "news_a980443bbd52"
         ],
         "historicalEvidenceCount": 2,
-        "firstSeenAt": "2026-12-24T15:46:36.269Z",
-        "lastSeenAt": "2026-12-25T07:06:24.438Z",
+        "firstSeenAt": "2026-12-18T15:07:22.079Z",
+        "lastSeenAt": "2026-12-21T11:49:03.454Z",
         "status": "developing",
-        "summary": "工商银行、农业银行完成定向增发，2600亿元到账，财政部注资2000亿",
-        "latestProgress": "两家大行定向增发落地，2600亿元资金已到账"
-      },
-      {
-        "eventId": "event_2cf05b913cd5",
-        "title": "连续14周高于7%，美国30年期房贷利率回升至7.21%，高利率或延续至明年9月",
-        "mainItemId": "news_fce4c7f04362",
-        "relatedItemIds": [
-          "news_8f6fc15d3275"
-        ],
-        "evidenceItemIds": [
-          "news_fce4c7f04362",
-          "news_8f6fc15d3275"
-        ],
-        "historicalEvidenceCount": 12,
-        "firstSeenAt": "2026-12-16T15:24:54.845Z",
-        "lastSeenAt": "2026-12-25T07:06:24.438Z",
-        "status": "developing",
-        "summary": "美国30年期房贷利率升至7.21%，连续14周高于7%，高利率或延续至明年9月",
-        "latestProgress": "截至12月24日当周，房地美30年期固定利率均值7.21%，较前一周7.15%回升"
-      },
-      {
-        "eventId": "event_02c9e9e5d842",
-        "title": "财政部详解明年财政政策：扩大支出规模，提高资金使用效益",
-        "mainItemId": "news_740b557c144f",
-        "relatedItemIds": [
-          "news_f0ce2747114d",
-          "news_c18e5bd00d0b"
-        ],
-        "evidenceItemIds": [
-          "news_740b557c144f",
-          "news_f0ce2747114d",
-          "news_c18e5bd00d0b"
-        ],
-        "historicalEvidenceCount": 0,
-        "firstSeenAt": "2026-12-25T05:52:52.142Z",
-        "lastSeenAt": "2026-12-25T07:06:24.438Z",
-        "status": "developing",
-        "summary": "财政部详解2027年财政政策，将扩大支出规模并提高资金使用效益。",
-        "latestProgress": "财政部表示将持续深化财税体制改革，研究完善新产业、新业态相关税收政策。"
-      },
-      {
-        "eventId": "event_fbc622882f6a",
-        "title": "高盛：AI通胀影响或明年见顶 存储价格2028年明显回落",
-        "mainItemId": "news_c1b2b052acbc",
-        "relatedItemIds": [
-          "news_fc279c734bdd"
-        ],
-        "evidenceItemIds": [
-          "news_c1b2b052acbc",
-          "news_fc279c734bdd"
-        ],
-        "historicalEvidenceCount": 0,
-        "firstSeenAt": "2026-12-25T05:52:52.142Z",
-        "lastSeenAt": "2026-12-25T07:06:24.438Z",
-        "status": "developing",
-        "summary": "高盛预计AI通胀影响明年见顶，存储价格2028年明显回落",
-        "latestProgress": "高盛最新报告称AI涨价潮或将退去，存储价格2028年明显回落"
-      },
-      {
-        "eventId": "event_8eb3ff8dc1bf",
-        "title": "财联社12月25日电，集运指数欧线期货连续主力合约日内跌6%，现报2412点。",
-        "mainItemId": "news_929f2a534a1c",
-        "relatedItemIds": [
-          "news_802f24fdebb0"
-        ],
-        "evidenceItemIds": [
-          "news_929f2a534a1c",
-          "news_802f24fdebb0"
-        ],
-        "historicalEvidenceCount": 0,
-        "firstSeenAt": "2026-12-25T07:06:24.438Z",
-        "lastSeenAt": "2026-12-25T07:06:24.438Z",
-        "status": "developing",
-        "summary": "集运指数欧线期货主力合约日内跌6%，报2412点。",
-        "latestProgress": "12月25日，该合约日内跌6%，现报2412点。"
+        "summary": "证监会严肃查处中昊芯英、天普股份及相关主体重大违法案件",
+        "latestProgress": "证监会通报查处中昊芯英、天普股份等重大违法案件"
       }
     ],
     "dailySummary": {
@@ -210,10 +183,7 @@ window.FINHOT_DATA = {
         },
         {
           "text": "七旬老人贷款买880万保险无力续保，业务员曾借114万，销售适当性存疑",
-          "evidenceItemIds": [
-            "news_939a0ed08a43",
-            "news_32156c29d69d"
-          ]
+          "evidenceItemIds": []
         },
         {
           "text": "大行非银存款单月流失约1.1万亿，中小行年末降息、大额存单上新揽存",
@@ -223,10 +193,7 @@ window.FINHOT_DATA = {
         },
         {
           "text": "财政部定调2027年财政政策更加积极有效，扩大支出规模并深化税制改革",
-          "evidenceItemIds": [
-            "news_46eb4023b8db",
-            "news_740b557c144f"
-          ]
+          "evidenceItemIds": []
         }
       ]
     },
@@ -237,8 +204,7 @@ window.FINHOT_DATA = {
           "title": "保险代理人监管升级链",
           "causalLink": "资质分级与培训要求提升准入门槛，叠加司法对网络投保举证规则的明确，共同推动保险销售端合规化",
           "evidenceItemIds": [
-            "news_03e0098803b6",
-            "news_d10c1c8c8a46"
+            "news_03e0098803b6"
           ],
           "nodes": [
             "代理人资质分级考试2027年落地",
@@ -278,18 +244,13 @@ window.FINHOT_DATA = {
               "title": "七旬老人贷款买880万保险无力续保",
               "impact": "老年客户大额投保纠纷暴露销售适当性缺失，可能引发监管对高风险产品客户适配性的专项检查",
               "suggestion": "强化客户风险承受能力评估，对老年客户大额保单设置更严格的销售流程",
-              "evidenceItemIds": [
-                "news_939a0ed08a43",
-                "news_32156c29d69d"
-              ]
+              "evidenceItemIds": []
             },
             {
               "title": "互联网保险纠纷裁判规则:手机点几下就投保",
               "impact": "14个判例明确网络投保中保险公司需证明客户已阅读条款，线上投保流程合规要求提升",
               "suggestion": "优化线上投保提示流程，确保关键条款留存可追溯证据",
-              "evidenceItemIds": [
-                "news_d10c1c8c8a46"
-              ]
+              "evidenceItemIds": []
             }
           ]
         },
@@ -301,17 +262,13 @@ window.FINHOT_DATA = {
               "title": "美联储年终盘点：\"沃什时代\"大变革将至",
               "impact": "美联储 leadership 更迭增加2027年利率路径不确定性，跨境资本流动更难预判",
               "suggestion": "关注利率敏感行业投资节奏变化",
-              "evidenceItemIds": [
-                "news_ac16919602a3"
-              ]
+              "evidenceItemIds": []
             },
             {
               "title": "2027年，美国经济加速驶向悬崖？",
               "impact": "华尔街对2027年美国经济判断分化，软着陆与增长恐慌两派并存",
               "suggestion": "关注AI相关资本开支可持续性及对PE退出环境的影响",
-              "evidenceItemIds": [
-                "news_7e4918bf646e"
-              ]
+              "evidenceItemIds": []
             }
           ]
         },
@@ -331,9 +288,7 @@ window.FINHOT_DATA = {
               "title": "2600亿到账！工商银行、农业银行成功定向增发",
               "impact": "财政部注资2000亿，大行资本充足率提升，有助于支持信贷投放和风险抵御能力",
               "suggestion": "关注后续其他大行是否跟进注资",
-              "evidenceItemIds": [
-                "news_630e354ec4e3"
-              ]
+              "evidenceItemIds": []
             }
           ]
         },
@@ -345,9 +300,7 @@ window.FINHOT_DATA = {
               "title": "专访清华经管冯润桓：个人养老金要过五道坎",
               "impact": "个人养老金账户缴存截止前新品扎堆上线，但'开而不投'问题待解",
               "suggestion": "关注个人养老金长期资金对资产管理行业的配置机会",
-              "evidenceItemIds": [
-                "news_2ed8f924c97d"
-              ]
+              "evidenceItemIds": []
             }
           ]
         }
@@ -360,26 +313,20 @@ window.FINHOT_DATA = {
           "topic": "保险销售合规监管",
           "evidence": "代理人资质分级考试2027年落地，互联网保险纠纷裁判规则明确，老年大额保单纠纷频发",
           "evidenceItemIds": [
-            "news_03e0098803b6",
-            "news_d10c1c8c8a46",
-            "news_939a0ed08a43"
+            "news_03e0098803b6"
           ],
           "direction": "上升"
         },
         {
           "topic": "虚拟资产与数据中心管控",
           "evidence": "虚拟货币挖矿认定拟扩至全产业链，纽约州数据中心审批暂停延至2027年底",
-          "evidenceItemIds": [
-            "news_f1b214f6b0c0",
-            "news_168c398f47b3"
-          ],
+          "evidenceItemIds": [],
           "direction": "上升"
         },
         {
           "topic": "财政与存款利率环境",
           "evidence": "2027年财政政策更加积极有效，LPR维持不变（1年期3.00%、5年期3.50%），中小行年末降息揽存",
           "evidenceItemIds": [
-            "news_46eb4023b8db",
             "news_7cd90091a7b9"
           ],
           "direction": "平稳"
@@ -401,18 +348,13 @@ window.FINHOT_DATA = {
           "topic": "互联网保险纠纷举证焦点与销售留痕",
           "point": "互联网投保流程短，出险拒赔时争议常聚焦保险人是否履行条款提示说明义务，举证责任关键。",
           "action": "优化线上投保关键条款确认与留痕，保存销售说明和双录证据。",
-          "evidenceItemIds": [
-            "news_d10c1c8c8a46"
-          ]
+          "evidenceItemIds": []
         },
         {
           "topic": "高龄客户大额保单适当性风险需前置管理",
           "point": "高龄客户通过贷款、保单抵押反复投保大额保单，业务员出借资金易引发适当性与诱导销售纠纷。",
           "action": "对高龄及大额保单强化财务核保、真实需求评估和双录，严禁员工资金介入。",
-          "evidenceItemIds": [
-            "news_939a0ed08a43",
-            "news_32156c29d69d"
-          ]
+          "evidenceItemIds": []
         }
       ]
     },
@@ -431,17 +373,13 @@ window.FINHOT_DATA = {
           "topic": "民营经济30项举措激发民间投资活力",
           "point": "国家发改委等七部门印发30项举措，优化民营经济发展环境、激发民间投资活力。",
           "action": "梳理政策清单，筛选受益于民企扶持和民间投资方向的优质项目。",
-          "evidenceItemIds": [
-            "news_525c5d95abc5"
-          ]
+          "evidenceItemIds": []
         },
         {
           "topic": "大行定增落地补充资本金",
           "point": "工商银行、农业银行定增资金到账，财政部注资2000亿元，银行资本补充落地。",
           "action": "关注银行资本补充对资产配置、客户信用和合作机构流动性的影响。",
-          "evidenceItemIds": [
-            "news_630e354ec4e3"
-          ]
+          "evidenceItemIds": []
         }
       ]
     },
@@ -451,10 +389,7 @@ window.FINHOT_DATA = {
         {
           "topic": "2027年美国经济路径与利率不确定性上升",
           "content": "华尔街对2027年美国经济存在软着陆与增长恐慌分歧；沃什执掌美联储后利率路径更难判断。",
-          "evidenceItemIds": [
-            "news_7e4918bf646e",
-            "news_ac16919602a3"
-          ]
+          "evidenceItemIds": []
         },
         {
           "topic": "日本核心通胀升温推升央行加息预期",
@@ -467,15 +402,87 @@ window.FINHOT_DATA = {
           "topic": "AI基础设施面临审批与出口管制约束",
           "content": "纽约州将大型数据中心审批暂停延至2027年底并降低适用门槛；特朗普拟签署出口管制；AI芯片格局面临调整。",
           "evidenceItemIds": [
-            "news_168c398f47b3",
             "news_2166c7105dcd",
             "news_65cdbd9640c8"
           ]
         }
       ]
-    }
+    },
+    "sourceGeneratedBy": "llm"
   },
   "items": [
+    {
+      "id": "news_5697d43b8d9d",
+      "title": "中国证监会就资本市场改革发展稳定相关工作与中国人民银行、国务院国资委、金融监管总局等交流",
+      "sourceName": "华尔街见闻",
+      "sourceUrl": "https://wallstreetcn.com/articles/3788927"
+    },
+    {
+      "id": "news_5165bdd641bc",
+      "title": "证监会与央行、国资委等部门交流：进一步完善资本市场稳市机制",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2573220"
+    },
+    {
+      "id": "news_59b52e7fef51",
+      "title": "财联社12月25日电，纳斯达克ETF华夏(513300)将于2026年12月28日开市起至当日10:30停牌。",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2573211"
+    },
+    {
+      "id": "news_744d59d87a7f",
+      "title": "央行：维护金融市场稳定运行，完善资本市场稳市机制，提供充足流动性保障",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2573161"
+    },
+    {
+      "id": "news_b3f1f01df7ac",
+      "title": "中国人民银行：加强对科技创新、“六张网”建设、民营和中小微企业、服务消费等领域的金融支持",
+      "sourceName": "36氪",
+      "sourceUrl": "https://www.36kr.com/newsflashes/4127485032815111"
+    },
+    {
+      "id": "news_59529e3954ea",
+      "title": "中国人民银行：从宏观审慎的角度观察、评估债市运行情况，密切关注主要投资者的非理性交易行为",
+      "sourceName": "36氪",
+      "sourceUrl": "https://www.36kr.com/newsflashes/4127484607339016"
+    },
+    {
+      "id": "news_c3390bc5320d",
+      "title": "中国人民银行货币政策委员会召开2026年第四季度例会",
+      "sourceName": "华尔街见闻",
+      "sourceUrl": "https://wallstreetcn.com/articles/3788916"
+    },
+    {
+      "id": "news_a793eee381be",
+      "title": "AI融资疑虑升温？软银搁置数据中心子公司SB Energy上市计划",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2573030"
+    },
+    {
+      "id": "news_c0df335dd94e",
+      "title": "前美联储高级经济学家胡捷：如何判断2027年美联储真实的利率路径？",
+      "sourceName": "第一财经",
+      "sourceUrl": "https://www.yicai.com/news/103507310.html"
+    },
+    {
+      "id": "news_eed082427ab2",
+      "title": "类平准基金与央行工具如何协同稳市？三级传导链条已成",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2573049"
+    },
+    {
+      "id": "news_16e75a21b561",
+      "title": "A股三大股指早盘震荡下跌，科创50再度走低，AI硬件承压，大金融、稀土逆势拉升",
+      "sourceName": "华尔街见闻",
+      "sourceUrl": "https://wallstreetcn.com/articles/3788878"
+    },
+    {
+      "id": "news_8fc77f7dcd6a",
+      "title": "2026年沪深A股“打新”复盘：一签平均收益6.75万元",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2572940"
+    },
     {
       "id": "news_2166c7105dcd",
       "title": "特朗普称将签署出口管制措施 尽管该法案可能引发诸多问题",
@@ -507,22 +514,10 @@ window.FINHOT_DATA = {
       "sourceUrl": "https://www.cls.cn/detail/2572642"
     },
     {
-      "id": "news_16e75a21b561",
-      "title": "A股三大股指早盘震荡下跌，科创50再度走低，AI硬件承压，大金融、稀土逆势拉升",
-      "sourceName": "华尔街见闻",
-      "sourceUrl": "https://wallstreetcn.com/articles/3788878"
-    },
-    {
-      "id": "news_c1b2b052acbc",
-      "title": "高盛：AI通胀影响或明年见顶 存储价格2028年明显回落",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2572710"
-    },
-    {
-      "id": "news_168c398f47b3",
-      "title": "纽约州将大型数据中心审批暂停延至2027年底，适用门槛从50兆瓦降至20兆瓦",
-      "sourceName": "华尔街见闻",
-      "sourceUrl": "https://wallstreetcn.com/articles/3788890"
+      "id": "news_4e93618a9484",
+      "title": "软银搁置AI数据中心子公司SB Energy上市计划",
+      "sourceName": "36氪",
+      "sourceUrl": "https://www.36kr.com/newsflashes/4127255587002884"
     },
     {
       "id": "news_03e0098803b6",
@@ -531,166 +526,16 @@ window.FINHOT_DATA = {
       "sourceUrl": "http://www.huibaoxian.com.cn//htm/yc/20261225/6359.html"
     },
     {
-      "id": "news_802f24fdebb0",
-      "title": "集运指数欧线期货连续主力合约日内跌6%",
-      "sourceName": "36氪",
-      "sourceUrl": "https://www.36kr.com/newsflashes/4127208491735808"
-    },
-    {
-      "id": "news_929f2a534a1c",
-      "title": "财联社12月25日电，集运指数欧线期货连续主力合约日内跌6%，现报2412点。",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2572698"
-    },
-    {
-      "id": "news_fc279c734bdd",
-      "title": "AI涨价潮将退？高盛：AI通胀影响或明年见顶，存储价格2028年明显回落",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2572673"
-    },
-    {
-      "id": "news_939a0ed08a43",
-      "title": "七旬老人贷款买880万保险无力续保,家属称业务员曾借给老人114万当本金,这合规吗?巨额亏损能要回吗?",
-      "sourceName": "知乎",
-      "sourceUrl": "https://www.zhihu.com/question/2119723078523556267/answer/2119769377897715272"
-    },
-    {
-      "id": "news_740b557c144f",
-      "title": "财政部详解明年财政政策：扩大支出规模，提高资金使用效益",
-      "sourceName": "第一财经",
-      "sourceUrl": "https://www.yicai.com/news/103506830.html"
-    },
-    {
-      "id": "news_fd0481269114",
-      "title": "财联社12月25日午间新闻精选",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2572650"
-    },
-    {
-      "id": "news_46eb4023b8db",
-      "title": "全国财政工作会议：2027年财政政策更加积极有效",
-      "sourceName": "华尔街见闻",
-      "sourceUrl": "https://wallstreetcn.com/articles/3788889"
-    },
-    {
-      "id": "news_f1b214f6b0c0",
-      "title": "虚拟货币“挖矿”认定拟扩至全产业链",
-      "sourceName": "财新网",
-      "sourceUrl": "https://finance.caixin.com/2026-12-25/102518813.html"
-    },
-    {
-      "id": "news_d10c1c8c8a46",
-      "title": "互联网保险纠纷裁判规则:手机点几下就投保",
-      "sourceName": "知乎",
-      "sourceUrl": "https://zhuanlan.zhihu.com/p/2119759902000338315"
-    },
-    {
-      "id": "news_f0ce2747114d",
-      "title": "财政部：将持续深化财税体制改革 研究完善新产业、新业态相关税收政策",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2572640"
-    },
-    {
-      "id": "news_525c5d95abc5",
-      "title": "30项举措护航民营经济，促进民间投资又有新部署",
-      "sourceName": "第一财经",
-      "sourceUrl": "https://www.yicai.com/news/103506771.html"
-    },
-    {
-      "id": "news_828d71f53c7e",
-      "title": "港股AI双雄年内市值过山车：智谱与MiniMax高点回撤逾八成 重定价看什么？",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2572501"
-    },
-    {
-      "id": "news_ac16919602a3",
-      "title": "美联储年终盘点：“沃什时代”大变革将至 2027年利率更难猜了？",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2572549"
-    },
-    {
-      "id": "news_32156c29d69d",
-      "title": "老人贷款买888万保险,业务员主动借114万!保险公司说我们没诱导",
-      "sourceName": "知乎",
-      "sourceUrl": "https://zhuanlan.zhihu.com/p/2119752936234415074"
-    },
-    {
-      "id": "news_0ac4f11bde44",
-      "title": "东京核心通胀创一年半新高，日本央行1月“鹰”歌即将唱响？",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2572524"
-    },
-    {
-      "id": "news_7e4918bf646e",
-      "title": "2027年，美国经济加速驶向悬崖？",
-      "sourceName": "华尔街见闻",
-      "sourceUrl": "https://wallstreetcn.com/articles/3788882"
-    },
-    {
-      "id": "news_f1a19756b29e",
-      "title": "港股AI算力硬件股较年内高点回撤五至八成 业绩越兑现 估值压得越低",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2572425"
-    },
-    {
-      "id": "news_e837ac73b05e",
-      "title": "【市场动态】日本央行行长植田和男称AI是决定加息时机和步伐的一个关键因素",
-      "sourceName": "财新网",
-      "sourceUrl": "https://database.caixin.com/2026-12-25/102518795.html"
-    },
-    {
-      "id": "news_99bd913e910b",
-      "title": "美股圣诞行情“虽迟但到”",
-      "sourceName": "华尔街见闻",
-      "sourceUrl": "https://wallstreetcn.com/charts/41960445"
-    },
-    {
-      "id": "news_6aa70ceed532",
-      "title": "中一签赚超11万元，A股再现“大肉签”",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2572322"
-    },
-    {
-      "id": "news_3458f10f2628",
-      "title": "A股四大指数集体低开，稀土、网络安全板块逆势活跃",
-      "sourceName": "第一财经",
-      "sourceUrl": "https://www.yicai.com/news/103506457.html"
-    },
-    {
-      "id": "news_630e354ec4e3",
-      "title": "2600亿到账！工商银行、农业银行成功定向增发，财政部注资2000亿",
-      "sourceName": "第一财经",
-      "sourceUrl": "https://www.yicai.com/news/103506425.html"
-    },
-    {
-      "id": "news_2ed8f924c97d",
-      "title": "专访清华经管冯润桓：从“开而不投”到“长钱长投”，个人养老金要过五道坎",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2572395"
-    },
-    {
-      "id": "news_fce4c7f04362",
-      "title": "连续14周高于7%，美国30年期房贷利率回升至7.21%，高利率或延续至明年9月",
-      "sourceName": "华尔街见闻",
-      "sourceUrl": "https://wallstreetcn.com/articles/3788869"
-    },
-    {
-      "id": "news_174798faf68a",
-      "title": "对于2027年的美股，华尔街多头和空头分歧很大",
-      "sourceName": "华尔街见闻",
-      "sourceUrl": "https://wallstreetcn.com/articles/3788865"
-    },
-    {
-      "id": "news_8f6fc15d3275",
-      "title": "美国小企业销售已在萎缩，下一批扛不住高利率的会是中型企业吗？",
-      "sourceName": "华尔街见闻",
-      "sourceUrl": "https://wallstreetcn.com/articles/3788856"
-    },
-    {
-      "id": "news_c18e5bd00d0b",
-      "title": "财政部：2027年财政政策更加积极有效",
+      "id": "news_0d1baae0a6e1",
+      "title": "央行：要继续实施适度宽松的货币政策，加强宏观政策统筹协调，提高政策效能",
       "sourceName": "英为财情",
-      "sourceUrl": "https://cn.investing.com/news/stock-market-news/article-3728134"
+      "sourceUrl": "https://cn.investing.com/news/stock-market-news/article-3728296"
+    },
+    {
+      "id": "news_a2af3fb05e89",
+      "title": "中国人民银行行长潘功胜与中国证监会主席吴清举行会谈",
+      "sourceName": "证监会",
+      "sourceUrl": "http://www.csrc.gov.cn/csrc/c100028/c7679746/content.shtml"
     },
     {
       "id": "news_a980443bbd52",

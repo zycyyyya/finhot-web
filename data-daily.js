@@ -1,39 +1,33 @@
 // finhot auto-generated slim payload - do not edit by hand
-// Generated: 2026-12-24T18:51:29.068Z
+// Generated: 2026-12-25T05:52:52.142Z
 window.FINHOT_DATA = {
   "date": "2026-12-25",
-  "generatedAt": "2026-12-24T18:51:29.068Z",
-  "lead": "今日新增 96 条，共 150 条精选资讯",
+  "generatedAt": "2026-12-25T05:52:52.142Z",
+  "lead": "今日新增 164 条，共 150 条精选资讯",
   "aiAnalysis": {
     "schemaVersion": "2.0",
     "generatedBy": "cached",
     "dailyTakeaway": {
       "text": "今日主线双线并行。国内制度与监管层面，全国住建工作会议部署稳妥实施销售制度改革、有力有序推进现房销售，证监会同步对晶华微、中昊芯英及天普股份的财务造假与信披违规作出查处，资本市场与房地产基础制度同时收紧。海外资产层面，美股道指重回50000点、10年期美债收益率报5.03%，但花旗指出美国计算机和电子设备订单增速回落，释放AI投资见顶的早期信号，叠加美国火线",
-      "evidenceItemIds": [
-        "news_334b3afbb478"
-      ]
+      "evidenceItemIds": []
     },
     "eventClusters": [
       {
         "eventId": "event_b08feee93501",
-        "title": "美股异动 | 长协延至7年提振 存储股低开高走 闪迪(SNDK.US)涨近4%",
-        "mainItemId": "news_488c414208d4",
+        "title": "对于2027年的美股，华尔街多头和空头分歧很大",
+        "mainItemId": "news_174798faf68a",
         "relatedItemIds": [
-          "news_e08769406c40",
-          "news_a1a8b62bb68a",
-          "news_70388fc417b7",
-          "news_745c86751e07"
+          "news_745c86751e07",
+          "news_99bd913e910b"
         ],
         "evidenceItemIds": [
-          "news_488c414208d4",
-          "news_e08769406c40",
-          "news_a1a8b62bb68a",
-          "news_70388fc417b7",
-          "news_745c86751e07"
+          "news_745c86751e07",
+          "news_174798faf68a",
+          "news_99bd913e910b"
         ],
-        "historicalEvidenceCount": 45,
+        "historicalEvidenceCount": 47,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-24T18:51:29.068Z",
+        "lastSeenAt": "2026-12-25T05:52:52.142Z",
         "status": "developing",
         "summary": "存储长协延至7年，美光、SK海力士开盘下跌",
         "latestProgress": "散户集结柯达、施乐，押注其成“防AI神盾”"
@@ -41,14 +35,21 @@ window.FINHOT_DATA = {
       {
         "eventId": "event_296acd2143ce",
         "title": "主力资金净流出、ETF持续吸筹，A股资金分化释放何种信号",
-        "mainItemId": "news_af74c9a0832f",
-        "relatedItemIds": [],
-        "evidenceItemIds": [
-          "news_af74c9a0832f"
+        "mainItemId": "news_16e75a21b561",
+        "relatedItemIds": [
+          "news_3458f10f2628",
+          "news_6aa70ceed532",
+          "news_d8da01e45e62"
         ],
-        "historicalEvidenceCount": 49,
+        "evidenceItemIds": [
+          "news_16e75a21b561",
+          "news_3458f10f2628",
+          "news_6aa70ceed532",
+          "news_d8da01e45e62"
+        ],
+        "historicalEvidenceCount": 46,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-24T18:51:29.068Z",
+        "lastSeenAt": "2026-12-25T05:52:52.142Z",
         "status": "developing",
         "summary": "未来20·2026A股上市公司成长力年度企业揭晓，成长企业共议高质量增长路径。",
         "latestProgress": "12月24日，A股成长企业共议高质量增长路径，探讨多元增长托举长期价值。"
@@ -56,128 +57,144 @@ window.FINHOT_DATA = {
       {
         "eventId": "event_e18d06af4d92",
         "title": "高盛2027年中国股市展望：上调港股至超配，AI以外的机会正在浮现",
-        "mainItemId": "news_39035fc9fbcc",
-        "relatedItemIds": [],
-        "evidenceItemIds": [
-          "news_39035fc9fbcc"
+        "mainItemId": "news_828d71f53c7e",
+        "relatedItemIds": [
+          "news_f1a19756b29e"
         ],
-        "historicalEvidenceCount": 49,
+        "evidenceItemIds": [
+          "news_828d71f53c7e",
+          "news_f1a19756b29e"
+        ],
+        "historicalEvidenceCount": 48,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-24T18:51:29.068Z",
+        "lastSeenAt": "2026-12-25T05:52:52.142Z",
         "status": "developing",
         "summary": "交银国际看好港股未来潜在升幅，市场关注度提升。",
         "latestProgress": "恒生指数单周涨超3%，物理AI概念股表现居前。"
       },
       {
-        "eventId": "event_5dfc6f5d2bdd",
-        "title": "AI“央行”要踩刹车了？英伟达明年或收紧投资",
-        "mainItemId": "news_f145aafc4e77",
+        "eventId": "event_cef048a890cf",
+        "title": "【市场动态】日本央行行长植田和男称AI是决定加息时机和步伐的一个关键因素",
+        "mainItemId": "news_e837ac73b05e",
         "relatedItemIds": [
-          "news_28f5f3e2e543"
+          "news_0ac4f11bde44",
+          "news_469e978fe355"
         ],
         "evidenceItemIds": [
-          "news_f145aafc4e77",
-          "news_28f5f3e2e543"
+          "news_e837ac73b05e",
+          "news_0ac4f11bde44",
+          "news_469e978fe355"
         ],
-        "historicalEvidenceCount": 48,
-        "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-24T18:51:29.068Z",
+        "historicalEvidenceCount": 11,
+        "firstSeenAt": "2026-12-17T15:11:59.946Z",
+        "lastSeenAt": "2026-12-25T05:52:52.142Z",
         "status": "developing",
-        "summary": "加拿大央行称通胀前景改善，塞尔维亚央行前行长获总理提名",
-        "latestProgress": "加拿大央行不再预计2026年通胀继续上升"
-      },
-      {
-        "eventId": "event_d7dbe8cfac1e",
-        "title": "财联社12月24日电，美股稀土股回落，美国稀土公司盘初下跌9.1%，Critical Metals股价下跌10%，Mp ",
-        "mainItemId": "news_0f7231d2fbe4",
-        "relatedItemIds": [],
-        "evidenceItemIds": [
-          "news_0f7231d2fbe4"
-        ],
-        "historicalEvidenceCount": 3,
-        "firstSeenAt": "2026-12-23T15:52:58.162Z",
-        "lastSeenAt": "2026-12-24T18:51:29.068Z",
-        "status": "developing",
-        "summary": "美国11月核心PCE同比升至3.4%，创三年新高",
-        "latestProgress": "市场继续押注美联储1月加息"
-      },
-      {
-        "eventId": "event_fa55237d987e",
-        "title": "财联社12月24日晚间新闻精选",
-        "mainItemId": "news_977b37f7665a",
-        "relatedItemIds": [],
-        "evidenceItemIds": [
-          "news_977b37f7665a"
-        ],
-        "historicalEvidenceCount": 2,
-        "firstSeenAt": "2026-12-23T05:54:34.610Z",
-        "lastSeenAt": "2026-12-24T18:51:29.068Z",
-        "status": "developing",
-        "summary": "",
-        "latestProgress": ""
-      },
-      {
-        "eventId": "event_8f6bb816243e",
-        "title": "财联社12月24日电，纳斯达克中国金龙指数涨幅扩大，现涨0.5%，最新报5530.18点。",
-        "mainItemId": "news_c94235d6394d",
-        "relatedItemIds": [],
-        "evidenceItemIds": [
-          "news_c94235d6394d"
-        ],
-        "historicalEvidenceCount": 1,
-        "firstSeenAt": "2026-12-24T15:46:36.269Z",
-        "lastSeenAt": "2026-12-24T18:51:29.068Z",
-        "status": "developing",
-        "summary": "",
-        "latestProgress": ""
+        "summary": "美联储鹰派立场叠加日元跌至四十年低点，日本央行政策陷入两难。",
+        "latestProgress": "截至12月18日，日本央行尚未给出明确应对方案，难题才刚开始。"
       },
       {
         "eventId": "event_5fb9b71b95c2",
-        "title": "农业银行：公司向特定对象发行A股股票已完成，募集资金总额1600亿元",
-        "mainItemId": "news_262b80f2cd66",
-        "relatedItemIds": [
-          "news_725bd1313bf3"
-        ],
+        "title": "2600亿到账！工商银行、农业银行成功定向增发，财政部注资2000亿",
+        "mainItemId": "news_630e354ec4e3",
+        "relatedItemIds": [],
         "evidenceItemIds": [
-          "news_262b80f2cd66",
-          "news_725bd1313bf3"
+          "news_630e354ec4e3"
         ],
-        "historicalEvidenceCount": 0,
+        "historicalEvidenceCount": 2,
         "firstSeenAt": "2026-12-24T15:46:36.269Z",
-        "lastSeenAt": "2026-12-24T18:51:29.068Z",
+        "lastSeenAt": "2026-12-25T05:52:52.142Z",
         "status": "developing",
         "summary": "",
         "latestProgress": ""
       },
       {
         "eventId": "event_2cf05b913cd5",
-        "title": "【市场动态】策略师对日元2027年反弹前景尚无共识 美国利率走向等因素是潜在阻力",
-        "mainItemId": "news_ff1a37b0a1ed",
-        "relatedItemIds": [],
+        "title": "连续14周高于7%，美国30年期房贷利率回升至7.21%，高利率或延续至明年9月",
+        "mainItemId": "news_fce4c7f04362",
+        "relatedItemIds": [
+          "news_ff1a37b0a1ed",
+          "news_8f6fc15d3275"
+        ],
         "evidenceItemIds": [
-          "news_ff1a37b0a1ed"
+          "news_ff1a37b0a1ed",
+          "news_fce4c7f04362",
+          "news_8f6fc15d3275"
         ],
         "historicalEvidenceCount": 11,
         "firstSeenAt": "2026-12-16T15:24:54.845Z",
-        "lastSeenAt": "2026-12-24T18:51:29.068Z",
+        "lastSeenAt": "2026-12-25T05:52:52.142Z",
         "status": "developing",
         "summary": "策略师对日元2027年反弹前景看法分歧，美国利率走向等构成阻力",
         "latestProgress": "最新报道显示，市场对日元2027年反弹仍无共识，美利率走向为关键变量"
       },
       {
-        "eventId": "event_5cf8c8cc0bca",
-        "title": "利弗莫尔中概股龙头指数盘初上涨0.34%",
-        "mainItemId": "news_dd276698e873",
-        "relatedItemIds": [],
-        "evidenceItemIds": [
-          "news_dd276698e873"
+        "eventId": "event_7616ff9b4bf3",
+        "title": "全国财政工作会议：2027年财政政策更加积极有效",
+        "mainItemId": "news_46eb4023b8db",
+        "relatedItemIds": [
+          "news_c18e5bd00d0b"
         ],
-        "historicalEvidenceCount": 1,
-        "firstSeenAt": "2026-12-24T15:46:36.269Z",
-        "lastSeenAt": "2026-12-24T15:46:36.269Z",
+        "evidenceItemIds": [
+          "news_46eb4023b8db",
+          "news_c18e5bd00d0b"
+        ],
+        "historicalEvidenceCount": 0,
+        "firstSeenAt": "2026-12-25T05:52:52.142Z",
+        "lastSeenAt": "2026-12-25T05:52:52.142Z",
         "status": "developing",
         "summary": "",
         "latestProgress": ""
+      },
+      {
+        "eventId": "event_02c9e9e5d842",
+        "title": "财政部详解明年财政政策：扩大支出规模，提高资金使用效益",
+        "mainItemId": "news_740b557c144f",
+        "relatedItemIds": [
+          "news_f0ce2747114d"
+        ],
+        "evidenceItemIds": [
+          "news_740b557c144f",
+          "news_f0ce2747114d"
+        ],
+        "historicalEvidenceCount": 0,
+        "firstSeenAt": "2026-12-25T05:52:52.142Z",
+        "lastSeenAt": "2026-12-25T05:52:52.142Z",
+        "status": "developing",
+        "summary": "",
+        "latestProgress": ""
+      },
+      {
+        "eventId": "event_fbc622882f6a",
+        "title": "高盛：AI通胀影响或明年见顶 存储价格2028年明显回落",
+        "mainItemId": "news_c1b2b052acbc",
+        "relatedItemIds": [
+          "news_fc279c734bdd"
+        ],
+        "evidenceItemIds": [
+          "news_c1b2b052acbc",
+          "news_fc279c734bdd"
+        ],
+        "historicalEvidenceCount": 0,
+        "firstSeenAt": "2026-12-25T05:52:52.142Z",
+        "lastSeenAt": "2026-12-25T05:52:52.142Z",
+        "status": "developing",
+        "summary": "",
+        "latestProgress": ""
+      },
+      {
+        "eventId": "event_61a2e38e70ac",
+        "title": "中国证监会严肃查处中昊芯英、天普股份及相关主体重大违法案件",
+        "mainItemId": "news_a980443bbd52",
+        "relatedItemIds": [],
+        "evidenceItemIds": [
+          "news_a980443bbd52"
+        ],
+        "historicalEvidenceCount": 2,
+        "firstSeenAt": "2026-12-18T15:07:22.079Z",
+        "lastSeenAt": "2026-12-21T11:49:03.454Z",
+        "status": "developing",
+        "summary": "证监会严肃查处中昊芯英、天普股份及相关主体重大违法案件",
+        "latestProgress": "证监会通报查处中昊芯英、天普股份等重大违法案件"
       }
     ],
     "dailySummary": {
@@ -185,7 +202,6 @@ window.FINHOT_DATA = {
         {
           "text": "证监会查处晶华微2022年虚增收入和利润，涉嫌欺诈发行与定期报告违规；天普股份控制权变更交易中涉嫌财务造假、未按规定披露",
           "evidenceItemIds": [
-            "news_334b3afbb478",
             "news_a980443bbd52"
           ]
         },
@@ -206,7 +222,6 @@ window.FINHOT_DATA = {
           "title": "财务造假执法与信息披露监管",
           "causalLink": "两案均为证监会针对上市公司财务造假与信息未按规定披露的执法行动，共同指向信息披露监管趋严",
           "evidenceItemIds": [
-            "news_334b3afbb478",
             "news_a980443bbd52"
           ],
           "nodes": [
@@ -262,9 +277,7 @@ window.FINHOT_DATA = {
               "title": "中国证监会严肃查处晶华微财务造假案件",
               "impact": "虚增收入利润、涉嫌欺诈发行被作出行政处罚事先告知，拟上市及已上市公司财务合规成本上升",
               "suggestion": "投资尽调中强化收入与利润的真实性核查，关注申报期财务异常",
-              "evidenceItemIds": [
-                "news_334b3afbb478"
-              ]
+              "evidenceItemIds": []
             },
             {
               "title": "中国证监会严肃查处中昊芯英、天普股份及相关主体重大违法案件",
@@ -333,7 +346,6 @@ window.FINHOT_DATA = {
           "topic": "上市公司财务造假执法力度",
           "evidence": "证监会分别对晶华微作出行政处罚事先告知、对天普股份及中昊芯英立案调查，均涉财务造假与信披违规",
           "evidenceItemIds": [
-            "news_334b3afbb478",
             "news_a980443bbd52"
           ],
           "direction": "上升"
@@ -395,7 +407,6 @@ window.FINHOT_DATA = {
           "point": "监管部门持续高压打击欺诈发行与财务造假，若被投企业存在信披违规将面临重大退市及赔偿责任风险。",
           "action": "要求被投企业完善内控制度，定期聘请第三方审计机构对核心财务数据进行专项复核。",
           "evidenceItemIds": [
-            "news_334b3afbb478",
             "news_a980443bbd52"
           ]
         },
@@ -431,6 +442,126 @@ window.FINHOT_DATA = {
   },
   "items": [
     {
+      "id": "news_c1b2b052acbc",
+      "title": "高盛：AI通胀影响或明年见顶 存储价格2028年明显回落",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2572710"
+    },
+    {
+      "id": "news_fc279c734bdd",
+      "title": "AI涨价潮将退？高盛：AI通胀影响或明年见顶，存储价格2028年明显回落",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2572673"
+    },
+    {
+      "id": "news_740b557c144f",
+      "title": "财政部详解明年财政政策：扩大支出规模，提高资金使用效益",
+      "sourceName": "第一财经",
+      "sourceUrl": "https://www.yicai.com/news/103506830.html"
+    },
+    {
+      "id": "news_16e75a21b561",
+      "title": "A股三大股指早盘震荡下跌，科创50再度走低，AI硬件承压，大金融、稀土逆势拉升",
+      "sourceName": "华尔街见闻",
+      "sourceUrl": "https://wallstreetcn.com/articles/3788878"
+    },
+    {
+      "id": "news_46eb4023b8db",
+      "title": "全国财政工作会议：2027年财政政策更加积极有效",
+      "sourceName": "华尔街见闻",
+      "sourceUrl": "https://wallstreetcn.com/articles/3788889"
+    },
+    {
+      "id": "news_f0ce2747114d",
+      "title": "财政部：将持续深化财税体制改革 研究完善新产业、新业态相关税收政策",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2572640"
+    },
+    {
+      "id": "news_828d71f53c7e",
+      "title": "港股AI双雄年内市值过山车：智谱与MiniMax高点回撤逾八成 重定价看什么？",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2572501"
+    },
+    {
+      "id": "news_0ac4f11bde44",
+      "title": "东京核心通胀创一年半新高，日本央行1月“鹰”歌即将唱响？",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2572524"
+    },
+    {
+      "id": "news_f1a19756b29e",
+      "title": "港股AI算力硬件股较年内高点回撤五至八成 业绩越兑现 估值压得越低",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2572425"
+    },
+    {
+      "id": "news_e837ac73b05e",
+      "title": "【市场动态】日本央行行长植田和男称AI是决定加息时机和步伐的一个关键因素",
+      "sourceName": "财新网",
+      "sourceUrl": "https://database.caixin.com/2026-12-25/102518795.html"
+    },
+    {
+      "id": "news_99bd913e910b",
+      "title": "美股圣诞行情“虽迟但到”",
+      "sourceName": "华尔街见闻",
+      "sourceUrl": "https://wallstreetcn.com/charts/41960445"
+    },
+    {
+      "id": "news_6aa70ceed532",
+      "title": "中一签赚超11万元，A股再现“大肉签”",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2572322"
+    },
+    {
+      "id": "news_3458f10f2628",
+      "title": "A股四大指数集体低开，稀土、网络安全板块逆势活跃",
+      "sourceName": "第一财经",
+      "sourceUrl": "https://www.yicai.com/news/103506457.html"
+    },
+    {
+      "id": "news_630e354ec4e3",
+      "title": "2600亿到账！工商银行、农业银行成功定向增发，财政部注资2000亿",
+      "sourceName": "第一财经",
+      "sourceUrl": "https://www.yicai.com/news/103506425.html"
+    },
+    {
+      "id": "news_fce4c7f04362",
+      "title": "连续14周高于7%，美国30年期房贷利率回升至7.21%，高利率或延续至明年9月",
+      "sourceName": "华尔街见闻",
+      "sourceUrl": "https://wallstreetcn.com/articles/3788869"
+    },
+    {
+      "id": "news_174798faf68a",
+      "title": "对于2027年的美股，华尔街多头和空头分歧很大",
+      "sourceName": "华尔街见闻",
+      "sourceUrl": "https://wallstreetcn.com/articles/3788865"
+    },
+    {
+      "id": "news_8f6fc15d3275",
+      "title": "美国小企业销售已在萎缩，下一批扛不住高利率的会是中型企业吗？",
+      "sourceName": "华尔街见闻",
+      "sourceUrl": "https://wallstreetcn.com/articles/3788856"
+    },
+    {
+      "id": "news_c18e5bd00d0b",
+      "title": "财政部：2027年财政政策更加积极有效",
+      "sourceName": "英为财情",
+      "sourceUrl": "https://cn.investing.com/news/stock-market-news/article-3728134"
+    },
+    {
+      "id": "news_d8da01e45e62",
+      "title": "A股午评 | 三大指数集体调整，稀土永磁、网络安全逆势走强",
+      "sourceName": "英为财情",
+      "sourceUrl": "https://cn.investing.com/news/stock-market-news/article-3728124"
+    },
+    {
+      "id": "news_469e978fe355",
+      "title": "东京CPI通胀升至18个月高位，此前日本央行已加息",
+      "sourceName": "英为财情",
+      "sourceUrl": "https://cn.investing.com/news/economic-indicators/article-3728058"
+    },
+    {
       "id": "news_ff1a37b0a1ed",
       "title": "财联社12月25日电，据美国住宅贷款抵押公司房地美，截至12月24日当周，美国30年期固定利率抵押贷款平均利率为7.21%，前一周为7.15%。",
       "sourceName": "财联社",
@@ -443,100 +574,10 @@ window.FINHOT_DATA = {
       "sourceUrl": "https://www.cls.cn/detail/2572240"
     },
     {
-      "id": "news_c94235d6394d",
-      "title": "财联社12月24日电，纳斯达克中国金龙指数涨幅扩大，现涨0.5%，最新报5530.18点。",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2572229"
-    },
-    {
-      "id": "news_e08769406c40",
-      "title": "财联社12月24日电，美股存储板块走高，闪迪涨超3%，美光科技涨超1%。",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2572228"
-    },
-    {
-      "id": "news_a1a8b62bb68a",
-      "title": "财联社12月24日电，美股光通信股盘初普跌，迈威尔科技、康宁、Coherent、Applied Optoelectronics跌超1%。",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2572226"
-    },
-    {
-      "id": "news_0f7231d2fbe4",
-      "title": "财联社12月24日电，美股稀土股回落，美国稀土公司盘初下跌9.1%，Critical Metals股价下跌10%，Mp Materials下跌6.6%。",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2572225"
-    },
-    {
-      "id": "news_dd276698e873",
-      "title": "利弗莫尔中概股龙头指数盘初上涨0.34%",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2572223"
-    },
-    {
-      "id": "news_70388fc417b7",
-      "title": "美股纳指高开0.3% 微软、特斯拉涨超1%",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2572219"
-    },
-    {
-      "id": "news_977b37f7665a",
-      "title": "财联社12月24日晚间新闻精选",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2572206"
-    },
-    {
-      "id": "news_28f5f3e2e543",
-      "title": "央行将开展2000亿元MLF操作 跨年资金面将如何演绎？",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2572149"
-    },
-    {
-      "id": "news_262b80f2cd66",
-      "title": "农业银行：公司向特定对象发行A股股票已完成，募集资金总额1600亿元",
-      "sourceName": "36氪",
-      "sourceUrl": "https://www.36kr.com/newsflashes/4126150437722630"
-    },
-    {
-      "id": "news_af74c9a0832f",
-      "title": "主力资金净流出、ETF持续吸筹，A股资金分化释放何种信号",
-      "sourceName": "第一财经",
-      "sourceUrl": "https://www.yicai.com/news/103505892.html"
-    },
-    {
-      "id": "news_725bd1313bf3",
-      "title": "工商银行：向特定对象发行A股股票完成，募集资金总额1000亿元",
-      "sourceName": "36氪",
-      "sourceUrl": "https://www.36kr.com/newsflashes/4126161625733640"
-    },
-    {
-      "id": "news_39035fc9fbcc",
-      "title": "港股公告精选｜中国儒意与腾讯订立AI影视服务协议 北控水务获约7亿元特许经营终止补偿",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2572086"
-    },
-    {
-      "id": "news_f145aafc4e77",
-      "title": "韩国国民年金公团将与韩国央行的战略性外汇对冲协议延长至2027年底",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2572027"
-    },
-    {
-      "id": "news_488c414208d4",
-      "title": "美股异动 | 长协延至7年提振 存储股低开高走 闪迪(SNDK.US)涨近4%",
-      "sourceName": "英为财情",
-      "sourceUrl": "https://cn.investing.com/news/stock-market-news/article-3727919"
-    },
-    {
       "id": "news_a980443bbd52",
       "title": "中国证监会严肃查处中昊芯英、天普股份及相关主体重大违法案件",
       "sourceName": "证监会",
       "sourceUrl": "http://www.csrc.gov.cn/csrc/c100028/c7678394/content.shtml"
-    },
-    {
-      "id": "news_334b3afbb478",
-      "title": "中国证监会严肃查处晶华微财务造假案件",
-      "sourceName": "证监会",
-      "sourceUrl": "http://www.csrc.gov.cn/csrc/c100028/c7676746/content.shtml"
     }
   ]
 };

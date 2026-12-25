@@ -274,6 +274,41 @@ assert.ok(styles.includes('.report-stamp'), '日报数据时间需要样式');
 assert.ok(dailyHtml.includes("timeZone: 'Asia/Shanghai'"), '日报数据时间必须固定北京时间');
 assert.ok(indexHtml.includes('beijingParts(data.generatedAt)'), '首页数据时间必须走北京时间换算');
 
+// === 已提交的首页载荷必须真的能被执行 ===
+// 载荷是生成物、随仓库提交，任何手工改动或重生成脚本的 bug 都会直接上线。
+// 实测踩过：重生成时只取了导航常量的首行，把多行 JSON 截断成
+// `window.CATEGORIES = [`，页面整片报「数据加载失败」而仓库里看不出任何异常。
+// 源码断言（上面那些）管不到产物，这里必须真的执行一遍。
+{
+  const homePath = path.join(root, 'data-home.js');
+  assert.ok(fs.existsSync(homePath), 'data-home.js 必须随仓库提交，否则下次 CI 运行前首页会 404');
+  const sandbox = { window: {} };
+  // eslint-disable-next-line no-new-func
+  new Function('window', fs.readFileSync(homePath, 'utf8'))(sandbox.window);
+  const w = sandbox.window;
+
+  assert.ok(Array.isArray(w.CATEGORIES) && w.CATEGORIES.length > 0, '首页载荷的 CATEGORIES 必须可解析且非空');
+  assert.ok(Array.isArray(w.CONTENT_FILTERS) && w.CONTENT_FILTERS.length > 0, '首页载荷的 CONTENT_FILTERS 必须可解析且非空');
+  assert.ok(w.CATEGORY_CONFIG && w.CATEGORY_CONFIG.regulatory, '首页载荷的 CATEGORY_CONFIG 必须可解析');
+  assert.ok(w.FINHOT_DATA && Array.isArray(w.FINHOT_DATA.items), '首页载荷的 FINHOT_DATA.items 必须是数组');
+  assert.ok(w.FINHOT_DATA.items.length > 0, '首页载荷不能是空列表');
+  assert.ok(typeof w.FINHOT_DATA.date === 'string' && w.FINHOT_DATA.date, '首页载荷必须带 date');
+  assert.ok(typeof w.FINHOT_DATA.generatedAt === 'string' && w.FINHOT_DATA.generatedAt, '首页载荷必须带 generatedAt');
+
+  // 载荷里的字段必须落在白名单内：多带字段就是把优化又退回去。
+  const homeFields = new Set();
+  const block = fetchScript.slice(
+    fetchScript.indexOf('const HOME_ITEM_FIELDS'),
+    fetchScript.indexOf('function slimHomeItems'),
+  );
+  for (const match of block.matchAll(/'([a-zA-Z_][a-zA-Z0-9_]*)'/g)) homeFields.add(match[1]);
+  const stray = new Set();
+  w.FINHOT_DATA.items.forEach(item => {
+    Object.keys(item).forEach(key => { if (!homeFields.has(key)) stray.add(key); });
+  });
+  assert.strictEqual(stray.size, 0, `首页载荷出现了白名单外的字段：${[...stray].join(', ')}`);
+}
+
 // === cached 复用：证据为空时不得渲染「未绑定原文依据」===
 // 复用上一轮正文时证据 id 已随条目轮换失效，后端会清空数组；此时再渲染那行字
 // 读起来就像页面出错。ids 给了却解析不出来才是真失败，必须保留告警。

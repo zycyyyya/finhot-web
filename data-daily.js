@@ -1,9 +1,9 @@
 // finhot auto-generated slim payload - do not edit by hand
-// Generated: 2026-12-25T15:50:02.251Z
+// Generated: 2026-12-25T18:46:37.314Z
 window.FINHOT_DATA = {
-  "date": "2026-12-25",
-  "generatedAt": "2026-12-25T15:50:02.251Z",
-  "lead": "今日新增 133 条，共 150 条精选资讯",
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-25T18:46:37.314Z",
+  "lead": "今日新增 97 条，共 150 条精选资讯",
   "aiAnalysis": {
     "schemaVersion": "2.0",
     "generatedBy": "cached",
@@ -24,7 +24,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 49,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-25T15:50:02.251Z",
+        "lastSeenAt": "2026-12-25T18:46:37.314Z",
         "status": "developing",
         "summary": "主力资金净流出而ETF持续吸筹，A股资金分化显现。",
         "latestProgress": "25日三大指数低开震荡下跌，科创50走低，AI硬件承压，大金融、稀土逆势拉升。"
@@ -39,7 +39,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 4,
         "firstSeenAt": "2026-12-23T05:54:34.610Z",
-        "lastSeenAt": "2026-12-25T15:50:02.251Z",
+        "lastSeenAt": "2026-12-25T18:46:37.314Z",
         "status": "developing",
         "summary": "财联社12月25日午间发布新闻精选汇总",
         "latestProgress": "该精选为当日午间汇总，暂无后续更新"
@@ -49,19 +49,17 @@ window.FINHOT_DATA = {
         "title": "央行例会催生降准预期，紧盯债市非理性交易、完善资本市场稳市机制首现",
         "mainItemId": "news_f72e55d56cd6",
         "relatedItemIds": [
-          "news_0d1baae0a6e1",
           "news_744d59d87a7f",
           "news_b323d5416117"
         ],
         "evidenceItemIds": [
-          "news_0d1baae0a6e1",
           "news_744d59d87a7f",
           "news_f72e55d56cd6",
           "news_b323d5416117"
         ],
-        "historicalEvidenceCount": 46,
+        "historicalEvidenceCount": 47,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-25T15:50:02.251Z",
+        "lastSeenAt": "2026-12-25T18:46:37.314Z",
         "status": "developing",
         "summary": "加拿大央行称通胀前景改善，塞尔维亚央行前行长获总理提名",
         "latestProgress": "加拿大央行不再预计2026年通胀继续上升"
@@ -76,7 +74,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 7,
         "firstSeenAt": "2026-12-24T11:28:57.703Z",
-        "lastSeenAt": "2026-12-25T15:50:02.251Z",
+        "lastSeenAt": "2026-12-25T18:46:37.314Z",
         "status": "developing",
         "summary": "",
         "latestProgress": ""
@@ -100,7 +98,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 1,
         "firstSeenAt": "2026-12-25T11:31:33.325Z",
-        "lastSeenAt": "2026-12-25T15:50:02.251Z",
+        "lastSeenAt": "2026-12-25T18:46:37.314Z",
         "status": "developing",
         "summary": "",
         "latestProgress": ""
@@ -115,7 +113,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 1,
         "firstSeenAt": "2026-12-25T11:31:33.325Z",
-        "lastSeenAt": "2026-12-25T15:50:02.251Z",
+        "lastSeenAt": "2026-12-25T18:46:37.314Z",
         "status": "developing",
         "summary": "",
         "latestProgress": ""
@@ -133,7 +131,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 0,
         "firstSeenAt": "2026-12-25T15:50:02.251Z",
-        "lastSeenAt": "2026-12-25T15:50:02.251Z",
+        "lastSeenAt": "2026-12-25T18:46:37.314Z",
         "status": "developing",
         "summary": "",
         "latestProgress": ""
@@ -144,16 +142,18 @@ window.FINHOT_DATA = {
         "mainItemId": "news_ec2609d9fcb4",
         "relatedItemIds": [
           "news_a7bfa0deb410",
-          "news_200a213f4fef"
+          "news_200a213f4fef",
+          "news_1f2905ab88de"
         ],
         "evidenceItemIds": [
           "news_ec2609d9fcb4",
           "news_a7bfa0deb410",
-          "news_200a213f4fef"
+          "news_200a213f4fef",
+          "news_1f2905ab88de"
         ],
         "historicalEvidenceCount": 0,
         "firstSeenAt": "2026-12-25T15:50:02.251Z",
-        "lastSeenAt": "2026-12-25T15:50:02.251Z",
+        "lastSeenAt": "2026-12-25T18:46:37.314Z",
         "status": "developing",
         "summary": "",
         "latestProgress": ""
@@ -171,7 +171,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 0,
         "firstSeenAt": "2026-12-25T15:50:02.251Z",
-        "lastSeenAt": "2026-12-25T15:50:02.251Z",
+        "lastSeenAt": "2026-12-25T18:46:37.314Z",
         "status": "developing",
         "summary": "",
         "latestProgress": ""
@@ -186,7 +186,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 1,
         "firstSeenAt": "2026-12-25T15:50:02.251Z",
-        "lastSeenAt": "2026-12-25T15:50:02.251Z",
+        "lastSeenAt": "2026-12-25T18:46:37.314Z",
         "status": "developing",
         "summary": "",
         "latestProgress": ""
@@ -418,6 +418,12 @@ window.FINHOT_DATA = {
   },
   "items": [
     {
+      "id": "news_1f2905ab88de",
+      "title": "财联社12月26日电，证监会官网公布关于赛特威尔电子股份有限公司首次公开发行股票并上市辅导备案报告，辅导相关信息显示广发证券担任辅导机构，辅导协议签署时间...",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2573352"
+    },
+    {
       "id": "news_f72e55d56cd6",
       "title": "央行例会催生降准预期，紧盯债市非理性交易、完善资本市场稳市机制首现",
       "sourceName": "第一财经",
@@ -530,12 +536,6 @@ window.FINHOT_DATA = {
       "title": "保险代理人考试回来了代理人资质分级即将全面落地销售分红险至少需要160学时培训两次测试",
       "sourceName": "慧保天下",
       "sourceUrl": "http://www.huibaoxian.com.cn//htm/yc/20261225/6359.html"
-    },
-    {
-      "id": "news_0d1baae0a6e1",
-      "title": "央行：要继续实施适度宽松的货币政策，加强宏观政策统筹协调，提高政策效能",
-      "sourceName": "英为财情",
-      "sourceUrl": "https://cn.investing.com/news/stock-market-news/article-3728296"
     },
     {
       "id": "news_ec2609d9fcb4",

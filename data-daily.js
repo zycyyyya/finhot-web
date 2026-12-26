@@ -1,9 +1,9 @@
 // finhot auto-generated slim payload - do not edit by hand
-// Generated: 2026-12-26T14:59:10.648Z
+// Generated: 2026-12-26T17:43:52.663Z
 window.FINHOT_DATA = {
-  "date": "2026-12-26",
-  "generatedAt": "2026-12-26T14:59:10.648Z",
-  "lead": "今日新增 102 条，共 150 条精选资讯",
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-26T17:43:52.663Z",
+  "lead": "今日新增 77 条，共 150 条精选资讯",
   "aiAnalysis": {
     "schemaVersion": "2.0",
     "generatedBy": "cached",
@@ -31,18 +31,18 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 47,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-26T14:59:10.648Z",
+        "lastSeenAt": "2026-12-26T17:43:52.663Z",
         "status": "developing",
         "summary": "多条报道聚焦A股打新、港股IPO与机构调研，未涉及早盘行情。",
         "latestProgress": "十大券商展望2027年A股：全球流动性酝酿拐点，AI从硬件走向应用。"
       },
       {
         "eventId": "event_5dfc6f5d2bdd",
-        "title": "央行点名债市：密切关注投资者非理性交易",
-        "mainItemId": "news_eee7504e12e8",
+        "title": "央行例会催生降准预期，紧盯债市非理性交易、完善资本市场稳市机制首现",
+        "mainItemId": "news_f72e55d56cd6",
         "relatedItemIds": [
-          "news_f72e55d56cd6",
-          "news_786b5239126b"
+          "news_786b5239126b",
+          "news_eee7504e12e8"
         ],
         "evidenceItemIds": [
           "news_f72e55d56cd6",
@@ -51,7 +51,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 47,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-26T14:59:10.648Z",
+        "lastSeenAt": "2026-12-26T17:43:52.663Z",
         "status": "developing",
         "summary": "央行例会释放降准预期，首提完善资本市场稳市机制，并紧盯债市非理性交易。",
         "latestProgress": "央行表态完善资本市场稳市机制，提供充足流动性保障，市场降准预期升温。"
@@ -69,7 +69,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 5,
         "firstSeenAt": "2026-12-25T11:31:33.325Z",
-        "lastSeenAt": "2026-12-26T14:59:10.648Z",
+        "lastSeenAt": "2026-12-26T17:43:52.663Z",
         "status": "developing",
         "summary": "央行行长潘功胜与证监会主席吴清举行会谈，就资本市场相关工作沟通。",
         "latestProgress": "证监会与央行、国资委、金融监管总局等就资本市场改革发展稳定工作交流。"
@@ -87,10 +87,25 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 2,
         "firstSeenAt": "2026-12-25T15:50:02.251Z",
-        "lastSeenAt": "2026-12-26T14:59:10.648Z",
+        "lastSeenAt": "2026-12-26T17:43:52.663Z",
         "status": "developing",
         "summary": "证监会就加强资信评级机构证券评级业务备案管理规定公开征求意见",
         "latestProgress": "证监会强化评级监管，建立证券评级机构退出机制，11类情形将注销"
+      },
+      {
+        "eventId": "event_4e061a319a43",
+        "title": "七旬老人贷款买880万保险无力续保,家属称业务员曾借给老人114万当本金,这合规吗?巨额亏损能要回吗?",
+        "mainItemId": "news_867c55b55ce5",
+        "relatedItemIds": [],
+        "evidenceItemIds": [
+          "news_867c55b55ce5"
+        ],
+        "historicalEvidenceCount": 2,
+        "firstSeenAt": "2026-12-25T15:50:02.251Z",
+        "lastSeenAt": "2026-12-26T17:43:52.663Z",
+        "status": "developing",
+        "summary": "七旬老人贷款买880万保险无力续保，家属称业务员借其114万作本金",
+        "latestProgress": "报道质疑该操作是否合规，巨额亏损能否追回尚无定论"
       },
       {
         "eventId": "event_0fb86f4d4f40",
@@ -102,7 +117,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 1,
         "firstSeenAt": "2026-12-26T05:45:34.355Z",
-        "lastSeenAt": "2026-12-26T14:59:10.648Z",
+        "lastSeenAt": "2026-12-26T17:43:52.663Z",
         "status": "developing",
         "summary": "华尔街见闻12月26日早餐FM-Radio音频节目已上线",
         "latestProgress": "该期早餐FM-Radio为最新发布内容，暂无后续更新"
@@ -120,7 +135,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 0,
         "firstSeenAt": "2026-12-26T05:45:34.355Z",
-        "lastSeenAt": "2026-12-26T14:59:10.648Z",
+        "lastSeenAt": "2026-12-26T17:43:52.663Z",
         "status": "developing",
         "summary": "",
         "latestProgress": ""
@@ -135,7 +150,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 1,
         "firstSeenAt": "2026-12-26T11:00:03.160Z",
-        "lastSeenAt": "2026-12-26T14:59:10.648Z",
+        "lastSeenAt": "2026-12-26T17:43:52.663Z",
         "status": "developing",
         "summary": "",
         "latestProgress": ""
@@ -153,7 +168,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 0,
         "firstSeenAt": "2026-12-26T11:00:03.160Z",
-        "lastSeenAt": "2026-12-26T14:59:10.648Z",
+        "lastSeenAt": "2026-12-26T17:43:52.663Z",
         "status": "developing",
         "summary": "",
         "latestProgress": ""
@@ -168,25 +183,10 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 1,
         "firstSeenAt": "2026-12-26T11:00:03.160Z",
-        "lastSeenAt": "2026-12-26T14:59:10.648Z",
+        "lastSeenAt": "2026-12-26T17:43:52.663Z",
         "status": "developing",
         "summary": "",
         "latestProgress": ""
-      },
-      {
-        "eventId": "event_e18d06af4d92",
-        "title": "国信证券：外资加仓港股科技意愿有所增强",
-        "mainItemId": "news_01be8f6ba091",
-        "relatedItemIds": [],
-        "evidenceItemIds": [
-          "news_01be8f6ba091"
-        ],
-        "historicalEvidenceCount": 49,
-        "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-26T14:59:10.648Z",
-        "status": "developing",
-        "summary": "高盛2027年中国股市展望上调港股至超配，认为AI以外机会浮现",
-        "latestProgress": "港股AI算力硬件股较年内高点回撤五至八成，业绩兑现估值反受压"
       }
     ],
     "dailySummary": {
@@ -479,6 +479,12 @@ window.FINHOT_DATA = {
       "sourceUrl": "https://wallstreetcn.com/articles/3788973"
     },
     {
+      "id": "news_867c55b55ce5",
+      "title": "七旬老人贷款买880万保险无力续保,家属称业务员曾借给老人114万当本金,这合规吗?巨额亏损能要回吗?",
+      "sourceName": "知乎",
+      "sourceUrl": "https://www.zhihu.com/question/2119723078523556267/answer/2120212425266026420"
+    },
+    {
       "id": "news_a72b156c0a9b",
       "title": "AI一旦“熄火”美国经济会怎样？德银推演：GDP骤降，美联储或被迫降息100-150基点！",
       "sourceName": "华尔街见闻",
@@ -513,12 +519,6 @@ window.FINHOT_DATA = {
       "title": "南非厄尔尼诺冲击可可产量，巧克力制造商承压",
       "sourceName": "财联社",
       "sourceUrl": "https://www.cls.cn/detail/2573441"
-    },
-    {
-      "id": "news_01be8f6ba091",
-      "title": "国信证券：外资加仓港股科技意愿有所增强",
-      "sourceName": "英为财情",
-      "sourceUrl": "https://cn.investing.com/news/stock-market-news/article-3728542"
     },
     {
       "id": "news_786b5239126b",

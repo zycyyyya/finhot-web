@@ -1,12 +1,12 @@
 // finhot auto-generated slim payload - do not edit by hand
-// Generated: 2026-12-26T06:45:40.776Z
+// Generated: 2026-12-26T11:00:03.160Z
 window.FINHOT_DATA = {
   "date": "2026-12-26",
-  "generatedAt": "2026-12-26T06:45:40.776Z",
-  "lead": "今日新增 80 条，共 150 条精选资讯",
+  "generatedAt": "2026-12-26T11:00:03.160Z",
+  "lead": "今日新增 99 条，共 150 条精选资讯",
   "aiAnalysis": {
     "schemaVersion": "2.0",
-    "generatedBy": "llm",
+    "generatedBy": "cached",
     "dailyTakeaway": {
       "text": "保险销售端监管收紧与负债端利率风险同步显现：代理人资格考试重启并落地资质分级，销售分红险需完成160学时培训及两次测试；与此同时，八家大型险企主动下调分红险收益率，应对长久期资产配置压力。央行货币政策例会罕见提及紧盯债市非理性交易并催生降准预期，若流动性宽松兑现，可能缓解险资配置高等级债券的收益率下行压力，形成“监管规范销售—产品定价调整—货币政策配合”的联",
       "evidenceItemIds": [
@@ -18,7 +18,7 @@ window.FINHOT_DATA = {
     "eventClusters": [
       {
         "eventId": "event_296acd2143ce",
-        "title": "A股三大股指早盘震荡下跌，科创50再度走低，AI硬件承压，大金融、稀土逆势拉升",
+        "title": "全球流动性酝酿拐点、盈利增速下台阶、AI从硬件走向应用……十大券商一文展望2027年A股",
         "mainItemId": "news_a3dd26995c91",
         "relatedItemIds": [
           "news_fdad32c1529f",
@@ -31,7 +31,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 47,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-26T06:45:40.776Z",
+        "lastSeenAt": "2026-12-26T11:00:03.160Z",
         "status": "developing",
         "summary": "多条报道聚焦A股打新、港股IPO与机构调研，未涉及早盘行情。",
         "latestProgress": "十大券商展望2027年A股：全球流动性酝酿拐点，AI从硬件走向应用。"
@@ -46,25 +46,27 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 4,
         "firstSeenAt": "2026-12-23T05:54:34.610Z",
-        "lastSeenAt": "2026-12-26T06:45:40.776Z",
+        "lastSeenAt": "2026-12-26T11:00:03.160Z",
         "status": "developing",
         "summary": "财联社12月25日晚间发布新闻精选汇总",
         "latestProgress": "最新报道仍为12月25日晚间新闻精选，暂无后续更新"
       },
       {
         "eventId": "event_5dfc6f5d2bdd",
-        "title": "央行例会催生降准预期，紧盯债市非理性交易、完善资本市场稳市机制首现",
-        "mainItemId": "news_f72e55d56cd6",
+        "title": "央行点名债市：密切关注投资者非理性交易",
+        "mainItemId": "news_eee7504e12e8",
         "relatedItemIds": [
+          "news_f72e55d56cd6",
           "news_786b5239126b"
         ],
         "evidenceItemIds": [
           "news_f72e55d56cd6",
-          "news_786b5239126b"
+          "news_786b5239126b",
+          "news_eee7504e12e8"
         ],
-        "historicalEvidenceCount": 48,
+        "historicalEvidenceCount": 47,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-26T06:45:40.776Z",
+        "lastSeenAt": "2026-12-26T11:00:03.160Z",
         "status": "developing",
         "summary": "央行例会释放降准预期，首提完善资本市场稳市机制，并紧盯债市非理性交易。",
         "latestProgress": "央行表态完善资本市场稳市机制，提供充足流动性保障，市场降准预期升温。"
@@ -82,7 +84,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 5,
         "firstSeenAt": "2026-12-25T11:31:33.325Z",
-        "lastSeenAt": "2026-12-26T06:45:40.776Z",
+        "lastSeenAt": "2026-12-26T11:00:03.160Z",
         "status": "developing",
         "summary": "央行行长潘功胜与证监会主席吴清举行会谈，就资本市场相关工作沟通。",
         "latestProgress": "证监会与央行、国资委、金融监管总局等就资本市场改革发展稳定工作交流。"
@@ -100,7 +102,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 2,
         "firstSeenAt": "2026-12-25T15:50:02.251Z",
-        "lastSeenAt": "2026-12-26T06:45:40.776Z",
+        "lastSeenAt": "2026-12-26T11:00:03.160Z",
         "status": "developing",
         "summary": "证监会就加强资信评级机构证券评级业务备案管理规定公开征求意见",
         "latestProgress": "证监会强化评级监管，建立证券评级机构退出机制，11类情形将注销"
@@ -115,7 +117,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 1,
         "firstSeenAt": "2026-12-25T15:50:02.251Z",
-        "lastSeenAt": "2026-12-26T06:45:40.776Z",
+        "lastSeenAt": "2026-12-26T11:00:03.160Z",
         "status": "developing",
         "summary": "七旬老人贷款买880万保险无力续保，家属称业务员借其114万作本金",
         "latestProgress": "报道质疑该操作是否合规，巨额亏损能否追回尚无定论"
@@ -130,7 +132,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 1,
         "firstSeenAt": "2026-12-26T05:45:34.355Z",
-        "lastSeenAt": "2026-12-26T06:45:40.776Z",
+        "lastSeenAt": "2026-12-26T11:00:03.160Z",
         "status": "developing",
         "summary": "华尔街见闻12月26日早餐FM-Radio音频节目已上线",
         "latestProgress": "该期早餐FM-Radio为最新发布内容，暂无后续更新"
@@ -148,40 +150,40 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 0,
         "firstSeenAt": "2026-12-26T05:45:34.355Z",
-        "lastSeenAt": "2026-12-26T06:45:40.776Z",
+        "lastSeenAt": "2026-12-26T11:00:03.160Z",
         "status": "developing",
         "summary": "",
         "latestProgress": ""
       },
       {
-        "eventId": "event_54395bb4944c",
-        "title": "老人贷款买888万保险,业务员主动借114万!保险公司说我们没诱导",
-        "mainItemId": "news_8408c323b9c2",
+        "eventId": "event_4aac21c52d34",
+        "title": "AI一旦“熄火”美国经济会怎样？德银推演：GDP骤降，美联储或被迫降息100-150基点！",
+        "mainItemId": "news_a72b156c0a9b",
         "relatedItemIds": [],
         "evidenceItemIds": [
-          "news_8408c323b9c2"
+          "news_a72b156c0a9b"
         ],
         "historicalEvidenceCount": 1,
-        "firstSeenAt": "2026-12-26T06:45:40.776Z",
-        "lastSeenAt": "2026-12-26T06:45:40.776Z",
+        "firstSeenAt": "2026-12-26T11:00:03.160Z",
+        "lastSeenAt": "2026-12-26T11:00:03.160Z",
         "status": "developing",
         "summary": "",
         "latestProgress": ""
       },
       {
-        "eventId": "event_23201fe8d73c",
-        "title": "4连板广东鸿图：机器人零部件领域相关业务尚处市场拓展阶段",
-        "mainItemId": "news_7d6ad8bf01e5",
+        "eventId": "event_e09719ad56c9",
+        "title": "厄尔尼诺冲击可可产量 南非巧克力制造商承压",
+        "mainItemId": "news_9b5bd3ac3bb3",
         "relatedItemIds": [
-          "news_c8bfec6fdcd8"
+          "news_11bab945e344"
         ],
         "evidenceItemIds": [
-          "news_7d6ad8bf01e5",
-          "news_c8bfec6fdcd8"
+          "news_9b5bd3ac3bb3",
+          "news_11bab945e344"
         ],
         "historicalEvidenceCount": 0,
-        "firstSeenAt": "2026-12-26T06:45:40.776Z",
-        "lastSeenAt": "2026-12-26T06:45:40.776Z",
+        "firstSeenAt": "2026-12-26T11:00:03.160Z",
+        "lastSeenAt": "2026-12-26T11:00:03.160Z",
         "status": "developing",
         "summary": "",
         "latestProgress": ""
@@ -438,9 +440,7 @@ window.FINHOT_DATA = {
           "topic": "券商合规经营与自律监管加强",
           "point": "国泰海通因“内卷式”竞争被自律调查，反映出监管部门对金融机构合规经营的持续高压态势。保险公司及代理团队同样面临严格的自律要求，任何违规行为都可能引发监管处罚与声誉损失。",
           "action": "建议加强内部合规培训，确保所有展业行为符合监管与自律公约要求，避免为追求短期业绩而触碰合规红线。",
-          "evidenceItemIds": [
-            "news_4b152dac19b7"
-          ]
+          "evidenceItemIds": []
         }
       ]
     },
@@ -470,9 +470,28 @@ window.FINHOT_DATA = {
           ]
         }
       ]
-    }
+    },
+    "sourceGeneratedBy": "llm"
   },
   "items": [
+    {
+      "id": "news_eee7504e12e8",
+      "title": "央行点名债市：密切关注投资者非理性交易",
+      "sourceName": "华尔街见闻",
+      "sourceUrl": "https://wallstreetcn.com/articles/3788973"
+    },
+    {
+      "id": "news_a72b156c0a9b",
+      "title": "AI一旦“熄火”美国经济会怎样？德银推演：GDP骤降，美联储或被迫降息100-150基点！",
+      "sourceName": "华尔街见闻",
+      "sourceUrl": "https://wallstreetcn.com/articles/3788972"
+    },
+    {
+      "id": "news_9b5bd3ac3bb3",
+      "title": "厄尔尼诺冲击可可产量 南非巧克力制造商承压",
+      "sourceName": "36氪",
+      "sourceUrl": "https://www.36kr.com/newsflashes/4128586577651201"
+    },
     {
       "id": "news_6d40c6c2cefc",
       "title": "业务员借出114万,老人投保八百多万",
@@ -484,6 +503,12 @@ window.FINHOT_DATA = {
       "title": "全球流动性酝酿拐点、盈利增速下台阶、AI从硬件走向应用……十大券商一文展望2027年A股",
       "sourceName": "华尔街见闻",
       "sourceUrl": "https://wallstreetcn.com/articles/3788913"
+    },
+    {
+      "id": "news_11bab945e344",
+      "title": "南非厄尔尼诺冲击可可产量，巧克力制造商承压",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2573441"
     },
     {
       "id": "news_786b5239126b",
@@ -546,12 +571,6 @@ window.FINHOT_DATA = {
       "sourceUrl": "https://www.cls.cn/detail/2573347"
     },
     {
-      "id": "news_8408c323b9c2",
-      "title": "七旬老人贷款买 880 万保险无力续保,业务员私借 114 万本金合规吗?",
-      "sourceName": "知乎",
-      "sourceUrl": "https://www.zhihu.com/question/2119762408474416011/answer/2119937474424317432"
-    },
-    {
       "id": "news_f72e55d56cd6",
       "title": "央行例会催生降准预期，紧盯债市非理性交易、完善资本市场稳市机制首现",
       "sourceName": "第一财经",
@@ -564,28 +583,10 @@ window.FINHOT_DATA = {
       "sourceUrl": "https://www.yicai.com/news/103507886.html"
     },
     {
-      "id": "news_c8bfec6fdcd8",
-      "title": "4连板广东鸿图：未取得机器人零部件相关业务量产订单及收入",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2573324"
-    },
-    {
       "id": "news_3b82954085e9",
       "title": "财联社12月25日晚间新闻精选",
       "sourceName": "财联社",
       "sourceUrl": "https://www.cls.cn/detail/2573321"
-    },
-    {
-      "id": "news_4b152dac19b7",
-      "title": "“内卷式”竞争干扰市场秩序，国泰海通被自律调查",
-      "sourceName": "华尔街见闻",
-      "sourceUrl": "https://wallstreetcn.com/articles/3788937"
-    },
-    {
-      "id": "news_7d6ad8bf01e5",
-      "title": "4连板广东鸿图：机器人零部件领域相关业务尚处市场拓展阶段",
-      "sourceName": "36氪",
-      "sourceUrl": "https://www.36kr.com/newsflashes/4127645601979145"
     },
     {
       "id": "news_076d8682671a",

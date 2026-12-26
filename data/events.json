@@ -1,17 +1,17 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-26T06:45:40.776Z",
+  "generatedAt": "2026-12-26T11:00:03.160Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
     {
       "eventId": "event_296acd2143ce",
       "clusterVersion": 2,
-      "title": "A股三大股指早盘震荡下跌，科创50再度走低，AI硬件承压，大金融、稀土逆势拉升",
+      "title": "全球流动性酝酿拐点、盈利增速下台阶、AI从硬件走向应用……十大券商一文展望2027年A股",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-26T06:45:40.776Z",
-      "latestItemPublishedAt": "2026-12-25T07:49:21.000Z",
-      "primaryItemId": "news_16e75a21b561",
+      "lastSeenAt": "2026-12-26T11:00:03.160Z",
+      "latestItemPublishedAt": "2026-12-26T05:21:10.000Z",
+      "primaryItemId": "news_a3dd26995c91",
       "evidenceItemIds": [
         "news_e258090d78ad",
         "news_f716e609b90f",
@@ -73,7 +73,7 @@
       "clusterVersion": 2,
       "title": "保险纠纷中的举证责任分配:拒赔理由只提除外责任怎么办",
       "firstSeenAt": "2026-12-24T06:53:35.748Z",
-      "lastSeenAt": "2026-12-26T06:45:40.776Z",
+      "lastSeenAt": "2026-12-26T11:00:03.160Z",
       "latestItemPublishedAt": "2026-12-24T06:12:26.000Z",
       "primaryItemId": "news_b40f4f93e3f5",
       "evidenceItemIds": [
@@ -89,7 +89,7 @@
       "clusterVersion": 2,
       "title": "东京CPI通胀升至18个月高位，此前日本央行已加息",
       "firstSeenAt": "2026-12-17T15:11:59.946Z",
-      "lastSeenAt": "2026-12-26T06:45:40.776Z",
+      "lastSeenAt": "2026-12-26T11:00:03.160Z",
       "latestItemPublishedAt": "2026-12-25T06:28:49.000Z",
       "primaryItemId": "news_469e978fe355",
       "evidenceItemIds": [
@@ -118,7 +118,7 @@
       "clusterVersion": 2,
       "title": "财联社12月25日晚间新闻精选",
       "firstSeenAt": "2026-12-23T05:54:34.610Z",
-      "lastSeenAt": "2026-12-26T06:45:40.776Z",
+      "lastSeenAt": "2026-12-26T11:00:03.160Z",
       "latestItemPublishedAt": "2026-12-25T13:58:05.000Z",
       "primaryItemId": "news_3b82954085e9",
       "evidenceItemIds": [
@@ -137,7 +137,7 @@
       "clusterVersion": 2,
       "title": "财政部详解明年财政政策：扩大支出规模，提高资金使用效益",
       "firstSeenAt": "2026-12-25T05:52:52.142Z",
-      "lastSeenAt": "2026-12-26T06:45:40.776Z",
+      "lastSeenAt": "2026-12-26T11:00:03.160Z",
       "latestItemPublishedAt": "2026-12-25T04:04:56.000Z",
       "primaryItemId": "news_740b557c144f",
       "evidenceItemIds": [
@@ -154,7 +154,7 @@
       "clusterVersion": 2,
       "title": "高盛：AI通胀影响或明年见顶，存储价格2028年明显回落",
       "firstSeenAt": "2026-12-25T05:52:52.142Z",
-      "lastSeenAt": "2026-12-26T06:45:40.776Z",
+      "lastSeenAt": "2026-12-26T11:00:03.160Z",
       "latestItemPublishedAt": "2026-12-25T05:43:18.000Z",
       "primaryItemId": "news_fc279c734bdd",
       "evidenceItemIds": [
@@ -168,13 +168,12 @@
     {
       "eventId": "event_5dfc6f5d2bdd",
       "clusterVersion": 2,
-      "title": "央行例会催生降准预期，紧盯债市非理性交易、完善资本市场稳市机制首现",
+      "title": "央行点名债市：密切关注投资者非理性交易",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-26T06:45:40.776Z",
-      "latestItemPublishedAt": "2026-12-25T15:20:06.000Z",
-      "primaryItemId": "news_f72e55d56cd6",
+      "lastSeenAt": "2026-12-26T11:00:03.160Z",
+      "latestItemPublishedAt": "2026-12-26T10:02:03.000Z",
+      "primaryItemId": "news_eee7504e12e8",
       "evidenceItemIds": [
-        "news_48da08751832",
         "news_a25b65d6c884",
         "news_dffe9d7d60a1",
         "news_a79adc3607a8",
@@ -223,7 +222,8 @@
         "news_eed082427ab2",
         "news_f72e55d56cd6",
         "news_b323d5416117",
-        "news_786b5239126b"
+        "news_786b5239126b",
+        "news_eee7504e12e8"
       ],
       "status": "developing",
       "summary": "央行例会释放降准预期，首提完善资本市场稳市机制，并紧盯债市非理性交易。",
@@ -234,7 +234,7 @@
       "clusterVersion": 2,
       "title": "中国人民银行行长潘功胜与中国证监会主席吴清举行会谈",
       "firstSeenAt": "2026-12-25T11:31:33.325Z",
-      "lastSeenAt": "2026-12-26T06:45:40.776Z",
+      "lastSeenAt": "2026-12-26T11:00:03.160Z",
       "latestItemPublishedAt": "2026-12-25T11:30:06.000Z",
       "primaryItemId": "news_a2af3fb05e89",
       "evidenceItemIds": [
@@ -255,8 +255,8 @@
       "clusterVersion": 2,
       "title": "中国证监会就《加强资信评级机构从事证券评级业务备案管理的规定（征求意见稿）》公开征求意见",
       "firstSeenAt": "2026-12-25T15:50:02.251Z",
-      "lastSeenAt": "2026-12-26T06:45:40.776Z",
-      "latestItemPublishedAt": "2026-12-25T11:31:20.000Z",
+      "lastSeenAt": "2026-12-26T11:00:03.160Z",
+      "latestItemPublishedAt": "2026-12-25T16:30:36.000Z",
       "primaryItemId": "news_ec2609d9fcb4",
       "evidenceItemIds": [
         "news_ec2609d9fcb4",
@@ -273,7 +273,7 @@
       "clusterVersion": 2,
       "title": "七旬老人贷款买880万保险无力续保,家属称业务员曾借给老人114万当本金,这合规吗?巨额亏损能要回吗?",
       "firstSeenAt": "2026-12-25T15:50:02.251Z",
-      "lastSeenAt": "2026-12-26T06:45:40.776Z",
+      "lastSeenAt": "2026-12-26T11:00:03.160Z",
       "latestItemPublishedAt": "2026-12-25T12:47:29.000Z",
       "primaryItemId": "news_076d8682671a",
       "evidenceItemIds": [
@@ -289,7 +289,7 @@
       "clusterVersion": 2,
       "title": "东吴人寿增资扩股10亿元，地方保险机构也走上增资扩股路",
       "firstSeenAt": "2026-12-25T15:50:02.251Z",
-      "lastSeenAt": "2026-12-26T06:45:40.776Z",
+      "lastSeenAt": "2026-12-26T11:00:03.160Z",
       "latestItemPublishedAt": "2026-12-25T04:41:31.000Z",
       "primaryItemId": "news_238d23b30f88",
       "evidenceItemIds": [
@@ -305,7 +305,7 @@
       "clusterVersion": 2,
       "title": "华尔街见闻早餐FM-Radio | 2026年12月26日",
       "firstSeenAt": "2026-12-26T05:45:34.355Z",
-      "lastSeenAt": "2026-12-26T06:45:40.776Z",
+      "lastSeenAt": "2026-12-26T11:00:03.160Z",
       "latestItemPublishedAt": "2026-12-25T23:00:44.000Z",
       "primaryItemId": "news_180a284b3fc7",
       "evidenceItemIds": [
@@ -321,12 +321,60 @@
       "clusterVersion": 2,
       "title": "Meta新闻授权合同曝光，仅一家媒体的年费就超1亿人民币",
       "firstSeenAt": "2026-12-26T05:45:34.355Z",
-      "lastSeenAt": "2026-12-26T06:45:40.776Z",
+      "lastSeenAt": "2026-12-26T11:00:03.160Z",
       "latestItemPublishedAt": "2026-12-25T21:55:19.000Z",
       "primaryItemId": "news_37b7361f48c4",
       "evidenceItemIds": [
         "news_37b7361f48c4",
         "news_af7567131e9f"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_4aac21c52d34",
+      "clusterVersion": 2,
+      "title": "AI一旦“熄火”美国经济会怎样？德银推演：GDP骤降，美联储或被迫降息100-150基点！",
+      "firstSeenAt": "2026-12-26T11:00:03.160Z",
+      "lastSeenAt": "2026-12-26T11:00:03.160Z",
+      "latestItemPublishedAt": "2026-12-26T09:18:29.000Z",
+      "primaryItemId": "news_a72b156c0a9b",
+      "evidenceItemIds": [
+        "news_a72b156c0a9b",
+        "news_e1363f000018"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_e09719ad56c9",
+      "clusterVersion": 2,
+      "title": "厄尔尼诺冲击可可产量 南非巧克力制造商承压",
+      "firstSeenAt": "2026-12-26T11:00:03.160Z",
+      "lastSeenAt": "2026-12-26T11:00:03.160Z",
+      "latestItemPublishedAt": "2026-12-26T06:54:01.000Z",
+      "primaryItemId": "news_9b5bd3ac3bb3",
+      "evidenceItemIds": [
+        "news_9b5bd3ac3bb3",
+        "news_11bab945e344"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_e837183d285e",
+      "clusterVersion": 2,
+      "title": "网络金融营销监管持续加码 两名财经大V被查",
+      "firstSeenAt": "2026-12-26T11:00:03.160Z",
+      "lastSeenAt": "2026-12-26T11:00:03.160Z",
+      "latestItemPublishedAt": "2026-12-26T04:56:34.000Z",
+      "primaryItemId": "news_8f9cf820bf82",
+      "evidenceItemIds": [
+        "news_8f9cf820bf82",
+        "news_3c13d3ff5733"
       ],
       "status": "developing",
       "summary": "",

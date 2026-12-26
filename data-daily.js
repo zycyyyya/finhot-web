@@ -1,9 +1,9 @@
 // finhot auto-generated slim payload - do not edit by hand
-// Generated: 2026-12-26T11:00:03.160Z
+// Generated: 2026-12-26T14:59:10.648Z
 window.FINHOT_DATA = {
   "date": "2026-12-26",
-  "generatedAt": "2026-12-26T11:00:03.160Z",
-  "lead": "今日新增 99 条，共 150 条精选资讯",
+  "generatedAt": "2026-12-26T14:59:10.648Z",
+  "lead": "今日新增 102 条，共 150 条精选资讯",
   "aiAnalysis": {
     "schemaVersion": "2.0",
     "generatedBy": "cached",
@@ -31,25 +31,10 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 47,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-26T11:00:03.160Z",
+        "lastSeenAt": "2026-12-26T14:59:10.648Z",
         "status": "developing",
         "summary": "多条报道聚焦A股打新、港股IPO与机构调研，未涉及早盘行情。",
         "latestProgress": "十大券商展望2027年A股：全球流动性酝酿拐点，AI从硬件走向应用。"
-      },
-      {
-        "eventId": "event_fa55237d987e",
-        "title": "财联社12月25日晚间新闻精选",
-        "mainItemId": "news_3b82954085e9",
-        "relatedItemIds": [],
-        "evidenceItemIds": [
-          "news_3b82954085e9"
-        ],
-        "historicalEvidenceCount": 4,
-        "firstSeenAt": "2026-12-23T05:54:34.610Z",
-        "lastSeenAt": "2026-12-26T11:00:03.160Z",
-        "status": "developing",
-        "summary": "财联社12月25日晚间发布新闻精选汇总",
-        "latestProgress": "最新报道仍为12月25日晚间新闻精选，暂无后续更新"
       },
       {
         "eventId": "event_5dfc6f5d2bdd",
@@ -66,7 +51,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 47,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-26T11:00:03.160Z",
+        "lastSeenAt": "2026-12-26T14:59:10.648Z",
         "status": "developing",
         "summary": "央行例会释放降准预期，首提完善资本市场稳市机制，并紧盯债市非理性交易。",
         "latestProgress": "央行表态完善资本市场稳市机制，提供充足流动性保障，市场降准预期升温。"
@@ -84,7 +69,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 5,
         "firstSeenAt": "2026-12-25T11:31:33.325Z",
-        "lastSeenAt": "2026-12-26T11:00:03.160Z",
+        "lastSeenAt": "2026-12-26T14:59:10.648Z",
         "status": "developing",
         "summary": "央行行长潘功胜与证监会主席吴清举行会谈，就资本市场相关工作沟通。",
         "latestProgress": "证监会与央行、国资委、金融监管总局等就资本市场改革发展稳定工作交流。"
@@ -102,25 +87,10 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 2,
         "firstSeenAt": "2026-12-25T15:50:02.251Z",
-        "lastSeenAt": "2026-12-26T11:00:03.160Z",
+        "lastSeenAt": "2026-12-26T14:59:10.648Z",
         "status": "developing",
         "summary": "证监会就加强资信评级机构证券评级业务备案管理规定公开征求意见",
         "latestProgress": "证监会强化评级监管，建立证券评级机构退出机制，11类情形将注销"
-      },
-      {
-        "eventId": "event_4e061a319a43",
-        "title": "七旬老人贷款买880万保险无力续保,家属称业务员曾借给老人114万当本金,这合规吗?巨额亏损能要回吗?",
-        "mainItemId": "news_076d8682671a",
-        "relatedItemIds": [],
-        "evidenceItemIds": [
-          "news_076d8682671a"
-        ],
-        "historicalEvidenceCount": 1,
-        "firstSeenAt": "2026-12-25T15:50:02.251Z",
-        "lastSeenAt": "2026-12-26T11:00:03.160Z",
-        "status": "developing",
-        "summary": "七旬老人贷款买880万保险无力续保，家属称业务员借其114万作本金",
-        "latestProgress": "报道质疑该操作是否合规，巨额亏损能否追回尚无定论"
       },
       {
         "eventId": "event_0fb86f4d4f40",
@@ -132,7 +102,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 1,
         "firstSeenAt": "2026-12-26T05:45:34.355Z",
-        "lastSeenAt": "2026-12-26T11:00:03.160Z",
+        "lastSeenAt": "2026-12-26T14:59:10.648Z",
         "status": "developing",
         "summary": "华尔街见闻12月26日早餐FM-Radio音频节目已上线",
         "latestProgress": "该期早餐FM-Radio为最新发布内容，暂无后续更新"
@@ -150,7 +120,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 0,
         "firstSeenAt": "2026-12-26T05:45:34.355Z",
-        "lastSeenAt": "2026-12-26T11:00:03.160Z",
+        "lastSeenAt": "2026-12-26T14:59:10.648Z",
         "status": "developing",
         "summary": "",
         "latestProgress": ""
@@ -165,7 +135,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 1,
         "firstSeenAt": "2026-12-26T11:00:03.160Z",
-        "lastSeenAt": "2026-12-26T11:00:03.160Z",
+        "lastSeenAt": "2026-12-26T14:59:10.648Z",
         "status": "developing",
         "summary": "",
         "latestProgress": ""
@@ -183,10 +153,40 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 0,
         "firstSeenAt": "2026-12-26T11:00:03.160Z",
-        "lastSeenAt": "2026-12-26T11:00:03.160Z",
+        "lastSeenAt": "2026-12-26T14:59:10.648Z",
         "status": "developing",
         "summary": "",
         "latestProgress": ""
+      },
+      {
+        "eventId": "event_e837183d285e",
+        "title": "网络金融营销监管持续加码 两名财经大V被查",
+        "mainItemId": "news_8f9cf820bf82",
+        "relatedItemIds": [],
+        "evidenceItemIds": [
+          "news_8f9cf820bf82"
+        ],
+        "historicalEvidenceCount": 1,
+        "firstSeenAt": "2026-12-26T11:00:03.160Z",
+        "lastSeenAt": "2026-12-26T14:59:10.648Z",
+        "status": "developing",
+        "summary": "",
+        "latestProgress": ""
+      },
+      {
+        "eventId": "event_e18d06af4d92",
+        "title": "国信证券：外资加仓港股科技意愿有所增强",
+        "mainItemId": "news_01be8f6ba091",
+        "relatedItemIds": [],
+        "evidenceItemIds": [
+          "news_01be8f6ba091"
+        ],
+        "historicalEvidenceCount": 49,
+        "firstSeenAt": "2026-12-15T09:51:44.409Z",
+        "lastSeenAt": "2026-12-26T14:59:10.648Z",
+        "status": "developing",
+        "summary": "高盛2027年中国股市展望上调港股至超配，认为AI以外机会浮现",
+        "latestProgress": "港股AI算力硬件股较年内高点回撤五至八成，业绩兑现估值反受压"
       }
     ],
     "dailySummary": {
@@ -410,8 +410,7 @@ window.FINHOT_DATA = {
           "point": "近期曝光的七旬老人贷款投保880万保单案例，暴露出部分销售环节存在误导、借贷投保等严重问题。此类行为不仅损害客户利益，也严重破坏行业声誉。合规销售、充分披露风险是每位代理人的底线。",
           "action": "在展业过程中，务必严格执行双录要求，确保客户充分理解产品条款与风险，尤其是对大额保单和贷款投保行为，应主动评估客户偿付能力与真实意愿，避免类似纠纷发生。",
           "evidenceItemIds": [
-            "news_6d40c6c2cefc",
-            "news_076d8682671a"
+            "news_6d40c6c2cefc"
           ]
         }
       ]
@@ -465,8 +464,7 @@ window.FINHOT_DATA = {
           "topic": "老人巨额保单亏损案例警示",
           "content": "",
           "evidenceItemIds": [
-            "news_6d40c6c2cefc",
-            "news_076d8682671a"
+            "news_6d40c6c2cefc"
           ]
         }
       ]
@@ -505,10 +503,22 @@ window.FINHOT_DATA = {
       "sourceUrl": "https://wallstreetcn.com/articles/3788913"
     },
     {
+      "id": "news_8f9cf820bf82",
+      "title": "网络金融营销监管持续加码 两名财经大V被查",
+      "sourceName": "36氪",
+      "sourceUrl": "https://www.36kr.com/newsflashes/4128531701310979"
+    },
+    {
       "id": "news_11bab945e344",
       "title": "南非厄尔尼诺冲击可可产量，巧克力制造商承压",
       "sourceName": "财联社",
       "sourceUrl": "https://www.cls.cn/detail/2573441"
+    },
+    {
+      "id": "news_01be8f6ba091",
+      "title": "国信证券：外资加仓港股科技意愿有所增强",
+      "sourceName": "英为财情",
+      "sourceUrl": "https://cn.investing.com/news/stock-market-news/article-3728542"
     },
     {
       "id": "news_786b5239126b",
@@ -581,18 +591,6 @@ window.FINHOT_DATA = {
       "title": "多用途预付卡新规落地：消费者权益保护加码，合规成本抬升加速行业分化",
       "sourceName": "第一财经",
       "sourceUrl": "https://www.yicai.com/news/103507886.html"
-    },
-    {
-      "id": "news_3b82954085e9",
-      "title": "财联社12月25日晚间新闻精选",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2573321"
-    },
-    {
-      "id": "news_076d8682671a",
-      "title": "七旬老人贷款买880万保险无力续保,家属称业务员曾借给老人114万当本金,这合规吗?巨额亏损能要回吗?",
-      "sourceName": "知乎",
-      "sourceUrl": "https://www.zhihu.com/question/2119723078523556267/answer/2119897080831525601"
     },
     {
       "id": "news_03e0098803b6",

@@ -1,9 +1,9 @@
 // finhot auto-generated slim payload - do not edit by hand
-// Generated: 2026-12-25T18:46:37.314Z
+// Generated: 2026-12-26T05:45:34.355Z
 window.FINHOT_DATA = {
   "date": "2026-12-26",
-  "generatedAt": "2026-12-25T18:46:37.314Z",
-  "lead": "今日新增 97 条，共 150 条精选资讯",
+  "generatedAt": "2026-12-26T05:45:34.355Z",
+  "lead": "今日新增 146 条，共 150 条精选资讯",
   "aiAnalysis": {
     "schemaVersion": "2.0",
     "generatedBy": "cached",
@@ -18,13 +18,18 @@ window.FINHOT_DATA = {
         "eventId": "event_296acd2143ce",
         "title": "全球流动性酝酿拐点、盈利增速下台阶、AI从硬件走向应用……十大券商一文展望2027年A股",
         "mainItemId": "news_a3dd26995c91",
-        "relatedItemIds": [],
-        "evidenceItemIds": [
-          "news_a3dd26995c91"
+        "relatedItemIds": [
+          "news_fdad32c1529f",
+          "news_4920c6d786e4"
         ],
-        "historicalEvidenceCount": 49,
+        "evidenceItemIds": [
+          "news_a3dd26995c91",
+          "news_fdad32c1529f",
+          "news_4920c6d786e4"
+        ],
+        "historicalEvidenceCount": 47,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-25T18:46:37.314Z",
+        "lastSeenAt": "2026-12-26T05:45:34.355Z",
         "status": "developing",
         "summary": "主力资金净流出而ETF持续吸筹，A股资金分化显现。",
         "latestProgress": "25日三大指数低开震荡下跌，科创50走低，AI硬件承压，大金融、稀土逆势拉升。"
@@ -39,7 +44,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 4,
         "firstSeenAt": "2026-12-23T05:54:34.610Z",
-        "lastSeenAt": "2026-12-25T18:46:37.314Z",
+        "lastSeenAt": "2026-12-26T05:45:34.355Z",
         "status": "developing",
         "summary": "财联社12月25日午间发布新闻精选汇总",
         "latestProgress": "该精选为当日午间汇总，暂无后续更新"
@@ -49,89 +54,32 @@ window.FINHOT_DATA = {
         "title": "央行例会催生降准预期，紧盯债市非理性交易、完善资本市场稳市机制首现",
         "mainItemId": "news_f72e55d56cd6",
         "relatedItemIds": [
-          "news_744d59d87a7f",
-          "news_b323d5416117"
+          "news_b323d5416117",
+          "news_786b5239126b"
         ],
         "evidenceItemIds": [
-          "news_744d59d87a7f",
           "news_f72e55d56cd6",
-          "news_b323d5416117"
+          "news_b323d5416117",
+          "news_786b5239126b"
         ],
         "historicalEvidenceCount": 47,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-25T18:46:37.314Z",
+        "lastSeenAt": "2026-12-26T05:45:34.355Z",
         "status": "developing",
         "summary": "加拿大央行称通胀前景改善，塞尔维亚央行前行长获总理提名",
         "latestProgress": "加拿大央行不再预计2026年通胀继续上升"
       },
       {
-        "eventId": "event_05a291b03fe8",
-        "title": "财联社12月25日电，纳斯达克ETF华夏(513300)将于2026年12月28日开市起至当日10:30停牌。",
-        "mainItemId": "news_59b52e7fef51",
-        "relatedItemIds": [],
-        "evidenceItemIds": [
-          "news_59b52e7fef51"
-        ],
-        "historicalEvidenceCount": 7,
-        "firstSeenAt": "2026-12-24T11:28:57.703Z",
-        "lastSeenAt": "2026-12-25T18:46:37.314Z",
-        "status": "developing",
-        "summary": "",
-        "latestProgress": ""
-      },
-      {
         "eventId": "event_a37a468ae5bd",
         "title": "中国人民银行行长潘功胜与中国证监会主席吴清举行会谈",
         "mainItemId": "news_a2af3fb05e89",
-        "relatedItemIds": [
-          "news_5697d43b8d9d",
-          "news_c3390bc5320d",
-          "news_b3f1f01df7ac",
-          "news_59529e3954ea"
-        ],
-        "evidenceItemIds": [
-          "news_a2af3fb05e89",
-          "news_5697d43b8d9d",
-          "news_c3390bc5320d",
-          "news_b3f1f01df7ac",
-          "news_59529e3954ea"
-        ],
-        "historicalEvidenceCount": 1,
-        "firstSeenAt": "2026-12-25T11:31:33.325Z",
-        "lastSeenAt": "2026-12-25T18:46:37.314Z",
-        "status": "developing",
-        "summary": "",
-        "latestProgress": ""
-      },
-      {
-        "eventId": "event_d920fb0e943b",
-        "title": "A股晚间热点 | 央行行长与证监会主席举行会谈 中美经贸安排延期",
-        "mainItemId": "news_5165bdd641bc",
         "relatedItemIds": [],
         "evidenceItemIds": [
-          "news_5165bdd641bc"
+          "news_a2af3fb05e89"
         ],
-        "historicalEvidenceCount": 1,
+        "historicalEvidenceCount": 5,
         "firstSeenAt": "2026-12-25T11:31:33.325Z",
-        "lastSeenAt": "2026-12-25T18:46:37.314Z",
-        "status": "developing",
-        "summary": "",
-        "latestProgress": ""
-      },
-      {
-        "eventId": "event_67d74575abbc",
-        "title": "商务部新闻发言人就美拟签署《2026年出口管制现代化法案》答记者问",
-        "mainItemId": "news_a13ce0d8ed71",
-        "relatedItemIds": [
-          "news_6b6c7a9fa18f"
-        ],
-        "evidenceItemIds": [
-          "news_a13ce0d8ed71",
-          "news_6b6c7a9fa18f"
-        ],
-        "historicalEvidenceCount": 0,
-        "firstSeenAt": "2026-12-25T15:50:02.251Z",
-        "lastSeenAt": "2026-12-25T18:46:37.314Z",
+        "lastSeenAt": "2026-12-26T05:45:34.355Z",
         "status": "developing",
         "summary": "",
         "latestProgress": ""
@@ -141,37 +89,15 @@ window.FINHOT_DATA = {
         "title": "中国证监会就《加强资信评级机构从事证券评级业务备案管理的规定（征求意见稿）》公开征求意见",
         "mainItemId": "news_ec2609d9fcb4",
         "relatedItemIds": [
-          "news_a7bfa0deb410",
-          "news_200a213f4fef",
           "news_1f2905ab88de"
         ],
         "evidenceItemIds": [
           "news_ec2609d9fcb4",
-          "news_a7bfa0deb410",
-          "news_200a213f4fef",
           "news_1f2905ab88de"
         ],
-        "historicalEvidenceCount": 0,
+        "historicalEvidenceCount": 2,
         "firstSeenAt": "2026-12-25T15:50:02.251Z",
-        "lastSeenAt": "2026-12-25T18:46:37.314Z",
-        "status": "developing",
-        "summary": "",
-        "latestProgress": ""
-      },
-      {
-        "eventId": "event_9037233ff3af",
-        "title": "天融信(002212.SZ)：公司暂未形成后量子密码相关产品收入",
-        "mainItemId": "news_c16b3faa99e9",
-        "relatedItemIds": [
-          "news_fc07e9cd8e86"
-        ],
-        "evidenceItemIds": [
-          "news_c16b3faa99e9",
-          "news_fc07e9cd8e86"
-        ],
-        "historicalEvidenceCount": 0,
-        "firstSeenAt": "2026-12-25T15:50:02.251Z",
-        "lastSeenAt": "2026-12-25T18:46:37.314Z",
+        "lastSeenAt": "2026-12-26T05:45:34.355Z",
         "status": "developing",
         "summary": "",
         "latestProgress": ""
@@ -186,10 +112,58 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 1,
         "firstSeenAt": "2026-12-25T15:50:02.251Z",
-        "lastSeenAt": "2026-12-25T18:46:37.314Z",
+        "lastSeenAt": "2026-12-26T05:45:34.355Z",
         "status": "developing",
         "summary": "",
         "latestProgress": ""
+      },
+      {
+        "eventId": "event_0fb86f4d4f40",
+        "title": "华尔街见闻早餐FM-Radio | 2026年12月26日",
+        "mainItemId": "news_180a284b3fc7",
+        "relatedItemIds": [],
+        "evidenceItemIds": [
+          "news_180a284b3fc7"
+        ],
+        "historicalEvidenceCount": 1,
+        "firstSeenAt": "2026-12-26T05:45:34.355Z",
+        "lastSeenAt": "2026-12-26T05:45:34.355Z",
+        "status": "developing",
+        "summary": "",
+        "latestProgress": ""
+      },
+      {
+        "eventId": "event_730a5fc53a9c",
+        "title": "Meta新闻授权合同曝光，仅一家媒体的年费就超1亿人民币",
+        "mainItemId": "news_37b7361f48c4",
+        "relatedItemIds": [
+          "news_af7567131e9f"
+        ],
+        "evidenceItemIds": [
+          "news_37b7361f48c4",
+          "news_af7567131e9f"
+        ],
+        "historicalEvidenceCount": 0,
+        "firstSeenAt": "2026-12-26T05:45:34.355Z",
+        "lastSeenAt": "2026-12-26T05:45:34.355Z",
+        "status": "developing",
+        "summary": "",
+        "latestProgress": ""
+      },
+      {
+        "eventId": "event_61a2e38e70ac",
+        "title": "中国证监会严肃查处中昊芯英、天普股份及相关主体重大违法案件",
+        "mainItemId": "news_a980443bbd52",
+        "relatedItemIds": [],
+        "evidenceItemIds": [
+          "news_a980443bbd52"
+        ],
+        "historicalEvidenceCount": 2,
+        "firstSeenAt": "2026-12-18T15:07:22.079Z",
+        "lastSeenAt": "2026-12-21T11:49:03.454Z",
+        "status": "developing",
+        "summary": "证监会严肃查处中昊芯英、天普股份及相关主体重大违法案件",
+        "latestProgress": "证监会通报查处中昊芯英、天普股份等重大违法案件"
       }
     ],
     "dailySummary": {
@@ -418,6 +392,48 @@ window.FINHOT_DATA = {
   },
   "items": [
     {
+      "id": "news_a3dd26995c91",
+      "title": "全球流动性酝酿拐点、盈利增速下台阶、AI从硬件走向应用……十大券商一文展望2027年A股",
+      "sourceName": "华尔街见闻",
+      "sourceUrl": "https://wallstreetcn.com/articles/3788913"
+    },
+    {
+      "id": "news_786b5239126b",
+      "title": "央行出台多用途预付卡发行与受理新规 核心变化是什么？",
+      "sourceName": "财新网",
+      "sourceUrl": "https://finance.caixin.com/2026-12-26/102519244.html"
+    },
+    {
+      "id": "news_fdad32c1529f",
+      "title": "本周125家A股上市公司接受机构调研 中际旭创最受青睐",
+      "sourceName": "36氪",
+      "sourceUrl": "https://www.36kr.com/newsflashes/4128430546380551"
+    },
+    {
+      "id": "news_4920c6d786e4",
+      "title": "2026年港股IPO迎A+H大年 40家A股上市公司完成H股发行",
+      "sourceName": "36氪",
+      "sourceUrl": "https://www.36kr.com/newsflashes/4128368259245569"
+    },
+    {
+      "id": "news_180a284b3fc7",
+      "title": "华尔街见闻早餐FM-Radio | 2026年12月26日",
+      "sourceName": "华尔街见闻",
+      "sourceUrl": "https://wallstreetcn.com/articles/3788948"
+    },
+    {
+      "id": "news_37b7361f48c4",
+      "title": "Meta新闻授权合同曝光，仅一家媒体的年费就超1亿人民币",
+      "sourceName": "华尔街见闻",
+      "sourceUrl": "https://wallstreetcn.com/articles/3788953"
+    },
+    {
+      "id": "news_af7567131e9f",
+      "title": "Meta新闻授权合同曝光 仅一家媒体的年费就超1亿元",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2573355"
+    },
+    {
       "id": "news_1f2905ab88de",
       "title": "财联社12月26日电，证监会官网公布关于赛特威尔电子股份有限公司首次公开发行股票并上市辅导备案报告，辅导相关信息显示广发证券担任辅导机构，辅导协议签署时间...",
       "sourceName": "财联社",
@@ -436,12 +452,6 @@ window.FINHOT_DATA = {
       "sourceUrl": "https://www.cls.cn/detail/2573321"
     },
     {
-      "id": "news_a3dd26995c91",
-      "title": "全球流动性酝酿拐点、盈利增速下台阶、AI从硬件走向应用……十大券商一文展望2027年A股",
-      "sourceName": "华尔街见闻",
-      "sourceUrl": "https://wallstreetcn.com/articles/3788913"
-    },
-    {
       "id": "news_076d8682671a",
       "title": "七旬老人贷款买880万保险无力续保,家属称业务员曾借给老人114万当本金,这合规吗?巨额亏损能要回吗?",
       "sourceName": "知乎",
@@ -452,84 +462,6 @@ window.FINHOT_DATA = {
       "title": "央行：完善资本市场稳市机制 提供充足流动性保障",
       "sourceName": "财新网",
       "sourceUrl": "https://finance.caixin.com/2026-12-25/102519107.html"
-    },
-    {
-      "id": "news_6b6c7a9fa18f",
-      "title": "商务部就美拟签署《2026年出口管制现代化法案》答记者问",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2573242"
-    },
-    {
-      "id": "news_a13ce0d8ed71",
-      "title": "商务部新闻发言人就美拟签署《2026年出口管制现代化法案》答记者问",
-      "sourceName": "华尔街见闻",
-      "sourceUrl": "https://wallstreetcn.com/articles/3788930"
-    },
-    {
-      "id": "news_a7bfa0deb410",
-      "title": "11类情形将注销！证监会强化评级监管，建立证券评级机构退出机制",
-      "sourceName": "第一财经",
-      "sourceUrl": "https://www.yicai.com/news/103507620.html"
-    },
-    {
-      "id": "news_5697d43b8d9d",
-      "title": "中国证监会就资本市场改革发展稳定相关工作与中国人民银行、国务院国资委、金融监管总局等交流",
-      "sourceName": "华尔街见闻",
-      "sourceUrl": "https://wallstreetcn.com/articles/3788927"
-    },
-    {
-      "id": "news_5165bdd641bc",
-      "title": "证监会与央行、国资委等部门交流：进一步完善资本市场稳市机制",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2573220"
-    },
-    {
-      "id": "news_200a213f4fef",
-      "title": "评级机构将迎监管新规！证监会：虚高评级可注销备案",
-      "sourceName": "华尔街见闻",
-      "sourceUrl": "https://wallstreetcn.com/articles/3788922"
-    },
-    {
-      "id": "news_59b52e7fef51",
-      "title": "财联社12月25日电，纳斯达克ETF华夏(513300)将于2026年12月28日开市起至当日10:30停牌。",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2573211"
-    },
-    {
-      "id": "news_fc07e9cd8e86",
-      "title": "8天4板天融信：公司暂未形成后量子密码相关产品收入",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2573193"
-    },
-    {
-      "id": "news_744d59d87a7f",
-      "title": "央行：维护金融市场稳定运行，完善资本市场稳市机制，提供充足流动性保障",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2573161"
-    },
-    {
-      "id": "news_b3f1f01df7ac",
-      "title": "中国人民银行：加强对科技创新、“六张网”建设、民营和中小微企业、服务消费等领域的金融支持",
-      "sourceName": "36氪",
-      "sourceUrl": "https://www.36kr.com/newsflashes/4127485032815111"
-    },
-    {
-      "id": "news_59529e3954ea",
-      "title": "中国人民银行：从宏观审慎的角度观察、评估债市运行情况，密切关注主要投资者的非理性交易行为",
-      "sourceName": "36氪",
-      "sourceUrl": "https://www.36kr.com/newsflashes/4127484607339016"
-    },
-    {
-      "id": "news_c3390bc5320d",
-      "title": "中国人民银行货币政策委员会召开2026年第四季度例会",
-      "sourceName": "华尔街见闻",
-      "sourceUrl": "https://wallstreetcn.com/articles/3788916"
-    },
-    {
-      "id": "news_c16b3faa99e9",
-      "title": "天融信(002212.SZ)：公司暂未形成后量子密码相关产品收入",
-      "sourceName": "英为财情",
-      "sourceUrl": "https://cn.investing.com/news/stock-market-news/article-3728388"
     },
     {
       "id": "news_03e0098803b6",

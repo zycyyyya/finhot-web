@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-25T18:46:37.314Z",
+  "generatedAt": "2026-12-26T05:45:34.355Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
@@ -9,12 +9,10 @@
       "clusterVersion": 2,
       "title": "全球流动性酝酿拐点、盈利增速下台阶、AI从硬件走向应用……十大券商一文展望2027年A股",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-25T18:46:37.314Z",
-      "latestItemPublishedAt": "2026-12-25T13:43:16.000Z",
+      "lastSeenAt": "2026-12-26T05:45:34.355Z",
+      "latestItemPublishedAt": "2026-12-26T05:21:10.000Z",
       "primaryItemId": "news_a3dd26995c91",
       "evidenceItemIds": [
-        "news_30d0b7e34873",
-        "news_9cd16a7f0d18",
         "news_e258090d78ad",
         "news_f716e609b90f",
         "news_beaa8f57f095",
@@ -62,7 +60,9 @@
         "news_d8da01e45e62",
         "news_07da435a09e0",
         "news_8fc77f7dcd6a",
-        "news_a3dd26995c91"
+        "news_a3dd26995c91",
+        "news_fdad32c1529f",
+        "news_4920c6d786e4"
       ],
       "status": "developing",
       "summary": "主力资金净流出而ETF持续吸筹，A股资金分化显现。",
@@ -73,7 +73,7 @@
       "clusterVersion": 2,
       "title": "保险纠纷中的举证责任分配:拒赔理由只提除外责任怎么办",
       "firstSeenAt": "2026-12-24T06:53:35.748Z",
-      "lastSeenAt": "2026-12-25T18:46:37.314Z",
+      "lastSeenAt": "2026-12-26T05:45:34.355Z",
       "latestItemPublishedAt": "2026-12-24T06:12:26.000Z",
       "primaryItemId": "news_b40f4f93e3f5",
       "evidenceItemIds": [
@@ -89,7 +89,7 @@
       "clusterVersion": 2,
       "title": "东京CPI通胀升至18个月高位，此前日本央行已加息",
       "firstSeenAt": "2026-12-17T15:11:59.946Z",
-      "lastSeenAt": "2026-12-25T18:46:37.314Z",
+      "lastSeenAt": "2026-12-26T05:45:34.355Z",
       "latestItemPublishedAt": "2026-12-25T06:28:49.000Z",
       "primaryItemId": "news_469e978fe355",
       "evidenceItemIds": [
@@ -118,7 +118,7 @@
       "clusterVersion": 2,
       "title": "财联社12月25日晚间新闻精选",
       "firstSeenAt": "2026-12-23T05:54:34.610Z",
-      "lastSeenAt": "2026-12-25T18:46:37.314Z",
+      "lastSeenAt": "2026-12-26T05:45:34.355Z",
       "latestItemPublishedAt": "2026-12-25T13:58:05.000Z",
       "primaryItemId": "news_3b82954085e9",
       "evidenceItemIds": [
@@ -133,28 +133,11 @@
       "latestProgress": "该精选为当日午间汇总，暂无后续更新"
     },
     {
-      "eventId": "event_5fb9b71b95c2",
-      "clusterVersion": 2,
-      "title": "2600亿到账！工商银行、农业银行成功定向增发，财政部注资2000亿",
-      "firstSeenAt": "2026-12-24T15:46:36.269Z",
-      "lastSeenAt": "2026-12-25T18:46:37.314Z",
-      "latestItemPublishedAt": "2026-12-25T01:28:48.000Z",
-      "primaryItemId": "news_630e354ec4e3",
-      "evidenceItemIds": [
-        "news_262b80f2cd66",
-        "news_725bd1313bf3",
-        "news_630e354ec4e3"
-      ],
-      "status": "developing",
-      "summary": "工商银行、农业银行完成定向增发，2600亿元到账，财政部注资2000亿",
-      "latestProgress": "两家大行定向增发落地，2600亿元资金已到账"
-    },
-    {
       "eventId": "event_02c9e9e5d842",
       "clusterVersion": 2,
       "title": "财政部详解明年财政政策：扩大支出规模，提高资金使用效益",
       "firstSeenAt": "2026-12-25T05:52:52.142Z",
-      "lastSeenAt": "2026-12-25T18:46:37.314Z",
+      "lastSeenAt": "2026-12-26T05:45:34.355Z",
       "latestItemPublishedAt": "2026-12-25T04:04:56.000Z",
       "primaryItemId": "news_740b557c144f",
       "evidenceItemIds": [
@@ -169,9 +152,9 @@
     {
       "eventId": "event_fbc622882f6a",
       "clusterVersion": 2,
-      "title": "高盛：AI通胀影响或明年见顶，存储价格2028年明显回落",
+      "title": "AI涨价潮将退？高盛：AI通胀影响或明年见顶，存储价格2028年明显回落",
       "firstSeenAt": "2026-12-25T05:52:52.142Z",
-      "lastSeenAt": "2026-12-25T18:46:37.314Z",
+      "lastSeenAt": "2026-12-26T05:45:34.355Z",
       "latestItemPublishedAt": "2026-12-25T05:43:18.000Z",
       "primaryItemId": "news_fc279c734bdd",
       "evidenceItemIds": [
@@ -187,11 +170,10 @@
       "clusterVersion": 2,
       "title": "央行例会催生降准预期，紧盯债市非理性交易、完善资本市场稳市机制首现",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-25T18:46:37.314Z",
-      "latestItemPublishedAt": "2026-12-25T15:20:06.000Z",
+      "lastSeenAt": "2026-12-26T05:45:34.355Z",
+      "latestItemPublishedAt": "2026-12-26T04:14:54.000Z",
       "primaryItemId": "news_f72e55d56cd6",
       "evidenceItemIds": [
-        "news_05977c9c85da",
         "news_48da08751832",
         "news_a25b65d6c884",
         "news_dffe9d7d60a1",
@@ -240,7 +222,8 @@
         "news_744d59d87a7f",
         "news_eed082427ab2",
         "news_f72e55d56cd6",
-        "news_b323d5416117"
+        "news_b323d5416117",
+        "news_786b5239126b"
       ],
       "status": "developing",
       "summary": "加拿大央行称通胀前景改善，塞尔维亚央行前行长获总理提名",
@@ -251,7 +234,7 @@
       "clusterVersion": 2,
       "title": "财联社12月25日电，纳斯达克ETF华夏(513300)将于2026年12月28日开市起至当日10:30停牌。",
       "firstSeenAt": "2026-12-24T11:28:57.703Z",
-      "lastSeenAt": "2026-12-25T18:46:37.314Z",
+      "lastSeenAt": "2026-12-26T05:45:34.355Z",
       "latestItemPublishedAt": "2026-12-25T11:20:21.000Z",
       "primaryItemId": "news_59b52e7fef51",
       "evidenceItemIds": [
@@ -273,7 +256,7 @@
       "clusterVersion": 2,
       "title": "中国人民银行行长潘功胜与中国证监会主席吴清举行会谈",
       "firstSeenAt": "2026-12-25T11:31:33.325Z",
-      "lastSeenAt": "2026-12-25T18:46:37.314Z",
+      "lastSeenAt": "2026-12-26T05:45:34.355Z",
       "latestItemPublishedAt": "2026-12-25T11:30:06.000Z",
       "primaryItemId": "news_a2af3fb05e89",
       "evidenceItemIds": [
@@ -293,7 +276,7 @@
       "clusterVersion": 2,
       "title": "A股晚间热点 | 央行行长与证监会主席举行会谈 中美经贸安排延期",
       "firstSeenAt": "2026-12-25T11:31:33.325Z",
-      "lastSeenAt": "2026-12-25T18:46:37.314Z",
+      "lastSeenAt": "2026-12-26T05:45:34.355Z",
       "latestItemPublishedAt": "2026-12-25T11:27:17.000Z",
       "primaryItemId": "news_bf5f0f47b65e",
       "evidenceItemIds": [
@@ -309,7 +292,7 @@
       "clusterVersion": 2,
       "title": "商务部新闻发言人就美拟签署《2026年出口管制现代化法案》答记者问",
       "firstSeenAt": "2026-12-25T15:50:02.251Z",
-      "lastSeenAt": "2026-12-25T18:46:37.314Z",
+      "lastSeenAt": "2026-12-26T05:45:34.355Z",
       "latestItemPublishedAt": "2026-12-25T11:52:30.000Z",
       "primaryItemId": "news_a13ce0d8ed71",
       "evidenceItemIds": [
@@ -325,7 +308,7 @@
       "clusterVersion": 2,
       "title": "中国证监会就《加强资信评级机构从事证券评级业务备案管理的规定（征求意见稿）》公开征求意见",
       "firstSeenAt": "2026-12-25T15:50:02.251Z",
-      "lastSeenAt": "2026-12-25T18:46:37.314Z",
+      "lastSeenAt": "2026-12-26T05:45:34.355Z",
       "latestItemPublishedAt": "2026-12-25T16:30:36.000Z",
       "primaryItemId": "news_ec2609d9fcb4",
       "evidenceItemIds": [
@@ -343,7 +326,7 @@
       "clusterVersion": 2,
       "title": "天融信(002212.SZ)：公司暂未形成后量子密码相关产品收入",
       "firstSeenAt": "2026-12-25T15:50:02.251Z",
-      "lastSeenAt": "2026-12-25T18:46:37.314Z",
+      "lastSeenAt": "2026-12-26T05:45:34.355Z",
       "latestItemPublishedAt": "2026-12-25T10:50:24.000Z",
       "primaryItemId": "news_c16b3faa99e9",
       "evidenceItemIds": [
@@ -359,7 +342,7 @@
       "clusterVersion": 2,
       "title": "七旬老人贷款买880万保险无力续保,家属称业务员曾借给老人114万当本金,这合规吗?巨额亏损能要回吗?",
       "firstSeenAt": "2026-12-25T15:50:02.251Z",
-      "lastSeenAt": "2026-12-25T18:46:37.314Z",
+      "lastSeenAt": "2026-12-26T05:45:34.355Z",
       "latestItemPublishedAt": "2026-12-25T12:47:29.000Z",
       "primaryItemId": "news_076d8682671a",
       "evidenceItemIds": [
@@ -375,7 +358,7 @@
       "clusterVersion": 2,
       "title": "东吴人寿增资扩股10亿元，地方保险机构也走上增资扩股路",
       "firstSeenAt": "2026-12-25T15:50:02.251Z",
-      "lastSeenAt": "2026-12-25T18:46:37.314Z",
+      "lastSeenAt": "2026-12-26T05:45:34.355Z",
       "latestItemPublishedAt": "2026-12-25T04:41:31.000Z",
       "primaryItemId": "news_238d23b30f88",
       "evidenceItemIds": [
@@ -385,6 +368,71 @@
       "status": "developing",
       "summary": "",
       "latestProgress": ""
+    },
+    {
+      "eventId": "event_2701741b36ba",
+      "clusterVersion": 2,
+      "title": "前美联储高级经济学家胡捷：如何判断2027年美联储真实的利率路径？",
+      "firstSeenAt": "2026-12-25T11:31:33.325Z",
+      "lastSeenAt": "2026-12-26T05:45:34.355Z",
+      "latestItemPublishedAt": "2026-12-25T08:55:54.000Z",
+      "primaryItemId": "news_c0df335dd94e",
+      "evidenceItemIds": [
+        "news_c0df335dd94e",
+        "news_ac16919602a3"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_0fb86f4d4f40",
+      "clusterVersion": 2,
+      "title": "华尔街见闻早餐FM-Radio | 2026年12月26日",
+      "firstSeenAt": "2026-12-26T05:45:34.355Z",
+      "lastSeenAt": "2026-12-26T05:45:34.355Z",
+      "latestItemPublishedAt": "2026-12-25T23:00:44.000Z",
+      "primaryItemId": "news_180a284b3fc7",
+      "evidenceItemIds": [
+        "news_180a284b3fc7",
+        "news_027999fcd0de"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_730a5fc53a9c",
+      "clusterVersion": 2,
+      "title": "Meta新闻授权合同曝光，仅一家媒体的年费就超1亿人民币",
+      "firstSeenAt": "2026-12-26T05:45:34.355Z",
+      "lastSeenAt": "2026-12-26T05:45:34.355Z",
+      "latestItemPublishedAt": "2026-12-25T21:55:19.000Z",
+      "primaryItemId": "news_37b7361f48c4",
+      "evidenceItemIds": [
+        "news_37b7361f48c4",
+        "news_af7567131e9f"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_5fb9b71b95c2",
+      "clusterVersion": 2,
+      "title": "2600亿到账！工商银行、农业银行成功定向增发，财政部注资2000亿",
+      "firstSeenAt": "2026-12-24T15:46:36.269Z",
+      "lastSeenAt": "2026-12-25T18:46:37.314Z",
+      "latestItemPublishedAt": "2026-12-25T01:28:48.000Z",
+      "primaryItemId": "news_630e354ec4e3",
+      "evidenceItemIds": [
+        "news_262b80f2cd66",
+        "news_725bd1313bf3",
+        "news_630e354ec4e3"
+      ],
+      "status": "developing",
+      "summary": "工商银行、农业银行完成定向增发，2600亿元到账，财政部注资2000亿",
+      "latestProgress": "两家大行定向增发落地，2600亿元资金已到账"
     },
     {
       "eventId": "event_1d5c24b66d13",
@@ -557,22 +605,6 @@
       "status": "developing",
       "summary": "美国30年期房贷利率升至7.21%，连续14周高于7%，高利率或延续至明年9月",
       "latestProgress": "截至12月24日当周，房地美30年期固定利率均值7.21%，较前一周7.15%回升"
-    },
-    {
-      "eventId": "event_2701741b36ba",
-      "clusterVersion": 2,
-      "title": "前美联储高级经济学家胡捷：如何判断2027年美联储真实的利率路径？",
-      "firstSeenAt": "2026-12-25T11:31:33.325Z",
-      "lastSeenAt": "2026-12-25T11:31:33.325Z",
-      "latestItemPublishedAt": "2026-12-25T08:55:54.000Z",
-      "primaryItemId": "news_c0df335dd94e",
-      "evidenceItemIds": [
-        "news_c0df335dd94e",
-        "news_ac16919602a3"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
     },
     {
       "eventId": "event_39aecec1da52",

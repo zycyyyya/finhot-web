@@ -1,9 +1,9 @@
 // finhot auto-generated slim payload - do not edit by hand
-// Generated: 2026-12-27T15:28:11.675Z
+// Generated: 2026-12-27T18:07:58.564Z
 window.FINHOT_DATA = {
-  "date": "2026-12-27",
-  "generatedAt": "2026-12-27T15:28:11.675Z",
-  "lead": "今日新增 115 条，共 150 条精选资讯",
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-27T18:07:58.564Z",
+  "lead": "今日新增 111 条，共 150 条精选资讯",
   "aiAnalysis": {
     "schemaVersion": "2.0",
     "generatedBy": "cached",
@@ -23,25 +23,25 @@ window.FINHOT_DATA = {
           "news_04a78c0db068",
           "news_ecf4e30a3d4f",
           "news_b0f20d7e3146",
-          "news_e37103092951"
+          "news_5a5f5e57f068"
         ],
         "evidenceItemIds": [
           "news_298a2632bbcd",
           "news_04a78c0db068",
           "news_ecf4e30a3d4f",
           "news_b0f20d7e3146",
-          "news_e37103092951"
+          "news_5a5f5e57f068"
         ],
         "historicalEvidenceCount": 45,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-27T15:28:11.675Z",
+        "lastSeenAt": "2026-12-27T18:07:58.564Z",
         "status": "developing",
         "summary": "本周125家A股公司获机构调研，中际旭创最受青睐；券商展望2027年A股。",
         "latestProgress": "A股年末掀起分红潮，全年分红总额突破2.5万亿元。"
       },
       {
         "eventId": "event_5dfc6f5d2bdd",
-        "title": "央行点名债市：密切关注投资者非理性交易",
+        "title": "央行出台多用途预付卡发行与受理新规 核心变化是什么？",
         "mainItemId": "news_6d77ce8cac13",
         "relatedItemIds": [],
         "evidenceItemIds": [
@@ -49,7 +49,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 49,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-27T15:28:11.675Z",
+        "lastSeenAt": "2026-12-27T18:07:58.564Z",
         "status": "developing",
         "summary": "央行例会点名债市，密切关注投资者非理性交易并释放降准预期。",
         "latestProgress": "中证协建议完善央行工具配套，支持平准基金稳市能力。"
@@ -67,7 +67,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 5,
         "firstSeenAt": "2026-12-25T11:31:33.325Z",
-        "lastSeenAt": "2026-12-27T15:28:11.675Z",
+        "lastSeenAt": "2026-12-27T18:07:58.564Z",
         "status": "developing",
         "summary": "央行行长潘功胜与证监会主席吴清举行会谈，共商金融与资本市场协作。",
         "latestProgress": "证监会与央行、国资委、金融监管总局交流资本市场改革发展稳定工作。"
@@ -82,22 +82,40 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 3,
         "firstSeenAt": "2026-12-25T15:50:02.251Z",
-        "lastSeenAt": "2026-12-27T15:28:11.675Z",
+        "lastSeenAt": "2026-12-27T18:07:58.564Z",
         "status": "developing",
         "summary": "证监会就加强证券评级机构备案管理规定公开征求意见",
         "latestProgress": "明确11类情形将注销，建立评级机构退出机制"
       },
       {
-        "eventId": "event_e18d06af4d92",
-        "title": "国信证券：外资加仓港股科技意愿有所增强",
-        "mainItemId": "news_5126f057a3e6",
+        "eventId": "event_4e061a319a43",
+        "title": "七旬老人贷款买880万保险无力续保,家属称业务员曾借给老人114万当本金,这合规吗?巨额亏损能要回吗?",
+        "mainItemId": "news_fb1dbd6519d2",
         "relatedItemIds": [],
         "evidenceItemIds": [
+          "news_fb1dbd6519d2"
+        ],
+        "historicalEvidenceCount": 3,
+        "firstSeenAt": "2026-12-25T15:50:02.251Z",
+        "lastSeenAt": "2026-12-27T18:07:58.564Z",
+        "status": "developing",
+        "summary": "七旬老人贷款买880万保险无力续保，家属称业务员借114万作本金，质疑合规与亏损追回。",
+        "latestProgress": "最新报道：老人已无力续保，家属质疑业务员借款作本金合规性，亏损追回待解。"
+      },
+      {
+        "eventId": "event_e18d06af4d92",
+        "title": "智通港股投资日志|12月28日",
+        "mainItemId": "news_ef926e453864",
+        "relatedItemIds": [
           "news_5126f057a3e6"
         ],
-        "historicalEvidenceCount": 49,
+        "evidenceItemIds": [
+          "news_5126f057a3e6",
+          "news_ef926e453864"
+        ],
+        "historicalEvidenceCount": 48,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-27T15:28:11.675Z",
+        "lastSeenAt": "2026-12-27T18:07:58.564Z",
         "status": "developing",
         "summary": "国信证券研报指出，外资加仓港股科技的意愿有所增强。",
         "latestProgress": "12月26日报道：国信证券称外资加仓港股科技意愿增强。"
@@ -112,7 +130,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 49,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-27T15:28:11.675Z",
+        "lastSeenAt": "2026-12-27T18:07:58.564Z",
         "status": "developing",
         "summary": "美股圣诞行情虽迟但到，AI云服务股转涨，2027年多空分歧大。",
         "latestProgress": "12月25日报道称圣诞行情虽迟但到，2027年美股多空分歧大。"
@@ -127,7 +145,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 1,
         "firstSeenAt": "2026-12-27T05:37:17.280Z",
-        "lastSeenAt": "2026-12-27T15:28:11.675Z",
+        "lastSeenAt": "2026-12-27T18:07:58.564Z",
         "status": "developing",
         "summary": "",
         "latestProgress": ""
@@ -147,7 +165,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 0,
         "firstSeenAt": "2026-12-27T06:36:12.519Z",
-        "lastSeenAt": "2026-12-27T15:28:11.675Z",
+        "lastSeenAt": "2026-12-27T18:07:58.564Z",
         "status": "developing",
         "summary": "",
         "latestProgress": ""
@@ -162,25 +180,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 2,
         "firstSeenAt": "2026-12-25T11:31:33.325Z",
-        "lastSeenAt": "2026-12-27T15:28:11.675Z",
-        "status": "developing",
-        "summary": "",
-        "latestProgress": ""
-      },
-      {
-        "eventId": "event_45d2a76f0073",
-        "title": "视涯科技：实控人顾铁提议1亿元-2亿元回购公司股份",
-        "mainItemId": "news_211c0e6f7800",
-        "relatedItemIds": [
-          "news_b49ee06c129e"
-        ],
-        "evidenceItemIds": [
-          "news_211c0e6f7800",
-          "news_b49ee06c129e"
-        ],
-        "historicalEvidenceCount": 0,
-        "firstSeenAt": "2026-12-27T11:10:07.977Z",
-        "lastSeenAt": "2026-12-27T15:28:11.675Z",
+        "lastSeenAt": "2026-12-27T18:07:58.564Z",
         "status": "developing",
         "summary": "",
         "latestProgress": ""
@@ -202,9 +202,7 @@ window.FINHOT_DATA = {
         },
         {
           "text": "前11月规上工业利润同比增长14.8%，电子行业利润同比增长1.0倍、拉动10.0个百分点，汽车制造业利润则同比下降28.5%。",
-          "evidenceItemIds": [
-            "news_676074cbb86f"
-          ]
+          "evidenceItemIds": []
         }
       ]
     },
@@ -239,9 +237,7 @@ window.FINHOT_DATA = {
         {
           "title": "工业利润增长依赖电子、汽车形成拖累",
           "causalLink": "电子行业利润高增拉动工业利润，而汽车制造业利润同比下降，二者共同显示工业利润结构分化。",
-          "evidenceItemIds": [
-            "news_676074cbb86f"
-          ],
+          "evidenceItemIds": [],
           "nodes": [
             "1-11月工业利润增14.8%",
             "电子行业利润增1.0倍",
@@ -375,9 +371,7 @@ window.FINHOT_DATA = {
         {
           "topic": "工业利润结构分化",
           "evidence": "1-11月规上工业利润增14.8%，电子行业利润增1.0倍，汽车制造业利润降28.5%。",
-          "evidenceItemIds": [
-            "news_676074cbb86f"
-          ],
+          "evidenceItemIds": [],
           "direction": "平稳"
         }
       ]
@@ -462,6 +456,12 @@ window.FINHOT_DATA = {
   },
   "items": [
     {
+      "id": "news_5a5f5e57f068",
+      "title": "A股今年最后一批新股来了，下周将有3只新股申购",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2573734"
+    },
+    {
       "id": "news_525cd2a6ef8c",
       "title": "管涛：美股人工智能浪潮的中场警钟与2027年大考",
       "sourceName": "第一财经",
@@ -486,6 +486,12 @@ window.FINHOT_DATA = {
       "sourceUrl": "https://wallstreetcn.com/articles/3788993"
     },
     {
+      "id": "news_ef926e453864",
+      "title": "智通港股投资日志|12月28日",
+      "sourceName": "英为财情",
+      "sourceUrl": "https://cn.investing.com/news/stock-market-news/article-3728774"
+    },
+    {
       "id": "news_b7d7a403374d",
       "title": "周末要闻汇总：事关资本市场，证监会、央行等部门将谋划出台更多增量政策",
       "sourceName": "财联社",
@@ -498,16 +504,10 @@ window.FINHOT_DATA = {
       "sourceUrl": "https://www.36kr.com/newsflashes/4130043065181957"
     },
     {
-      "id": "news_b49ee06c129e",
-      "title": "视涯科技：实控人提议公司1亿元—2亿元回购股份",
-      "sourceName": "36氪",
-      "sourceUrl": "https://www.36kr.com/newsflashes/4130173521110534"
-    },
-    {
-      "id": "news_211c0e6f7800",
-      "title": "视涯科技：实控人顾铁提议1亿元-2亿元回购公司股份",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2573675"
+      "id": "news_fb1dbd6519d2",
+      "title": "七旬老人贷款买880万保险无力续保,家属称业务员曾借给老人114万当本金,这合规吗?巨额亏损能要回吗?",
+      "sourceName": "知乎",
+      "sourceUrl": "https://www.zhihu.com/question/2119723078523556267/answer/2119810462917326576"
     },
     {
       "id": "news_0a8b8d5b62ed",
@@ -562,18 +562,6 @@ window.FINHOT_DATA = {
       "title": "Coinbase圣诞日遭攻击，加密盗窃破百亿美元再度推升网络安全支出",
       "sourceName": "36氪",
       "sourceUrl": "https://www.36kr.com/newsflashes/4129865064670729"
-    },
-    {
-      "id": "news_676074cbb86f",
-      "title": "前11月工业利润增长14.8%，电子行业带动明显",
-      "sourceName": "第一财经",
-      "sourceUrl": "https://www.yicai.com/news/103508297.html"
-    },
-    {
-      "id": "news_e37103092951",
-      "title": "恒瑞医药(01276)12月25日斥资1321.29万元回购30.5万股A股",
-      "sourceName": "英为财情",
-      "sourceUrl": "https://cn.investing.com/news/stock-market-news/article-3728713"
     },
     {
       "id": "news_03e0098803b6",

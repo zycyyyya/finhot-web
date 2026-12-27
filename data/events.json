@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-27T15:28:11.675Z",
+  "generatedAt": "2026-12-27T18:07:58.564Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
@@ -9,7 +9,7 @@
       "clusterVersion": 2,
       "title": "全球流动性酝酿拐点、盈利增速下台阶、AI从硬件走向应用……十大券商一文展望2027年A股",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-27T15:28:11.675Z",
+      "lastSeenAt": "2026-12-27T18:07:58.564Z",
       "latestItemPublishedAt": "2026-12-27T11:45:20.000Z",
       "primaryItemId": "news_a3dd26995c91",
       "evidenceItemIds": [
@@ -73,7 +73,7 @@
       "clusterVersion": 2,
       "title": "东京CPI通胀升至18个月高位，此前日本央行已加息",
       "firstSeenAt": "2026-12-17T15:11:59.946Z",
-      "lastSeenAt": "2026-12-27T15:28:11.675Z",
+      "lastSeenAt": "2026-12-27T18:07:58.564Z",
       "latestItemPublishedAt": "2026-12-25T06:28:49.000Z",
       "primaryItemId": "news_469e978fe355",
       "evidenceItemIds": [
@@ -100,11 +100,11 @@
     {
       "eventId": "event_5dfc6f5d2bdd",
       "clusterVersion": 2,
-      "title": "央行点名债市：密切关注投资者非理性交易",
+      "title": "央行出台多用途预付卡发行与受理新规 核心变化是什么？",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-27T15:28:11.675Z",
+      "lastSeenAt": "2026-12-27T18:07:58.564Z",
       "latestItemPublishedAt": "2026-12-27T11:40:34.000Z",
-      "primaryItemId": "news_eee7504e12e8",
+      "primaryItemId": "news_786b5239126b",
       "evidenceItemIds": [
         "news_a79adc3607a8",
         "news_89dabc9aaa3e",
@@ -166,7 +166,7 @@
       "clusterVersion": 2,
       "title": "中国人民银行行长潘功胜与中国证监会主席吴清举行会谈",
       "firstSeenAt": "2026-12-25T11:31:33.325Z",
-      "lastSeenAt": "2026-12-27T15:28:11.675Z",
+      "lastSeenAt": "2026-12-27T18:07:58.564Z",
       "latestItemPublishedAt": "2026-12-25T11:30:06.000Z",
       "primaryItemId": "news_a2af3fb05e89",
       "evidenceItemIds": [
@@ -187,7 +187,7 @@
       "clusterVersion": 2,
       "title": "中国证监会就《加强资信评级机构从事证券评级业务备案管理的规定（征求意见稿）》公开征求意见",
       "firstSeenAt": "2026-12-25T15:50:02.251Z",
-      "lastSeenAt": "2026-12-27T15:28:11.675Z",
+      "lastSeenAt": "2026-12-27T18:07:58.564Z",
       "latestItemPublishedAt": "2026-12-25T16:30:36.000Z",
       "primaryItemId": "news_ec2609d9fcb4",
       "evidenceItemIds": [
@@ -205,13 +205,14 @@
       "clusterVersion": 2,
       "title": "七旬老人贷款买880万保险无力续保,家属称业务员曾借给老人114万当本金,这合规吗?巨额亏损能要回吗?",
       "firstSeenAt": "2026-12-25T15:50:02.251Z",
-      "lastSeenAt": "2026-12-27T15:28:11.675Z",
-      "latestItemPublishedAt": "2026-12-26T09:40:33.000Z",
-      "primaryItemId": "news_867c55b55ce5",
+      "lastSeenAt": "2026-12-27T18:07:58.564Z",
+      "latestItemPublishedAt": "2026-12-27T07:03:40.000Z",
+      "primaryItemId": "news_fb1dbd6519d2",
       "evidenceItemIds": [
         "news_076d8682671a",
         "news_939a0ed08a43",
-        "news_867c55b55ce5"
+        "news_867c55b55ce5",
+        "news_fb1dbd6519d2"
       ],
       "status": "developing",
       "summary": "七旬老人贷款买880万保险无力续保，家属称业务员借114万作本金，质疑合规与亏损追回。",
@@ -222,7 +223,7 @@
       "clusterVersion": 2,
       "title": "东吴人寿增资扩股10亿元，地方保险机构也走上增资扩股路",
       "firstSeenAt": "2026-12-25T15:50:02.251Z",
-      "lastSeenAt": "2026-12-27T15:28:11.675Z",
+      "lastSeenAt": "2026-12-27T18:07:58.564Z",
       "latestItemPublishedAt": "2026-12-25T04:41:31.000Z",
       "primaryItemId": "news_238d23b30f88",
       "evidenceItemIds": [
@@ -238,7 +239,7 @@
       "clusterVersion": 2,
       "title": "AI一旦“熄火”美国经济会怎样？德银推演：GDP骤降，美联储或被迫降息100-150基点！",
       "firstSeenAt": "2026-12-26T11:00:03.160Z",
-      "lastSeenAt": "2026-12-27T15:28:11.675Z",
+      "lastSeenAt": "2026-12-27T18:07:58.564Z",
       "latestItemPublishedAt": "2026-12-26T09:18:29.000Z",
       "primaryItemId": "news_a72b156c0a9b",
       "evidenceItemIds": [
@@ -252,13 +253,12 @@
     {
       "eventId": "event_e18d06af4d92",
       "clusterVersion": 2,
-      "title": "国信证券：外资加仓港股科技意愿有所增强",
+      "title": "智通港股投资日志|12月28日",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-27T15:28:11.675Z",
-      "latestItemPublishedAt": "2026-12-27T07:56:00.000Z",
-      "primaryItemId": "news_01be8f6ba091",
+      "lastSeenAt": "2026-12-27T18:07:58.564Z",
+      "latestItemPublishedAt": "2026-12-27T08:15:14.000Z",
+      "primaryItemId": "news_ef926e453864",
       "evidenceItemIds": [
-        "news_6c7531b6a3a4",
         "news_7e5bc1c647fd",
         "news_4ea0b7e30244",
         "news_c882c15fe8a0",
@@ -307,7 +307,8 @@
         "news_828d71f53c7e",
         "news_f1a19756b29e",
         "news_01be8f6ba091",
-        "news_5126f057a3e6"
+        "news_5126f057a3e6",
+        "news_ef926e453864"
       ],
       "status": "developing",
       "summary": "国信证券研报指出，外资加仓港股科技的意愿有所增强。",
@@ -318,7 +319,7 @@
       "clusterVersion": 2,
       "title": "管涛：美股人工智能浪潮的中场警钟与2027年大考",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-27T15:28:11.675Z",
+      "lastSeenAt": "2026-12-27T18:07:58.564Z",
       "latestItemPublishedAt": "2026-12-27T11:43:56.000Z",
       "primaryItemId": "news_525cd2a6ef8c",
       "evidenceItemIds": [
@@ -382,7 +383,7 @@
       "clusterVersion": 2,
       "title": "Coinbase(COIN.US)圣诞日遭攻击 加密盗窃破百亿美元再度推升网络安全支出",
       "firstSeenAt": "2026-12-27T05:37:17.280Z",
-      "lastSeenAt": "2026-12-27T15:28:11.675Z",
+      "lastSeenAt": "2026-12-27T18:07:58.564Z",
       "latestItemPublishedAt": "2026-12-27T03:40:54.000Z",
       "primaryItemId": "news_cf6caae1f2cc",
       "evidenceItemIds": [
@@ -398,7 +399,7 @@
       "clusterVersion": 2,
       "title": "2027年储蓄险值不值得买?在哪买比较好?奶爸保给出判断框架与渠道标准",
       "firstSeenAt": "2026-12-27T06:36:12.519Z",
-      "lastSeenAt": "2026-12-27T15:28:11.675Z",
+      "lastSeenAt": "2026-12-27T18:07:58.564Z",
       "latestItemPublishedAt": "2026-12-27T06:45:50.000Z",
       "primaryItemId": "news_0a8b8d5b62ed",
       "evidenceItemIds": [
@@ -415,7 +416,7 @@
       "clusterVersion": 2,
       "title": "周末要闻汇总：事关资本市场，证监会、央行等部门将谋划出台更多增量政策",
       "firstSeenAt": "2026-12-25T11:31:33.325Z",
-      "lastSeenAt": "2026-12-27T15:28:11.675Z",
+      "lastSeenAt": "2026-12-27T18:07:58.564Z",
       "latestItemPublishedAt": "2026-12-27T08:01:21.000Z",
       "primaryItemId": "news_b7d7a403374d",
       "evidenceItemIds": [
@@ -432,7 +433,7 @@
       "clusterVersion": 2,
       "title": "视涯科技：实控人顾铁提议1亿元-2亿元回购公司股份",
       "firstSeenAt": "2026-12-27T11:10:07.977Z",
-      "lastSeenAt": "2026-12-27T15:28:11.675Z",
+      "lastSeenAt": "2026-12-27T18:07:58.564Z",
       "latestItemPublishedAt": "2026-12-27T07:49:46.000Z",
       "primaryItemId": "news_211c0e6f7800",
       "evidenceItemIds": [
@@ -448,7 +449,7 @@
       "clusterVersion": 2,
       "title": "华尔街见闻早餐FM-Radio | 2026年12月26日",
       "firstSeenAt": "2026-12-26T05:45:34.355Z",
-      "lastSeenAt": "2026-12-27T15:28:11.675Z",
+      "lastSeenAt": "2026-12-27T18:07:58.564Z",
       "latestItemPublishedAt": "2026-12-25T23:00:44.000Z",
       "primaryItemId": "news_180a284b3fc7",
       "evidenceItemIds": [
@@ -464,7 +465,7 @@
       "clusterVersion": 2,
       "title": "财联社12月27日电，上证180ETF天弘(530080)2026年12月31日终止上市。",
       "firstSeenAt": "2026-12-27T15:28:11.675Z",
-      "lastSeenAt": "2026-12-27T15:28:11.675Z",
+      "lastSeenAt": "2026-12-27T18:07:58.564Z",
       "latestItemPublishedAt": "2026-12-27T14:18:45.000Z",
       "primaryItemId": "news_bc5fe30f4682",
       "evidenceItemIds": [
@@ -482,7 +483,7 @@
       "clusterVersion": 2,
       "title": "黄金年内暴跌16% 华尔街齐声唱多：明年将迎新一轮飙升",
       "firstSeenAt": "2026-12-27T15:28:11.675Z",
-      "lastSeenAt": "2026-12-27T15:28:11.675Z",
+      "lastSeenAt": "2026-12-27T18:07:58.564Z",
       "latestItemPublishedAt": "2026-12-27T12:33:04.000Z",
       "primaryItemId": "news_be461a1d6f82",
       "evidenceItemIds": [
@@ -498,12 +499,28 @@
       "clusterVersion": 2,
       "title": "商务部：对美两起贸易壁垒调查已如期完成 已依法得出最终调查结论 将适时公布",
       "firstSeenAt": "2026-12-27T15:28:11.675Z",
-      "lastSeenAt": "2026-12-27T15:28:11.675Z",
+      "lastSeenAt": "2026-12-27T18:07:58.564Z",
       "latestItemPublishedAt": "2026-12-27T09:05:36.000Z",
       "primaryItemId": "news_c574398df791",
       "evidenceItemIds": [
         "news_c574398df791",
         "news_47cc476f26c5"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_40ca2e2c7f3c",
+      "clusterVersion": 2,
+      "title": "美国银行列举人口结构变迁下的五大市场机遇",
+      "firstSeenAt": "2026-12-27T18:07:58.564Z",
+      "lastSeenAt": "2026-12-27T18:07:58.564Z",
+      "latestItemPublishedAt": "2026-12-27T09:34:52.000Z",
+      "primaryItemId": "news_e2cae43351a0",
+      "evidenceItemIds": [
+        "news_e2cae43351a0",
+        "news_34281d69f0d3"
       ],
       "status": "developing",
       "summary": "",

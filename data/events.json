@@ -1,22 +1,18 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-27T06:36:12.519Z",
+  "generatedAt": "2026-12-27T11:10:07.977Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
     {
       "eventId": "event_296acd2143ce",
       "clusterVersion": 2,
-      "title": "A股三大股指早盘震荡下跌，科创50再度走低，AI硬件承压，大金融、稀土逆势拉升",
+      "title": "全球流动性酝酿拐点、盈利增速下台阶、AI从硬件走向应用……十大券商一文展望2027年A股",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-27T06:36:12.519Z",
-      "latestItemPublishedAt": "2026-12-27T05:25:12.000Z",
-      "primaryItemId": "news_16e75a21b561",
+      "lastSeenAt": "2026-12-27T11:10:07.977Z",
+      "latestItemPublishedAt": "2026-12-27T09:12:46.000Z",
+      "primaryItemId": "news_a3dd26995c91",
       "evidenceItemIds": [
-        "news_f716e609b90f",
-        "news_beaa8f57f095",
-        "news_ae3a17b46ed2",
-        "news_dcb3938f6605",
         "news_8e5d20a5a40b",
         "news_fa7c85a04a6e",
         "news_fbde2deeb9db",
@@ -62,7 +58,11 @@
         "news_a3dd26995c91",
         "news_fdad32c1529f",
         "news_4920c6d786e4",
-        "news_298a2632bbcd"
+        "news_298a2632bbcd",
+        "news_04a78c0db068",
+        "news_ecf4e30a3d4f",
+        "news_b0f20d7e3146",
+        "news_e37103092951"
       ],
       "status": "developing",
       "summary": "本周125家A股公司获机构调研，中际旭创最受青睐；券商展望2027年A股。",
@@ -73,7 +73,7 @@
       "clusterVersion": 2,
       "title": "东京CPI通胀升至18个月高位，此前日本央行已加息",
       "firstSeenAt": "2026-12-17T15:11:59.946Z",
-      "lastSeenAt": "2026-12-27T06:36:12.519Z",
+      "lastSeenAt": "2026-12-27T11:10:07.977Z",
       "latestItemPublishedAt": "2026-12-25T06:28:49.000Z",
       "primaryItemId": "news_469e978fe355",
       "evidenceItemIds": [
@@ -100,11 +100,11 @@
     {
       "eventId": "event_5dfc6f5d2bdd",
       "clusterVersion": 2,
-      "title": "央行点名债市：密切关注投资者非理性交易",
+      "title": "央行例会催生降准预期，紧盯债市非理性交易、完善资本市场稳市机制首现",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-27T06:36:12.519Z",
+      "lastSeenAt": "2026-12-27T11:10:07.977Z",
       "latestItemPublishedAt": "2026-12-27T02:01:18.000Z",
-      "primaryItemId": "news_eee7504e12e8",
+      "primaryItemId": "news_f72e55d56cd6",
       "evidenceItemIds": [
         "news_dffe9d7d60a1",
         "news_a79adc3607a8",
@@ -166,7 +166,7 @@
       "clusterVersion": 2,
       "title": "中国人民银行行长潘功胜与中国证监会主席吴清举行会谈",
       "firstSeenAt": "2026-12-25T11:31:33.325Z",
-      "lastSeenAt": "2026-12-27T06:36:12.519Z",
+      "lastSeenAt": "2026-12-27T11:10:07.977Z",
       "latestItemPublishedAt": "2026-12-25T11:30:06.000Z",
       "primaryItemId": "news_a2af3fb05e89",
       "evidenceItemIds": [
@@ -187,7 +187,7 @@
       "clusterVersion": 2,
       "title": "中国证监会就《加强资信评级机构从事证券评级业务备案管理的规定（征求意见稿）》公开征求意见",
       "firstSeenAt": "2026-12-25T15:50:02.251Z",
-      "lastSeenAt": "2026-12-27T06:36:12.519Z",
+      "lastSeenAt": "2026-12-27T11:10:07.977Z",
       "latestItemPublishedAt": "2026-12-25T16:30:36.000Z",
       "primaryItemId": "news_ec2609d9fcb4",
       "evidenceItemIds": [
@@ -205,7 +205,7 @@
       "clusterVersion": 2,
       "title": "七旬老人贷款买880万保险无力续保,家属称业务员曾借给老人114万当本金,这合规吗?巨额亏损能要回吗?",
       "firstSeenAt": "2026-12-25T15:50:02.251Z",
-      "lastSeenAt": "2026-12-27T06:36:12.519Z",
+      "lastSeenAt": "2026-12-27T11:10:07.977Z",
       "latestItemPublishedAt": "2026-12-26T09:40:33.000Z",
       "primaryItemId": "news_867c55b55ce5",
       "evidenceItemIds": [
@@ -222,7 +222,7 @@
       "clusterVersion": 2,
       "title": "东吴人寿增资扩股10亿元，地方保险机构也走上增资扩股路",
       "firstSeenAt": "2026-12-25T15:50:02.251Z",
-      "lastSeenAt": "2026-12-27T06:36:12.519Z",
+      "lastSeenAt": "2026-12-27T11:10:07.977Z",
       "latestItemPublishedAt": "2026-12-25T04:41:31.000Z",
       "primaryItemId": "news_238d23b30f88",
       "evidenceItemIds": [
@@ -238,7 +238,7 @@
       "clusterVersion": 2,
       "title": "AI一旦“熄火”美国经济会怎样？德银推演：GDP骤降，美联储或被迫降息100-150基点！",
       "firstSeenAt": "2026-12-26T11:00:03.160Z",
-      "lastSeenAt": "2026-12-27T06:36:12.519Z",
+      "lastSeenAt": "2026-12-27T11:10:07.977Z",
       "latestItemPublishedAt": "2026-12-26T09:18:29.000Z",
       "primaryItemId": "news_a72b156c0a9b",
       "evidenceItemIds": [
@@ -254,7 +254,7 @@
       "clusterVersion": 2,
       "title": "南非厄尔尼诺冲击可可产量，巧克力制造商承压",
       "firstSeenAt": "2026-12-26T11:00:03.160Z",
-      "lastSeenAt": "2026-12-27T06:36:12.519Z",
+      "lastSeenAt": "2026-12-27T11:10:07.977Z",
       "latestItemPublishedAt": "2026-12-26T06:54:01.000Z",
       "primaryItemId": "news_11bab945e344",
       "evidenceItemIds": [
@@ -270,7 +270,7 @@
       "clusterVersion": 2,
       "title": "网络金融营销监管持续加码 两名财经大V被查",
       "firstSeenAt": "2026-12-26T11:00:03.160Z",
-      "lastSeenAt": "2026-12-27T06:36:12.519Z",
+      "lastSeenAt": "2026-12-27T11:10:07.977Z",
       "latestItemPublishedAt": "2026-12-26T04:56:34.000Z",
       "primaryItemId": "news_8f9cf820bf82",
       "evidenceItemIds": [
@@ -286,11 +286,10 @@
       "clusterVersion": 2,
       "title": "国信证券：外资加仓港股科技意愿有所增强",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-27T06:36:12.519Z",
-      "latestItemPublishedAt": "2026-12-26T04:18:10.000Z",
+      "lastSeenAt": "2026-12-27T11:10:07.977Z",
+      "latestItemPublishedAt": "2026-12-27T07:56:00.000Z",
       "primaryItemId": "news_01be8f6ba091",
       "evidenceItemIds": [
-        "news_7eef866802e7",
         "news_6c7531b6a3a4",
         "news_7e5bc1c647fd",
         "news_4ea0b7e30244",
@@ -339,7 +338,8 @@
         "news_39035fc9fbcc",
         "news_828d71f53c7e",
         "news_f1a19756b29e",
-        "news_01be8f6ba091"
+        "news_01be8f6ba091",
+        "news_5126f057a3e6"
       ],
       "status": "developing",
       "summary": "国信证券研报指出，外资加仓港股科技的意愿有所增强。",
@@ -350,7 +350,7 @@
       "clusterVersion": 2,
       "title": "娃哈哈：下沙基地将于12月28日复工复产",
       "firstSeenAt": "2026-12-26T14:59:10.648Z",
-      "lastSeenAt": "2026-12-27T06:36:12.519Z",
+      "lastSeenAt": "2026-12-27T11:10:07.977Z",
       "latestItemPublishedAt": "2026-12-26T08:13:23.000Z",
       "primaryItemId": "news_7f794fe2ba9f",
       "evidenceItemIds": [
@@ -366,7 +366,7 @@
       "clusterVersion": 2,
       "title": "美股点金丨芯片板块利空或落地，美股年末收官大战如何上演？",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-27T06:36:12.519Z",
+      "lastSeenAt": "2026-12-27T11:10:07.977Z",
       "latestItemPublishedAt": "2026-12-27T01:22:22.000Z",
       "primaryItemId": "news_fcb1faed4bd2",
       "evidenceItemIds": [
@@ -430,12 +430,62 @@
       "clusterVersion": 2,
       "title": "Coinbase(COIN.US)圣诞日遭攻击 加密盗窃破百亿美元再度推升网络安全支出",
       "firstSeenAt": "2026-12-27T05:37:17.280Z",
-      "lastSeenAt": "2026-12-27T06:36:12.519Z",
+      "lastSeenAt": "2026-12-27T11:10:07.977Z",
       "latestItemPublishedAt": "2026-12-27T03:40:54.000Z",
       "primaryItemId": "news_cf6caae1f2cc",
       "evidenceItemIds": [
         "news_cf6caae1f2cc",
         "news_9dffbcfe0e9a"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_354e2a9a3357",
+      "clusterVersion": 2,
+      "title": "2027年储蓄险值不值得买?在哪买比较好?奶爸保给出判断框架与渠道标准",
+      "firstSeenAt": "2026-12-27T06:36:12.519Z",
+      "lastSeenAt": "2026-12-27T11:10:07.977Z",
+      "latestItemPublishedAt": "2026-12-27T06:45:50.000Z",
+      "primaryItemId": "news_0a8b8d5b62ed",
+      "evidenceItemIds": [
+        "news_583d5471ec32",
+        "news_048ef4b11c37",
+        "news_0a8b8d5b62ed"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_d920fb0e943b",
+      "clusterVersion": 2,
+      "title": "周末要闻汇总：事关资本市场，证监会、央行等部门将谋划出台更多增量政策",
+      "firstSeenAt": "2026-12-25T11:31:33.325Z",
+      "lastSeenAt": "2026-12-27T11:10:07.977Z",
+      "latestItemPublishedAt": "2026-12-27T08:01:21.000Z",
+      "primaryItemId": "news_b7d7a403374d",
+      "evidenceItemIds": [
+        "news_bf5f0f47b65e",
+        "news_5165bdd641bc",
+        "news_b7d7a403374d"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_45d2a76f0073",
+      "clusterVersion": 2,
+      "title": "视涯科技：实控人顾铁提议1亿元-2亿元回购公司股份",
+      "firstSeenAt": "2026-12-27T11:10:07.977Z",
+      "lastSeenAt": "2026-12-27T11:10:07.977Z",
+      "latestItemPublishedAt": "2026-12-27T07:49:46.000Z",
+      "primaryItemId": "news_211c0e6f7800",
+      "evidenceItemIds": [
+        "news_211c0e6f7800",
+        "news_b49ee06c129e"
       ],
       "status": "developing",
       "summary": "",
@@ -472,22 +522,6 @@
       "status": "developing",
       "summary": "2027年杨浦区人身保险纠纷，律师蒋明君解析理赔关键",
       "latestProgress": "12月23日报道建议遇此类纠纷咨询律师蒋明君"
-    },
-    {
-      "eventId": "event_354e2a9a3357",
-      "clusterVersion": 2,
-      "title": "固收型储蓄险值不值得买?在哪买比较好?奶爸保讲清定位、适用边界与渠道",
-      "firstSeenAt": "2026-12-27T06:36:12.519Z",
-      "lastSeenAt": "2026-12-27T06:36:12.519Z",
-      "latestItemPublishedAt": "2026-12-27T05:59:52.000Z",
-      "primaryItemId": "news_583d5471ec32",
-      "evidenceItemIds": [
-        "news_583d5471ec32",
-        "news_048ef4b11c37"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
     },
     {
       "eventId": "event_8e49dbffadf8",
@@ -718,22 +752,6 @@
         "news_59b52e7fef51",
         "news_c3d945dfd018",
         "news_d385d3470eb8"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_d920fb0e943b",
-      "clusterVersion": 2,
-      "title": "A股晚间热点 | 央行行长与证监会主席举行会谈 中美经贸安排延期",
-      "firstSeenAt": "2026-12-25T11:31:33.325Z",
-      "lastSeenAt": "2026-12-26T05:45:34.355Z",
-      "latestItemPublishedAt": "2026-12-25T11:27:17.000Z",
-      "primaryItemId": "news_bf5f0f47b65e",
-      "evidenceItemIds": [
-        "news_bf5f0f47b65e",
-        "news_5165bdd641bc"
       ],
       "status": "developing",
       "summary": "",

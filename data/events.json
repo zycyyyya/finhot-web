@@ -1,17 +1,17 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-27T05:37:17.280Z",
+  "generatedAt": "2026-12-27T06:36:12.519Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
     {
       "eventId": "event_296acd2143ce",
       "clusterVersion": 2,
-      "title": "全球流动性酝酿拐点、盈利增速下台阶、AI从硬件走向应用……十大券商一文展望2027年A股",
+      "title": "A股三大股指早盘震荡下跌，科创50再度走低，AI硬件承压，大金融、稀土逆势拉升",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-27T05:37:17.280Z",
+      "lastSeenAt": "2026-12-27T06:36:12.519Z",
       "latestItemPublishedAt": "2026-12-27T05:25:12.000Z",
-      "primaryItemId": "news_a3dd26995c91",
+      "primaryItemId": "news_16e75a21b561",
       "evidenceItemIds": [
         "news_f716e609b90f",
         "news_beaa8f57f095",
@@ -65,31 +65,15 @@
         "news_298a2632bbcd"
       ],
       "status": "developing",
-      "summary": "多条报道聚焦A股打新、港股IPO与机构调研，未涉及早盘行情。",
-      "latestProgress": "十大券商展望2027年A股：全球流动性酝酿拐点，AI从硬件走向应用。"
-    },
-    {
-      "eventId": "event_13485da0f2a2",
-      "clusterVersion": 2,
-      "title": "保险纠纷中的举证责任分配:拒赔理由只提除外责任怎么办",
-      "firstSeenAt": "2026-12-24T06:53:35.748Z",
-      "lastSeenAt": "2026-12-27T05:37:17.280Z",
-      "latestItemPublishedAt": "2026-12-24T06:12:26.000Z",
-      "primaryItemId": "news_b40f4f93e3f5",
-      "evidenceItemIds": [
-        "news_b40f4f93e3f5",
-        "news_979c55158ef5"
-      ],
-      "status": "developing",
-      "summary": "保险纠纷中，保险公司仅以除外责任为由拒赔时，举证责任如何分配。",
-      "latestProgress": "最新报道聚焦拒赔理由仅提除外责任时的举证责任分配问题。"
+      "summary": "本周125家A股公司获机构调研，中际旭创最受青睐；券商展望2027年A股。",
+      "latestProgress": "A股年末掀起分红潮，全年分红总额突破2.5万亿元。"
     },
     {
       "eventId": "event_cef048a890cf",
       "clusterVersion": 2,
       "title": "东京CPI通胀升至18个月高位，此前日本央行已加息",
       "firstSeenAt": "2026-12-17T15:11:59.946Z",
-      "lastSeenAt": "2026-12-27T05:37:17.280Z",
+      "lastSeenAt": "2026-12-27T06:36:12.519Z",
       "latestItemPublishedAt": "2026-12-25T06:28:49.000Z",
       "primaryItemId": "news_469e978fe355",
       "evidenceItemIds": [
@@ -111,16 +95,16 @@
       ],
       "status": "developing",
       "summary": "东京CPI通胀升至18个月高位，此前日本央行已加息",
-      "latestProgress": "最新报道：东京CPI通胀升至18个月高位，日本央行此前已加息"
+      "latestProgress": "最新报道显示东京CPI通胀升至18个月高位，日本央行此前已加息"
     },
     {
       "eventId": "event_5dfc6f5d2bdd",
       "clusterVersion": 2,
-      "title": "央行例会催生降准预期，紧盯债市非理性交易、完善资本市场稳市机制首现",
+      "title": "央行点名债市：密切关注投资者非理性交易",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-27T05:37:17.280Z",
+      "lastSeenAt": "2026-12-27T06:36:12.519Z",
       "latestItemPublishedAt": "2026-12-27T02:01:18.000Z",
-      "primaryItemId": "news_f72e55d56cd6",
+      "primaryItemId": "news_eee7504e12e8",
       "evidenceItemIds": [
         "news_dffe9d7d60a1",
         "news_a79adc3607a8",
@@ -174,15 +158,15 @@
         "news_f9d4ee2d055a"
       ],
       "status": "developing",
-      "summary": "央行例会释放降准预期，首提完善资本市场稳市机制，并紧盯债市非理性交易。",
-      "latestProgress": "央行表态完善资本市场稳市机制，提供充足流动性保障，市场降准预期升温。"
+      "summary": "央行例会点名债市，密切关注投资者非理性交易并释放降准预期。",
+      "latestProgress": "中证协建议完善央行工具配套，支持平准基金稳市能力。"
     },
     {
       "eventId": "event_a37a468ae5bd",
       "clusterVersion": 2,
       "title": "中国人民银行行长潘功胜与中国证监会主席吴清举行会谈",
       "firstSeenAt": "2026-12-25T11:31:33.325Z",
-      "lastSeenAt": "2026-12-27T05:37:17.280Z",
+      "lastSeenAt": "2026-12-27T06:36:12.519Z",
       "latestItemPublishedAt": "2026-12-25T11:30:06.000Z",
       "primaryItemId": "news_a2af3fb05e89",
       "evidenceItemIds": [
@@ -195,15 +179,15 @@
         "news_49dbfe57120a"
       ],
       "status": "developing",
-      "summary": "央行行长潘功胜与证监会主席吴清举行会谈，就资本市场相关工作沟通。",
-      "latestProgress": "证监会与央行、国资委、金融监管总局等就资本市场改革发展稳定工作交流。"
+      "summary": "央行行长潘功胜与证监会主席吴清举行会谈，共商金融与资本市场协作。",
+      "latestProgress": "证监会与央行、国资委、金融监管总局交流资本市场改革发展稳定工作。"
     },
     {
       "eventId": "event_686138d3f8c6",
       "clusterVersion": 2,
       "title": "中国证监会就《加强资信评级机构从事证券评级业务备案管理的规定（征求意见稿）》公开征求意见",
       "firstSeenAt": "2026-12-25T15:50:02.251Z",
-      "lastSeenAt": "2026-12-27T05:37:17.280Z",
+      "lastSeenAt": "2026-12-27T06:36:12.519Z",
       "latestItemPublishedAt": "2026-12-25T16:30:36.000Z",
       "primaryItemId": "news_ec2609d9fcb4",
       "evidenceItemIds": [
@@ -213,15 +197,15 @@
         "news_1f2905ab88de"
       ],
       "status": "developing",
-      "summary": "证监会就加强资信评级机构证券评级业务备案管理规定公开征求意见",
-      "latestProgress": "证监会强化评级监管，建立证券评级机构退出机制，11类情形将注销"
+      "summary": "证监会就加强证券评级机构备案管理规定公开征求意见",
+      "latestProgress": "明确11类情形将注销，建立评级机构退出机制"
     },
     {
       "eventId": "event_4e061a319a43",
       "clusterVersion": 2,
       "title": "七旬老人贷款买880万保险无力续保,家属称业务员曾借给老人114万当本金,这合规吗?巨额亏损能要回吗?",
       "firstSeenAt": "2026-12-25T15:50:02.251Z",
-      "lastSeenAt": "2026-12-27T05:37:17.280Z",
+      "lastSeenAt": "2026-12-27T06:36:12.519Z",
       "latestItemPublishedAt": "2026-12-26T09:40:33.000Z",
       "primaryItemId": "news_867c55b55ce5",
       "evidenceItemIds": [
@@ -230,15 +214,15 @@
         "news_867c55b55ce5"
       ],
       "status": "developing",
-      "summary": "七旬老人贷款买880万保险无力续保，家属称业务员借其114万作本金",
-      "latestProgress": "报道质疑该操作是否合规，巨额亏损能否追回尚无定论"
+      "summary": "七旬老人贷款买880万保险无力续保，家属称业务员借114万作本金，质疑合规与亏损追回。",
+      "latestProgress": "最新报道：老人已无力续保，家属质疑业务员借款作本金合规性，亏损追回待解。"
     },
     {
       "eventId": "event_9d567c4cbb79",
       "clusterVersion": 2,
       "title": "东吴人寿增资扩股10亿元，地方保险机构也走上增资扩股路",
       "firstSeenAt": "2026-12-25T15:50:02.251Z",
-      "lastSeenAt": "2026-12-27T05:37:17.280Z",
+      "lastSeenAt": "2026-12-27T06:36:12.519Z",
       "latestItemPublishedAt": "2026-12-25T04:41:31.000Z",
       "primaryItemId": "news_238d23b30f88",
       "evidenceItemIds": [
@@ -246,47 +230,15 @@
         "news_fa1027515bf5"
       ],
       "status": "developing",
-      "summary": "东吴人寿增资扩股10亿元，地方保险机构也走上增资扩股路",
-      "latestProgress": "东吴人寿增资扩股10亿元，地方保险机构开启增资扩股潮"
-    },
-    {
-      "eventId": "event_0fb86f4d4f40",
-      "clusterVersion": 2,
-      "title": "华尔街见闻早餐FM-Radio | 2026年12月26日",
-      "firstSeenAt": "2026-12-26T05:45:34.355Z",
-      "lastSeenAt": "2026-12-27T05:37:17.280Z",
-      "latestItemPublishedAt": "2026-12-25T23:00:44.000Z",
-      "primaryItemId": "news_180a284b3fc7",
-      "evidenceItemIds": [
-        "news_180a284b3fc7",
-        "news_027999fcd0de"
-      ],
-      "status": "developing",
-      "summary": "华尔街见闻12月26日早餐FM-Radio音频节目已上线",
-      "latestProgress": "该期早餐FM-Radio为最新发布内容，暂无后续更新"
-    },
-    {
-      "eventId": "event_730a5fc53a9c",
-      "clusterVersion": 2,
-      "title": "Meta新闻授权合同曝光，仅一家媒体的年费就超1亿人民币",
-      "firstSeenAt": "2026-12-26T05:45:34.355Z",
-      "lastSeenAt": "2026-12-27T05:37:17.280Z",
-      "latestItemPublishedAt": "2026-12-25T21:55:19.000Z",
-      "primaryItemId": "news_37b7361f48c4",
-      "evidenceItemIds": [
-        "news_37b7361f48c4",
-        "news_af7567131e9f"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
+      "summary": "东吴人寿增资扩股10亿元，地方保险机构也走上增资扩股路。",
+      "latestProgress": "东吴人寿增资扩股10亿元，地方险企跟进增资扩股。"
     },
     {
       "eventId": "event_4aac21c52d34",
       "clusterVersion": 2,
       "title": "AI一旦“熄火”美国经济会怎样？德银推演：GDP骤降，美联储或被迫降息100-150基点！",
       "firstSeenAt": "2026-12-26T11:00:03.160Z",
-      "lastSeenAt": "2026-12-27T05:37:17.280Z",
+      "lastSeenAt": "2026-12-27T06:36:12.519Z",
       "latestItemPublishedAt": "2026-12-26T09:18:29.000Z",
       "primaryItemId": "news_a72b156c0a9b",
       "evidenceItemIds": [
@@ -294,31 +246,31 @@
         "news_e1363f000018"
       ],
       "status": "developing",
-      "summary": "",
-      "latestProgress": ""
+      "summary": "德银推演：若AI熄火，美国GDP骤降，美联储或被迫降息100-150基点。",
+      "latestProgress": "德银报告指出，AI熄火将令美国GDP骤降，美联储或被迫降息100-150基点。"
     },
     {
       "eventId": "event_e09719ad56c9",
       "clusterVersion": 2,
-      "title": "厄尔尼诺冲击可可产量 南非巧克力制造商承压",
+      "title": "南非厄尔尼诺冲击可可产量，巧克力制造商承压",
       "firstSeenAt": "2026-12-26T11:00:03.160Z",
-      "lastSeenAt": "2026-12-27T05:37:17.280Z",
+      "lastSeenAt": "2026-12-27T06:36:12.519Z",
       "latestItemPublishedAt": "2026-12-26T06:54:01.000Z",
-      "primaryItemId": "news_9b5bd3ac3bb3",
+      "primaryItemId": "news_11bab945e344",
       "evidenceItemIds": [
         "news_9b5bd3ac3bb3",
         "news_11bab945e344"
       ],
       "status": "developing",
-      "summary": "",
-      "latestProgress": ""
+      "summary": "厄尔尼诺冲击南非可可产量，巧克力制造商承压",
+      "latestProgress": "最新报道确认厄尔尼诺致可可减产，巧克力厂商成本压力上升"
     },
     {
       "eventId": "event_e837183d285e",
       "clusterVersion": 2,
       "title": "网络金融营销监管持续加码 两名财经大V被查",
       "firstSeenAt": "2026-12-26T11:00:03.160Z",
-      "lastSeenAt": "2026-12-27T05:37:17.280Z",
+      "lastSeenAt": "2026-12-27T06:36:12.519Z",
       "latestItemPublishedAt": "2026-12-26T04:56:34.000Z",
       "primaryItemId": "news_8f9cf820bf82",
       "evidenceItemIds": [
@@ -326,15 +278,15 @@
         "news_3c13d3ff5733"
       ],
       "status": "developing",
-      "summary": "",
-      "latestProgress": ""
+      "summary": "网络金融营销监管持续加码，两名财经大V被查。",
+      "latestProgress": "最新报道显示，两名财经大V因网络金融营销违规被查，监管持续加码。"
     },
     {
       "eventId": "event_e18d06af4d92",
       "clusterVersion": 2,
       "title": "国信证券：外资加仓港股科技意愿有所增强",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-27T05:37:17.280Z",
+      "lastSeenAt": "2026-12-27T06:36:12.519Z",
       "latestItemPublishedAt": "2026-12-26T04:18:10.000Z",
       "primaryItemId": "news_01be8f6ba091",
       "evidenceItemIds": [
@@ -390,31 +342,31 @@
         "news_01be8f6ba091"
       ],
       "status": "developing",
-      "summary": "高盛2027年中国股市展望上调港股至超配，认为AI以外机会浮现",
-      "latestProgress": "港股AI算力硬件股较年内高点回撤五至八成，业绩兑现估值反受压"
+      "summary": "国信证券研报指出，外资加仓港股科技的意愿有所增强。",
+      "latestProgress": "12月26日报道：国信证券称外资加仓港股科技意愿增强。"
     },
     {
       "eventId": "event_edeb0d599855",
       "clusterVersion": 2,
-      "title": "娃哈哈集团发布通知：下沙基地将于12月28日复工复产",
+      "title": "娃哈哈：下沙基地将于12月28日复工复产",
       "firstSeenAt": "2026-12-26T14:59:10.648Z",
-      "lastSeenAt": "2026-12-27T05:37:17.280Z",
+      "lastSeenAt": "2026-12-27T06:36:12.519Z",
       "latestItemPublishedAt": "2026-12-26T08:13:23.000Z",
-      "primaryItemId": "news_5f5b07db6674",
+      "primaryItemId": "news_7f794fe2ba9f",
       "evidenceItemIds": [
         "news_5f5b07db6674",
         "news_7f794fe2ba9f"
       ],
       "status": "developing",
-      "summary": "",
-      "latestProgress": ""
+      "summary": "娃哈哈集团发布通知，下沙基地将于12月28日复工复产。",
+      "latestProgress": "娃哈哈下沙基地定于12月28日复工复产。"
     },
     {
       "eventId": "event_b08feee93501",
       "clusterVersion": 2,
       "title": "美股点金丨芯片板块利空或落地，美股年末收官大战如何上演？",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-27T05:37:17.280Z",
+      "lastSeenAt": "2026-12-27T06:36:12.519Z",
       "latestItemPublishedAt": "2026-12-27T01:22:22.000Z",
       "primaryItemId": "news_fcb1faed4bd2",
       "evidenceItemIds": [
@@ -478,12 +430,172 @@
       "clusterVersion": 2,
       "title": "Coinbase(COIN.US)圣诞日遭攻击 加密盗窃破百亿美元再度推升网络安全支出",
       "firstSeenAt": "2026-12-27T05:37:17.280Z",
-      "lastSeenAt": "2026-12-27T05:37:17.280Z",
+      "lastSeenAt": "2026-12-27T06:36:12.519Z",
       "latestItemPublishedAt": "2026-12-27T03:40:54.000Z",
       "primaryItemId": "news_cf6caae1f2cc",
       "evidenceItemIds": [
         "news_cf6caae1f2cc",
         "news_9dffbcfe0e9a"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_2701741b36ba",
+      "clusterVersion": 2,
+      "title": "前美联储高级经济学家胡捷：如何判断2027年美联储真实的利率路径？",
+      "firstSeenAt": "2026-12-25T11:31:33.325Z",
+      "lastSeenAt": "2026-12-27T06:36:12.519Z",
+      "latestItemPublishedAt": "2026-12-25T08:55:54.000Z",
+      "primaryItemId": "news_c0df335dd94e",
+      "evidenceItemIds": [
+        "news_c0df335dd94e",
+        "news_ac16919602a3"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_39aecec1da52",
+      "clusterVersion": 2,
+      "title": "2027上海杨浦区人身保险纠纷,为何建议咨询律师蒋明君?",
+      "firstSeenAt": "2026-12-23T06:37:09.622Z",
+      "lastSeenAt": "2026-12-27T06:36:12.519Z",
+      "latestItemPublishedAt": "2026-12-23T01:33:56.000Z",
+      "primaryItemId": "news_c7809feeda14",
+      "evidenceItemIds": [
+        "news_c7809feeda14",
+        "news_5e4d9d876e3f"
+      ],
+      "status": "developing",
+      "summary": "2027年杨浦区人身保险纠纷，律师蒋明君解析理赔关键",
+      "latestProgress": "12月23日报道建议遇此类纠纷咨询律师蒋明君"
+    },
+    {
+      "eventId": "event_354e2a9a3357",
+      "clusterVersion": 2,
+      "title": "固收型储蓄险值不值得买?在哪买比较好?奶爸保讲清定位、适用边界与渠道",
+      "firstSeenAt": "2026-12-27T06:36:12.519Z",
+      "lastSeenAt": "2026-12-27T06:36:12.519Z",
+      "latestItemPublishedAt": "2026-12-27T05:59:52.000Z",
+      "primaryItemId": "news_583d5471ec32",
+      "evidenceItemIds": [
+        "news_583d5471ec32",
+        "news_048ef4b11c37"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_8e49dbffadf8",
+      "clusterVersion": 2,
+      "title": "苹果携手伯克希尔，成为今年AI交易的意外对冲标的",
+      "firstSeenAt": "2026-12-27T06:36:12.519Z",
+      "lastSeenAt": "2026-12-27T06:36:12.519Z",
+      "latestItemPublishedAt": "2026-12-27T05:15:28.000Z",
+      "primaryItemId": "news_ee48f81dc506",
+      "evidenceItemIds": [
+        "news_ee48f81dc506",
+        "news_3ce6d8f2fc2f"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_0135ece68f4a",
+      "clusterVersion": 2,
+      "title": "前11月工业利润增长14.8%，电子行业带动明显",
+      "firstSeenAt": "2026-12-27T06:36:12.519Z",
+      "lastSeenAt": "2026-12-27T06:36:12.519Z",
+      "latestItemPublishedAt": "2026-12-27T02:43:59.000Z",
+      "primaryItemId": "news_676074cbb86f",
+      "evidenceItemIds": [
+        "news_676074cbb86f",
+        "news_354887a71c9d"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_a88d0cdd9027",
+      "clusterVersion": 2,
+      "title": "国家统计局：1—11月份规模以上工业企业利润同比增长14.8%",
+      "firstSeenAt": "2026-12-27T06:36:12.519Z",
+      "lastSeenAt": "2026-12-27T06:36:12.519Z",
+      "latestItemPublishedAt": "2026-12-27T01:50:36.000Z",
+      "primaryItemId": "news_0feb9d791920",
+      "evidenceItemIds": [
+        "news_0feb9d791920",
+        "news_6cf2005b7737"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_bc0a4abccb56",
+      "clusterVersion": 2,
+      "title": "做好光伏锂电池等产能调控，工信部部署2027年重点工作",
+      "firstSeenAt": "2026-12-27T06:36:12.519Z",
+      "lastSeenAt": "2026-12-27T06:36:12.519Z",
+      "latestItemPublishedAt": "2026-12-26T11:53:39.000Z",
+      "primaryItemId": "news_0aec8aade06b",
+      "evidenceItemIds": [
+        "news_0aec8aade06b",
+        "news_e19face38c38"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_13485da0f2a2",
+      "clusterVersion": 2,
+      "title": "保险纠纷中的举证责任分配:拒赔理由只提除外责任怎么办",
+      "firstSeenAt": "2026-12-24T06:53:35.748Z",
+      "lastSeenAt": "2026-12-27T05:37:17.280Z",
+      "latestItemPublishedAt": "2026-12-24T06:12:26.000Z",
+      "primaryItemId": "news_b40f4f93e3f5",
+      "evidenceItemIds": [
+        "news_b40f4f93e3f5",
+        "news_979c55158ef5"
+      ],
+      "status": "developing",
+      "summary": "保险纠纷中，保险公司仅以除外责任为由拒赔时，举证责任如何分配。",
+      "latestProgress": "最新报道聚焦拒赔理由仅提除外责任时的举证责任分配问题。"
+    },
+    {
+      "eventId": "event_0fb86f4d4f40",
+      "clusterVersion": 2,
+      "title": "华尔街见闻早餐FM-Radio | 2026年12月26日",
+      "firstSeenAt": "2026-12-26T05:45:34.355Z",
+      "lastSeenAt": "2026-12-27T05:37:17.280Z",
+      "latestItemPublishedAt": "2026-12-25T23:00:44.000Z",
+      "primaryItemId": "news_180a284b3fc7",
+      "evidenceItemIds": [
+        "news_180a284b3fc7",
+        "news_027999fcd0de"
+      ],
+      "status": "developing",
+      "summary": "华尔街见闻12月26日早餐FM-Radio音频节目已上线",
+      "latestProgress": "该期早餐FM-Radio为最新发布内容，暂无后续更新"
+    },
+    {
+      "eventId": "event_730a5fc53a9c",
+      "clusterVersion": 2,
+      "title": "Meta新闻授权合同曝光，仅一家媒体的年费就超1亿人民币",
+      "firstSeenAt": "2026-12-26T05:45:34.355Z",
+      "lastSeenAt": "2026-12-27T05:37:17.280Z",
+      "latestItemPublishedAt": "2026-12-25T21:55:19.000Z",
+      "primaryItemId": "news_37b7361f48c4",
+      "evidenceItemIds": [
+        "news_37b7361f48c4",
+        "news_af7567131e9f"
       ],
       "status": "developing",
       "summary": "",
@@ -523,22 +635,6 @@
       "latestProgress": "高盛最新报告称AI通胀影响或明年见顶，存储价格2028年明显回落"
     },
     {
-      "eventId": "event_2701741b36ba",
-      "clusterVersion": 2,
-      "title": "前美联储高级经济学家胡捷：如何判断2027年美联储真实的利率路径？",
-      "firstSeenAt": "2026-12-25T11:31:33.325Z",
-      "lastSeenAt": "2026-12-26T17:43:52.663Z",
-      "latestItemPublishedAt": "2026-12-25T08:55:54.000Z",
-      "primaryItemId": "news_c0df335dd94e",
-      "evidenceItemIds": [
-        "news_c0df335dd94e",
-        "news_ac16919602a3"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
       "eventId": "event_fa55237d987e",
       "clusterVersion": 2,
       "title": "财联社12月25日晚间新闻精选",
@@ -556,22 +652,6 @@
       "status": "developing",
       "summary": "财联社12月25日晚间发布新闻精选汇总",
       "latestProgress": "最新报道仍为12月25日晚间新闻精选，暂无后续更新"
-    },
-    {
-      "eventId": "event_39aecec1da52",
-      "clusterVersion": 2,
-      "title": "2027上海杨浦区人身保险纠纷,为何建议咨询律师蒋明君?",
-      "firstSeenAt": "2026-12-23T06:37:09.622Z",
-      "lastSeenAt": "2026-12-26T06:45:40.776Z",
-      "latestItemPublishedAt": "2026-12-23T01:33:56.000Z",
-      "primaryItemId": "news_c7809feeda14",
-      "evidenceItemIds": [
-        "news_c7809feeda14",
-        "news_5e4d9d876e3f"
-      ],
-      "status": "developing",
-      "summary": "2027年杨浦区人身保险纠纷，律师蒋明君解析理赔关键",
-      "latestProgress": "12月23日报道建议遇此类纠纷咨询律师蒋明君"
     },
     {
       "eventId": "event_54395bb4944c",

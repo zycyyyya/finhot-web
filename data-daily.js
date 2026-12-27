@@ -1,8 +1,8 @@
 // finhot auto-generated slim payload - do not edit by hand
-// Generated: 2026-12-27T11:10:07.977Z
+// Generated: 2026-12-27T15:28:11.675Z
 window.FINHOT_DATA = {
   "date": "2026-12-27",
-  "generatedAt": "2026-12-27T11:10:07.977Z",
+  "generatedAt": "2026-12-27T15:28:11.675Z",
   "lead": "今日新增 115 条，共 150 条精选资讯",
   "aiAnalysis": {
     "schemaVersion": "2.0",
@@ -34,25 +34,22 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 45,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-27T11:10:07.977Z",
+        "lastSeenAt": "2026-12-27T15:28:11.675Z",
         "status": "developing",
         "summary": "本周125家A股公司获机构调研，中际旭创最受青睐；券商展望2027年A股。",
         "latestProgress": "A股年末掀起分红潮，全年分红总额突破2.5万亿元。"
       },
       {
         "eventId": "event_5dfc6f5d2bdd",
-        "title": "央行例会催生降准预期，紧盯债市非理性交易、完善资本市场稳市机制首现",
-        "mainItemId": "news_eee7504e12e8",
-        "relatedItemIds": [
-          "news_f9d4ee2d055a"
-        ],
+        "title": "央行点名债市：密切关注投资者非理性交易",
+        "mainItemId": "news_6d77ce8cac13",
+        "relatedItemIds": [],
         "evidenceItemIds": [
-          "news_eee7504e12e8",
-          "news_f9d4ee2d055a"
+          "news_6d77ce8cac13"
         ],
-        "historicalEvidenceCount": 48,
+        "historicalEvidenceCount": 49,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-27T11:10:07.977Z",
+        "lastSeenAt": "2026-12-27T15:28:11.675Z",
         "status": "developing",
         "summary": "央行例会点名债市，密切关注投资者非理性交易并释放降准预期。",
         "latestProgress": "中证协建议完善央行工具配套，支持平准基金稳市能力。"
@@ -70,7 +67,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 5,
         "firstSeenAt": "2026-12-25T11:31:33.325Z",
-        "lastSeenAt": "2026-12-27T11:10:07.977Z",
+        "lastSeenAt": "2026-12-27T15:28:11.675Z",
         "status": "developing",
         "summary": "央行行长潘功胜与证监会主席吴清举行会谈，共商金融与资本市场协作。",
         "latestProgress": "证监会与央行、国资委、金融监管总局交流资本市场改革发展稳定工作。"
@@ -85,25 +82,10 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 3,
         "firstSeenAt": "2026-12-25T15:50:02.251Z",
-        "lastSeenAt": "2026-12-27T11:10:07.977Z",
+        "lastSeenAt": "2026-12-27T15:28:11.675Z",
         "status": "developing",
         "summary": "证监会就加强证券评级机构备案管理规定公开征求意见",
         "latestProgress": "明确11类情形将注销，建立评级机构退出机制"
-      },
-      {
-        "eventId": "event_4e061a319a43",
-        "title": "七旬老人贷款买880万保险无力续保,家属称业务员曾借给老人114万当本金,这合规吗?巨额亏损能要回吗?",
-        "mainItemId": "news_867c55b55ce5",
-        "relatedItemIds": [],
-        "evidenceItemIds": [
-          "news_867c55b55ce5"
-        ],
-        "historicalEvidenceCount": 2,
-        "firstSeenAt": "2026-12-25T15:50:02.251Z",
-        "lastSeenAt": "2026-12-27T11:10:07.977Z",
-        "status": "developing",
-        "summary": "七旬老人贷款买880万保险无力续保，家属称业务员借114万作本金，质疑合规与亏损追回。",
-        "latestProgress": "最新报道：老人已无力续保，家属质疑业务员借款作本金合规性，亏损追回待解。"
       },
       {
         "eventId": "event_e18d06af4d92",
@@ -115,22 +97,22 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 49,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-27T11:10:07.977Z",
+        "lastSeenAt": "2026-12-27T15:28:11.675Z",
         "status": "developing",
         "summary": "国信证券研报指出，外资加仓港股科技的意愿有所增强。",
         "latestProgress": "12月26日报道：国信证券称外资加仓港股科技意愿增强。"
       },
       {
         "eventId": "event_b08feee93501",
-        "title": "美股点金丨芯片板块利空或落地，美股年末收官大战如何上演？",
-        "mainItemId": "news_fcb1faed4bd2",
+        "title": "管涛：美股人工智能浪潮的中场警钟与2027年大考",
+        "mainItemId": "news_525cd2a6ef8c",
         "relatedItemIds": [],
         "evidenceItemIds": [
-          "news_fcb1faed4bd2"
+          "news_525cd2a6ef8c"
         ],
         "historicalEvidenceCount": 49,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-27T11:10:07.977Z",
+        "lastSeenAt": "2026-12-27T15:28:11.675Z",
         "status": "developing",
         "summary": "美股圣诞行情虽迟但到，AI云服务股转涨，2027年多空分歧大。",
         "latestProgress": "12月25日报道称圣诞行情虽迟但到，2027年美股多空分歧大。"
@@ -138,17 +120,14 @@ window.FINHOT_DATA = {
       {
         "eventId": "event_71a1531542ad",
         "title": "Coinbase(COIN.US)圣诞日遭攻击 加密盗窃破百亿美元再度推升网络安全支出",
-        "mainItemId": "news_cf6caae1f2cc",
-        "relatedItemIds": [
-          "news_9dffbcfe0e9a"
-        ],
+        "mainItemId": "news_9dffbcfe0e9a",
+        "relatedItemIds": [],
         "evidenceItemIds": [
-          "news_cf6caae1f2cc",
           "news_9dffbcfe0e9a"
         ],
-        "historicalEvidenceCount": 0,
+        "historicalEvidenceCount": 1,
         "firstSeenAt": "2026-12-27T05:37:17.280Z",
-        "lastSeenAt": "2026-12-27T11:10:07.977Z",
+        "lastSeenAt": "2026-12-27T15:28:11.675Z",
         "status": "developing",
         "summary": "",
         "latestProgress": ""
@@ -168,7 +147,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 0,
         "firstSeenAt": "2026-12-27T06:36:12.519Z",
-        "lastSeenAt": "2026-12-27T11:10:07.977Z",
+        "lastSeenAt": "2026-12-27T15:28:11.675Z",
         "status": "developing",
         "summary": "",
         "latestProgress": ""
@@ -183,7 +162,25 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 2,
         "firstSeenAt": "2026-12-25T11:31:33.325Z",
-        "lastSeenAt": "2026-12-27T11:10:07.977Z",
+        "lastSeenAt": "2026-12-27T15:28:11.675Z",
+        "status": "developing",
+        "summary": "",
+        "latestProgress": ""
+      },
+      {
+        "eventId": "event_45d2a76f0073",
+        "title": "视涯科技：实控人顾铁提议1亿元-2亿元回购公司股份",
+        "mainItemId": "news_211c0e6f7800",
+        "relatedItemIds": [
+          "news_b49ee06c129e"
+        ],
+        "evidenceItemIds": [
+          "news_211c0e6f7800",
+          "news_b49ee06c129e"
+        ],
+        "historicalEvidenceCount": 0,
+        "firstSeenAt": "2026-12-27T11:10:07.977Z",
+        "lastSeenAt": "2026-12-27T15:28:11.675Z",
         "status": "developing",
         "summary": "",
         "latestProgress": ""
@@ -206,8 +203,7 @@ window.FINHOT_DATA = {
         {
           "text": "前11月规上工业利润同比增长14.8%，电子行业利润同比增长1.0倍、拉动10.0个百分点，汽车制造业利润则同比下降28.5%。",
           "evidenceItemIds": [
-            "news_676074cbb86f",
-            "news_6cf2005b7737"
+            "news_676074cbb86f"
           ]
         }
       ]
@@ -244,8 +240,7 @@ window.FINHOT_DATA = {
           "title": "工业利润增长依赖电子、汽车形成拖累",
           "causalLink": "电子行业利润高增拉动工业利润，而汽车制造业利润同比下降，二者共同显示工业利润结构分化。",
           "evidenceItemIds": [
-            "news_676074cbb86f",
-            "news_6cf2005b7737"
+            "news_676074cbb86f"
           ],
           "nodes": [
             "1-11月工业利润增14.8%",
@@ -281,9 +276,7 @@ window.FINHOT_DATA = {
               "title": "七旬老人贷款买880万保险无力续保，家属称业务员曾借给老人114万当本金",
               "impact": "业务员借款给老人投保并连环质押保单，暴露销售诱导、保单贷款与适当性管理风险。",
               "suggestion": "加强老年客户大额投保尽调与保单贷款用途审查。",
-              "evidenceItemIds": [
-                "news_867c55b55ce5"
-              ]
+              "evidenceItemIds": []
             }
           ]
         },
@@ -313,25 +306,19 @@ window.FINHOT_DATA = {
               "title": "央行点名债市：密切关注投资者非理性交易",
               "impact": "货币政策委员会关注债市交易行为，银行债券投资估值与流动性管理压力上升。",
               "suggestion": "控制债券组合久期与杠杆，监测资金面变化。",
-              "evidenceItemIds": [
-                "news_eee7504e12e8"
-              ]
+              "evidenceItemIds": []
             },
             {
               "title": "黑客借助AI攻击多家银企直联支付账户 有企业被盗划数百万元",
               "impact": "银企直连接口成为攻击入口，银行与企业间支付安全责任边界需重新梳理。",
               "suggestion": "强化接口身份验证、异常指令拦截与ERP系统隔离。",
-              "evidenceItemIds": [
-                "news_f6af83ae8e05"
-              ]
+              "evidenceItemIds": []
             },
             {
               "title": "下周二起，五大交易所标准仓单和国债保证金手续费归零",
               "impact": "降低国债、仓单作为保证金的成本，提升银行与机构抵押品周转效率。",
               "suggestion": "优化抵押品结构，提高国债与标准仓单使用比例。",
-              "evidenceItemIds": [
-                "news_536dab56a98e"
-              ]
+              "evidenceItemIds": []
             }
           ]
         },
@@ -375,27 +362,21 @@ window.FINHOT_DATA = {
           "evidence": "最高法明确保单价值可执行；代理人资质分级2027年落地；老年大额投保与保单贷款风险被曝光。",
           "evidenceItemIds": [
             "news_d306970d98e2",
-            "news_03e0098803b6",
-            "news_867c55b55ce5"
+            "news_03e0098803b6"
           ],
           "direction": "上升"
         },
         {
           "topic": "AI风险事件扩散",
           "evidence": "AI生成侵权内容被判赔；黑客借AI攻击银企直联盗划数百万元；AI安全机构高薪抢人。",
-          "evidenceItemIds": [
-            "news_460ed74d623f",
-            "news_f6af83ae8e05",
-            "news_ff794a48a2d7"
-          ],
+          "evidenceItemIds": [],
           "direction": "上升"
         },
         {
           "topic": "工业利润结构分化",
           "evidence": "1-11月规上工业利润增14.8%，电子行业利润增1.0倍，汽车制造业利润降28.5%。",
           "evidenceItemIds": [
-            "news_676074cbb86f",
-            "news_6cf2005b7737"
+            "news_676074cbb86f"
           ],
           "direction": "平稳"
         }
@@ -424,9 +405,7 @@ window.FINHOT_DATA = {
           "topic": "警惕业务员借款诱导高龄客户超额投保",
           "point": "有案例显示业务员借出114万给老人充当本金，老人投保880余万后无力续保，资金通过保单质押循环，存在销售误导与合规风险。",
           "action": "加强客户适当性审查，尤其对高龄客户大额投保需核实资金来源，避免参与或默许此类操作。",
-          "evidenceItemIds": [
-            "news_867c55b55ce5"
-          ]
+          "evidenceItemIds": []
         }
       ]
     },
@@ -451,9 +430,7 @@ window.FINHOT_DATA = {
           "topic": "AI生成内容侵权案判赔，传播需担责",
           "point": "博主用AI生成不实文章描述他人犯罪细节，法院判赔1万元，明确AI生成内容传播者不能以“AI生成”免责。",
           "action": "规范AI工具使用，发布前核实内容真实性，避免侵犯他人权益。",
-          "evidenceItemIds": [
-            "news_460ed74d623f"
-          ]
+          "evidenceItemIds": []
         }
       ]
     },
@@ -463,9 +440,7 @@ window.FINHOT_DATA = {
         {
           "topic": "央行关注债市非理性交易，流动性环境仍关键",
           "content": "央行货币政策委员会例会提出要密切关注投资者非理性交易，债市波动可能加剧，险资配置需关注利率风险和信用分层。",
-          "evidenceItemIds": [
-            "news_eee7504e12e8"
-          ]
+          "evidenceItemIds": []
         },
         {
           "topic": "资产荒下险资利差损防线承压，预定利率调降成趋势",
@@ -486,6 +461,18 @@ window.FINHOT_DATA = {
     "sourceGeneratedBy": "llm"
   },
   "items": [
+    {
+      "id": "news_525cd2a6ef8c",
+      "title": "管涛：美股人工智能浪潮的中场警钟与2027年大考",
+      "sourceName": "第一财经",
+      "sourceUrl": "https://www.yicai.com/news/103508510.html"
+    },
+    {
+      "id": "news_6d77ce8cac13",
+      "title": "更多央行或加入购金行列，但每家买得更少，也更看重价格",
+      "sourceName": "华尔街见闻",
+      "sourceUrl": "https://wallstreetcn.com/articles/3788997"
+    },
     {
       "id": "news_ecf4e30a3d4f",
       "title": "重庆钢铁：拟以5亿元至10亿元回购A股股份 其中2.5亿元-5亿元用于减少注册资本",
@@ -509,6 +496,18 @@ window.FINHOT_DATA = {
       "title": "银河证券：港股建议关注物理AI与机器人、AI应用端和算力硬件等",
       "sourceName": "36氪",
       "sourceUrl": "https://www.36kr.com/newsflashes/4130043065181957"
+    },
+    {
+      "id": "news_b49ee06c129e",
+      "title": "视涯科技：实控人提议公司1亿元—2亿元回购股份",
+      "sourceName": "36氪",
+      "sourceUrl": "https://www.36kr.com/newsflashes/4130173521110534"
+    },
+    {
+      "id": "news_211c0e6f7800",
+      "title": "视涯科技：实控人顾铁提议1亿元-2亿元回购公司股份",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2573675"
     },
     {
       "id": "news_0a8b8d5b62ed",
@@ -575,66 +574,6 @@ window.FINHOT_DATA = {
       "title": "恒瑞医药(01276)12月25日斥资1321.29万元回购30.5万股A股",
       "sourceName": "英为财情",
       "sourceUrl": "https://cn.investing.com/news/stock-market-news/article-3728713"
-    },
-    {
-      "id": "news_f9d4ee2d055a",
-      "title": "中证协建议：完善央行工具配套 支持平准基金稳市能力",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2573593"
-    },
-    {
-      "id": "news_6cf2005b7737",
-      "title": "国家统计局：1—11月份汽车制造业利润同比下降28.5%",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2573591"
-    },
-    {
-      "id": "news_fcb1faed4bd2",
-      "title": "美股点金丨芯片板块利空或落地，美股年末收官大战如何上演？",
-      "sourceName": "第一财经",
-      "sourceUrl": "https://www.yicai.com/news/103508268.html"
-    },
-    {
-      "id": "news_536dab56a98e",
-      "title": "下周二起，五大交易所标准仓单和国债保证金手续费归零",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2573578"
-    },
-    {
-      "id": "news_460ed74d623f",
-      "title": "央视披露：博主AI生成万字长文，详细描述某公司高管“3.2亿犯罪细节”，法院查明内容不实，博主被判赔偿1万元",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2573576"
-    },
-    {
-      "id": "news_cf6caae1f2cc",
-      "title": "Coinbase(COIN.US)圣诞日遭攻击 加密盗窃破百亿美元再度推升网络安全支出",
-      "sourceName": "英为财情",
-      "sourceUrl": "https://cn.investing.com/news/stock-market-news/article-3728613"
-    },
-    {
-      "id": "news_ff794a48a2d7",
-      "title": "年薪近460万元！AI安全机构开启抢人大战",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2573542"
-    },
-    {
-      "id": "news_f6af83ae8e05",
-      "title": "黑客借助AI攻击多家银企直联支付账户 有企业被盗划数百万元",
-      "sourceName": "财新网",
-      "sourceUrl": "https://finance.caixin.com/2026-12-26/102519369.html"
-    },
-    {
-      "id": "news_eee7504e12e8",
-      "title": "央行点名债市：密切关注投资者非理性交易",
-      "sourceName": "华尔街见闻",
-      "sourceUrl": "https://wallstreetcn.com/articles/3788973"
-    },
-    {
-      "id": "news_867c55b55ce5",
-      "title": "七旬老人贷款买880万保险无力续保,家属称业务员曾借给老人114万当本金,这合规吗?巨额亏损能要回吗?",
-      "sourceName": "知乎",
-      "sourceUrl": "https://www.zhihu.com/question/2119723078523556267/answer/2120212425266026420"
     },
     {
       "id": "news_03e0098803b6",

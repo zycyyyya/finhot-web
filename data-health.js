@@ -1,18 +1,18 @@
 // finhot auto-generated slim payload - do not edit by hand
-// Generated: 2026-12-28T07:25:03.502Z
+// Generated: 2026-12-28T13:06:41.986Z
 window.FINHOT_DATA = {
-  "generatedAt": "2026-12-28T07:25:03.502Z",
+  "generatedAt": "2026-12-28T13:06:41.986Z",
   "sourceHealth": {
-    "generatedAt": "2026-12-28T07:25:03.502Z",
+    "generatedAt": "2026-12-28T13:06:41.986Z",
     "status": "healthy",
     "totalSources": 12,
     "successfulSources": 12,
     "usableSources": 12,
     "failedSources": 0,
     "staleSources": 0,
-    "fetchLimitReachedSources": 1,
+    "fetchLimitReachedSources": 0,
     "coverageRate": 1,
-    "freshestPublishedAt": "2026-12-28T07:10:25.000Z",
+    "freshestPublishedAt": "2026-12-28T13:03:42.000Z",
     "sources": [
       {
         "sourceId": "source_a6a2153c0b",
@@ -30,9 +30,9 @@ window.FINHOT_DATA = {
         "fetchLimit": 30,
         "fetchLimitExpanded": false,
         "fetchLimitReached": false,
-        "addedCount": 2,
-        "durationMs": 3357,
-        "latestPublishedAt": "2026-12-28T07:10:25.000Z",
+        "addedCount": 11,
+        "durationMs": 1068,
+        "latestPublishedAt": "2026-12-28T12:50:34.000Z",
         "usedEndpoint": "rsshub.rssforever.com"
       },
       {
@@ -51,9 +51,9 @@ window.FINHOT_DATA = {
         "fetchLimit": 30,
         "fetchLimitExpanded": false,
         "fetchLimitReached": false,
-        "addedCount": 4,
-        "durationMs": 42984,
-        "latestPublishedAt": "2026-12-28T06:52:05.000Z",
+        "addedCount": 13,
+        "durationMs": 50014,
+        "latestPublishedAt": "2026-12-28T11:14:43.000Z",
         "usedEndpoint": "rsshub-balancer.virworks.moe"
       },
       {
@@ -65,16 +65,16 @@ window.FINHOT_DATA = {
         "success": true,
         "usable": true,
         "stale": false,
-        "itemCount": 50,
-        "rawItemCount": 50,
-        "acceptedItemCount": 50,
+        "itemCount": 30,
+        "rawItemCount": 30,
+        "acceptedItemCount": 30,
         "initialFetchLimit": 30,
         "fetchLimit": 50,
         "fetchLimitExpanded": true,
-        "fetchLimitReached": true,
-        "addedCount": 21,
-        "durationMs": 4647,
-        "latestPublishedAt": "2026-12-28T07:09:48.000Z",
+        "fetchLimitReached": false,
+        "addedCount": 20,
+        "durationMs": 16550,
+        "latestPublishedAt": "2026-12-28T13:00:50.000Z",
         "usedEndpoint": "rsshub.rssforever.com"
       },
       {
@@ -93,9 +93,9 @@ window.FINHOT_DATA = {
         "fetchLimit": 30,
         "fetchLimitExpanded": false,
         "fetchLimitReached": false,
-        "addedCount": 9,
-        "durationMs": 24096,
-        "latestPublishedAt": "2026-12-28T06:06:16.000Z",
+        "addedCount": 11,
+        "durationMs": 49982,
+        "latestPublishedAt": "2026-12-28T11:33:17.000Z",
         "usedEndpoint": "rsshub-balancer.virworks.moe"
       },
       {
@@ -107,16 +107,16 @@ window.FINHOT_DATA = {
         "success": true,
         "usable": true,
         "stale": false,
-        "itemCount": 40,
-        "rawItemCount": 40,
-        "acceptedItemCount": 40,
+        "itemCount": 42,
+        "rawItemCount": 42,
+        "acceptedItemCount": 42,
         "initialFetchLimit": 30,
         "fetchLimit": 50,
         "fetchLimitExpanded": true,
         "fetchLimitReached": false,
-        "addedCount": 5,
-        "durationMs": 32252,
-        "latestPublishedAt": "2026-12-28T06:02:20.000Z",
+        "addedCount": 31,
+        "durationMs": 50463,
+        "latestPublishedAt": "2026-12-28T12:50:25.000Z",
         "usedEndpoint": "rsshub-balancer.virworks.moe"
       },
       {
@@ -135,9 +135,9 @@ window.FINHOT_DATA = {
         "fetchLimit": 30,
         "fetchLimitExpanded": false,
         "fetchLimitReached": false,
-        "addedCount": 9,
-        "durationMs": 1049,
-        "latestPublishedAt": "2026-12-28T07:07:49.000Z",
+        "addedCount": 17,
+        "durationMs": 985,
+        "latestPublishedAt": "2026-12-28T13:03:42.000Z",
         "usedEndpoint": "rsshub.rssforever.com"
       },
       {
@@ -157,9 +157,9 @@ window.FINHOT_DATA = {
         "fetchLimitExpanded": false,
         "fetchLimitReached": false,
         "addedCount": 0,
-        "durationMs": 2692,
+        "durationMs": 50626,
         "latestPublishedAt": "2026-12-21T16:00:00.000Z",
-        "usedEndpoint": "rsshub.rssforever.com"
+        "usedEndpoint": "rsshub-balancer.virworks.moe"
       },
       {
         "sourceId": "source_adf9a67b7f",
@@ -178,9 +178,9 @@ window.FINHOT_DATA = {
         "fetchLimitExpanded": false,
         "fetchLimitReached": false,
         "addedCount": 0,
-        "durationMs": 6059,
+        "durationMs": 96804,
         "latestPublishedAt": "2026-12-25T03:10:26.000Z",
-        "usedEndpoint": "rsshub.rssforever.com"
+        "usedEndpoint": "rsshub-balancer.virworks.moe"
       },
       {
         "sourceId": "source_0936db37cf",
@@ -198,9 +198,9 @@ window.FINHOT_DATA = {
         "fetchLimit": 30,
         "fetchLimitExpanded": false,
         "fetchLimitReached": false,
-        "addedCount": 6,
-        "durationMs": 648,
-        "latestPublishedAt": "2026-12-27T22:51:46.000Z",
+        "addedCount": 4,
+        "durationMs": 544,
+        "latestPublishedAt": "2026-12-28T04:54:12.000Z",
         "usedEndpoint": "cn.investing.com"
       },
       {
@@ -219,8 +219,8 @@ window.FINHOT_DATA = {
         "fetchLimit": 30,
         "fetchLimitExpanded": false,
         "fetchLimitReached": false,
-        "addedCount": 7,
-        "durationMs": 649,
+        "addedCount": 8,
+        "durationMs": 506,
         "latestPublishedAt": "2026-12-27T16:27:01.000Z",
         "usedEndpoint": "cn.investing.com"
       },
@@ -240,9 +240,9 @@ window.FINHOT_DATA = {
         "fetchLimit": 40,
         "fetchLimitExpanded": false,
         "fetchLimitReached": false,
-        "addedCount": 35,
-        "durationMs": 45384,
-        "latestPublishedAt": "2026-12-28T06:35:48.000Z",
+        "addedCount": 33,
+        "durationMs": 44940,
+        "latestPublishedAt": "2026-12-28T10:42:19.000Z",
         "usedEndpoint": "developer.zhihu.com"
       },
       {
@@ -261,24 +261,24 @@ window.FINHOT_DATA = {
         "fetchLimit": 52,
         "fetchLimitExpanded": false,
         "fetchLimitReached": false,
-        "addedCount": 2,
-        "durationMs": 8848,
-        "latestPublishedAt": "2026-12-25T06:05:00.000Z",
+        "addedCount": 7,
+        "durationMs": 11125,
+        "latestPublishedAt": "2026-12-28T10:32:00.000Z",
         "usedEndpoint": null
       }
     ],
     "phaseTimings": {
-      "load": 7,
-      "sources": 45399,
-      "cpu-merge": 18,
-      "llm-select": 270437,
-      "cpu-curation": 55,
-      "llm-events-judge": 23994,
-      "cpu-events": 1245,
-      "llm-events-summary": 22892,
-      "cpu-history": 10,
-      "macro": 2053,
-      "llm-analysis": 52099
+      "load": 11,
+      "sources": 96821,
+      "cpu-merge": 38,
+      "llm-select": 358,
+      "cpu-curation": 85,
+      "llm-events-judge": 42,
+      "cpu-events": 510,
+      "llm-events-summary": 0,
+      "cpu-history": 12,
+      "macro": 2425,
+      "llm-analysis": 26
     }
   }
 };

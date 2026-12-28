@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-28T07:25:03.502Z",
+  "updatedAt": "2026-12-28T13:06:41.986Z",
   "note": "auto 指标由 scripts/macro.js 每日自动刷新；manual 指标为人工核实值，核实日期见 asOf。",
   "indicators": [
     {
@@ -147,8 +147,8 @@
     {
       "key": "gold",
       "name": "现货黄金",
-      "value": "$3,601",
-      "numericValue": 3600.530029,
+      "value": "$3,592",
+      "numericValue": 3592.02002,
       "note": "较12月27日 $3,637 下降",
       "direction": "down",
       "asOf": "2026-12-28",
@@ -161,18 +161,14 @@
     {
       "key": "cngold",
       "name": "国内金价",
-      "value": "¥782.25",
-      "numericValue": 782.25,
-      "note": "较12月24日 ¥785.59 下降",
+      "value": "¥775.94",
+      "numericValue": 775.94,
+      "note": "较12月25日 ¥782.25 下降",
       "direction": "down",
-      "asOf": "2026-12-25",
+      "asOf": "2026-12-28",
       "source": "上海黄金交易所 Au99.99",
       "mode": "auto",
       "series": [
-        {
-          "date": "2026-12-17",
-          "value": 797.47
-        },
         {
           "date": "2026-12-18",
           "value": 792.82
@@ -196,11 +192,15 @@
         {
           "date": "2026-12-25",
           "value": 782.25
+        },
+        {
+          "date": "2026-12-28",
+          "value": 775.94
         }
       ],
-      "prevValue": "¥785.59",
-      "prevNumericValue": 785.59,
-      "prevAsOf": "2026-12-24"
+      "prevValue": "¥782.25",
+      "prevNumericValue": 782.25,
+      "prevAsOf": "2026-12-25"
     }
   ]
 }

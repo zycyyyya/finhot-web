@@ -1,21 +1,18 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-27T18:07:58.564Z",
+  "generatedAt": "2026-12-28T06:13:37.753Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
     {
       "eventId": "event_296acd2143ce",
       "clusterVersion": 2,
-      "title": "全球流动性酝酿拐点、盈利增速下台阶、AI从硬件走向应用……十大券商一文展望2027年A股",
+      "title": "AI防护用的Token更多，A股网安公司未必多赚钱",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-27T18:07:58.564Z",
-      "latestItemPublishedAt": "2026-12-27T11:45:20.000Z",
-      "primaryItemId": "news_a3dd26995c91",
+      "lastSeenAt": "2026-12-28T06:13:37.753Z",
+      "latestItemPublishedAt": "2026-12-28T04:10:34.000Z",
+      "primaryItemId": "news_3540ab1e3cbc",
       "evidenceItemIds": [
-        "news_1a7b50a645b3",
-        "news_256cece96319",
-        "news_62858aa2f2fb",
         "news_7cca13e38b87",
         "news_b8923f959fb4",
         "news_cc276254c7c3",
@@ -62,7 +59,10 @@
         "news_5a5f5e57f068",
         "news_e5b241abd3ac",
         "news_e86fe3ff4daa",
-        "news_c0fd8ce9e9d5"
+        "news_c0fd8ce9e9d5",
+        "news_3540ab1e3cbc",
+        "news_b9d56471c7e6",
+        "news_ce9b950b092a"
       ],
       "status": "developing",
       "summary": "本周125家A股公司获机构调研，中际旭创最受青睐；券商展望2027年A股。",
@@ -73,7 +73,7 @@
       "clusterVersion": 2,
       "title": "东京CPI通胀升至18个月高位，此前日本央行已加息",
       "firstSeenAt": "2026-12-17T15:11:59.946Z",
-      "lastSeenAt": "2026-12-27T18:07:58.564Z",
+      "lastSeenAt": "2026-12-28T06:13:37.753Z",
       "latestItemPublishedAt": "2026-12-25T06:28:49.000Z",
       "primaryItemId": "news_469e978fe355",
       "evidenceItemIds": [
@@ -100,14 +100,12 @@
     {
       "eventId": "event_5dfc6f5d2bdd",
       "clusterVersion": 2,
-      "title": "央行出台多用途预付卡发行与受理新规 核心变化是什么？",
+      "title": "央行点名“债市非理性交易行为”，如何理解？",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-27T18:07:58.564Z",
-      "latestItemPublishedAt": "2026-12-27T11:40:34.000Z",
-      "primaryItemId": "news_786b5239126b",
+      "lastSeenAt": "2026-12-28T06:13:37.753Z",
+      "latestItemPublishedAt": "2026-12-28T03:03:41.000Z",
+      "primaryItemId": "news_064e4514d687",
       "evidenceItemIds": [
-        "news_a79adc3607a8",
-        "news_89dabc9aaa3e",
         "news_ad2c48381fda",
         "news_2511398f9e89",
         "news_3cb2e658dd97",
@@ -155,7 +153,9 @@
         "news_786b5239126b",
         "news_eee7504e12e8",
         "news_f9d4ee2d055a",
-        "news_6d77ce8cac13"
+        "news_6d77ce8cac13",
+        "news_064e4514d687",
+        "news_f5624040f635"
       ],
       "status": "developing",
       "summary": "央行例会点名债市，密切关注投资者非理性交易并释放降准预期。",
@@ -166,7 +166,7 @@
       "clusterVersion": 2,
       "title": "中国人民银行行长潘功胜与中国证监会主席吴清举行会谈",
       "firstSeenAt": "2026-12-25T11:31:33.325Z",
-      "lastSeenAt": "2026-12-27T18:07:58.564Z",
+      "lastSeenAt": "2026-12-28T06:13:37.753Z",
       "latestItemPublishedAt": "2026-12-25T11:30:06.000Z",
       "primaryItemId": "news_a2af3fb05e89",
       "evidenceItemIds": [
@@ -187,7 +187,7 @@
       "clusterVersion": 2,
       "title": "中国证监会就《加强资信评级机构从事证券评级业务备案管理的规定（征求意见稿）》公开征求意见",
       "firstSeenAt": "2026-12-25T15:50:02.251Z",
-      "lastSeenAt": "2026-12-27T18:07:58.564Z",
+      "lastSeenAt": "2026-12-28T06:13:37.753Z",
       "latestItemPublishedAt": "2026-12-25T16:30:36.000Z",
       "primaryItemId": "news_ec2609d9fcb4",
       "evidenceItemIds": [
@@ -205,7 +205,7 @@
       "clusterVersion": 2,
       "title": "七旬老人贷款买880万保险无力续保,家属称业务员曾借给老人114万当本金,这合规吗?巨额亏损能要回吗?",
       "firstSeenAt": "2026-12-25T15:50:02.251Z",
-      "lastSeenAt": "2026-12-27T18:07:58.564Z",
+      "lastSeenAt": "2026-12-28T06:13:37.753Z",
       "latestItemPublishedAt": "2026-12-27T07:03:40.000Z",
       "primaryItemId": "news_fb1dbd6519d2",
       "evidenceItemIds": [
@@ -223,7 +223,7 @@
       "clusterVersion": 2,
       "title": "东吴人寿增资扩股10亿元，地方保险机构也走上增资扩股路",
       "firstSeenAt": "2026-12-25T15:50:02.251Z",
-      "lastSeenAt": "2026-12-27T18:07:58.564Z",
+      "lastSeenAt": "2026-12-28T06:13:37.753Z",
       "latestItemPublishedAt": "2026-12-25T04:41:31.000Z",
       "primaryItemId": "news_238d23b30f88",
       "evidenceItemIds": [
@@ -235,34 +235,14 @@
       "latestProgress": "东吴人寿增资扩股10亿元，地方险企跟进增资扩股。"
     },
     {
-      "eventId": "event_4aac21c52d34",
-      "clusterVersion": 2,
-      "title": "AI一旦“熄火”美国经济会怎样？德银推演：GDP骤降，美联储或被迫降息100-150基点！",
-      "firstSeenAt": "2026-12-26T11:00:03.160Z",
-      "lastSeenAt": "2026-12-27T18:07:58.564Z",
-      "latestItemPublishedAt": "2026-12-26T09:18:29.000Z",
-      "primaryItemId": "news_a72b156c0a9b",
-      "evidenceItemIds": [
-        "news_a72b156c0a9b",
-        "news_e1363f000018"
-      ],
-      "status": "developing",
-      "summary": "德银推演：若AI熄火，美国GDP骤降，美联储或被迫降息100-150基点。",
-      "latestProgress": "德银报告指出，AI熄火将令美国GDP骤降，美联储或被迫降息100-150基点。"
-    },
-    {
       "eventId": "event_e18d06af4d92",
       "clusterVersion": 2,
       "title": "智通港股投资日志|12月28日",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-27T18:07:58.564Z",
-      "latestItemPublishedAt": "2026-12-27T08:15:14.000Z",
+      "lastSeenAt": "2026-12-28T06:13:37.753Z",
+      "latestItemPublishedAt": "2026-12-28T03:28:25.000Z",
       "primaryItemId": "news_ef926e453864",
       "evidenceItemIds": [
-        "news_7e5bc1c647fd",
-        "news_4ea0b7e30244",
-        "news_c882c15fe8a0",
-        "news_0e993f3588e6",
         "news_25f9bae1a7ec",
         "news_28b1ab442740",
         "news_d1c156487693",
@@ -308,7 +288,11 @@
         "news_f1a19756b29e",
         "news_01be8f6ba091",
         "news_5126f057a3e6",
-        "news_ef926e453864"
+        "news_ef926e453864",
+        "news_0c31aba2bfd3",
+        "news_700b83d07d00",
+        "news_2f071930b5c5",
+        "news_433a0ebeb38d"
       ],
       "status": "developing",
       "summary": "国信证券研报指出，外资加仓港股科技的意愿有所增强。",
@@ -317,14 +301,12 @@
     {
       "eventId": "event_b08feee93501",
       "clusterVersion": 2,
-      "title": "管涛：美股人工智能浪潮的中场警钟与2027年大考",
+      "title": "美股价值股强势碾压成长股，跑赢程度创2000年来之最",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-27T18:07:58.564Z",
-      "latestItemPublishedAt": "2026-12-27T11:43:56.000Z",
-      "primaryItemId": "news_525cd2a6ef8c",
+      "lastSeenAt": "2026-12-28T06:13:37.753Z",
+      "latestItemPublishedAt": "2026-12-28T03:19:24.000Z",
+      "primaryItemId": "news_e98f814edb58",
       "evidenceItemIds": [
-        "news_7a0c5e03a4cb",
-        "news_af5dd0e4fb75",
         "news_be7a7b05e8f9",
         "news_a96e7403d119",
         "news_24dcb95c4354",
@@ -372,7 +354,9 @@
         "news_174798faf68a",
         "news_99bd913e910b",
         "news_fcb1faed4bd2",
-        "news_525cd2a6ef8c"
+        "news_525cd2a6ef8c",
+        "news_e98f814edb58",
+        "news_da91f545d7fb"
       ],
       "status": "developing",
       "summary": "美股圣诞行情虽迟但到，AI云服务股转涨，2027年多空分歧大。",
@@ -383,7 +367,7 @@
       "clusterVersion": 2,
       "title": "Coinbase(COIN.US)圣诞日遭攻击 加密盗窃破百亿美元再度推升网络安全支出",
       "firstSeenAt": "2026-12-27T05:37:17.280Z",
-      "lastSeenAt": "2026-12-27T18:07:58.564Z",
+      "lastSeenAt": "2026-12-28T06:13:37.753Z",
       "latestItemPublishedAt": "2026-12-27T03:40:54.000Z",
       "primaryItemId": "news_cf6caae1f2cc",
       "evidenceItemIds": [
@@ -399,7 +383,7 @@
       "clusterVersion": 2,
       "title": "2027年储蓄险值不值得买?在哪买比较好?奶爸保给出判断框架与渠道标准",
       "firstSeenAt": "2026-12-27T06:36:12.519Z",
-      "lastSeenAt": "2026-12-27T18:07:58.564Z",
+      "lastSeenAt": "2026-12-28T06:13:37.753Z",
       "latestItemPublishedAt": "2026-12-27T06:45:50.000Z",
       "primaryItemId": "news_0a8b8d5b62ed",
       "evidenceItemIds": [
@@ -416,7 +400,7 @@
       "clusterVersion": 2,
       "title": "周末要闻汇总：事关资本市场，证监会、央行等部门将谋划出台更多增量政策",
       "firstSeenAt": "2026-12-25T11:31:33.325Z",
-      "lastSeenAt": "2026-12-27T18:07:58.564Z",
+      "lastSeenAt": "2026-12-28T06:13:37.753Z",
       "latestItemPublishedAt": "2026-12-27T08:01:21.000Z",
       "primaryItemId": "news_b7d7a403374d",
       "evidenceItemIds": [
@@ -433,7 +417,7 @@
       "clusterVersion": 2,
       "title": "视涯科技：实控人顾铁提议1亿元-2亿元回购公司股份",
       "firstSeenAt": "2026-12-27T11:10:07.977Z",
-      "lastSeenAt": "2026-12-27T18:07:58.564Z",
+      "lastSeenAt": "2026-12-28T06:13:37.753Z",
       "latestItemPublishedAt": "2026-12-27T07:49:46.000Z",
       "primaryItemId": "news_211c0e6f7800",
       "evidenceItemIds": [
@@ -445,27 +429,11 @@
       "latestProgress": ""
     },
     {
-      "eventId": "event_0fb86f4d4f40",
-      "clusterVersion": 2,
-      "title": "华尔街见闻早餐FM-Radio | 2026年12月26日",
-      "firstSeenAt": "2026-12-26T05:45:34.355Z",
-      "lastSeenAt": "2026-12-27T18:07:58.564Z",
-      "latestItemPublishedAt": "2026-12-25T23:00:44.000Z",
-      "primaryItemId": "news_180a284b3fc7",
-      "evidenceItemIds": [
-        "news_180a284b3fc7",
-        "news_027999fcd0de"
-      ],
-      "status": "developing",
-      "summary": "华尔街见闻12月26日早餐FM-Radio音频节目已上线",
-      "latestProgress": "该期早餐FM-Radio为最新发布内容，暂无后续更新"
-    },
-    {
       "eventId": "event_0a116d471a70",
       "clusterVersion": 2,
       "title": "财联社12月27日电，上证180ETF天弘(530080)2026年12月31日终止上市。",
       "firstSeenAt": "2026-12-27T15:28:11.675Z",
-      "lastSeenAt": "2026-12-27T18:07:58.564Z",
+      "lastSeenAt": "2026-12-28T06:13:37.753Z",
       "latestItemPublishedAt": "2026-12-27T14:18:45.000Z",
       "primaryItemId": "news_bc5fe30f4682",
       "evidenceItemIds": [
@@ -483,7 +451,7 @@
       "clusterVersion": 2,
       "title": "黄金年内暴跌16% 华尔街齐声唱多：明年将迎新一轮飙升",
       "firstSeenAt": "2026-12-27T15:28:11.675Z",
-      "lastSeenAt": "2026-12-27T18:07:58.564Z",
+      "lastSeenAt": "2026-12-28T06:13:37.753Z",
       "latestItemPublishedAt": "2026-12-27T12:33:04.000Z",
       "primaryItemId": "news_be461a1d6f82",
       "evidenceItemIds": [
@@ -499,7 +467,7 @@
       "clusterVersion": 2,
       "title": "商务部：对美两起贸易壁垒调查已如期完成 已依法得出最终调查结论 将适时公布",
       "firstSeenAt": "2026-12-27T15:28:11.675Z",
-      "lastSeenAt": "2026-12-27T18:07:58.564Z",
+      "lastSeenAt": "2026-12-28T06:13:37.753Z",
       "latestItemPublishedAt": "2026-12-27T09:05:36.000Z",
       "primaryItemId": "news_c574398df791",
       "evidenceItemIds": [
@@ -515,7 +483,7 @@
       "clusterVersion": 2,
       "title": "美国银行列举人口结构变迁下的五大市场机遇",
       "firstSeenAt": "2026-12-27T18:07:58.564Z",
-      "lastSeenAt": "2026-12-27T18:07:58.564Z",
+      "lastSeenAt": "2026-12-28T06:13:37.753Z",
       "latestItemPublishedAt": "2026-12-27T09:34:52.000Z",
       "primaryItemId": "news_e2cae43351a0",
       "evidenceItemIds": [
@@ -525,6 +493,70 @@
       "status": "developing",
       "summary": "",
       "latestProgress": ""
+    },
+    {
+      "eventId": "event_cba4b7c83926",
+      "clusterVersion": 2,
+      "title": "不同集团：拟动用回购至多2亿港元股份",
+      "firstSeenAt": "2026-12-28T06:13:37.753Z",
+      "lastSeenAt": "2026-12-28T06:13:37.753Z",
+      "latestItemPublishedAt": "2026-12-28T04:53:05.000Z",
+      "primaryItemId": "news_c443d044e7a4",
+      "evidenceItemIds": [
+        "news_c443d044e7a4",
+        "news_0d18d260cd20"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_cb956c798342",
+      "clusterVersion": 2,
+      "title": "从保费格局到资本补充:标普信评解码2026保险业信用趋势与主体分化逻辑",
+      "firstSeenAt": "2026-12-28T06:13:37.753Z",
+      "lastSeenAt": "2026-12-28T06:13:37.753Z",
+      "latestItemPublishedAt": "2026-12-28T05:34:57.000Z",
+      "primaryItemId": "news_92d9c98a175f",
+      "evidenceItemIds": [
+        "news_92d9c98a175f",
+        "news_643482417a73"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_4aac21c52d34",
+      "clusterVersion": 2,
+      "title": "AI一旦“熄火”美国经济会怎样？德银推演：GDP骤降，美联储或被迫降息100-150基点！",
+      "firstSeenAt": "2026-12-26T11:00:03.160Z",
+      "lastSeenAt": "2026-12-27T18:07:58.564Z",
+      "latestItemPublishedAt": "2026-12-26T09:18:29.000Z",
+      "primaryItemId": "news_a72b156c0a9b",
+      "evidenceItemIds": [
+        "news_a72b156c0a9b",
+        "news_e1363f000018"
+      ],
+      "status": "developing",
+      "summary": "德银推演：若AI熄火，美国GDP骤降，美联储或被迫降息100-150基点。",
+      "latestProgress": "德银报告指出，AI熄火将令美国GDP骤降，美联储或被迫降息100-150基点。"
+    },
+    {
+      "eventId": "event_0fb86f4d4f40",
+      "clusterVersion": 2,
+      "title": "华尔街见闻早餐FM-Radio | 2026年12月26日",
+      "firstSeenAt": "2026-12-26T05:45:34.355Z",
+      "lastSeenAt": "2026-12-27T18:07:58.564Z",
+      "latestItemPublishedAt": "2026-12-25T23:00:44.000Z",
+      "primaryItemId": "news_180a284b3fc7",
+      "evidenceItemIds": [
+        "news_180a284b3fc7",
+        "news_027999fcd0de"
+      ],
+      "status": "developing",
+      "summary": "华尔街见闻12月26日早餐FM-Radio音频节目已上线",
+      "latestProgress": "该期早餐FM-Radio为最新发布内容，暂无后续更新"
     },
     {
       "eventId": "event_e09719ad56c9",

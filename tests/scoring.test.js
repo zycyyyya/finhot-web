@@ -15,6 +15,7 @@ const {
   buildWhy,
   confidenceFor,
   isHardLeadAd,
+  isRankingAd,
   recencyScore,
   scoreEvidence,
   scoreItem,
@@ -253,6 +254,31 @@ assert.strictEqual(isHardLeadAd('重疾险怎么选？', '<p>扫码进群领取�
 assert.strictEqual(isHardLeadAd('重疾险怎么选？', '<p>条款对比分析</p>'), false);
 // 非保险语境不丢（避免把「避雷」类财经快讯误杀）。
 assert.strictEqual(isHardLeadAd('投资避雷针：市场风险提示', '<p>扫码关注获取报告</p>'), false);
+
+// === 选购向排名导购：直接丢弃 ===
+// 线上实测样本：「增额终身寿险购买平台排名,奶爸保第一!」拿到 21 分、明确没达
+// S3 门槛(70)，却出现在首页精选 —— 因为选购向软文的 patterns 收了 /排行/ /榜单/
+// /推荐榜/ /优选榜/ /测评/ /横评/，唯独漏了「排名」，整条规则对它没触发。
+// 这类导流榜单通篇只为一个目的（把某家平台推上去），没有参考价值，判丢弃。
+assert.strictEqual(isRankingAd('增额终身寿险购买平台排名,奶爸保第一!'), true);
+assert.strictEqual(isRankingAd('医疗险购买渠道排行'), true);
+
+// 三重限定缺一不可：客观指标排名必须保留，这是判据的核心。
+assert.strictEqual(isRankingAd('1-11月汽车销量前十企业公布：比亚迪、上汽、吉利位列前五'), false);
+assert.strictEqual(isRankingAd('险企保费排名：国寿平安前三'), false);
+assert.strictEqual(isRankingAd('德勤：预计今年香港IPO集资额同比增长47%至4200亿港元 排名全球第二'), false);
+assert.strictEqual(isRankingAd('《2026中国最佳品牌排行榜》出炉：上榜品牌总价值超3.36万亿元'), false);
+assert.strictEqual(isRankingAd('中国平安发布“2026年度十大服务案例”'), false);
+assert.strictEqual(isRankingAd('股价排名重返第四！源杰科技斩获20cm涨停'), false);
+
+// 只有排名词、没有选购动作词：属于客观排名，保留。
+assert.strictEqual(isRankingAd('增额终身寿险排名'), false);
+assert.strictEqual(isRankingAd('保险公司排名'), false);
+// 只有选购动作词、没有排名词：交由既有选购向软文规则降权，不在这里丢弃。
+assert.strictEqual(isRankingAd('重疾险怎么选?不同预算怎么配?'), false);
+assert.strictEqual(isRankingAd('年金险哪家好?对比这几家'), false);
+// 非保险语境不丢：宏观与消费新闻里「购买力排名」「选购榜单」同样存在。
+assert.strictEqual(isRankingAd('全球购买力排名榜单发布'), false);
 
 // === 具体产品名降权 ===
 // 背景：知乎等 UGC 源里，指向某一款具体产品的内容基本都是带货测评，

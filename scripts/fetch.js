@@ -53,6 +53,7 @@ const {
   PRODUCT_NAME_PENALTY,
   applyProductNamePenalty,
   isHardLeadAd,
+  isRankingAd,
   scoreItem,
   tierGateFor,
 } = require('./scoring');
@@ -571,6 +572,9 @@ function isLowQuality(item) {
   // 选购向导购标题叠加强引流信号 = 纯广告，直接丢弃。
   // 单纯的选购向长文（无引流动作）只降权不丢弃，保留条款解读的参考价值。
   if (isHardLeadAd(t, s)) return true;
+  // 「购买平台排名,某家第一」这类导流榜单没有任何参考价值，直接丢弃。
+  // 与上一条的区别：那条需要正文出现索取动作，这条只看标题结构。
+  if (isRankingAd(t)) return true;
   return false;
 }
 

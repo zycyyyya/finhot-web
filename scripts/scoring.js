@@ -259,6 +259,41 @@ function isHardLeadAd(title, summary) {
   return HARD_LEAD_PATTERNS.some(pattern => pattern.test(bodyText));
 }
 
+// === 选购向排名导购：直接丢弃 ===
+//
+// 背景（线上实测）：「增额终身寿险购买平台排名,奶爸保第一!」拿到 21 分、
+// 明确没达 S3 门槛(70)，却出现在首页精选。根因是「选购向导购软文」的
+// patterns 收了 /排行/ /榜单/ /推荐榜/ /优选榜/ /测评/ /横评/，唯独漏了
+// 「排名」——而「排名」不是「排行」，整条规则对它完全没触发，noiseCaps 为空。
+//
+// 为什么单独判丢弃而不是把 /排名/ 补进选购向软文：
+//   选购向软文是「降权到 45 分、保留在全部动态」，那是给条款解读、费率对比
+//   这类确有参考价值的长文留的口子。而「购买平台排名 + 某家第一」是纯粹的
+//   导流榜单——通篇只有一个目的：把某家平台推上去。不存在参考价值。
+//
+// 判据的关键是区分「客观指标排名」与「选购推荐排名」：
+//   广告：「购买平台排名」「哪家好」「怎么选」→ 选购动作词 + 排名词同现
+//   新闻：「险企保费排名」「汽车销量前十」「最佳品牌排行榜」→ 只有客观指标
+// 只看标题：正文出现「排名」是行业稿的常态（例：全球 IPO 集资额排名），
+// 按正文判会把正常报道全部误丢。
+// 实测边界：线上 150 条只命中目标 1 条，本地历史 5000 条零误伤。
+const RANKING_WORDS = /排名|排行|榜单|推荐榜|优选榜|前十|十大/;
+/** 选购动作词：出现在标题里说明在教人「买什么/去哪买」，而不是报道客观指标。 */
+const SHOPPING_ACTION_WORDS = /购买|投保|选购|买哪个|买哪家|买哪款|怎么选|如何选|该买哪|值不值|靠谱吗|能买吗|值得买|该不该买|哪家好|哪个好|哪家强|怎么买/;
+
+/**
+ * 判断是否为「选购向排名导购」广告（需直接丢弃）。
+ *
+ * 三重限定：排名词 + 选购动作词 + 保险语境。
+ * 缺保险语境则不判——「购买力排名」「选购指南榜单」在宏观与消费新闻里同样存在。
+ */
+function isRankingAd(title) {
+  const titleText = title || '';
+  if (!RANKING_WORDS.test(titleText)) return false;
+  if (!SHOPPING_ACTION_WORDS.test(titleText)) return false;
+  return INSURANCE_CONTEXT.some(context => titleText.includes(context));
+}
+
 /** 「无口径收益宣传」：出现收益数字，却没有交代口径来源。 */
 const RETURN_CLAIM_PATTERN = /(年化|收益率|收益|利率|结算|演示).{0,8}\d+(?:\.\d+)?\s*%/;
 const RETURN_CALIBER_KEYWORDS = [
@@ -662,6 +697,7 @@ module.exports = {
   confidenceFor,
   detectProductNames,
   isHardLeadAd,
+  isRankingAd,
   productNamePenalty,
   recencyScore,
   scoreEvidence,

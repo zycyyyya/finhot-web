@@ -47,6 +47,9 @@ for (let index = 0; index < 30; index += 1) {
     sourceTier: index % 7 === 0 ? 'S0' : 'S2',
     evidenceType: index % 6 === 0 ? 'news_flash' : 'financial_media',
     score: 90 - index,
+    // 这组夹具测的是栏目归属与下限分配，不是门槛，所以全部标记为过门槛。
+    // 生产链路 enrichItem 必然写入该字段（boolean），夹具必须与之一致。
+    passesTierGate: true,
     scenarioScores: {
       insurance: { score: index < 8 ? 80 - index : 20, reasons: [] },
       privateFundSales: { score: index >= 8 && index < 18 ? 75 - index : 25, reasons: [] },
@@ -166,6 +169,8 @@ const scoreBuilders = (evidenceType, score, base) => Array.from({ length: 40 }, 
   score: score - index * 0.1,
   category: base === 'u' ? 'insights' : 'regulatory',
   sourceTier: base === 'u' ? 'S3' : 'S0',
+  // 这组夹具测的是补充类占比上限，不是门槛，全部标记为过门槛。
+  passesTierGate: true,
   scenarioScores: { insurance: { score: base === 'u' ? 80 : 70 }, privateFundSales: { score: 5 }, marketEducation: { score: 5 } },
 }));
 const mixedPool = [...scoreBuilders('ugc_opinion', 95, 'u'), ...scoreBuilders('official_notice', 60, 'r')];
@@ -184,6 +189,73 @@ assert.strictEqual(mixedFeatured.filter(item => item.evidenceType !== 'ugc_opini
 const ugcOnlyPool = scoreBuilders('ugc_opinion', 80, 'o');
 applyBusinessCuration(ugcOnlyPool, 24);
 assert.strictEqual(ugcOnlyPool.filter(item => item.selectedForFeatured).length, 24);
+
+// === 宁缺毋滥：过门槛条目不足 limit 时，精选就少几条，绝不退回全量池凑数 ===
+// 线上实测 150 条里只有 13 条过门槛，旧实现 `gated.length >= total ? gated : source`
+// 会退回全量，把 13 条未过门槛的捞进精选（含 21 分的导流广告）。
+{
+  const pool = Array.from({ length: 30 }, (_, index) => ({
+    id: `news_g${String(index).padStart(11, '0')}`,
+    title: `条目 ${index}`,
+    evidenceType: 'financial_media',
+    category: 'industry',
+    sourceTier: 'S2',
+    // 只有前 5 条过门槛，其余 25 条明确不过。
+    score: index < 5 ? 90 - index : 40,
+    passesTierGate: index < 5,
+    scenarioScores: { insurance: { score: 70 }, privateFundSales: { score: 5 }, marketEducation: { score: 5 } },
+  }));
+  applyBusinessCuration(pool, 24);
+  const featured = pool.filter(item => item.selectedForFeatured);
+  assert.strictEqual(featured.length, 5, '过门槛只有 5 条时，精选必须是 5 条而不是硬凑 24 条');
+  assert.ok(featured.every(item => item.passesTierGate === true), '精选里不得出现任何未过门槛的条目');
+  assert.ok(pool.filter(item => !item.selectedForFeatured).length === 25, '未过门槛的 25 条必须全部留在精选之外');
+}
+
+// 门槛字段缺失（没被评过）同样不得进精选：分数口径不可信。
+{
+  const unscored = [
+    { id: 'news_u00000000001', title: '未评分条目', evidenceType: 'financial_media', category: 'industry', sourceTier: 'S2', score: 95,
+      scenarioScores: { insurance: { score: 70 }, privateFundSales: { score: 5 }, marketEducation: { score: 5 } } },
+    { id: 'news_u00000000002', title: '已评分条目', evidenceType: 'financial_media', category: 'industry', sourceTier: 'S2', score: 60, passesTierGate: true,
+      scenarioScores: { insurance: { score: 70 }, privateFundSales: { score: 5 }, marketEducation: { score: 5 } } },
+  ];
+  applyBusinessCuration(unscored, 24);
+  assert.strictEqual(unscored[0].selectedForFeatured, false, '门槛字段缺失的条目不得进精选');
+  assert.strictEqual(unscored[1].selectedForFeatured, true, '过门槛的条目正常入选');
+}
+
+// 一条都不过门槛时精选为空，而不是把全量池搬上来。
+{
+  const nonePassed = Array.from({ length: 10 }, (_, index) => ({
+    id: `news_n${String(index).padStart(11, '0')}`,
+    title: `低分条目 ${index}`,
+    evidenceType: 'financial_media',
+    category: 'industry',
+    sourceTier: 'S3',
+    score: 30,
+    passesTierGate: false,
+    scenarioScores: { insurance: { score: 70 }, privateFundSales: { score: 5 }, marketEducation: { score: 5 } },
+  }));
+  applyBusinessCuration(nonePassed, 24);
+  assert.strictEqual(nonePassed.filter(item => item.selectedForFeatured).length, 0, '零条过门槛时精选必须为空');
+}
+
+// 过门槛条目充足时，行为与旧实现一致：仍按 limit 选满。
+{
+  const plenty = Array.from({ length: 40 }, (_, index) => ({
+    id: `news_p${String(index).padStart(11, '0')}`,
+    title: `达标条目 ${index}`,
+    evidenceType: 'financial_media',
+    category: 'industry',
+    sourceTier: 'S0',
+    score: 90 - index,
+    passesTierGate: true,
+    scenarioScores: { insurance: { score: 70 }, privateFundSales: { score: 5 }, marketEducation: { score: 5 } },
+  }));
+  applyBusinessCuration(plenty, 24);
+  assert.strictEqual(plenty.filter(item => item.selectedForFeatured).length, 24, '够格条目充足时仍选满 limit');
+}
 
 // === 今日主线（dailyTakeaway）===
 

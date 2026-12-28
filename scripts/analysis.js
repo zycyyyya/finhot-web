@@ -175,12 +175,20 @@ function buildContentTags(item) {
 
 function selectFeaturedItems(items, limit) {
   const source = Array.isArray(items) ? items : [];
-  const total = Math.min(Number.isInteger(limit) && limit > 0 ? limit : 24, source.length);
   const sceneOrder = Object.keys(SCENARIOS);
   // 入选门槛按来源等级分档（S0 50 / S1 55 / S2 60 / S3 70，见 scoring.js）。
-  // 等级只决定"能不能进精选"，不再进分数。够格条目不足时退回全量，避免首页开天窗。
-  const gated = source.filter(item => item.passesTierGate !== false);
-  const pool = gated.length >= total ? gated : source;
+  // 等级只决定"能不能进精选"，不再进分数。
+  //
+  // 宁缺毋滥：够格条目不足 limit 时精选就少几条，绝不退回全量池凑数。
+  // 旧实现是 `gated.length >= total ? gated : source`，线上 150 条里只有 13 条过门槛，
+  // 凑不满 24 条就退回全量，把 13 条未过门槛的捞进精选（含 21 分的导流广告）。
+  //
+  // 判定用 `=== true` 而非 `!== false`：门槛字段缺失说明这条没被评过，
+  // 它的分数口径不可信，同样不该进精选。生产链路 enrichItem 必然写入 boolean，
+  // 线上实测分布为 {false:137, true:13}，无缺失，所以这条收紧在生产上是等价的，
+  // 只用于堵住异常路径（例如新加的调用方忘了先评分）。
+  const pool = source.filter(item => item && item.passesTierGate === true);
+  const total = Math.min(Number.isInteger(limit) && limit > 0 ? limit : 24, source.length);
   // 每栏下限只用于防止首页整栏缺失，不再是硬配额：候选不够时名额直接让给全局高分条目，
   // 而不是塞一条低分稿子把栏目填满。
   const floor = Math.max(1, Math.min(

@@ -1,9 +1,9 @@
 // finhot auto-generated slim payload - do not edit by hand
-// Generated: 2026-12-28T13:06:41.986Z
+// Generated: 2026-12-28T19:14:02.743Z
 window.FINHOT_DATA = {
-  "date": "2026-12-28",
-  "generatedAt": "2026-12-28T13:06:41.986Z",
-  "lead": "今日新增 155 条，共 150 条精选资讯",
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-28T19:14:02.743Z",
+  "lead": "今日新增 99 条，共 150 条精选资讯",
   "aiAnalysis": {
     "schemaVersion": "2.0",
     "generatedBy": "cached",
@@ -14,35 +14,33 @@ window.FINHOT_DATA = {
     "eventClusters": [
       {
         "eventId": "event_296acd2143ce",
-        "title": "AI防护用的Token更多，A股网安公司未必多赚钱",
-        "mainItemId": "news_b9d56471c7e6",
-        "relatedItemIds": [
-          "news_67b035a5b83b",
-          "news_becbbf9474f2"
-        ],
+        "title": "芯片出口管制升级，A股何时从防御转向布局？",
+        "mainItemId": "news_becbbf9474f2",
+        "relatedItemIds": [],
         "evidenceItemIds": [
-          "news_b9d56471c7e6",
-          "news_67b035a5b83b",
           "news_becbbf9474f2"
         ],
-        "historicalEvidenceCount": 47,
+        "historicalEvidenceCount": 49,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-28T13:06:41.986Z",
+        "lastSeenAt": "2026-12-28T19:14:02.743Z",
         "status": "developing",
         "summary": "A股三大股指早盘齐跌，网络安全活跃，AI硬件下挫，恒科指跌超2%",
         "latestProgress": "12月28日A股三大股指早盘齐跌，恒科指跌超2%，权重科网股普遍走低"
       },
       {
         "eventId": "event_5dfc6f5d2bdd",
-        "title": "央行点名“债市非理性交易行为”，如何理解？",
-        "mainItemId": "news_a1c126839dec",
-        "relatedItemIds": [],
-        "evidenceItemIds": [
+        "title": "利率1.5%仍不够？高盛解读日央行12月纪要：警惕日元贬值与通胀上行，明年3月料再加息",
+        "mainItemId": "news_da040c585049",
+        "relatedItemIds": [
           "news_a1c126839dec"
         ],
-        "historicalEvidenceCount": 49,
+        "evidenceItemIds": [
+          "news_a1c126839dec",
+          "news_da040c585049"
+        ],
+        "historicalEvidenceCount": 48,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-28T13:06:41.986Z",
+        "lastSeenAt": "2026-12-28T19:14:02.743Z",
         "status": "developing",
         "summary": "央行表示将继续实施适度宽松货币政策，加强宏观政策统筹协调，提高政策效能。",
         "latestProgress": "央行点名“债市非理性交易行为”，市场关注其政策含义。"
@@ -52,17 +50,15 @@ window.FINHOT_DATA = {
         "title": "中国人民银行行长潘功胜与中国证监会主席吴清举行会谈",
         "mainItemId": "news_a2af3fb05e89",
         "relatedItemIds": [
-          "news_49dbfe57120a",
-          "news_6953f597fc9a"
+          "news_49dbfe57120a"
         ],
         "evidenceItemIds": [
           "news_a2af3fb05e89",
-          "news_49dbfe57120a",
-          "news_6953f597fc9a"
+          "news_49dbfe57120a"
         ],
-        "historicalEvidenceCount": 5,
+        "historicalEvidenceCount": 6,
         "firstSeenAt": "2026-12-25T11:31:33.325Z",
-        "lastSeenAt": "2026-12-28T13:06:41.986Z",
+        "lastSeenAt": "2026-12-28T19:14:02.743Z",
         "status": "developing",
         "summary": "央行行长潘功胜与证监会主席吴清会谈，共商资本市场改革发展稳定。",
         "latestProgress": "央行法修改拟明确宏观审慎管理目标，相关立法进程推进。"
@@ -71,55 +67,53 @@ window.FINHOT_DATA = {
         "eventId": "event_686138d3f8c6",
         "title": "中国证监会就《加强资信评级机构从事证券评级业务备案管理的规定（征求意见稿）》公开征求意见",
         "mainItemId": "news_ec2609d9fcb4",
-        "relatedItemIds": [
-          "news_c6d6f331a550"
-        ],
+        "relatedItemIds": [],
         "evidenceItemIds": [
-          "news_ec2609d9fcb4",
-          "news_c6d6f331a550"
+          "news_ec2609d9fcb4"
         ],
-        "historicalEvidenceCount": 3,
+        "historicalEvidenceCount": 4,
         "firstSeenAt": "2026-12-25T15:50:02.251Z",
-        "lastSeenAt": "2026-12-28T13:06:41.986Z",
+        "lastSeenAt": "2026-12-28T19:14:02.743Z",
         "status": "developing",
         "summary": "证监会就加强资信评级机构证券评级业务备案管理规定公开征求意见",
         "latestProgress": "证监会发布征求意见稿，拟加强资信评级机构证券评级业务备案管理"
       },
       {
         "eventId": "event_e18d06af4d92",
-        "title": "港股异动 | 中国龙工(03339)涨超8% 工程机械出口保持较高景气度 拟参设半导体材料赛道基金",
-        "mainItemId": "news_ead21ea82a13",
+        "title": "高盛王亚军：香港股市的强劲复苏能否延续至2027年？",
+        "mainItemId": "news_347e6055a155",
         "relatedItemIds": [
-          "news_55e3de22d627",
-          "news_341b9b95d542",
-          "news_347e6055a155",
-          "news_4923e01ecc56"
+          "news_4923e01ecc56",
+          "news_810ed724c4e6",
+          "news_19b62d4a0d25"
         ],
         "evidenceItemIds": [
-          "news_ead21ea82a13",
-          "news_55e3de22d627",
-          "news_341b9b95d542",
           "news_347e6055a155",
-          "news_4923e01ecc56"
+          "news_4923e01ecc56",
+          "news_810ed724c4e6",
+          "news_19b62d4a0d25"
         ],
-        "historicalEvidenceCount": 45,
+        "historicalEvidenceCount": 46,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-28T13:06:41.986Z",
+        "lastSeenAt": "2026-12-28T19:14:02.743Z",
         "status": "developing",
         "summary": "时代电气午后涨超4%，近半月回购超2.5亿港元，SiC业务放量。",
         "latestProgress": "12月27日午后涨超4%，近半月回购超2.5亿港元，SiC业务放量。"
       },
       {
         "eventId": "event_b08feee93501",
-        "title": "美股价值股强势碾压成长股，跑赢程度创2000年来之最",
-        "mainItemId": "news_ed90d85b3ed3",
-        "relatedItemIds": [],
-        "evidenceItemIds": [
-          "news_ed90d85b3ed3"
+        "title": "美股前瞻 | 三大股指期货齐跌 美军打击古巴引发避险 OpenAI被曝营收增速已放缓",
+        "mainItemId": "news_16e85f864057",
+        "relatedItemIds": [
+          "news_76d23daa6849"
         ],
-        "historicalEvidenceCount": 49,
+        "evidenceItemIds": [
+          "news_16e85f864057",
+          "news_76d23daa6849"
+        ],
+        "historicalEvidenceCount": 48,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-28T13:06:41.986Z",
+        "lastSeenAt": "2026-12-28T19:14:02.743Z",
         "status": "developing",
         "summary": "美股价值股强势跑赢成长股，跑赢程度创2000年以来之最。",
         "latestProgress": "最新报道称，美股价值股强势碾压成长股，跑赢程度创2000年来之最。"
@@ -141,55 +135,52 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 5,
         "firstSeenAt": "2026-12-27T15:28:11.675Z",
-        "lastSeenAt": "2026-12-28T13:06:41.986Z",
+        "lastSeenAt": "2026-12-28T19:14:02.743Z",
         "status": "developing",
         "summary": "多只纳指ETF将于12月28日开市至10:30停牌，国泰等三只产品在列。",
         "latestProgress": "纳指ETF国泰(513100)确认12月28日开市起至10:30停牌。"
       },
       {
-        "eventId": "event_4aac21c52d34",
-        "title": "高盛2027年美国经济十大判断：AI通胀压力消退、美联储11月转向降息、衰退风险升至20%......",
-        "mainItemId": "news_7a1674051884",
+        "eventId": "event_309b96eb2562",
+        "title": "中证500ETF嘉实天量成交",
+        "mainItemId": "news_29b2c0c12135",
         "relatedItemIds": [],
         "evidenceItemIds": [
-          "news_7a1674051884"
-        ],
-        "historicalEvidenceCount": 2,
-        "firstSeenAt": "2026-12-26T11:00:03.160Z",
-        "lastSeenAt": "2026-12-28T13:06:41.986Z",
-        "status": "developing",
-        "summary": "德银推演：若AI熄火，美国GDP骤降，美联储或被迫降息100-150基点。",
-        "latestProgress": "德银报告指出，AI熄火将令美国GDP骤降，美联储或被迫降息100-150基点。"
-      },
-      {
-        "eventId": "event_c9a5b81b2808",
-        "title": "增额终身寿险购买平台排名,奶爸保第一!",
-        "mainItemId": "news_6389942123cc",
-        "relatedItemIds": [],
-        "evidenceItemIds": [
-          "news_6389942123cc"
+          "news_29b2c0c12135"
         ],
         "historicalEvidenceCount": 1,
-        "firstSeenAt": "2026-12-28T07:25:03.502Z",
-        "lastSeenAt": "2026-12-28T13:06:41.986Z",
+        "firstSeenAt": "2026-12-28T13:06:41.986Z",
+        "lastSeenAt": "2026-12-28T19:14:02.743Z",
         "status": "developing",
         "summary": "",
         "latestProgress": ""
       },
       {
-        "eventId": "event_309b96eb2562",
-        "title": "中证500ETF嘉实天量成交",
-        "mainItemId": "news_56afb8c0b607",
-        "relatedItemIds": [
-          "news_29b2c0c12135"
-        ],
+        "eventId": "event_eaa03c5c3170",
+        "title": "*ST英飞：重整计划资本公积金转增股本实施完毕 股票12月29日复牌",
+        "mainItemId": "news_c8af839a9074",
+        "relatedItemIds": [],
         "evidenceItemIds": [
-          "news_56afb8c0b607",
-          "news_29b2c0c12135"
+          "news_c8af839a9074"
         ],
-        "historicalEvidenceCount": 0,
+        "historicalEvidenceCount": 1,
         "firstSeenAt": "2026-12-28T13:06:41.986Z",
-        "lastSeenAt": "2026-12-28T13:06:41.986Z",
+        "lastSeenAt": "2026-12-28T19:14:02.743Z",
+        "status": "developing",
+        "summary": "",
+        "latestProgress": ""
+      },
+      {
+        "eventId": "event_47400e3f88bb",
+        "title": "财联社12月28日电，美国天然气期货日内重挫12.00%，现报2.750美元/百万英热。",
+        "mainItemId": "news_3be997a838df",
+        "relatedItemIds": [],
+        "evidenceItemIds": [
+          "news_3be997a838df"
+        ],
+        "historicalEvidenceCount": 1,
+        "firstSeenAt": "2026-12-28T19:14:02.743Z",
+        "lastSeenAt": "2026-12-28T19:14:02.743Z",
         "status": "developing",
         "summary": "",
         "latestProgress": ""
@@ -330,9 +321,7 @@ window.FINHOT_DATA = {
               "title": "延迟退休背景下，80后90后如何规划养老现金流？",
               "impact": "延迟退休背景下，个人养老金账户每年1.2万元税优额度对边际税率10%及以上人群有实质吸引力，养老现金流规划需求上升。",
               "suggestion": "信托与财富管理机构可关注养老现金流与长期受益人安排服务。",
-              "evidenceItemIds": [
-                "news_4e11c41922e7"
-              ]
+              "evidenceItemIds": []
             },
             {
               "title": "意外险猝死遭拒赔？专业支招合法维权",
@@ -386,9 +375,7 @@ window.FINHOT_DATA = {
           "topic": "延迟退休下养老现金流规划，个人养老金税优仍有吸引力",
           "point": "对边际税率10%及以上人群，顶格缴存个人养老金可享税前扣除，是构建养老现金流“适配”功能的重要工具。",
           "action": "结合客户收入与税率情况，建议评估个人养老金账户配置，并搭配商业养老保险实现长期现金流互补。",
-          "evidenceItemIds": [
-            "news_4e11c41922e7"
-          ]
+          "evidenceItemIds": []
         }
       ]
     },
@@ -438,6 +425,48 @@ window.FINHOT_DATA = {
     "sourceGeneratedBy": "llm"
   },
   "items": [
+    {
+      "id": "news_3be997a838df",
+      "title": "财联社12月28日电，美国天然气期货日内重挫12.00%，现报2.750美元/百万英热。",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2574953"
+    },
+    {
+      "id": "news_16e85f864057",
+      "title": "华尔街看涨2027年美股，但下一批赢家是谁？",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2574932"
+    },
+    {
+      "id": "news_810ed724c4e6",
+      "title": "港股公告精选｜福莱特拟约31亿元投建海外生产基地 时代电气子公司增资获小米入股",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2574896"
+    },
+    {
+      "id": "news_19b62d4a0d25",
+      "title": "港股IPO年末再分化：精实测控挂牌前“踩刹车” 瑶芯微暗盘暴涨近一倍",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2574886"
+    },
+    {
+      "id": "news_76d23daa6849",
+      "title": "美股避险情绪升温 军工、稀土概念走强 芯片板块继续承压 | 今夜看点",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2574867"
+    },
+    {
+      "id": "news_c8af839a9074",
+      "title": "*ST英飞：重整计划资本公积金转增股本实施完毕 股票12月29日复牌",
+      "sourceName": "36氪",
+      "sourceUrl": "https://www.36kr.com/newsflashes/4131858481096201"
+    },
+    {
+      "id": "news_da040c585049",
+      "title": "利率1.5%仍不够？高盛解读日央行12月纪要：警惕日元贬值与通胀上行，明年3月料再加息",
+      "sourceName": "华尔街见闻",
+      "sourceUrl": "https://wallstreetcn.com/articles/3789053"
+    },
     {
       "id": "news_ac3d933a0787",
       "title": "财联社12月28日电，纳指ETF华泰柏瑞(513110)将于2026年12月29日开市起至当日10:30停牌。",
@@ -491,78 +520,6 @@ window.FINHOT_DATA = {
       "title": "港股收盘 | 三大指数集体收跌 海运港口和基建股逆势走强",
       "sourceName": "财联社",
       "sourceUrl": "https://www.cls.cn/detail/2574386"
-    },
-    {
-      "id": "news_b9d56471c7e6",
-      "title": "A股三大股指早盘齐跌，网络安全活跃，AI硬件再度下挫，恒科指跌超2%，权重科网股普遍走低",
-      "sourceName": "华尔街见闻",
-      "sourceUrl": "https://wallstreetcn.com/articles/3789012"
-    },
-    {
-      "id": "news_341b9b95d542",
-      "title": "高盛王亚军：香港股市的强劲复苏能否延续至2027年？",
-      "sourceName": "财新网",
-      "sourceUrl": "https://finance.caixin.com/2026-12-28/102519703.html"
-    },
-    {
-      "id": "news_c6d6f331a550",
-      "title": "债券评级虚高可被注销备案 证监会收紧评级机构监管",
-      "sourceName": "财新网",
-      "sourceUrl": "https://finance.caixin.com/2026-12-28/102519692.html"
-    },
-    {
-      "id": "news_7a1674051884",
-      "title": "高盛2027年美国经济十大判断：AI通胀压力消退、美联储11月转向降息、衰退风险升至20%......",
-      "sourceName": "华尔街见闻",
-      "sourceUrl": "https://wallstreetcn.com/articles/3789035"
-    },
-    {
-      "id": "news_56afb8c0b607",
-      "title": "中证500ETF嘉实天量成交",
-      "sourceName": "36氪",
-      "sourceUrl": "https://www.36kr.com/newsflashes/4131528861673216"
-    },
-    {
-      "id": "news_6953f597fc9a",
-      "title": "中国人民银行法修改拟明确宏观审慎管理目标",
-      "sourceName": "36氪",
-      "sourceUrl": "https://www.36kr.com/newsflashes/4131528047126024"
-    },
-    {
-      "id": "news_4e11c41922e7",
-      "title": "[社保行]解读:延迟退休背景下,80后90后如何规划养老现金流?",
-      "sourceName": "知乎",
-      "sourceUrl": "https://zhuanlan.zhihu.com/p/2120889111926129931"
-    },
-    {
-      "id": "news_ead21ea82a13",
-      "title": "港股大模型股持续下挫，智谱跌超15%",
-      "sourceName": "36氪",
-      "sourceUrl": "https://www.36kr.com/newsflashes/4131507546384135"
-    },
-    {
-      "id": "news_6389942123cc",
-      "title": "增额终身寿险购买平台排名,奶爸保第一!",
-      "sourceName": "知乎",
-      "sourceUrl": "https://zhuanlan.zhihu.com/p/2120884427400144059"
-    },
-    {
-      "id": "news_67b035a5b83b",
-      "title": "芯片出口管制升级，A股何时从防御转向布局？",
-      "sourceName": "华尔街见闻",
-      "sourceUrl": "https://wallstreetcn.com/articles/3789028"
-    },
-    {
-      "id": "news_ed90d85b3ed3",
-      "title": "美股前瞻 | 三大股指期货齐跌 美军打击古巴引发避险 OpenAI被曝营收增速已放缓",
-      "sourceName": "英为财情",
-      "sourceUrl": "https://cn.investing.com/news/stock-market-news/article-3729642"
-    },
-    {
-      "id": "news_55e3de22d627",
-      "title": "港股异动 | 时代电气(03898)午后涨超4% 近半月累计回购金额超2.5亿港元 SiC业务实现放量",
-      "sourceName": "英为财情",
-      "sourceUrl": "https://cn.investing.com/news/stock-market-news/article-3729163"
     },
     {
       "id": "news_49dbfe57120a",

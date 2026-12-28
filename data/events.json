@@ -1,17 +1,17 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-28T13:06:41.986Z",
+  "generatedAt": "2026-12-28T19:14:02.743Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
     {
       "eventId": "event_296acd2143ce",
       "clusterVersion": 2,
-      "title": "AI防护用的Token更多，A股网安公司未必多赚钱",
+      "title": "芯片出口管制升级，A股何时从防御转向布局？",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-28T13:06:41.986Z",
+      "lastSeenAt": "2026-12-28T19:14:02.743Z",
       "latestItemPublishedAt": "2026-12-28T09:43:14.000Z",
-      "primaryItemId": "news_3540ab1e3cbc",
+      "primaryItemId": "news_67b035a5b83b",
       "evidenceItemIds": [
         "news_cc276254c7c3",
         "news_ebc645cb8a89",
@@ -69,44 +69,14 @@
       "latestProgress": "12月28日A股三大股指早盘齐跌，恒科指跌超2%，权重科网股普遍走低"
     },
     {
-      "eventId": "event_cef048a890cf",
-      "clusterVersion": 2,
-      "title": "东京CPI通胀升至18个月高位，此前日本央行已加息",
-      "firstSeenAt": "2026-12-17T15:11:59.946Z",
-      "lastSeenAt": "2026-12-28T13:06:41.986Z",
-      "latestItemPublishedAt": "2026-12-25T06:28:49.000Z",
-      "primaryItemId": "news_469e978fe355",
-      "evidenceItemIds": [
-        "news_a23e18759c00",
-        "news_1534fa1797d6",
-        "news_ed4bdc4111f6",
-        "news_ec01ecac9cf6",
-        "news_37d638a0dc46",
-        "news_44497c39dda5",
-        "news_43308d0913b0",
-        "news_673923a7aa81",
-        "news_a7d4773b0421",
-        "news_f262e522432f",
-        "news_6db77b7634b7",
-        "news_e837ac73b05e",
-        "news_0ac4f11bde44",
-        "news_469e978fe355",
-        "news_b49f6731fb6f"
-      ],
-      "status": "developing",
-      "summary": "东京CPI通胀升至18个月高位，此前日本央行已加息",
-      "latestProgress": "东京CPI通胀升至18个月高位，此前日本央行已加息"
-    },
-    {
       "eventId": "event_5dfc6f5d2bdd",
       "clusterVersion": 2,
-      "title": "央行点名“债市非理性交易行为”，如何理解？",
+      "title": "利率1.5%仍不够？高盛解读日央行12月纪要：警惕日元贬值与通胀上行，明年3月料再加息",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-28T13:06:41.986Z",
-      "latestItemPublishedAt": "2026-12-28T09:30:44.000Z",
-      "primaryItemId": "news_064e4514d687",
+      "lastSeenAt": "2026-12-28T19:14:02.743Z",
+      "latestItemPublishedAt": "2026-12-28T12:06:40.000Z",
+      "primaryItemId": "news_da040c585049",
       "evidenceItemIds": [
-        "news_2511398f9e89",
         "news_3cb2e658dd97",
         "news_123050f86603",
         "news_ca15606d721e",
@@ -155,7 +125,8 @@
         "news_6d77ce8cac13",
         "news_064e4514d687",
         "news_f5624040f635",
-        "news_a1c126839dec"
+        "news_a1c126839dec",
+        "news_da040c585049"
       ],
       "status": "developing",
       "summary": "央行表示将继续实施适度宽松货币政策，加强宏观政策统筹协调，提高政策效能。",
@@ -166,7 +137,7 @@
       "clusterVersion": 2,
       "title": "中国人民银行行长潘功胜与中国证监会主席吴清举行会谈",
       "firstSeenAt": "2026-12-25T11:31:33.325Z",
-      "lastSeenAt": "2026-12-28T13:06:41.986Z",
+      "lastSeenAt": "2026-12-28T19:14:02.743Z",
       "latestItemPublishedAt": "2026-12-25T03:10:26.000Z",
       "primaryItemId": "news_a2af3fb05e89",
       "evidenceItemIds": [
@@ -188,7 +159,7 @@
       "clusterVersion": 2,
       "title": "中国证监会就《加强资信评级机构从事证券评级业务备案管理的规定（征求意见稿）》公开征求意见",
       "firstSeenAt": "2026-12-25T15:50:02.251Z",
-      "lastSeenAt": "2026-12-28T13:06:41.986Z",
+      "lastSeenAt": "2026-12-28T19:14:02.743Z",
       "latestItemPublishedAt": "2026-12-25T16:30:36.000Z",
       "primaryItemId": "news_ec2609d9fcb4",
       "evidenceItemIds": [
@@ -207,7 +178,7 @@
       "clusterVersion": 2,
       "title": "七旬老人贷款买880万保险无力续保,家属称业务员曾借给老人114万当本金,这合规吗?巨额亏损能要回吗?",
       "firstSeenAt": "2026-12-25T15:50:02.251Z",
-      "lastSeenAt": "2026-12-28T13:06:41.986Z",
+      "lastSeenAt": "2026-12-28T19:14:02.743Z",
       "latestItemPublishedAt": "2026-12-27T07:03:40.000Z",
       "primaryItemId": "news_fb1dbd6519d2",
       "evidenceItemIds": [
@@ -221,32 +192,14 @@
       "latestProgress": "最新报道聚焦老人无力续保，家属质疑业务员借款作本金合规性，亏损能否追回待解。"
     },
     {
-      "eventId": "event_9d567c4cbb79",
-      "clusterVersion": 2,
-      "title": "东吴人寿增资扩股10亿元，地方保险机构也走上增资扩股路",
-      "firstSeenAt": "2026-12-25T15:50:02.251Z",
-      "lastSeenAt": "2026-12-28T13:06:41.986Z",
-      "latestItemPublishedAt": "2026-12-25T04:41:31.000Z",
-      "primaryItemId": "news_238d23b30f88",
-      "evidenceItemIds": [
-        "news_238d23b30f88",
-        "news_fa1027515bf5"
-      ],
-      "status": "developing",
-      "summary": "东吴人寿增资扩股10亿元，地方保险机构也走上增资扩股路。",
-      "latestProgress": "东吴人寿增资扩股10亿元，地方保险机构跟进增资扩股。"
-    },
-    {
       "eventId": "event_e18d06af4d92",
       "clusterVersion": 2,
-      "title": "港股异动 | 中国龙工(03339)涨超8% 工程机械出口保持较高景气度 拟参设半导体材料赛道基金",
+      "title": "高盛王亚军：香港股市的强劲复苏能否延续至2027年？",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-28T13:06:41.986Z",
-      "latestItemPublishedAt": "2026-12-28T09:21:28.000Z",
-      "primaryItemId": "news_9e57c0111940",
+      "lastSeenAt": "2026-12-28T19:14:02.743Z",
+      "latestItemPublishedAt": "2026-12-28T13:31:10.000Z",
+      "primaryItemId": "news_341b9b95d542",
       "evidenceItemIds": [
-        "news_22c82fba2bf0",
-        "news_711b498c8f04",
         "news_f810fe4dbf3d",
         "news_cdaaf66d94cc",
         "news_e0a51b3fd107",
@@ -294,7 +247,9 @@
         "news_9e57c0111940",
         "news_341b9b95d542",
         "news_347e6055a155",
-        "news_4923e01ecc56"
+        "news_4923e01ecc56",
+        "news_810ed724c4e6",
+        "news_19b62d4a0d25"
       ],
       "status": "developing",
       "summary": "时代电气午后涨超4%，近半月回购超2.5亿港元，SiC业务放量。",
@@ -303,14 +258,12 @@
     {
       "eventId": "event_b08feee93501",
       "clusterVersion": 2,
-      "title": "美股价值股强势碾压成长股，跑赢程度创2000年来之最",
+      "title": "美股前瞻 | 三大股指期货齐跌 美军打击古巴引发避险 OpenAI被曝营收增速已放缓",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-28T13:06:41.986Z",
-      "latestItemPublishedAt": "2026-12-28T04:29:25.000Z",
-      "primaryItemId": "news_e98f814edb58",
+      "lastSeenAt": "2026-12-28T19:14:02.743Z",
+      "latestItemPublishedAt": "2026-12-28T14:54:56.000Z",
+      "primaryItemId": "news_ed90d85b3ed3",
       "evidenceItemIds": [
-        "news_a96e7403d119",
-        "news_24dcb95c4354",
         "news_34bce00fda55",
         "news_c5d1d749e12b",
         "news_aeeed616002b",
@@ -358,7 +311,9 @@
         "news_525cd2a6ef8c",
         "news_e98f814edb58",
         "news_da91f545d7fb",
-        "news_ed90d85b3ed3"
+        "news_ed90d85b3ed3",
+        "news_16e85f864057",
+        "news_76d23daa6849"
       ],
       "status": "developing",
       "summary": "美股价值股强势跑赢成长股，跑赢程度创2000年以来之最。",
@@ -369,7 +324,7 @@
       "clusterVersion": 2,
       "title": "财联社12月28日电，纳斯达克100ETF招商(159659)将于2026年12月29日开市起停牌，自2026年12 月",
       "firstSeenAt": "2026-12-27T15:28:11.675Z",
-      "lastSeenAt": "2026-12-28T13:06:41.986Z",
+      "lastSeenAt": "2026-12-28T19:14:02.743Z",
       "latestItemPublishedAt": "2026-12-28T11:05:51.000Z",
       "primaryItemId": "news_f11bb1754815",
       "evidenceItemIds": [
@@ -388,6 +343,148 @@
       "latestProgress": "纳指ETF国泰(513100)确认12月28日开市起至10:30停牌。"
     },
     {
+      "eventId": "event_cb956c798342",
+      "clusterVersion": 2,
+      "title": "从保费格局到资本补充:标普信评解码2026保险业信用趋势与主体分化逻辑",
+      "firstSeenAt": "2026-12-28T06:13:37.753Z",
+      "lastSeenAt": "2026-12-28T19:14:02.743Z",
+      "latestItemPublishedAt": "2026-12-28T05:34:57.000Z",
+      "primaryItemId": "news_92d9c98a175f",
+      "evidenceItemIds": [
+        "news_92d9c98a175f",
+        "news_643482417a73"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_4aac21c52d34",
+      "clusterVersion": 2,
+      "title": "高盛2027年美国经济十大判断：AI通胀压力消退、美联储11月转向降息、衰退风险升至20%......",
+      "firstSeenAt": "2026-12-26T11:00:03.160Z",
+      "lastSeenAt": "2026-12-28T19:14:02.743Z",
+      "latestItemPublishedAt": "2026-12-28T06:52:05.000Z",
+      "primaryItemId": "news_7a1674051884",
+      "evidenceItemIds": [
+        "news_a72b156c0a9b",
+        "news_e1363f000018",
+        "news_7a1674051884"
+      ],
+      "status": "developing",
+      "summary": "德银推演：若AI熄火，美国GDP骤降，美联储或被迫降息100-150基点。",
+      "latestProgress": "德银报告指出，AI熄火将令美国GDP骤降，美联储或被迫降息100-150基点。"
+    },
+    {
+      "eventId": "event_c9a5b81b2808",
+      "clusterVersion": 2,
+      "title": "增额终身寿险购买平台排名,奶爸保第一!",
+      "firstSeenAt": "2026-12-28T07:25:03.502Z",
+      "lastSeenAt": "2026-12-28T19:14:02.743Z",
+      "latestItemPublishedAt": "2026-12-28T06:11:03.000Z",
+      "primaryItemId": "news_6389942123cc",
+      "evidenceItemIds": [
+        "news_6389942123cc",
+        "news_829f16fa4432"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_309b96eb2562",
+      "clusterVersion": 2,
+      "title": "中证500ETF嘉实天量成交",
+      "firstSeenAt": "2026-12-28T13:06:41.986Z",
+      "lastSeenAt": "2026-12-28T19:14:02.743Z",
+      "latestItemPublishedAt": "2026-12-28T09:40:16.000Z",
+      "primaryItemId": "news_56afb8c0b607",
+      "evidenceItemIds": [
+        "news_56afb8c0b607",
+        "news_29b2c0c12135"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_eaa03c5c3170",
+      "clusterVersion": 2,
+      "title": "*ST英飞：重整计划资本公积金转增股本实施完毕 股票12月29日复牌",
+      "firstSeenAt": "2026-12-28T13:06:41.986Z",
+      "lastSeenAt": "2026-12-28T19:14:02.743Z",
+      "latestItemPublishedAt": "2026-12-28T12:32:42.000Z",
+      "primaryItemId": "news_c8af839a9074",
+      "evidenceItemIds": [
+        "news_c8af839a9074",
+        "news_e639cef07eb1"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_47400e3f88bb",
+      "clusterVersion": 2,
+      "title": "财联社12月28日电，美国天然气期货日内重挫12.00%，现报2.750美元/百万英热。",
+      "firstSeenAt": "2026-12-28T19:14:02.743Z",
+      "lastSeenAt": "2026-12-28T19:14:02.743Z",
+      "latestItemPublishedAt": "2026-12-28T15:24:07.000Z",
+      "primaryItemId": "news_3be997a838df",
+      "evidenceItemIds": [
+        "news_3be997a838df",
+        "news_56280351b98d"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_cef048a890cf",
+      "clusterVersion": 2,
+      "title": "东京CPI通胀升至18个月高位，此前日本央行已加息",
+      "firstSeenAt": "2026-12-17T15:11:59.946Z",
+      "lastSeenAt": "2026-12-28T13:06:41.986Z",
+      "latestItemPublishedAt": "2026-12-25T06:28:49.000Z",
+      "primaryItemId": "news_469e978fe355",
+      "evidenceItemIds": [
+        "news_a23e18759c00",
+        "news_1534fa1797d6",
+        "news_ed4bdc4111f6",
+        "news_ec01ecac9cf6",
+        "news_37d638a0dc46",
+        "news_44497c39dda5",
+        "news_43308d0913b0",
+        "news_673923a7aa81",
+        "news_a7d4773b0421",
+        "news_f262e522432f",
+        "news_6db77b7634b7",
+        "news_e837ac73b05e",
+        "news_0ac4f11bde44",
+        "news_469e978fe355",
+        "news_b49f6731fb6f"
+      ],
+      "status": "developing",
+      "summary": "东京CPI通胀升至18个月高位，此前日本央行已加息",
+      "latestProgress": "东京CPI通胀升至18个月高位，此前日本央行已加息"
+    },
+    {
+      "eventId": "event_9d567c4cbb79",
+      "clusterVersion": 2,
+      "title": "东吴人寿增资扩股10亿元，地方保险机构也走上增资扩股路",
+      "firstSeenAt": "2026-12-25T15:50:02.251Z",
+      "lastSeenAt": "2026-12-28T13:06:41.986Z",
+      "latestItemPublishedAt": "2026-12-25T04:41:31.000Z",
+      "primaryItemId": "news_238d23b30f88",
+      "evidenceItemIds": [
+        "news_238d23b30f88",
+        "news_fa1027515bf5"
+      ],
+      "status": "developing",
+      "summary": "东吴人寿增资扩股10亿元，地方保险机构也走上增资扩股路。",
+      "latestProgress": "东吴人寿增资扩股10亿元，地方保险机构跟进增资扩股。"
+    },
+    {
       "eventId": "event_cba4b7c83926",
       "clusterVersion": 2,
       "title": "不同集团：拟动用回购至多2亿港元股份",
@@ -404,39 +501,6 @@
       "latestProgress": "截至12月28日，公司披露拟动用至多2亿港元回购股份。"
     },
     {
-      "eventId": "event_cb956c798342",
-      "clusterVersion": 2,
-      "title": "从保费格局到资本补充:标普信评解码2026保险业信用趋势与主体分化逻辑",
-      "firstSeenAt": "2026-12-28T06:13:37.753Z",
-      "lastSeenAt": "2026-12-28T13:06:41.986Z",
-      "latestItemPublishedAt": "2026-12-28T05:34:57.000Z",
-      "primaryItemId": "news_92d9c98a175f",
-      "evidenceItemIds": [
-        "news_92d9c98a175f",
-        "news_643482417a73"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_4aac21c52d34",
-      "clusterVersion": 2,
-      "title": "高盛2027年美国经济十大判断：AI通胀压力消退、美联储11月转向降息、衰退风险升至20%......",
-      "firstSeenAt": "2026-12-26T11:00:03.160Z",
-      "lastSeenAt": "2026-12-28T13:06:41.986Z",
-      "latestItemPublishedAt": "2026-12-28T06:52:05.000Z",
-      "primaryItemId": "news_7a1674051884",
-      "evidenceItemIds": [
-        "news_a72b156c0a9b",
-        "news_e1363f000018",
-        "news_7a1674051884"
-      ],
-      "status": "developing",
-      "summary": "德银推演：若AI熄火，美国GDP骤降，美联储或被迫降息100-150基点。",
-      "latestProgress": "德银报告指出，AI熄火将令美国GDP骤降，美联储或被迫降息100-150基点。"
-    },
-    {
       "eventId": "event_2054ad417c37",
       "clusterVersion": 2,
       "title": "ETF异动 | 南方1.25倍做多铠侠(07772)跌超6% 亚太芯片股走弱 国际大行相继下调NAND预期",
@@ -447,54 +511,6 @@
       "evidenceItemIds": [
         "news_b3d3d1e714d0",
         "news_fba0d00204ca"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_c9a5b81b2808",
-      "clusterVersion": 2,
-      "title": "增额终身寿险购买平台排名,奶爸保第一!",
-      "firstSeenAt": "2026-12-28T07:25:03.502Z",
-      "lastSeenAt": "2026-12-28T13:06:41.986Z",
-      "latestItemPublishedAt": "2026-12-28T06:11:03.000Z",
-      "primaryItemId": "news_6389942123cc",
-      "evidenceItemIds": [
-        "news_6389942123cc",
-        "news_829f16fa4432"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_309b96eb2562",
-      "clusterVersion": 2,
-      "title": "中证500ETF嘉实天量成交",
-      "firstSeenAt": "2026-12-28T13:06:41.986Z",
-      "lastSeenAt": "2026-12-28T13:06:41.986Z",
-      "latestItemPublishedAt": "2026-12-28T09:40:16.000Z",
-      "primaryItemId": "news_56afb8c0b607",
-      "evidenceItemIds": [
-        "news_56afb8c0b607",
-        "news_29b2c0c12135"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_eaa03c5c3170",
-      "clusterVersion": 2,
-      "title": "*ST英飞：重整计划资本公积金转增股本实施完毕 股票12月29日复牌",
-      "firstSeenAt": "2026-12-28T13:06:41.986Z",
-      "lastSeenAt": "2026-12-28T13:06:41.986Z",
-      "latestItemPublishedAt": "2026-12-28T12:32:42.000Z",
-      "primaryItemId": "news_c8af839a9074",
-      "evidenceItemIds": [
-        "news_c8af839a9074",
-        "news_e639cef07eb1"
       ],
       "status": "developing",
       "summary": "",

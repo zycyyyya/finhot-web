@@ -1,9 +1,9 @@
 // finhot auto-generated slim payload - do not edit by hand
-// Generated: 2026-12-29T16:37:50.790Z
+// Generated: 2026-12-29T20:04:01.572Z
 window.FINHOT_DATA = {
   "date": "2026-12-30",
-  "generatedAt": "2026-12-29T16:37:50.790Z",
-  "lead": "今日新增 143 条，共 150 条精选资讯",
+  "generatedAt": "2026-12-29T20:04:01.572Z",
+  "lead": "今日新增 80 条，共 150 条精选资讯",
   "aiAnalysis": {
     "schemaVersion": "2.0",
     "generatedBy": "cached",
@@ -22,7 +22,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 49,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-29T16:37:50.790Z",
+        "lastSeenAt": "2026-12-29T20:04:01.572Z",
         "status": "developing",
         "summary": "所给报道均未涉及预付卡新规，无法提炼核心变化。",
         "latestProgress": "最新报道仅提及全球央行购金挑价格，与预付卡新规无关。"
@@ -40,7 +40,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 6,
         "firstSeenAt": "2026-12-25T11:31:33.325Z",
-        "lastSeenAt": "2026-12-29T16:37:50.790Z",
+        "lastSeenAt": "2026-12-29T20:04:01.572Z",
         "status": "developing",
         "summary": "潘功胜与吴清举行会谈，就资本市场改革发展稳定等议题交流。",
         "latestProgress": "证监会与人民银行、国资委、金融监管总局等就资本市场改革发展稳定工作交流。"
@@ -58,17 +58,17 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 48,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-29T16:37:50.790Z",
+        "lastSeenAt": "2026-12-29T20:04:01.572Z",
         "status": "developing",
         "summary": "瑶芯微港股暗盘暴涨近一倍，公开发售超购逾3370倍，首日高开。",
         "latestProgress": "瑶芯微港股首日高开，公开发售超购逾3370倍。"
       },
       {
         "eventId": "event_b08feee93501",
-        "title": "警惕AI泡沫破裂，如何看待美股估值风险？｜2027年全球经济热点展望",
-        "mainItemId": "news_8eb3b6b05c0e",
+        "title": "美股异动 | Anthropic(ANT.US)涨近3% 大摩看好Claude商业化落地",
+        "mainItemId": "news_14c5c596c36a",
         "relatedItemIds": [
-          "news_14c5c596c36a",
+          "news_8eb3b6b05c0e",
           "news_273bacf141ef"
         ],
         "evidenceItemIds": [
@@ -78,7 +78,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 47,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-29T16:37:50.790Z",
+        "lastSeenAt": "2026-12-29T20:04:01.572Z",
         "status": "developing",
         "summary": "高盛预计2027年美股赚钱更难，将大幅震荡并至少经历一次重挫。",
         "latestProgress": "高盛最新报告称2027年美股波动加剧，至少经历一次重挫。"
@@ -96,7 +96,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 0,
         "firstSeenAt": "2026-12-29T12:32:53.504Z",
-        "lastSeenAt": "2026-12-29T16:37:50.790Z",
+        "lastSeenAt": "2026-12-29T20:04:01.572Z",
         "status": "developing",
         "summary": "",
         "latestProgress": ""
@@ -104,17 +104,14 @@ window.FINHOT_DATA = {
       {
         "eventId": "event_6b31c1b46961",
         "title": "2027年民主党正式接管国会两院，美国AI监管要动真格了？",
-        "mainItemId": "news_bc08e05d86ac",
-        "relatedItemIds": [
-          "news_eed9107242ff"
-        ],
+        "mainItemId": "news_eed9107242ff",
+        "relatedItemIds": [],
         "evidenceItemIds": [
-          "news_bc08e05d86ac",
           "news_eed9107242ff"
         ],
-        "historicalEvidenceCount": 0,
+        "historicalEvidenceCount": 1,
         "firstSeenAt": "2026-12-29T16:37:50.790Z",
-        "lastSeenAt": "2026-12-29T16:37:50.790Z",
+        "lastSeenAt": "2026-12-29T20:04:01.572Z",
         "status": "developing",
         "summary": "",
         "latestProgress": ""
@@ -132,7 +129,37 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 0,
         "firstSeenAt": "2026-12-29T16:37:50.790Z",
-        "lastSeenAt": "2026-12-29T16:37:50.790Z",
+        "lastSeenAt": "2026-12-29T20:04:01.572Z",
+        "status": "developing",
+        "summary": "",
+        "latestProgress": ""
+      },
+      {
+        "eventId": "event_fc6d26b8bc9a",
+        "title": "财联社12月30日电，美联储周二隔夜逆回购协议（RRP）使用规模为7.25亿美元。",
+        "mainItemId": "news_fd4e91ffdc08",
+        "relatedItemIds": [],
+        "evidenceItemIds": [
+          "news_fd4e91ffdc08"
+        ],
+        "historicalEvidenceCount": 1,
+        "firstSeenAt": "2026-12-29T20:04:01.572Z",
+        "lastSeenAt": "2026-12-29T20:04:01.572Z",
+        "status": "developing",
+        "summary": "",
+        "latestProgress": ""
+      },
+      {
+        "eventId": "event_5e4512686eb4",
+        "title": "财联社12月30日电，美国财政部拍卖440亿美元七年期国债，得标利率4.985%。",
+        "mainItemId": "news_497435cf48dd",
+        "relatedItemIds": [],
+        "evidenceItemIds": [
+          "news_497435cf48dd"
+        ],
+        "historicalEvidenceCount": 1,
+        "firstSeenAt": "2026-12-29T20:04:01.572Z",
+        "lastSeenAt": "2026-12-29T20:04:01.572Z",
         "status": "developing",
         "summary": "",
         "latestProgress": ""
@@ -151,21 +178,6 @@ window.FINHOT_DATA = {
         "status": "developing",
         "summary": "证监会就加强资信评级机构证券评级业务备案管理规定公开征求意见。",
         "latestProgress": "证监会发布征求意见稿，规范资信评级机构证券评级业务备案管理。"
-      },
-      {
-        "eventId": "event_61a2e38e70ac",
-        "title": "中国证监会严肃查处中昊芯英、天普股份及相关主体重大违法案件",
-        "mainItemId": "news_a980443bbd52",
-        "relatedItemIds": [],
-        "evidenceItemIds": [
-          "news_a980443bbd52"
-        ],
-        "historicalEvidenceCount": 2,
-        "firstSeenAt": "2026-12-18T15:07:22.079Z",
-        "lastSeenAt": "2026-12-21T11:49:03.454Z",
-        "status": "developing",
-        "summary": "证监会严肃查处中昊芯英、天普股份及相关主体重大违法案件",
-        "latestProgress": "证监会通报查处中昊芯英、天普股份等重大违法案件"
       }
     ],
     "dailySummary": {
@@ -413,6 +425,18 @@ window.FINHOT_DATA = {
   },
   "items": [
     {
+      "id": "news_fd4e91ffdc08",
+      "title": "财联社12月30日电，美联储周二隔夜逆回购协议（RRP）使用规模为7.25亿美元。",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2576281"
+    },
+    {
+      "id": "news_497435cf48dd",
+      "title": "财联社12月30日电，美国财政部拍卖440亿美元七年期国债，得标利率4.985%。",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2576280"
+    },
+    {
       "id": "news_8eb3b6b05c0e",
       "title": "美股网安巨头再冲历史新高 欧股剑指八连涨 | 今夜看点",
       "sourceName": "财联社",
@@ -459,12 +483,6 @@ window.FINHOT_DATA = {
       "title": "财联社12月29日电，英国招聘机构警告AI正吞噬就业岗位，应届毕业生受冲击尤为严重。",
       "sourceName": "财联社",
       "sourceUrl": "https://www.cls.cn/detail/2576071"
-    },
-    {
-      "id": "news_bc08e05d86ac",
-      "title": "2027年民主党正式接管国会两院，美国AI监管要动真格了？",
-      "sourceName": "第一财经",
-      "sourceUrl": "https://www.yicai.com/news/103512052.html"
     },
     {
       "id": "news_14c5c596c36a",

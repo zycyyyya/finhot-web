@@ -1,20 +1,18 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-28T22:36:56.039Z",
+  "generatedAt": "2026-12-29T07:00:46.344Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
     {
       "eventId": "event_296acd2143ce",
       "clusterVersion": 2,
-      "title": "A股三大股指早盘齐跌，网络安全活跃，AI硬件再度下挫，恒科指跌超2%，权重科网股普遍走低",
+      "title": "A股双创指数均涨超1%，网络安全再爆发，光模块“易中天”反弹，电池产业链下挫，恒科指涨超1%，半导体拉升",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-28T22:36:56.039Z",
-      "latestItemPublishedAt": "2026-12-28T09:43:14.000Z",
-      "primaryItemId": "news_b9d56471c7e6",
+      "lastSeenAt": "2026-12-29T07:00:46.344Z",
+      "latestItemPublishedAt": "2026-12-29T04:04:33.000Z",
+      "primaryItemId": "news_b551f6c8d6f0",
       "evidenceItemIds": [
-        "news_cc276254c7c3",
-        "news_ebc645cb8a89",
         "news_de959f0f982f",
         "news_f6344ed0b97f",
         "news_cddfb5162889",
@@ -62,7 +60,9 @@
         "news_b9d56471c7e6",
         "news_ce9b950b092a",
         "news_67b035a5b83b",
-        "news_becbbf9474f2"
+        "news_becbbf9474f2",
+        "news_b551f6c8d6f0",
+        "news_7cbb57b544d3"
       ],
       "status": "developing",
       "summary": "A股三大股指早盘齐跌，网络安全活跃，AI硬件下挫，恒科指跌超2%",
@@ -73,7 +73,7 @@
       "clusterVersion": 2,
       "title": "利率1.5%仍不够？高盛解读日央行12月纪要：警惕日元贬值与通胀上行，明年3月料再加息",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-28T22:36:56.039Z",
+      "lastSeenAt": "2026-12-29T07:00:46.344Z",
       "latestItemPublishedAt": "2026-12-28T21:32:46.000Z",
       "primaryItemId": "news_da040c585049",
       "evidenceItemIds": [
@@ -137,8 +137,8 @@
       "clusterVersion": 2,
       "title": "中国人民银行行长潘功胜与中国证监会主席吴清举行会谈",
       "firstSeenAt": "2026-12-25T11:31:33.325Z",
-      "lastSeenAt": "2026-12-28T22:36:56.039Z",
-      "latestItemPublishedAt": "2026-12-25T11:30:06.000Z",
+      "lastSeenAt": "2026-12-29T07:00:46.344Z",
+      "latestItemPublishedAt": "2026-12-25T03:10:26.000Z",
       "primaryItemId": "news_a2af3fb05e89",
       "evidenceItemIds": [
         "news_a2af3fb05e89",
@@ -159,7 +159,7 @@
       "clusterVersion": 2,
       "title": "中国证监会就《加强资信评级机构从事证券评级业务备案管理的规定（征求意见稿）》公开征求意见",
       "firstSeenAt": "2026-12-25T15:50:02.251Z",
-      "lastSeenAt": "2026-12-28T22:36:56.039Z",
+      "lastSeenAt": "2026-12-29T07:00:46.344Z",
       "latestItemPublishedAt": "2026-12-25T16:30:36.000Z",
       "primaryItemId": "news_ec2609d9fcb4",
       "evidenceItemIds": [
@@ -178,7 +178,7 @@
       "clusterVersion": 2,
       "title": "七旬老人贷款买880万保险无力续保,家属称业务员曾借给老人114万当本金,这合规吗?巨额亏损能要回吗?",
       "firstSeenAt": "2026-12-25T15:50:02.251Z",
-      "lastSeenAt": "2026-12-28T22:36:56.039Z",
+      "lastSeenAt": "2026-12-29T07:00:46.344Z",
       "latestItemPublishedAt": "2026-12-27T07:03:40.000Z",
       "primaryItemId": "news_fb1dbd6519d2",
       "evidenceItemIds": [
@@ -196,11 +196,10 @@
       "clusterVersion": 2,
       "title": "高盛王亚军：香港股市的强劲复苏能否延续至2027年？",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-28T22:36:56.039Z",
-      "latestItemPublishedAt": "2026-12-28T13:31:10.000Z",
+      "lastSeenAt": "2026-12-29T07:00:46.344Z",
+      "latestItemPublishedAt": "2026-12-29T05:39:42.000Z",
       "primaryItemId": "news_341b9b95d542",
       "evidenceItemIds": [
-        "news_f810fe4dbf3d",
         "news_cdaaf66d94cc",
         "news_e0a51b3fd107",
         "news_cac0b76adf6f",
@@ -249,7 +248,8 @@
         "news_347e6055a155",
         "news_4923e01ecc56",
         "news_810ed724c4e6",
-        "news_19b62d4a0d25"
+        "news_19b62d4a0d25",
+        "news_921e8cc26a2c"
       ],
       "status": "developing",
       "summary": "时代电气午后涨超4%，近半月回购超2.5亿港元，SiC业务放量。",
@@ -258,13 +258,12 @@
     {
       "eventId": "event_b08feee93501",
       "clusterVersion": 2,
-      "title": "美股前瞻 | 三大股指期货齐跌 美军打击古巴引发避险 OpenAI被曝营收增速已放缓",
+      "title": "高盛：2027美股“更难赚钱”，料大幅震荡，至少经历一次重挫",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-28T22:36:56.039Z",
-      "latestItemPublishedAt": "2026-12-28T21:00:44.000Z",
-      "primaryItemId": "news_ed90d85b3ed3",
+      "lastSeenAt": "2026-12-29T07:00:46.344Z",
+      "latestItemPublishedAt": "2026-12-29T00:35:31.000Z",
+      "primaryItemId": "news_5151f652a9d8",
       "evidenceItemIds": [
-        "news_c5d1d749e12b",
         "news_aeeed616002b",
         "news_728ede072ae2",
         "news_ead14c3cbd3f",
@@ -313,7 +312,8 @@
         "news_ed90d85b3ed3",
         "news_16e85f864057",
         "news_76d23daa6849",
-        "news_6c42593f72f9"
+        "news_6c42593f72f9",
+        "news_5151f652a9d8"
       ],
       "status": "developing",
       "summary": "美股价值股强势跑赢成长股，跑赢程度创2000年以来之最。",
@@ -324,7 +324,7 @@
       "clusterVersion": 2,
       "title": "财联社12月28日电，纳指ETF华泰柏瑞(513110)将于2026年12月29日开市起至当日10:30停牌。",
       "firstSeenAt": "2026-12-27T15:28:11.675Z",
-      "lastSeenAt": "2026-12-28T22:36:56.039Z",
+      "lastSeenAt": "2026-12-29T07:00:46.344Z",
       "latestItemPublishedAt": "2026-12-28T11:33:17.000Z",
       "primaryItemId": "news_ac3d933a0787",
       "evidenceItemIds": [
@@ -341,6 +341,86 @@
       "status": "developing",
       "summary": "多只纳指ETF将于12月28日开市至10:30停牌，国泰等三只产品在列。",
       "latestProgress": "纳指ETF国泰(513100)确认12月28日开市起至10:30停牌。"
+    },
+    {
+      "eventId": "event_eaa03c5c3170",
+      "clusterVersion": 2,
+      "title": "*ST英飞：重整计划资本公积金转增股本实施完毕 股票12月29日复牌",
+      "firstSeenAt": "2026-12-28T13:06:41.986Z",
+      "lastSeenAt": "2026-12-29T07:00:46.344Z",
+      "latestItemPublishedAt": "2026-12-28T12:32:42.000Z",
+      "primaryItemId": "news_c8af839a9074",
+      "evidenceItemIds": [
+        "news_c8af839a9074",
+        "news_e639cef07eb1"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_47400e3f88bb",
+      "clusterVersion": 2,
+      "title": "财联社12月28日电，美国天然气期货日内重挫12.00%，现报2.750美元/百万英热。",
+      "firstSeenAt": "2026-12-28T19:14:02.743Z",
+      "lastSeenAt": "2026-12-29T07:00:46.344Z",
+      "latestItemPublishedAt": "2026-12-28T15:24:07.000Z",
+      "primaryItemId": "news_3be997a838df",
+      "evidenceItemIds": [
+        "news_3be997a838df",
+        "news_56280351b98d"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_fd0b35330183",
+      "clusterVersion": 2,
+      "title": "美国11月商品贸易逆差创历史新高，AI投资热潮推高进口，四季度GDP再添压力",
+      "firstSeenAt": "2026-12-28T22:36:56.039Z",
+      "lastSeenAt": "2026-12-29T07:00:46.344Z",
+      "latestItemPublishedAt": "2026-12-28T20:48:31.000Z",
+      "primaryItemId": "news_8cf58b6d0021",
+      "evidenceItemIds": [
+        "news_8cf58b6d0021",
+        "news_de20cffcb49a"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_3c82204e7f6e",
+      "clusterVersion": 2,
+      "title": "美国四季度增长预估跌破1%，为何未必能挡住美联储1月加息？",
+      "firstSeenAt": "2026-12-29T07:00:46.344Z",
+      "lastSeenAt": "2026-12-29T07:00:46.344Z",
+      "latestItemPublishedAt": "2026-12-29T03:03:28.000Z",
+      "primaryItemId": "news_20303a267d7c",
+      "evidenceItemIds": [
+        "news_20303a267d7c",
+        "news_5a0be2416906"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_196793293b70",
+      "clusterVersion": 2,
+      "title": "恒生科技指数涨幅扩大至2%",
+      "firstSeenAt": "2026-12-29T07:00:46.344Z",
+      "lastSeenAt": "2026-12-29T07:00:46.344Z",
+      "latestItemPublishedAt": "2026-12-29T03:26:33.000Z",
+      "primaryItemId": "news_1b7e86ce8e45",
+      "evidenceItemIds": [
+        "news_1b7e86ce8e45",
+        "news_fd8b3a2d97f0"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
     },
     {
       "eventId": "event_cb956c798342",
@@ -369,54 +449,6 @@
       "evidenceItemIds": [
         "news_56afb8c0b607",
         "news_29b2c0c12135"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_eaa03c5c3170",
-      "clusterVersion": 2,
-      "title": "*ST英飞：重整计划资本公积金转增股本实施完毕 股票12月29日复牌",
-      "firstSeenAt": "2026-12-28T13:06:41.986Z",
-      "lastSeenAt": "2026-12-28T22:36:56.039Z",
-      "latestItemPublishedAt": "2026-12-28T12:32:42.000Z",
-      "primaryItemId": "news_c8af839a9074",
-      "evidenceItemIds": [
-        "news_c8af839a9074",
-        "news_e639cef07eb1"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_47400e3f88bb",
-      "clusterVersion": 2,
-      "title": "财联社12月28日电，美国天然气期货日内重挫12.00%，现报2.750美元/百万英热。",
-      "firstSeenAt": "2026-12-28T19:14:02.743Z",
-      "lastSeenAt": "2026-12-28T22:36:56.039Z",
-      "latestItemPublishedAt": "2026-12-28T15:24:07.000Z",
-      "primaryItemId": "news_3be997a838df",
-      "evidenceItemIds": [
-        "news_3be997a838df",
-        "news_56280351b98d"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_fd0b35330183",
-      "clusterVersion": 2,
-      "title": "美国11月商品贸易逆差创历史新高，AI投资热潮推高进口，四季度GDP再添压力",
-      "firstSeenAt": "2026-12-28T22:36:56.039Z",
-      "lastSeenAt": "2026-12-28T22:36:56.039Z",
-      "latestItemPublishedAt": "2026-12-28T20:48:31.000Z",
-      "primaryItemId": "news_8cf58b6d0021",
-      "evidenceItemIds": [
-        "news_8cf58b6d0021",
-        "news_de20cffcb49a"
       ],
       "status": "developing",
       "summary": "",

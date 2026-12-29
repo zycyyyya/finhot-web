@@ -1,9 +1,9 @@
 // finhot auto-generated slim payload - do not edit by hand
-// Generated: 2026-12-28T22:36:56.039Z
+// Generated: 2026-12-29T07:00:46.344Z
 window.FINHOT_DATA = {
   "date": "2026-12-29",
-  "generatedAt": "2026-12-28T22:36:56.039Z",
-  "lead": "今日新增 97 条，共 150 条精选资讯",
+  "generatedAt": "2026-12-29T07:00:46.344Z",
+  "lead": "今日新增 127 条，共 150 条精选资讯",
   "aiAnalysis": {
     "schemaVersion": "2.0",
     "generatedBy": "cached",
@@ -13,19 +13,34 @@ window.FINHOT_DATA = {
     },
     "eventClusters": [
       {
-        "eventId": "event_5dfc6f5d2bdd",
-        "title": "利率1.5%仍不够？高盛解读日央行12月纪要：警惕日元贬值与通胀上行，明年3月料再加息",
-        "mainItemId": "news_da040c585049",
+        "eventId": "event_296acd2143ce",
+        "title": "A股双创指数均涨超1%，网络安全再爆发，光模块“易中天”反弹，电池产业链下挫，恒科指涨超1%，半导体拉升",
+        "mainItemId": "news_b551f6c8d6f0",
         "relatedItemIds": [
-          "news_29b6b24bc456"
+          "news_7cbb57b544d3"
         ],
         "evidenceItemIds": [
-          "news_da040c585049",
-          "news_29b6b24bc456"
+          "news_b551f6c8d6f0",
+          "news_7cbb57b544d3"
         ],
         "historicalEvidenceCount": 48,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-28T22:36:56.039Z",
+        "lastSeenAt": "2026-12-29T07:00:46.344Z",
+        "status": "developing",
+        "summary": "A股三大股指早盘齐跌，网络安全活跃，AI硬件下挫，恒科指跌超2%",
+        "latestProgress": "12月28日A股三大股指早盘齐跌，恒科指跌超2%，权重科网股普遍走低"
+      },
+      {
+        "eventId": "event_5dfc6f5d2bdd",
+        "title": "利率1.5%仍不够？高盛解读日央行12月纪要：警惕日元贬值与通胀上行，明年3月料再加息",
+        "mainItemId": "news_29b6b24bc456",
+        "relatedItemIds": [],
+        "evidenceItemIds": [
+          "news_29b6b24bc456"
+        ],
+        "historicalEvidenceCount": 49,
+        "firstSeenAt": "2026-12-15T09:51:44.409Z",
+        "lastSeenAt": "2026-12-29T07:00:46.344Z",
         "status": "developing",
         "summary": "央行表示将继续实施适度宽松货币政策，加强宏观政策统筹协调，提高政策效能。",
         "latestProgress": "央行点名“债市非理性交易行为”，市场关注其政策含义。"
@@ -43,7 +58,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 6,
         "firstSeenAt": "2026-12-25T11:31:33.325Z",
-        "lastSeenAt": "2026-12-28T22:36:56.039Z",
+        "lastSeenAt": "2026-12-29T07:00:46.344Z",
         "status": "developing",
         "summary": "央行行长潘功胜与证监会主席吴清会谈，共商资本市场改革发展稳定。",
         "latestProgress": "央行法修改拟明确宏观审慎管理目标，相关立法进程推进。"
@@ -58,7 +73,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 4,
         "firstSeenAt": "2026-12-25T15:50:02.251Z",
-        "lastSeenAt": "2026-12-28T22:36:56.039Z",
+        "lastSeenAt": "2026-12-29T07:00:46.344Z",
         "status": "developing",
         "summary": "证监会就加强资信评级机构证券评级业务备案管理规定公开征求意见",
         "latestProgress": "证监会发布征求意见稿，拟加强资信评级机构证券评级业务备案管理"
@@ -68,75 +83,42 @@ window.FINHOT_DATA = {
         "title": "高盛王亚军：香港股市的强劲复苏能否延续至2027年？",
         "mainItemId": "news_810ed724c4e6",
         "relatedItemIds": [
-          "news_19b62d4a0d25"
+          "news_19b62d4a0d25",
+          "news_921e8cc26a2c"
         ],
         "evidenceItemIds": [
           "news_810ed724c4e6",
-          "news_19b62d4a0d25"
+          "news_19b62d4a0d25",
+          "news_921e8cc26a2c"
         ],
-        "historicalEvidenceCount": 48,
+        "historicalEvidenceCount": 47,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-28T22:36:56.039Z",
+        "lastSeenAt": "2026-12-29T07:00:46.344Z",
         "status": "developing",
         "summary": "时代电气午后涨超4%，近半月回购超2.5亿港元，SiC业务放量。",
         "latestProgress": "12月27日午后涨超4%，近半月回购超2.5亿港元，SiC业务放量。"
       },
       {
         "eventId": "event_b08feee93501",
-        "title": "美股前瞻 | 三大股指期货齐跌 美军打击古巴引发避险 OpenAI被曝营收增速已放缓",
-        "mainItemId": "news_16e85f864057",
+        "title": "高盛：2027美股“更难赚钱”，料大幅震荡，至少经历一次重挫",
+        "mainItemId": "news_5151f652a9d8",
         "relatedItemIds": [
+          "news_16e85f864057",
           "news_76d23daa6849",
           "news_6c42593f72f9"
         ],
         "evidenceItemIds": [
           "news_16e85f864057",
           "news_76d23daa6849",
-          "news_6c42593f72f9"
+          "news_6c42593f72f9",
+          "news_5151f652a9d8"
         ],
-        "historicalEvidenceCount": 47,
+        "historicalEvidenceCount": 46,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-28T22:36:56.039Z",
+        "lastSeenAt": "2026-12-29T07:00:46.344Z",
         "status": "developing",
         "summary": "美股价值股强势跑赢成长股，跑赢程度创2000年以来之最。",
         "latestProgress": "最新报道称，美股价值股强势碾压成长股，跑赢程度创2000年来之最。"
-      },
-      {
-        "eventId": "event_0a116d471a70",
-        "title": "财联社12月28日电，纳指ETF华泰柏瑞(513110)将于2026年12月29日开市起至当日10:30停牌。",
-        "mainItemId": "news_ac3d933a0787",
-        "relatedItemIds": [
-          "news_50a49a0bc752",
-          "news_dcaa4fa53268",
-          "news_f11bb1754815"
-        ],
-        "evidenceItemIds": [
-          "news_ac3d933a0787",
-          "news_50a49a0bc752",
-          "news_dcaa4fa53268",
-          "news_f11bb1754815"
-        ],
-        "historicalEvidenceCount": 5,
-        "firstSeenAt": "2026-12-27T15:28:11.675Z",
-        "lastSeenAt": "2026-12-28T22:36:56.039Z",
-        "status": "developing",
-        "summary": "多只纳指ETF将于12月28日开市至10:30停牌，国泰等三只产品在列。",
-        "latestProgress": "纳指ETF国泰(513100)确认12月28日开市起至10:30停牌。"
-      },
-      {
-        "eventId": "event_eaa03c5c3170",
-        "title": "*ST英飞：重整计划资本公积金转增股本实施完毕 股票12月29日复牌",
-        "mainItemId": "news_c8af839a9074",
-        "relatedItemIds": [],
-        "evidenceItemIds": [
-          "news_c8af839a9074"
-        ],
-        "historicalEvidenceCount": 1,
-        "firstSeenAt": "2026-12-28T13:06:41.986Z",
-        "lastSeenAt": "2026-12-28T22:36:56.039Z",
-        "status": "developing",
-        "summary": "",
-        "latestProgress": ""
       },
       {
         "eventId": "event_47400e3f88bb",
@@ -148,7 +130,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 1,
         "firstSeenAt": "2026-12-28T19:14:02.743Z",
-        "lastSeenAt": "2026-12-28T22:36:56.039Z",
+        "lastSeenAt": "2026-12-29T07:00:46.344Z",
         "status": "developing",
         "summary": "",
         "latestProgress": ""
@@ -166,25 +148,40 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 0,
         "firstSeenAt": "2026-12-28T22:36:56.039Z",
-        "lastSeenAt": "2026-12-28T22:36:56.039Z",
+        "lastSeenAt": "2026-12-29T07:00:46.344Z",
         "status": "developing",
         "summary": "",
         "latestProgress": ""
       },
       {
-        "eventId": "event_61a2e38e70ac",
-        "title": "中国证监会严肃查处中昊芯英、天普股份及相关主体重大违法案件",
-        "mainItemId": "news_a980443bbd52",
+        "eventId": "event_3c82204e7f6e",
+        "title": "美国四季度增长预估跌破1%，为何未必能挡住美联储1月加息？",
+        "mainItemId": "news_20303a267d7c",
         "relatedItemIds": [],
         "evidenceItemIds": [
-          "news_a980443bbd52"
+          "news_20303a267d7c"
         ],
-        "historicalEvidenceCount": 2,
-        "firstSeenAt": "2026-12-18T15:07:22.079Z",
-        "lastSeenAt": "2026-12-21T11:49:03.454Z",
+        "historicalEvidenceCount": 1,
+        "firstSeenAt": "2026-12-29T07:00:46.344Z",
+        "lastSeenAt": "2026-12-29T07:00:46.344Z",
         "status": "developing",
-        "summary": "证监会严肃查处中昊芯英、天普股份及相关主体重大违法案件",
-        "latestProgress": "证监会通报查处中昊芯英、天普股份等重大违法案件"
+        "summary": "",
+        "latestProgress": ""
+      },
+      {
+        "eventId": "event_196793293b70",
+        "title": "恒生科技指数涨幅扩大至2%",
+        "mainItemId": "news_1b7e86ce8e45",
+        "relatedItemIds": [],
+        "evidenceItemIds": [
+          "news_1b7e86ce8e45"
+        ],
+        "historicalEvidenceCount": 1,
+        "firstSeenAt": "2026-12-29T07:00:46.344Z",
+        "lastSeenAt": "2026-12-29T07:00:46.344Z",
+        "status": "developing",
+        "summary": "",
+        "latestProgress": ""
       }
     ],
     "dailySummary": {
@@ -427,6 +424,42 @@ window.FINHOT_DATA = {
   },
   "items": [
     {
+      "id": "news_921e8cc26a2c",
+      "title": "港股元力控股午后涨超300% 控股权易主LTL并提全面要约",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2575503"
+    },
+    {
+      "id": "news_b551f6c8d6f0",
+      "title": "A股双创指数均涨超1%，网络安全再爆发，光模块“易中天”反弹，电池产业链下挫，恒科指涨超1%，半导体拉升",
+      "sourceName": "华尔街见闻",
+      "sourceUrl": "https://wallstreetcn.com/articles/3789092"
+    },
+    {
+      "id": "news_1b7e86ce8e45",
+      "title": "恒生科技指数涨幅扩大至2%",
+      "sourceName": "36氪",
+      "sourceUrl": "https://www.36kr.com/newsflashes/4132745927042569"
+    },
+    {
+      "id": "news_20303a267d7c",
+      "title": "美国四季度增长预估跌破1%，为何未必能挡住美联储1月加息？",
+      "sourceName": "华尔街见闻",
+      "sourceUrl": "https://wallstreetcn.com/articles/3789093"
+    },
+    {
+      "id": "news_7cbb57b544d3",
+      "title": "2027年，A股如何走？",
+      "sourceName": "财新网",
+      "sourceUrl": "https://opinion.caixin.com/2026-12-29/102519973.html"
+    },
+    {
+      "id": "news_5151f652a9d8",
+      "title": "高盛：2027美股“更难赚钱”，料大幅震荡，至少经历一次重挫",
+      "sourceName": "华尔街见闻",
+      "sourceUrl": "https://wallstreetcn.com/articles/3789081"
+    },
+    {
       "id": "news_29b6b24bc456",
       "title": "财联社12月29日电，美国至12月23日当周外国央行持有美国国债50.86亿美元，前值287.67亿美元。",
       "sourceName": "财联社",
@@ -479,42 +512,6 @@ window.FINHOT_DATA = {
       "title": "美股避险情绪升温 军工、稀土概念走强 芯片板块继续承压 | 今夜看点",
       "sourceName": "财联社",
       "sourceUrl": "https://www.cls.cn/detail/2574867"
-    },
-    {
-      "id": "news_c8af839a9074",
-      "title": "*ST英飞：重整计划资本公积金转增股本实施完毕 股票12月29日复牌",
-      "sourceName": "36氪",
-      "sourceUrl": "https://www.36kr.com/newsflashes/4131858481096201"
-    },
-    {
-      "id": "news_da040c585049",
-      "title": "利率1.5%仍不够？高盛解读日央行12月纪要：警惕日元贬值与通胀上行，明年3月料再加息",
-      "sourceName": "华尔街见闻",
-      "sourceUrl": "https://wallstreetcn.com/articles/3789053"
-    },
-    {
-      "id": "news_ac3d933a0787",
-      "title": "财联社12月28日电，纳指ETF华泰柏瑞(513110)将于2026年12月29日开市起至当日10:30停牌。",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2574801"
-    },
-    {
-      "id": "news_50a49a0bc752",
-      "title": "财联社12月28日电，纳指ETF广发(159941)将于2026年12月29日开市起停牌，自2026年12 月29日10:30起复牌，停牌期间赎回业务照常办理。",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2574771"
-    },
-    {
-      "id": "news_f11bb1754815",
-      "title": "财联社12月28日电，纳斯达克100ETF招商(159659)将于2026年12月29日开市起停牌，自2026年12 月29日10:30起复牌，停牌期间赎回业务照常办理。",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2574770"
-    },
-    {
-      "id": "news_dcaa4fa53268",
-      "title": "财联社12月28日电，纳指ETF汇添富(159660)将于2026年12月29日开市起停牌，自2026年12 月29日10:30起复牌，停牌期间赎回业务照常办理。",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2574768"
     },
     {
       "id": "news_49dbfe57120a",

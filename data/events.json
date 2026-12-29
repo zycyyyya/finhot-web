@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-29T07:45:26.974Z",
+  "generatedAt": "2026-12-29T12:32:53.504Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
@@ -9,8 +9,8 @@
       "clusterVersion": 2,
       "title": "A股双创指数均涨超1%，网络安全再爆发，光模块“易中天”反弹，电池产业链下挫，恒科指涨超1%，半导体拉升",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-29T07:45:26.974Z",
-      "latestItemPublishedAt": "2026-12-29T07:01:26.000Z",
+      "lastSeenAt": "2026-12-29T12:32:53.504Z",
+      "latestItemPublishedAt": "2026-12-29T08:31:27.000Z",
       "primaryItemId": "news_b551f6c8d6f0",
       "evidenceItemIds": [
         "news_cddfb5162889",
@@ -71,11 +71,11 @@
     {
       "eventId": "event_5dfc6f5d2bdd",
       "clusterVersion": 2,
-      "title": "央行出台多用途预付卡发行与受理新规 核心变化是什么？",
+      "title": "全球央行仍在买黄金，但开始挑价格了！",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-29T07:45:26.974Z",
-      "latestItemPublishedAt": "2026-12-28T00:26:28.000Z",
-      "primaryItemId": "news_786b5239126b",
+      "lastSeenAt": "2026-12-29T12:32:53.504Z",
+      "latestItemPublishedAt": "2026-12-29T06:30:04.000Z",
+      "primaryItemId": "news_2ad88d191a3d",
       "evidenceItemIds": [
         "news_ca15606d721e",
         "news_442d151c4aca",
@@ -137,7 +137,7 @@
       "clusterVersion": 2,
       "title": "中国人民银行行长潘功胜与中国证监会主席吴清举行会谈",
       "firstSeenAt": "2026-12-25T11:31:33.325Z",
-      "lastSeenAt": "2026-12-29T07:45:26.974Z",
+      "lastSeenAt": "2026-12-29T12:32:53.504Z",
       "latestItemPublishedAt": "2026-12-25T03:10:26.000Z",
       "primaryItemId": "news_a2af3fb05e89",
       "evidenceItemIds": [
@@ -155,30 +155,11 @@
       "latestProgress": "证监会与人民银行、国资委、金融监管总局等就资本市场改革发展稳定工作交流。"
     },
     {
-      "eventId": "event_686138d3f8c6",
-      "clusterVersion": 2,
-      "title": "中国证监会就《加强资信评级机构从事证券评级业务备案管理的规定（征求意见稿）》公开征求意见",
-      "firstSeenAt": "2026-12-25T15:50:02.251Z",
-      "lastSeenAt": "2026-12-29T07:45:26.974Z",
-      "latestItemPublishedAt": "2026-12-25T16:30:36.000Z",
-      "primaryItemId": "news_ec2609d9fcb4",
-      "evidenceItemIds": [
-        "news_ec2609d9fcb4",
-        "news_a7bfa0deb410",
-        "news_200a213f4fef",
-        "news_1f2905ab88de",
-        "news_c6d6f331a550"
-      ],
-      "status": "developing",
-      "summary": "证监会就加强资信评级机构证券评级业务备案管理规定公开征求意见。",
-      "latestProgress": "证监会发布征求意见稿，规范资信评级机构证券评级业务备案管理。"
-    },
-    {
       "eventId": "event_4e061a319a43",
       "clusterVersion": 2,
       "title": "七旬老人贷款买880万保险无力续保,家属称业务员曾借给老人114万当本金,这合规吗?巨额亏损能要回吗?",
       "firstSeenAt": "2026-12-25T15:50:02.251Z",
-      "lastSeenAt": "2026-12-29T07:45:26.974Z",
+      "lastSeenAt": "2026-12-29T12:32:53.504Z",
       "latestItemPublishedAt": "2026-12-27T07:03:40.000Z",
       "primaryItemId": "news_fb1dbd6519d2",
       "evidenceItemIds": [
@@ -196,11 +177,10 @@
       "clusterVersion": 2,
       "title": "瑶芯微港股首日高开，公开发售超购逾3370倍",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-29T07:45:26.974Z",
-      "latestItemPublishedAt": "2026-12-29T02:46:36.000Z",
+      "lastSeenAt": "2026-12-29T12:32:53.504Z",
+      "latestItemPublishedAt": "2026-12-29T08:48:21.000Z",
       "primaryItemId": "news_63b0a4cb83d7",
       "evidenceItemIds": [
-        "news_e0a51b3fd107",
         "news_cac0b76adf6f",
         "news_2aedadd5fc5a",
         "news_eb4bef43cc2f",
@@ -249,7 +229,8 @@
         "news_810ed724c4e6",
         "news_19b62d4a0d25",
         "news_921e8cc26a2c",
-        "news_63b0a4cb83d7"
+        "news_63b0a4cb83d7",
+        "news_77dfbefa1d73"
       ],
       "status": "developing",
       "summary": "瑶芯微港股暗盘暴涨近一倍，公开发售超购逾3370倍，首日高开。",
@@ -258,11 +239,11 @@
     {
       "eventId": "event_b08feee93501",
       "clusterVersion": 2,
-      "title": "高盛：2027美股“更难赚钱”，料大幅震荡，至少经历一次重挫",
+      "title": "地缘风险冲击美股收跌，稀土股爆发，芯片股低开高走英特尔涨超2%，金银油齐跳水",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-29T07:45:26.974Z",
+      "lastSeenAt": "2026-12-29T12:32:53.504Z",
       "latestItemPublishedAt": "2026-12-29T00:35:31.000Z",
-      "primaryItemId": "news_5151f652a9d8",
+      "primaryItemId": "news_3fbcc7b48bcd",
       "evidenceItemIds": [
         "news_728ede072ae2",
         "news_ead14c3cbd3f",
@@ -320,27 +301,11 @@
       "latestProgress": "高盛最新报告称2027年美股波动加剧，至少经历一次重挫。"
     },
     {
-      "eventId": "event_47400e3f88bb",
-      "clusterVersion": 2,
-      "title": "财联社12月28日电，美国天然气期货日内重挫12.00%，现报2.750美元/百万英热。",
-      "firstSeenAt": "2026-12-28T19:14:02.743Z",
-      "lastSeenAt": "2026-12-29T07:45:26.974Z",
-      "latestItemPublishedAt": "2026-12-28T15:24:07.000Z",
-      "primaryItemId": "news_3be997a838df",
-      "evidenceItemIds": [
-        "news_3be997a838df",
-        "news_56280351b98d"
-      ],
-      "status": "developing",
-      "summary": "美国天然气期货日内重挫12%，现报2.750美元/百万英热。",
-      "latestProgress": "最新报道显示，美国天然气期货日内重挫12%，报2.750美元/百万英热。"
-    },
-    {
       "eventId": "event_fd0b35330183",
       "clusterVersion": 2,
       "title": "美国11月商品贸易逆差创历史新高，AI投资热潮推高进口，四季度GDP再添压力",
       "firstSeenAt": "2026-12-28T22:36:56.039Z",
-      "lastSeenAt": "2026-12-29T07:45:26.974Z",
+      "lastSeenAt": "2026-12-29T12:32:53.504Z",
       "latestItemPublishedAt": "2026-12-28T20:48:31.000Z",
       "primaryItemId": "news_8cf58b6d0021",
       "evidenceItemIds": [
@@ -356,7 +321,7 @@
       "clusterVersion": 2,
       "title": "美国四季度增长预估跌破1%，为何未必能挡住美联储1月加息？",
       "firstSeenAt": "2026-12-29T07:00:46.344Z",
-      "lastSeenAt": "2026-12-29T07:45:26.974Z",
+      "lastSeenAt": "2026-12-29T12:32:53.504Z",
       "latestItemPublishedAt": "2026-12-29T03:03:28.000Z",
       "primaryItemId": "news_20303a267d7c",
       "evidenceItemIds": [
@@ -372,7 +337,7 @@
       "clusterVersion": 2,
       "title": "恒生科技指数涨幅扩大至2%",
       "firstSeenAt": "2026-12-29T07:00:46.344Z",
-      "lastSeenAt": "2026-12-29T07:45:26.974Z",
+      "lastSeenAt": "2026-12-29T12:32:53.504Z",
       "latestItemPublishedAt": "2026-12-29T03:26:33.000Z",
       "primaryItemId": "news_1b7e86ce8e45",
       "evidenceItemIds": [
@@ -382,6 +347,90 @@
       "status": "developing",
       "summary": "恒生科技指数涨幅扩大至2%，科技板块走强。",
       "latestProgress": "截至2026年12月29日，恒生科技指数涨幅扩大至2%。"
+    },
+    {
+      "eventId": "event_4eeae8f5d771",
+      "clusterVersion": 2,
+      "title": "财联社12月29日电，据深交所官网，延长中科（大连）能源科技股份有限公司审核状态变更为已问询。",
+      "firstSeenAt": "2026-12-29T12:32:53.504Z",
+      "lastSeenAt": "2026-12-29T12:32:53.504Z",
+      "latestItemPublishedAt": "2026-12-29T12:23:11.000Z",
+      "primaryItemId": "news_1f75ce2c544a",
+      "evidenceItemIds": [
+        "news_1f75ce2c544a",
+        "news_16f5f8b21647"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_8257221967fe",
+      "clusterVersion": 2,
+      "title": "AI投资还能再“烧”一年？高盛预计：明年支出达1.4万亿美元",
+      "firstSeenAt": "2026-12-29T12:32:53.504Z",
+      "lastSeenAt": "2026-12-29T12:32:53.504Z",
+      "latestItemPublishedAt": "2026-12-29T06:53:40.000Z",
+      "primaryItemId": "news_4a9a48251035",
+      "evidenceItemIds": [
+        "news_4a9a48251035",
+        "news_0c886fa28f6e"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_b4da3ce2fd34",
+      "clusterVersion": 2,
+      "title": "国家统计局：2025年全国文化及相关产业增加值占GDP比重为4.75%",
+      "firstSeenAt": "2026-12-29T12:32:53.504Z",
+      "lastSeenAt": "2026-12-29T12:32:53.504Z",
+      "latestItemPublishedAt": "2026-12-29T07:10:36.000Z",
+      "primaryItemId": "news_a61e562e776d",
+      "evidenceItemIds": [
+        "news_a61e562e776d",
+        "news_b6d03f07e7a9",
+        "news_2c10cb2cc55c"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_686138d3f8c6",
+      "clusterVersion": 2,
+      "title": "中国证监会就《加强资信评级机构从事证券评级业务备案管理的规定（征求意见稿）》公开征求意见",
+      "firstSeenAt": "2026-12-25T15:50:02.251Z",
+      "lastSeenAt": "2026-12-29T07:45:26.974Z",
+      "latestItemPublishedAt": "2026-12-25T16:30:36.000Z",
+      "primaryItemId": "news_ec2609d9fcb4",
+      "evidenceItemIds": [
+        "news_ec2609d9fcb4",
+        "news_a7bfa0deb410",
+        "news_200a213f4fef",
+        "news_1f2905ab88de",
+        "news_c6d6f331a550"
+      ],
+      "status": "developing",
+      "summary": "证监会就加强资信评级机构证券评级业务备案管理规定公开征求意见。",
+      "latestProgress": "证监会发布征求意见稿，规范资信评级机构证券评级业务备案管理。"
+    },
+    {
+      "eventId": "event_47400e3f88bb",
+      "clusterVersion": 2,
+      "title": "财联社12月28日电，美国天然气期货日内重挫12.00%，现报2.750美元/百万英热。",
+      "firstSeenAt": "2026-12-28T19:14:02.743Z",
+      "lastSeenAt": "2026-12-29T07:45:26.974Z",
+      "latestItemPublishedAt": "2026-12-28T15:24:07.000Z",
+      "primaryItemId": "news_3be997a838df",
+      "evidenceItemIds": [
+        "news_3be997a838df",
+        "news_56280351b98d"
+      ],
+      "status": "developing",
+      "summary": "美国天然气期货日内重挫12%，现报2.750美元/百万英热。",
+      "latestProgress": "最新报道显示，美国天然气期货日内重挫12%，报2.750美元/百万英热。"
     },
     {
       "eventId": "event_7347c6e3951d",

@@ -1,49 +1,28 @@
 // finhot auto-generated slim payload - do not edit by hand
-// Generated: 2026-12-29T12:32:53.504Z
+// Generated: 2026-12-29T16:37:50.790Z
 window.FINHOT_DATA = {
-  "date": "2026-12-29",
-  "generatedAt": "2026-12-29T12:32:53.504Z",
-  "lead": "今日新增 173 条，共 150 条精选资讯",
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-29T16:37:50.790Z",
+  "lead": "今日新增 143 条，共 150 条精选资讯",
   "aiAnalysis": {
     "schemaVersion": "2.0",
     "generatedBy": "cached",
     "dailyTakeaway": {
       "text": "AI攻击频率上升推动网络安全需求爆发，A股网络安全板块当日大涨，机构调研显示头部企业已将产品延伸至Agent安全检测。与此同时，英国金融监管机构发出警告，提醒消费者勿向AI智能体透露银行账户密码或登录信息，从监管侧印证AI安全风险的现实化。需求端与风险端同向强化，使网络安全从主题行情转向具备订单支撑的赛道。",
-      "evidenceItemIds": [
-        "news_81a73eed5e1a",
-        "news_d28ebfe2a987"
-      ]
+      "evidenceItemIds": []
     },
     "eventClusters": [
       {
-        "eventId": "event_296acd2143ce",
-        "title": "A股双创指数均涨超1%，网络安全再爆发，光模块“易中天”反弹，电池产业链下挫，恒科指涨超1%，半导体拉升",
-        "mainItemId": "news_b551f6c8d6f0",
-        "relatedItemIds": [
-          "news_75cf8354ce47"
-        ],
-        "evidenceItemIds": [
-          "news_b551f6c8d6f0",
-          "news_75cf8354ce47"
-        ],
-        "historicalEvidenceCount": 48,
-        "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-29T12:32:53.504Z",
-        "status": "developing",
-        "summary": "双创指数涨超1%，网络安全爆发，光模块反弹，电池下挫，半导体拉升。",
-        "latestProgress": "三大指数集体收涨，餐饮旅游领涨，恒科指涨超1%。"
-      },
-      {
         "eventId": "event_5dfc6f5d2bdd",
-        "title": "全球央行仍在买黄金，但开始挑价格了！",
-        "mainItemId": "news_2ad88d191a3d",
+        "title": "央行长短工具齐发 ，护资金面平稳跨年",
+        "mainItemId": "news_fcac7148b9b2",
         "relatedItemIds": [],
         "evidenceItemIds": [
-          "news_2ad88d191a3d"
+          "news_fcac7148b9b2"
         ],
         "historicalEvidenceCount": 49,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-29T12:32:53.504Z",
+        "lastSeenAt": "2026-12-29T16:37:50.790Z",
         "status": "developing",
         "summary": "所给报道均未涉及预付卡新规，无法提炼核心变化。",
         "latestProgress": "最新报道仅提及全球央行购金挑价格，与预付卡新规无关。"
@@ -61,28 +40,48 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 6,
         "firstSeenAt": "2026-12-25T11:31:33.325Z",
-        "lastSeenAt": "2026-12-29T12:32:53.504Z",
+        "lastSeenAt": "2026-12-29T16:37:50.790Z",
         "status": "developing",
         "summary": "潘功胜与吴清举行会谈，就资本市场改革发展稳定等议题交流。",
         "latestProgress": "证监会与人民银行、国资委、金融监管总局等就资本市场改革发展稳定工作交流。"
       },
       {
         "eventId": "event_e18d06af4d92",
-        "title": "瑶芯微港股首日高开，公开发售超购逾3370倍",
-        "mainItemId": "news_921e8cc26a2c",
+        "title": "智通港股投资日志|12月30日",
+        "mainItemId": "news_977c4a049b52",
         "relatedItemIds": [
-          "news_77dfbefa1d73"
+          "news_652b7c785960"
         ],
         "evidenceItemIds": [
-          "news_921e8cc26a2c",
-          "news_77dfbefa1d73"
+          "news_977c4a049b52",
+          "news_652b7c785960"
         ],
         "historicalEvidenceCount": 48,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-29T12:32:53.504Z",
+        "lastSeenAt": "2026-12-29T16:37:50.790Z",
         "status": "developing",
         "summary": "瑶芯微港股暗盘暴涨近一倍，公开发售超购逾3370倍，首日高开。",
         "latestProgress": "瑶芯微港股首日高开，公开发售超购逾3370倍。"
+      },
+      {
+        "eventId": "event_b08feee93501",
+        "title": "警惕AI泡沫破裂，如何看待美股估值风险？｜2027年全球经济热点展望",
+        "mainItemId": "news_8eb3b6b05c0e",
+        "relatedItemIds": [
+          "news_14c5c596c36a",
+          "news_273bacf141ef"
+        ],
+        "evidenceItemIds": [
+          "news_8eb3b6b05c0e",
+          "news_14c5c596c36a",
+          "news_273bacf141ef"
+        ],
+        "historicalEvidenceCount": 47,
+        "firstSeenAt": "2026-12-15T09:51:44.409Z",
+        "lastSeenAt": "2026-12-29T16:37:50.790Z",
+        "status": "developing",
+        "summary": "高盛预计2027年美股赚钱更难，将大幅震荡并至少经历一次重挫。",
+        "latestProgress": "高盛最新报告称2027年美股波动加剧，至少经历一次重挫。"
       },
       {
         "eventId": "event_4eeae8f5d771",
@@ -97,42 +96,43 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 0,
         "firstSeenAt": "2026-12-29T12:32:53.504Z",
-        "lastSeenAt": "2026-12-29T12:32:53.504Z",
+        "lastSeenAt": "2026-12-29T16:37:50.790Z",
         "status": "developing",
         "summary": "",
         "latestProgress": ""
       },
       {
-        "eventId": "event_8257221967fe",
-        "title": "AI投资还能再“烧”一年？高盛预计：明年支出达1.4万亿美元",
-        "mainItemId": "news_0c886fa28f6e",
-        "relatedItemIds": [],
-        "evidenceItemIds": [
-          "news_0c886fa28f6e"
-        ],
-        "historicalEvidenceCount": 1,
-        "firstSeenAt": "2026-12-29T12:32:53.504Z",
-        "lastSeenAt": "2026-12-29T12:32:53.504Z",
-        "status": "developing",
-        "summary": "",
-        "latestProgress": ""
-      },
-      {
-        "eventId": "event_b4da3ce2fd34",
-        "title": "国家统计局：2025年全国文化及相关产业增加值占GDP比重为4.75%",
-        "mainItemId": "news_a61e562e776d",
+        "eventId": "event_6b31c1b46961",
+        "title": "2027年民主党正式接管国会两院，美国AI监管要动真格了？",
+        "mainItemId": "news_bc08e05d86ac",
         "relatedItemIds": [
-          "news_b6d03f07e7a9",
-          "news_2c10cb2cc55c"
+          "news_eed9107242ff"
         ],
         "evidenceItemIds": [
-          "news_a61e562e776d",
-          "news_b6d03f07e7a9",
-          "news_2c10cb2cc55c"
+          "news_bc08e05d86ac",
+          "news_eed9107242ff"
         ],
         "historicalEvidenceCount": 0,
-        "firstSeenAt": "2026-12-29T12:32:53.504Z",
-        "lastSeenAt": "2026-12-29T12:32:53.504Z",
+        "firstSeenAt": "2026-12-29T16:37:50.790Z",
+        "lastSeenAt": "2026-12-29T16:37:50.790Z",
+        "status": "developing",
+        "summary": "",
+        "latestProgress": ""
+      },
+      {
+        "eventId": "event_942a2e15573c",
+        "title": "财联社12月29日电，英国招聘机构警告AI正吞噬就业岗位，应届毕业生受冲击尤为严重。",
+        "mainItemId": "news_0056823bbd56",
+        "relatedItemIds": [
+          "news_2765df5e59d0"
+        ],
+        "evidenceItemIds": [
+          "news_0056823bbd56",
+          "news_2765df5e59d0"
+        ],
+        "historicalEvidenceCount": 0,
+        "firstSeenAt": "2026-12-29T16:37:50.790Z",
+        "lastSeenAt": "2026-12-29T16:37:50.790Z",
         "status": "developing",
         "summary": "",
         "latestProgress": ""
@@ -172,16 +172,11 @@ window.FINHOT_DATA = {
       "highlights": [
         {
           "text": "A股四大股指集体收涨，沪指报3562.5点涨0.25%，创业板指涨超1%，网络安全板块领涨，光模块龙头反弹，电池产业链下挫。",
-          "evidenceItemIds": [
-            "news_81a73eed5e1a",
-            "news_b551f6c8d6f0"
-          ]
+          "evidenceItemIds": []
         },
         {
           "text": "英国金融监管机构12月29日提醒消费者不要向AI智能体提供银行账户密码或登录信息，为AI代理普及后的账户安全划定红线。",
-          "evidenceItemIds": [
-            "news_d28ebfe2a987"
-          ]
+          "evidenceItemIds": []
         },
         {
           "text": "借道股票型ETF入市资金过去3个月已超万亿元，操作节奏由早期尾盘集中放量转向盘中大单承接托底。",
@@ -199,9 +194,7 @@ window.FINHOT_DATA = {
         {
           "title": "AI攻击频率上升→网络安全需求增加→板块上涨",
           "causalLink": "机构调研指出攻击频率上升带动网络安全需求增加，公司产品能力延伸至Agent安全检测；同日A股网络安全板块大涨，均为原文直接陈述。",
-          "evidenceItemIds": [
-            "news_81a73eed5e1a"
-          ],
+          "evidenceItemIds": [],
           "nodes": [
             "AI攻击频率上升",
             "企业产品延伸至Agent安全检测",
@@ -211,9 +204,7 @@ window.FINHOT_DATA = {
         {
           "title": "AI智能体普及→监管提示账户风险→安全合规要求抬升",
           "causalLink": "英国金融监管机构警告勿向AI智能体提供银行账户密码或登录信息，与机构调研中Agent安全检测产品延伸同向，指向AI代理场景的安全合规需求。",
-          "evidenceItemIds": [
-            "news_d28ebfe2a987"
-          ],
+          "evidenceItemIds": [],
           "nodes": [
             "AI智能体进入金融场景",
             "英国监管警告勿透露银行账户信息",
@@ -223,9 +214,7 @@ window.FINHOT_DATA = {
         {
           "title": "稳市资金借道ETF入市→指数承接转强→市场情绪修复",
           "causalLink": "报道指出本轮借道ETF入市资金已逾万亿，且资金节奏由早期尾盘集中放量转向盘中大单承接托底；当日四大股指集体收涨为同日事实，二者为同期市场现象，不作强因果推断。",
-          "evidenceItemIds": [
-            "news_81a73eed5e1a"
-          ],
+          "evidenceItemIds": [],
           "nodes": [
             "ETF入市资金超万亿",
             "操作由尾盘放量转向盘中大单托底",
@@ -286,9 +275,7 @@ window.FINHOT_DATA = {
               "title": "英国监管机构警告勿向AI智能体透露银行账户信息",
               "impact": "AI代理场景下的账户授权与凭证管理成为监管关注点，银行需在客户教育与登录安全上加固。",
               "suggestion": "排查APP与客服对AI代理授权的话术与风控规则，强化登录凭证保护。",
-              "evidenceItemIds": [
-                "news_d28ebfe2a987"
-              ]
+              "evidenceItemIds": []
             },
             {
               "title": "上海离岸金融体系建设：业务机遇与竞争挑战",
@@ -320,18 +307,13 @@ window.FINHOT_DATA = {
         {
           "topic": "AI带动网络安全需求",
           "evidence": "网络安全板块当日大涨，机构调研称攻击频率上升带动需求增加、产品延伸至Agent安全检测，另有AI引爆网络安全需求的报道。",
-          "evidenceItemIds": [
-            "news_81a73eed5e1a"
-          ],
+          "evidenceItemIds": [],
           "direction": "上升"
         },
         {
           "topic": "算力与半导体板块修复",
           "evidence": "创业板指涨超1%，光模块龙头“易中天”反弹，科创50涨近2%，半导体拉升，而电池产业链下挫。",
-          "evidenceItemIds": [
-            "news_b551f6c8d6f0",
-            "news_0910b680f115"
-          ],
+          "evidenceItemIds": [],
           "direction": "上升"
         },
         {
@@ -343,9 +325,7 @@ window.FINHOT_DATA = {
         {
           "topic": "跨境资金减持中国科技资产",
           "evidence": "沙特王国控股旗下公司套现逾20亿美元，减持阿里、腾讯、京东、Meta、Uber等；超级牛散亦减持寒武纪、撤出光通信。",
-          "evidenceItemIds": [
-            "news_0910b680f115"
-          ],
+          "evidenceItemIds": [],
           "direction": "下降"
         },
         {
@@ -366,9 +346,7 @@ window.FINHOT_DATA = {
           "topic": "个人养老金税优窗口临近，需综合评估节税与流动性",
           "point": "12月31日截止，年缴1.2万元在20%税率档可节税约2040元，但领取时需缴3%税款，税率较低者未必划算。",
           "action": "协助客户测算自身税率档位，结合退休规划决定是否赶在年底前缴存，避免盲目跟风。",
-          "evidenceItemIds": [
-            "news_2a8bc3777dc3"
-          ]
+          "evidenceItemIds": []
         },
         {
           "topic": "上市公司财务造假被查处，保险资金配置需穿透底层资产",
@@ -382,9 +360,7 @@ window.FINHOT_DATA = {
           "topic": "英国警示勿向AI泄露银行信息，客户资金安全需多维度保护",
           "point": "英金融监管机构提醒消费者勿向AI智能体提供银行账户密码，人工智能应用伴生新型诈骗与数据泄露风险。",
           "action": "建议客户启用银行账户多重验证，谨慎授权AI操作，并考虑配置包含网络安全责任的保险产品作为补充。",
-          "evidenceItemIds": [
-            "news_d28ebfe2a987"
-          ]
+          "evidenceItemIds": []
         }
       ]
     },
@@ -424,10 +400,7 @@ window.FINHOT_DATA = {
         {
           "topic": "A股科技板块内部分化，网络安全与半导体获资金关注",
           "content": "沪指小幅收涨，网络安全板块大涨，光模块与半导体反弹，但电池产业链下挫，资金在科技内部轮动，ETF流入超万亿提供支撑。",
-          "evidenceItemIds": [
-            "news_81a73eed5e1a",
-            "news_0910b680f115"
-          ]
+          "evidenceItemIds": []
         },
         {
           "topic": "中东资本大幅减持中国科技股，跨境资金流向需警惕",
@@ -439,6 +412,36 @@ window.FINHOT_DATA = {
     "sourceGeneratedBy": "llm"
   },
   "items": [
+    {
+      "id": "news_8eb3b6b05c0e",
+      "title": "美股网安巨头再冲历史新高 欧股剑指八连涨 | 今夜看点",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2576173"
+    },
+    {
+      "id": "news_eed9107242ff",
+      "title": "美国监管部门升级特斯拉电子门把手调查，涉约370万辆车",
+      "sourceName": "36氪",
+      "sourceUrl": "https://www.36kr.com/newsflashes/4133306481616392"
+    },
+    {
+      "id": "news_652b7c785960",
+      "title": "港股风向标｜多重因素制约增量资金入场 机构称行情信号仍需等待",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2576127"
+    },
+    {
+      "id": "news_2765df5e59d0",
+      "title": "英国招聘机构警告AI正吞噬就业岗位，应届毕业生受冲击尤为严重",
+      "sourceName": "36氪",
+      "sourceUrl": "https://www.36kr.com/newsflashes/4133256671356416"
+    },
+    {
+      "id": "news_fcac7148b9b2",
+      "title": "央行长短工具齐发 ，护资金面平稳跨年",
+      "sourceName": "第一财经",
+      "sourceUrl": "https://www.yicai.com/news/103512331.html"
+    },
     {
       "id": "news_1f75ce2c544a",
       "title": "财联社12月29日电，据深交所官网，延长中科（大连）能源科技股份有限公司审核状态变更为已问询。",
@@ -452,82 +455,34 @@ window.FINHOT_DATA = {
       "sourceUrl": "https://www.cls.cn/detail/2576096"
     },
     {
-      "id": "news_77dfbefa1d73",
-      "title": "港股收盘 | 三大指数集体收红 新股瑶芯微单日涨超90%",
+      "id": "news_0056823bbd56",
+      "title": "财联社12月29日电，英国招聘机构警告AI正吞噬就业岗位，应届毕业生受冲击尤为严重。",
       "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2575721"
+      "sourceUrl": "https://www.cls.cn/detail/2576071"
     },
     {
-      "id": "news_b551f6c8d6f0",
-      "title": "A股双创指数均涨超1%，网络安全再爆发，光模块“易中天”反弹，电池产业链下挫，恒科指涨超1%，半导体拉升",
-      "sourceName": "华尔街见闻",
-      "sourceUrl": "https://wallstreetcn.com/articles/3789092"
-    },
-    {
-      "id": "news_81a73eed5e1a",
-      "title": "收盘｜沪指涨0.25% 网络安全板块大涨",
+      "id": "news_bc08e05d86ac",
+      "title": "2027年民主党正式接管国会两院，美国AI监管要动真格了？",
       "sourceName": "第一财经",
-      "sourceUrl": "https://www.yicai.com/news/103511713.html"
+      "sourceUrl": "https://www.yicai.com/news/103512052.html"
     },
     {
-      "id": "news_a61e562e776d",
-      "title": "国家统计局：2025年全国文化及相关产业增加值占GDP比重为4.75%",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2575609"
+      "id": "news_14c5c596c36a",
+      "title": "美股异动 | Anthropic(ANT.US)涨近3% 大摩看好Claude商业化落地",
+      "sourceName": "英为财情",
+      "sourceUrl": "https://cn.investing.com/news/stock-market-news/article-3731334"
     },
     {
-      "id": "news_b6d03f07e7a9",
-      "title": "国家统计局：2025年全国农业及相关产业增加值占GDP比重为14.98%",
-      "sourceName": "36氪",
-      "sourceUrl": "https://www.36kr.com/newsflashes/4132965637056257"
+      "id": "news_273bacf141ef",
+      "title": "美股异动 | SpaceX(SPCX.US)快速拉升涨2% 获高盛看好潜在上涨空间约60%",
+      "sourceName": "英为财情",
+      "sourceUrl": "https://cn.investing.com/news/stock-market-news/article-3731335"
     },
     {
-      "id": "news_2c10cb2cc55c",
-      "title": "国家统计局：2025年全国旅游及相关产业增加值占GDP比重为4.48%",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2575605"
-    },
-    {
-      "id": "news_0910b680f115",
-      "title": "超级牛散章建平的2026：减持寒武纪、撤出光通信，加码锗与PCB",
-      "sourceName": "华尔街见闻",
-      "sourceUrl": "https://wallstreetcn.com/articles/3789108"
-    },
-    {
-      "id": "news_75cf8354ce47",
-      "title": "A股三大指数集体收涨，餐饮旅游板块领涨",
-      "sourceName": "36氪",
-      "sourceUrl": "https://www.36kr.com/newsflashes/4132957168182786"
-    },
-    {
-      "id": "news_0c886fa28f6e",
-      "title": "高盛预计：明年AI投资支出达1.4万亿美元",
-      "sourceName": "36氪",
-      "sourceUrl": "https://www.36kr.com/newsflashes/4132940792948228"
-    },
-    {
-      "id": "news_2ad88d191a3d",
-      "title": "全球央行仍在买黄金，但开始挑价格了！",
-      "sourceName": "华尔街见闻",
-      "sourceUrl": "https://wallstreetcn.com/articles/3789105"
-    },
-    {
-      "id": "news_2a8bc3777dc3",
-      "title": "个人养老金12月31日截止,缴满1.2万元到底能省多少税?",
-      "sourceName": "知乎",
-      "sourceUrl": "https://zhuanlan.zhihu.com/p/2121195642127242202"
-    },
-    {
-      "id": "news_d28ebfe2a987",
-      "title": "英国监管机构警告勿向AI智能体透露银行账户信息",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2575507"
-    },
-    {
-      "id": "news_921e8cc26a2c",
-      "title": "港股元力控股午后涨超300% 控股权易主LTL并提全面要约",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2575503"
+      "id": "news_977c4a049b52",
+      "title": "智通港股投资日志|12月30日",
+      "sourceName": "英为财情",
+      "sourceUrl": "https://cn.investing.com/news/stock-market-news/article-3731333"
     },
     {
       "id": "news_8d80e8d3e1d0",

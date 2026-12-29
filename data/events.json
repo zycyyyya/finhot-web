@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-29T12:32:53.504Z",
+  "generatedAt": "2026-12-29T16:37:50.790Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
@@ -9,7 +9,7 @@
       "clusterVersion": 2,
       "title": "A股双创指数均涨超1%，网络安全再爆发，光模块“易中天”反弹，电池产业链下挫，恒科指涨超1%，半导体拉升",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-29T12:32:53.504Z",
+      "lastSeenAt": "2026-12-29T16:37:50.790Z",
       "latestItemPublishedAt": "2026-12-29T08:31:27.000Z",
       "primaryItemId": "news_b551f6c8d6f0",
       "evidenceItemIds": [
@@ -71,13 +71,12 @@
     {
       "eventId": "event_5dfc6f5d2bdd",
       "clusterVersion": 2,
-      "title": "全球央行仍在买黄金，但开始挑价格了！",
+      "title": "央行长短工具齐发 ，护资金面平稳跨年",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-29T12:32:53.504Z",
-      "latestItemPublishedAt": "2026-12-29T06:30:04.000Z",
-      "primaryItemId": "news_2ad88d191a3d",
+      "lastSeenAt": "2026-12-29T16:37:50.790Z",
+      "latestItemPublishedAt": "2026-12-29T12:23:40.000Z",
+      "primaryItemId": "news_fcac7148b9b2",
       "evidenceItemIds": [
-        "news_ca15606d721e",
         "news_442d151c4aca",
         "news_1499de679db3",
         "news_ce85cf1d72a9",
@@ -126,7 +125,8 @@
         "news_a1c126839dec",
         "news_da040c585049",
         "news_29b6b24bc456",
-        "news_2ad88d191a3d"
+        "news_2ad88d191a3d",
+        "news_fcac7148b9b2"
       ],
       "status": "developing",
       "summary": "所给报道均未涉及预付卡新规，无法提炼核心变化。",
@@ -137,7 +137,7 @@
       "clusterVersion": 2,
       "title": "中国人民银行行长潘功胜与中国证监会主席吴清举行会谈",
       "firstSeenAt": "2026-12-25T11:31:33.325Z",
-      "lastSeenAt": "2026-12-29T12:32:53.504Z",
+      "lastSeenAt": "2026-12-29T16:37:50.790Z",
       "latestItemPublishedAt": "2026-12-25T03:10:26.000Z",
       "primaryItemId": "news_a2af3fb05e89",
       "evidenceItemIds": [
@@ -155,34 +155,14 @@
       "latestProgress": "证监会与人民银行、国资委、金融监管总局等就资本市场改革发展稳定工作交流。"
     },
     {
-      "eventId": "event_4e061a319a43",
-      "clusterVersion": 2,
-      "title": "七旬老人贷款买880万保险无力续保,家属称业务员曾借给老人114万当本金,这合规吗?巨额亏损能要回吗?",
-      "firstSeenAt": "2026-12-25T15:50:02.251Z",
-      "lastSeenAt": "2026-12-29T12:32:53.504Z",
-      "latestItemPublishedAt": "2026-12-27T07:03:40.000Z",
-      "primaryItemId": "news_fb1dbd6519d2",
-      "evidenceItemIds": [
-        "news_076d8682671a",
-        "news_939a0ed08a43",
-        "news_867c55b55ce5",
-        "news_fb1dbd6519d2"
-      ],
-      "status": "developing",
-      "summary": "七旬老人买880万保险无力续保，家属称业务员借114万当本金，质疑合规与亏损追回。",
-      "latestProgress": "报道称家属质疑业务员借款充当本金是否合规，巨额亏损能否追回尚无定论。"
-    },
-    {
       "eventId": "event_e18d06af4d92",
       "clusterVersion": 2,
-      "title": "瑶芯微港股首日高开，公开发售超购逾3370倍",
+      "title": "智通港股投资日志|12月30日",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-29T12:32:53.504Z",
-      "latestItemPublishedAt": "2026-12-29T08:48:21.000Z",
-      "primaryItemId": "news_63b0a4cb83d7",
+      "lastSeenAt": "2026-12-29T16:37:50.790Z",
+      "latestItemPublishedAt": "2026-12-29T12:56:16.000Z",
+      "primaryItemId": "news_977c4a049b52",
       "evidenceItemIds": [
-        "news_cac0b76adf6f",
-        "news_2aedadd5fc5a",
         "news_eb4bef43cc2f",
         "news_610f2d30255d",
         "news_90c3426ba37a",
@@ -230,7 +210,9 @@
         "news_19b62d4a0d25",
         "news_921e8cc26a2c",
         "news_63b0a4cb83d7",
-        "news_77dfbefa1d73"
+        "news_77dfbefa1d73",
+        "news_977c4a049b52",
+        "news_652b7c785960"
       ],
       "status": "developing",
       "summary": "瑶芯微港股暗盘暴涨近一倍，公开发售超购逾3370倍，首日高开。",
@@ -239,16 +221,12 @@
     {
       "eventId": "event_b08feee93501",
       "clusterVersion": 2,
-      "title": "地缘风险冲击美股收跌，稀土股爆发，芯片股低开高走英特尔涨超2%，金银油齐跳水",
+      "title": "警惕AI泡沫破裂，如何看待美股估值风险？｜2027年全球经济热点展望",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-29T12:32:53.504Z",
-      "latestItemPublishedAt": "2026-12-29T00:35:31.000Z",
-      "primaryItemId": "news_3fbcc7b48bcd",
+      "lastSeenAt": "2026-12-29T16:37:50.790Z",
+      "latestItemPublishedAt": "2026-12-29T13:28:58.000Z",
+      "primaryItemId": "news_9ce64e31b969",
       "evidenceItemIds": [
-        "news_728ede072ae2",
-        "news_ead14c3cbd3f",
-        "news_6377e1d2d993",
-        "news_108ce1d35bc6",
         "news_8d34dc3501a5",
         "news_6f30c3833705",
         "news_45d5aa281f22",
@@ -294,11 +272,114 @@
         "news_76d23daa6849",
         "news_6c42593f72f9",
         "news_5151f652a9d8",
-        "news_3fbcc7b48bcd"
+        "news_3fbcc7b48bcd",
+        "news_9ce64e31b969",
+        "news_8eb3b6b05c0e",
+        "news_14c5c596c36a",
+        "news_273bacf141ef"
       ],
       "status": "developing",
       "summary": "高盛预计2027年美股赚钱更难，将大幅震荡并至少经历一次重挫。",
       "latestProgress": "高盛最新报告称2027年美股波动加剧，至少经历一次重挫。"
+    },
+    {
+      "eventId": "event_4eeae8f5d771",
+      "clusterVersion": 2,
+      "title": "财联社12月29日电，据深交所官网，延长中科（大连）能源科技股份有限公司审核状态变更为已问询。",
+      "firstSeenAt": "2026-12-29T12:32:53.504Z",
+      "lastSeenAt": "2026-12-29T16:37:50.790Z",
+      "latestItemPublishedAt": "2026-12-29T12:23:11.000Z",
+      "primaryItemId": "news_1f75ce2c544a",
+      "evidenceItemIds": [
+        "news_1f75ce2c544a",
+        "news_16f5f8b21647"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_8257221967fe",
+      "clusterVersion": 2,
+      "title": "AI投资还能再“烧”一年？高盛预计：明年支出达1.4万亿美元",
+      "firstSeenAt": "2026-12-29T12:32:53.504Z",
+      "lastSeenAt": "2026-12-29T16:37:50.790Z",
+      "latestItemPublishedAt": "2026-12-29T06:53:40.000Z",
+      "primaryItemId": "news_4a9a48251035",
+      "evidenceItemIds": [
+        "news_4a9a48251035",
+        "news_0c886fa28f6e"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_b4da3ce2fd34",
+      "clusterVersion": 2,
+      "title": "国家统计局：2025年全国文化及相关产业增加值占GDP比重为4.75%",
+      "firstSeenAt": "2026-12-29T12:32:53.504Z",
+      "lastSeenAt": "2026-12-29T16:37:50.790Z",
+      "latestItemPublishedAt": "2026-12-29T07:10:36.000Z",
+      "primaryItemId": "news_a61e562e776d",
+      "evidenceItemIds": [
+        "news_a61e562e776d",
+        "news_b6d03f07e7a9",
+        "news_2c10cb2cc55c"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_6b31c1b46961",
+      "clusterVersion": 2,
+      "title": "2027年民主党正式接管国会两院，美国AI监管要动真格了？",
+      "firstSeenAt": "2026-12-29T16:37:50.790Z",
+      "lastSeenAt": "2026-12-29T16:37:50.790Z",
+      "latestItemPublishedAt": "2026-12-29T12:56:46.000Z",
+      "primaryItemId": "news_bc08e05d86ac",
+      "evidenceItemIds": [
+        "news_bc08e05d86ac",
+        "news_eed9107242ff"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_942a2e15573c",
+      "clusterVersion": 2,
+      "title": "财联社12月29日电，英国招聘机构警告AI正吞噬就业岗位，应届毕业生受冲击尤为严重。",
+      "firstSeenAt": "2026-12-29T16:37:50.790Z",
+      "lastSeenAt": "2026-12-29T16:37:50.790Z",
+      "latestItemPublishedAt": "2026-12-29T12:49:56.000Z",
+      "primaryItemId": "news_0056823bbd56",
+      "evidenceItemIds": [
+        "news_0056823bbd56",
+        "news_2765df5e59d0"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_4e061a319a43",
+      "clusterVersion": 2,
+      "title": "七旬老人贷款买880万保险无力续保,家属称业务员曾借给老人114万当本金,这合规吗?巨额亏损能要回吗?",
+      "firstSeenAt": "2026-12-25T15:50:02.251Z",
+      "lastSeenAt": "2026-12-29T12:32:53.504Z",
+      "latestItemPublishedAt": "2026-12-27T07:03:40.000Z",
+      "primaryItemId": "news_fb1dbd6519d2",
+      "evidenceItemIds": [
+        "news_076d8682671a",
+        "news_939a0ed08a43",
+        "news_867c55b55ce5",
+        "news_fb1dbd6519d2"
+      ],
+      "status": "developing",
+      "summary": "七旬老人买880万保险无力续保，家属称业务员借114万当本金，质疑合规与亏损追回。",
+      "latestProgress": "报道称家属质疑业务员借款充当本金是否合规，巨额亏损能否追回尚无定论。"
     },
     {
       "eventId": "event_fd0b35330183",
@@ -347,55 +428,6 @@
       "status": "developing",
       "summary": "恒生科技指数涨幅扩大至2%，科技板块走强。",
       "latestProgress": "截至2026年12月29日，恒生科技指数涨幅扩大至2%。"
-    },
-    {
-      "eventId": "event_4eeae8f5d771",
-      "clusterVersion": 2,
-      "title": "财联社12月29日电，据深交所官网，延长中科（大连）能源科技股份有限公司审核状态变更为已问询。",
-      "firstSeenAt": "2026-12-29T12:32:53.504Z",
-      "lastSeenAt": "2026-12-29T12:32:53.504Z",
-      "latestItemPublishedAt": "2026-12-29T12:23:11.000Z",
-      "primaryItemId": "news_1f75ce2c544a",
-      "evidenceItemIds": [
-        "news_1f75ce2c544a",
-        "news_16f5f8b21647"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_8257221967fe",
-      "clusterVersion": 2,
-      "title": "AI投资还能再“烧”一年？高盛预计：明年支出达1.4万亿美元",
-      "firstSeenAt": "2026-12-29T12:32:53.504Z",
-      "lastSeenAt": "2026-12-29T12:32:53.504Z",
-      "latestItemPublishedAt": "2026-12-29T06:53:40.000Z",
-      "primaryItemId": "news_4a9a48251035",
-      "evidenceItemIds": [
-        "news_4a9a48251035",
-        "news_0c886fa28f6e"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_b4da3ce2fd34",
-      "clusterVersion": 2,
-      "title": "国家统计局：2025年全国文化及相关产业增加值占GDP比重为4.75%",
-      "firstSeenAt": "2026-12-29T12:32:53.504Z",
-      "lastSeenAt": "2026-12-29T12:32:53.504Z",
-      "latestItemPublishedAt": "2026-12-29T07:10:36.000Z",
-      "primaryItemId": "news_a61e562e776d",
-      "evidenceItemIds": [
-        "news_a61e562e776d",
-        "news_b6d03f07e7a9",
-        "news_2c10cb2cc55c"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
     },
     {
       "eventId": "event_686138d3f8c6",

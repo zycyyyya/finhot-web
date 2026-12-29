@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-29T07:00:46.344Z",
+  "updatedAt": "2026-12-29T07:45:26.974Z",
   "note": "auto 指标由 scripts/macro.js 每日自动刷新；manual 指标为人工核实值，核实日期见 asOf。",
   "indicators": [
     {
@@ -151,8 +151,8 @@
     {
       "key": "gold",
       "name": "现货黄金",
-      "value": "$3,615",
-      "numericValue": 3614.709961,
+      "value": "$3,616",
+      "numericValue": 3616.300049,
       "note": "较12月28日 $3,594 上升",
       "direction": "up",
       "asOf": "2026-12-29",

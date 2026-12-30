@@ -1,17 +1,15 @@
 // finhot auto-generated slim payload - do not edit by hand
-// Generated: 2026-12-30T11:53:02.256Z
+// Generated: 2026-12-30T16:18:21.105Z
 window.FINHOT_DATA = {
-  "date": "2026-12-30",
-  "generatedAt": "2026-12-30T11:53:02.256Z",
-  "lead": "今日新增 156 条，共 150 条精选资讯",
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-30T16:18:21.105Z",
+  "lead": "今日新增 132 条，共 150 条精选资讯",
   "aiAnalysis": {
     "schemaVersion": "2.0",
     "generatedBy": "cached",
     "dailyTakeaway": {
       "text": "2026年12月30日，四项贷款贴息政策延续一年并新增100亿元中央财政补贴，同日发布的2027年以旧换新政策将清洁机器人纳入补贴、白电退出，财政刺激转向结构性支持；国家中小企业发展基金二期超400亿元成立，与贴息政策共同引导资金流向先进制造和消费新增长点，而审计整改近千亿不规范收入则强化了政策落地的合规约束。",
-      "evidenceItemIds": [
-        "news_06e27eaecc1c"
-      ]
+      "evidenceItemIds": []
     },
     "eventClusters": [
       {
@@ -27,37 +25,47 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 6,
         "firstSeenAt": "2026-12-25T11:31:33.325Z",
-        "lastSeenAt": "2026-12-30T11:53:02.256Z",
+        "lastSeenAt": "2026-12-30T16:18:21.105Z",
         "status": "developing",
         "summary": "潘功胜与吴清会谈，就资本市场改革发展稳定等议题沟通。",
         "latestProgress": "证监会与人民银行、国资委、金融监管总局交流资本市场改革发展稳定工作。"
       },
       {
         "eventId": "event_e18d06af4d92",
-        "title": "港股异动 | 鲟龙科技(06715)跌近9% 较发行价已回撤约超45% 8家基石投资者814.61万股解禁",
-        "mainItemId": "news_2438e50676e7",
-        "relatedItemIds": [],
-        "evidenceItemIds": [
-          "news_2438e50676e7"
+        "title": "谁在买港股？",
+        "mainItemId": "news_3927c1cdc872",
+        "relatedItemIds": [
+          "news_2438e50676e7",
+          "news_a81523c482ca"
         ],
-        "historicalEvidenceCount": 49,
+        "evidenceItemIds": [
+          "news_2438e50676e7",
+          "news_3927c1cdc872",
+          "news_a81523c482ca"
+        ],
+        "historicalEvidenceCount": 47,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-30T11:53:02.256Z",
+        "lastSeenAt": "2026-12-30T16:18:21.105Z",
         "status": "developing",
         "summary": "公路法修正草案提请审议，安徽皖通高速午后涨超4%，被视为公路红利核心资产。",
         "latestProgress": "12月29日午后涨超4%，低利率环境下港股红利资产配置价值凸显。"
       },
       {
         "eventId": "event_b08feee93501",
-        "title": "美股年末还有钱进场吗？高盛：养老金买盘缩水八成，CTA量化资金或接棒",
-        "mainItemId": "news_e6ce4bf64f93",
-        "relatedItemIds": [],
-        "evidenceItemIds": [
-          "news_e6ce4bf64f93"
+        "title": "AI焦虑笼罩传媒行业！美股传媒娱乐指数今年跌4.6%，创2022年以来最差表现",
+        "mainItemId": "news_019823e0acdc",
+        "relatedItemIds": [
+          "news_e6ce4bf64f93",
+          "news_8a7196967621"
         ],
-        "historicalEvidenceCount": 49,
+        "evidenceItemIds": [
+          "news_e6ce4bf64f93",
+          "news_019823e0acdc",
+          "news_8a7196967621"
+        ],
+        "historicalEvidenceCount": 47,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-30T11:53:02.256Z",
+        "lastSeenAt": "2026-12-30T16:18:21.105Z",
         "status": "developing",
         "summary": "高盛称年末养老金买盘缩水八成，CTA量化资金或接棒，美股资金面承压。",
         "latestProgress": "付鹏推演美股定价，认为2027年美股很可能下跌，或先破后立。"
@@ -65,47 +73,34 @@ window.FINHOT_DATA = {
       {
         "eventId": "event_296acd2143ce",
         "title": "A股三大股指早盘冲高回落，双创指数齐跌，中字头央企走强，网络安全再涨，恒指、恒科指均涨1%，半导体股调整",
-        "mainItemId": "news_1823878e8bb6",
-        "relatedItemIds": [
-          "news_8365e6aaa051"
-        ],
+        "mainItemId": "news_8365e6aaa051",
+        "relatedItemIds": [],
         "evidenceItemIds": [
-          "news_1823878e8bb6",
           "news_8365e6aaa051"
         ],
-        "historicalEvidenceCount": 48,
+        "historicalEvidenceCount": 49,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-30T11:53:02.256Z",
+        "lastSeenAt": "2026-12-30T16:18:21.105Z",
         "status": "developing",
         "summary": "A股三大股指早盘冲高回落，双创齐跌，中字头央企走强，恒指恒科指涨1%",
         "latestProgress": "半导体股调整，网络安全再涨，恒指、恒科指均涨1%"
       },
       {
-        "eventId": "event_588c973446e8",
-        "title": "ETF收盘：锂电池ETF工银领涨3.49% 机器人ETF鹏华领跌4.05%",
-        "mainItemId": "news_4281b76c041f",
-        "relatedItemIds": [],
-        "evidenceItemIds": [
-          "news_4281b76c041f"
-        ],
-        "historicalEvidenceCount": 1,
-        "firstSeenAt": "2026-12-30T07:16:41.748Z",
-        "lastSeenAt": "2026-12-30T11:53:02.256Z",
-        "status": "developing",
-        "summary": "锂电池ETF工银涨3.49%领涨，机器人ETF鹏华跌4.05%领跌。",
-        "latestProgress": "当日收盘，锂电池ETF工银涨3.49%领涨，机器人ETF鹏华跌4.05%领跌。"
-      },
-      {
         "eventId": "event_3c82204e7f6e",
         "title": "美联储加息预期叠加年末“挤兑”，现货黄金退守3500美元关口",
         "mainItemId": "news_4725dd2bca03",
-        "relatedItemIds": [],
+        "relatedItemIds": [
+          "news_38acbc039873",
+          "news_a6207c0d05f3"
+        ],
         "evidenceItemIds": [
-          "news_4725dd2bca03"
+          "news_4725dd2bca03",
+          "news_38acbc039873",
+          "news_a6207c0d05f3"
         ],
         "historicalEvidenceCount": 2,
         "firstSeenAt": "2026-12-29T07:00:46.344Z",
-        "lastSeenAt": "2026-12-30T11:53:02.256Z",
+        "lastSeenAt": "2026-12-30T16:18:21.105Z",
         "status": "developing",
         "summary": "美国四季度增长预估跌破1%，但未必能阻止美联储1月加息。",
         "latestProgress": "截至12月29日，报道认为增长放缓未必能挡住美联储1月加息。"
@@ -129,61 +124,73 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 10,
         "firstSeenAt": "2026-12-27T15:28:11.675Z",
-        "lastSeenAt": "2026-12-30T11:53:02.256Z",
+        "lastSeenAt": "2026-12-30T16:18:21.105Z",
         "status": "developing",
         "summary": "多只纳指ETF将于12月28日开市至10:30停牌，国泰等三只产品在列。",
         "latestProgress": "纳指ETF国泰(513100)确认12月28日开市起至10:30停牌。"
       },
       {
-        "eventId": "event_baff0787e08c",
-        "title": "能源内参｜2027年汽车“国补”不再覆盖燃油车 新购新能源产品可享补贴；力勤资源拟56亿元收购坦桑尼亚卡班加镍矿",
-        "mainItemId": "news_cab108933b96",
+        "eventId": "event_9d6aa09ac292",
+        "title": "潮宏基(002345.SZ)终止发行H股股票并在香港联交所上市",
+        "mainItemId": "news_827b2fa12263",
         "relatedItemIds": [],
         "evidenceItemIds": [
-          "news_cab108933b96"
+          "news_827b2fa12263"
         ],
         "historicalEvidenceCount": 1,
         "firstSeenAt": "2026-12-30T11:53:02.256Z",
-        "lastSeenAt": "2026-12-30T11:53:02.256Z",
+        "lastSeenAt": "2026-12-30T16:18:21.105Z",
         "status": "developing",
         "summary": "",
         "latestProgress": ""
       },
       {
-        "eventId": "event_9d6aa09ac292",
-        "title": "潮宏基(002345.SZ)终止发行H股股票并在香港联交所上市",
-        "mainItemId": "news_8ef4d9526e54",
-        "relatedItemIds": [
-          "news_827b2fa12263"
-        ],
+        "eventId": "event_cf55445cd947",
+        "title": "从上半年狂热到下半年算账，大摩年终报告撕开2026美股真相：2027开年先过美联储和现金流两道关",
+        "mainItemId": "news_a4ff18c63133",
+        "relatedItemIds": [],
         "evidenceItemIds": [
-          "news_8ef4d9526e54",
-          "news_827b2fa12263"
+          "news_a4ff18c63133"
         ],
-        "historicalEvidenceCount": 0,
-        "firstSeenAt": "2026-12-30T11:53:02.256Z",
-        "lastSeenAt": "2026-12-30T11:53:02.256Z",
+        "historicalEvidenceCount": 1,
+        "firstSeenAt": "2026-12-30T16:18:21.105Z",
+        "lastSeenAt": "2026-12-30T16:18:21.105Z",
         "status": "developing",
         "summary": "",
         "latestProgress": ""
       },
       {
-        "eventId": "event_ab30025c9977",
-        "title": "国家中小企业发展基金二期成立 先期规模超400亿元",
-        "mainItemId": "news_06e27eaecc1c",
+        "eventId": "event_bb740c64e5d5",
+        "title": "海南矿业：拟5000万元—1亿元回购公司股份",
+        "mainItemId": "news_f084731b3072",
         "relatedItemIds": [
-          "news_4c7896de573d"
+          "news_49dccfd96a20"
         ],
         "evidenceItemIds": [
-          "news_06e27eaecc1c",
-          "news_4c7896de573d"
+          "news_f084731b3072",
+          "news_49dccfd96a20"
         ],
         "historicalEvidenceCount": 0,
-        "firstSeenAt": "2026-12-30T07:16:41.748Z",
-        "lastSeenAt": "2026-12-30T07:16:41.748Z",
+        "firstSeenAt": "2026-12-30T16:18:21.105Z",
+        "lastSeenAt": "2026-12-30T16:18:21.105Z",
         "status": "developing",
-        "summary": "国家中小企业发展基金二期成立，先期规模超400亿元。",
-        "latestProgress": "最新报道确认二期基金成立，先期规模超400亿元。"
+        "summary": "",
+        "latestProgress": ""
+      },
+      {
+        "eventId": "event_686138d3f8c6",
+        "title": "中国证监会就《加强资信评级机构从事证券评级业务备案管理的规定（征求意见稿）》公开征求意见",
+        "mainItemId": "news_ec2609d9fcb4",
+        "relatedItemIds": [],
+        "evidenceItemIds": [
+          "news_ec2609d9fcb4"
+        ],
+        "historicalEvidenceCount": 4,
+        "firstSeenAt": "2026-12-25T15:50:02.251Z",
+        "lastSeenAt": "2026-12-29T07:45:26.974Z",
+        "status": "developing",
+        "summary": "证监会就加强资信评级机构证券评级业务备案管理规定公开征求意见。",
+        "latestProgress": "证监会发布征求意见稿，规范资信评级机构证券评级业务备案管理。"
       }
     ],
     "dailySummary": {
@@ -198,10 +205,7 @@ window.FINHOT_DATA = {
         },
         {
           "text": "国家中小企业发展基金二期成立，先期规模超400亿元，强化对中小微企业股权融资支持",
-          "evidenceItemIds": [
-            "news_06e27eaecc1c",
-            "news_4c7896de573d"
-          ]
+          "evidenceItemIds": []
         }
       ]
     },
@@ -221,9 +225,7 @@ window.FINHOT_DATA = {
         {
           "title": "财政规范与中小企业支持并行",
           "causalLink": "在强化财政收入合规约束的同时，通过国家级基金引导社会资本投向中小企业，体现财政纪律与支持实体并重的政策取向",
-          "evidenceItemIds": [
-            "news_06e27eaecc1c"
-          ],
+          "evidenceItemIds": [],
           "nodes": [
             "近千亿不规范组织财政收入行为已基本完成整改",
             "国家中小企业发展基金二期成立，先期规模超400亿元"
@@ -269,9 +271,7 @@ window.FINHOT_DATA = {
               "title": "国家中小企业发展基金二期成立 先期规模超400亿元",
               "impact": "为早期和成长期中小企业提供大规模股权融资支持，引导社会资本流向先进制造与现代服务领域",
               "suggestion": "关注基金二期重点布局的半导体、人工智能、绿色经济等赛道中的子基金合作机会",
-              "evidenceItemIds": [
-                "news_06e27eaecc1c"
-              ]
+              "evidenceItemIds": []
             },
             {
               "title": "清洁机器人首次被纳入国补 机构：行业显著受益 明年格局有望优化",
@@ -379,9 +379,7 @@ window.FINHOT_DATA = {
           "topic": "国家中小企业发展基金二期成立",
           "point": "基金二期先期规模超400亿元，旨在引导社会资本服务中小企业，可为企业主客户提供股权融资视角。",
           "action": "整理基金投向领域信息，面向民营企业主举办专题闭门会，连接股权投资与信贷服务。",
-          "evidenceItemIds": [
-            "news_06e27eaecc1c"
-          ]
+          "evidenceItemIds": []
         }
       ]
     },
@@ -409,10 +407,58 @@ window.FINHOT_DATA = {
   },
   "items": [
     {
+      "id": "news_8a7196967621",
+      "title": "付鹏：从失衡到重置，美股期权微观结构的年底出清与节后推演【付鹏说12】",
+      "sourceName": "华尔街见闻",
+      "sourceUrl": "https://wallstreetcn.com/premium/articles/3789213?layout=wscn-layout"
+    },
+    {
+      "id": "news_a81523c482ca",
+      "title": "港股公告精选｜中国中铁近期中标逾700亿元项目 龙蟠科技与宁德时代订立采购框架协议",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2577665"
+    },
+    {
+      "id": "news_a4ff18c63133",
+      "title": "美股三大期指小幅走高 市场静待美联储会议纪要 | 今夜看点",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2577572"
+    },
+    {
+      "id": "news_38acbc039873",
+      "title": "美联储会议纪要今夜揭晓，10年期美债收益率逼近5.1%关口，1月加息概率接近90%",
+      "sourceName": "华尔街见闻",
+      "sourceUrl": "https://wallstreetcn.com/articles/3789241"
+    },
+    {
+      "id": "news_a6207c0d05f3",
+      "title": "美军突袭委内瑞拉、中东战火冲击全球能源市场、美联储重启加息……一文盘点2026年全球十大宏观事件",
+      "sourceName": "华尔街见闻",
+      "sourceUrl": "https://wallstreetcn.com/articles/3789214"
+    },
+    {
+      "id": "news_f084731b3072",
+      "title": "海南矿业：拟5000万元—1亿元回购公司股份",
+      "sourceName": "36氪",
+      "sourceUrl": "https://www.36kr.com/newsflashes/4134661606696711"
+    },
+    {
       "id": "news_8365e6aaa051",
       "title": "31省A股市值年度盘点：16省破万亿，北京居首、安徽连跃数级",
       "sourceName": "第一财经",
       "sourceUrl": "https://www.yicai.com/news/103514162.html"
+    },
+    {
+      "id": "news_019823e0acdc",
+      "title": "AI焦虑笼罩传媒行业！美股传媒娱乐指数今年跌4.6%，创2022年以来最差表现",
+      "sourceName": "华尔街见闻",
+      "sourceUrl": "https://wallstreetcn.com/articles/3789235"
+    },
+    {
+      "id": "news_3927c1cdc872",
+      "title": "谁在买港股？",
+      "sourceName": "华尔街见闻",
+      "sourceUrl": "https://wallstreetcn.com/articles/3789231"
     },
     {
       "id": "news_4725dd2bca03",
@@ -457,6 +503,12 @@ window.FINHOT_DATA = {
       "sourceUrl": "https://www.36kr.com/newsflashes/4134584823965191"
     },
     {
+      "id": "news_49dccfd96a20",
+      "title": "豫园股份：拟5000万元—1亿元回购公司股份",
+      "sourceName": "36氪",
+      "sourceUrl": "https://www.36kr.com/newsflashes/4134564460111624"
+    },
+    {
       "id": "news_2438e50676e7",
       "title": "港股收盘 | 三大指数集体收涨 港口航运与基建股表现居前",
       "sourceName": "财联社",
@@ -467,36 +519,6 @@ window.FINHOT_DATA = {
       "title": "2027年的美股 很可能是下跌",
       "sourceName": "华尔街见闻",
       "sourceUrl": "https://wallstreetcn.com/member/articles/3789193"
-    },
-    {
-      "id": "news_1823878e8bb6",
-      "title": "A股三大股指早盘冲高回落，双创指数齐跌，中字头央企走强，网络安全再涨，恒指、恒科指均涨1%，半导体股调整",
-      "sourceName": "华尔街见闻",
-      "sourceUrl": "https://wallstreetcn.com/articles/3789187"
-    },
-    {
-      "id": "news_cab108933b96",
-      "title": "能源内参｜2027年汽车“国补”不再覆盖燃油车 新购新能源产品可享补贴；力勤资源拟56亿元收购坦桑尼亚卡班加镍矿",
-      "sourceName": "财新网",
-      "sourceUrl": "https://www.caixin.com/2026-12-30/102520545.html"
-    },
-    {
-      "id": "news_4281b76c041f",
-      "title": "ETF收盘：锂电池ETF工银领涨3.49% 机器人ETF鹏华领跌4.05%",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2576981"
-    },
-    {
-      "id": "news_4c7896de573d",
-      "title": "国家中小企业发展基金二期成立",
-      "sourceName": "36氪",
-      "sourceUrl": "https://www.36kr.com/newsflashes/4134351786354438"
-    },
-    {
-      "id": "news_06e27eaecc1c",
-      "title": "国家中小企业发展基金二期成立 先期规模超400亿元",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2576952"
     },
     {
       "id": "news_2a3ba0248772",
@@ -511,16 +533,16 @@ window.FINHOT_DATA = {
       "sourceUrl": "http://www.huibaoxian.com.cn//htm/pc/20261230/6372.html"
     },
     {
-      "id": "news_8ef4d9526e54",
-      "title": "潮宏基(002345.SZ)终止发行H股股票并在香港联交所上市",
-      "sourceName": "英为财情",
-      "sourceUrl": "https://cn.investing.com/news/stock-market-news/article-3732319"
-    },
-    {
       "id": "news_49dbfe57120a",
       "title": "中国证监会就资本市场改革发展稳定相关工作与中国人民银行、国务院国资委、金融监管总局等交流",
       "sourceName": "证监会",
       "sourceUrl": "http://www.csrc.gov.cn/csrc/c100028/c7680206/content.shtml"
+    },
+    {
+      "id": "news_ec2609d9fcb4",
+      "title": "中国证监会就《加强资信评级机构从事证券评级业务备案管理的规定（征求意见稿）》公开征求意见",
+      "sourceName": "证监会",
+      "sourceUrl": "http://www.csrc.gov.cn/csrc/c100028/c7680149/content.shtml"
     },
     {
       "id": "news_a2af3fb05e89",

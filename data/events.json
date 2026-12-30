@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-30T11:53:02.256Z",
+  "generatedAt": "2026-12-30T16:18:21.105Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
@@ -9,7 +9,7 @@
       "clusterVersion": 2,
       "title": "中国人民银行行长潘功胜与中国证监会主席吴清举行会谈",
       "firstSeenAt": "2026-12-25T11:31:33.325Z",
-      "lastSeenAt": "2026-12-30T11:53:02.256Z",
+      "lastSeenAt": "2026-12-30T16:18:21.105Z",
       "latestItemPublishedAt": "2026-12-25T03:10:26.000Z",
       "primaryItemId": "news_a2af3fb05e89",
       "evidenceItemIds": [
@@ -29,14 +29,12 @@
     {
       "eventId": "event_e18d06af4d92",
       "clusterVersion": 2,
-      "title": "港股异动 | 鲟龙科技(06715)跌近9% 较发行价已回撤约超45% 8家基石投资者814.61万股解禁",
+      "title": "谁在买港股？",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-30T11:53:02.256Z",
-      "latestItemPublishedAt": "2026-12-30T09:18:45.000Z",
-      "primaryItemId": "news_a812be2fb6e0",
+      "lastSeenAt": "2026-12-30T16:18:21.105Z",
+      "latestItemPublishedAt": "2026-12-30T13:34:57.000Z",
+      "primaryItemId": "news_3927c1cdc872",
       "evidenceItemIds": [
-        "news_bab841ff34ab",
-        "news_b6b6e7e95104",
         "news_f4b66566bd64",
         "news_a9693c5205fb",
         "news_d1b356ee83ad",
@@ -84,7 +82,9 @@
         "news_cb0ab9c6ac74",
         "news_e1935643a37b",
         "news_a812be2fb6e0",
-        "news_2438e50676e7"
+        "news_2438e50676e7",
+        "news_3927c1cdc872",
+        "news_a81523c482ca"
       ],
       "status": "developing",
       "summary": "公路法修正草案提请审议，安徽皖通高速午后涨超4%，被视为公路红利核心资产。",
@@ -93,14 +93,12 @@
     {
       "eventId": "event_b08feee93501",
       "clusterVersion": 2,
-      "title": "美股年末还有钱进场吗？高盛：养老金买盘缩水八成，CTA量化资金或接棒",
+      "title": "AI焦虑笼罩传媒行业！美股传媒娱乐指数今年跌4.6%，创2022年以来最差表现",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-30T11:53:02.256Z",
-      "latestItemPublishedAt": "2026-12-30T09:13:31.000Z",
-      "primaryItemId": "news_a7ca336c9e07",
+      "lastSeenAt": "2026-12-30T16:18:21.105Z",
+      "latestItemPublishedAt": "2026-12-30T14:59:52.000Z",
+      "primaryItemId": "news_019823e0acdc",
       "evidenceItemIds": [
-        "news_77e9753234a1",
-        "news_e84d3eb13a97",
         "news_6d35ce0aeefb",
         "news_ba3d855d1b99",
         "news_8c71581ffb18",
@@ -148,7 +146,9 @@
         "news_a7ca336c9e07",
         "news_d0d15cead2f2",
         "news_331dd51753dc",
-        "news_e6ce4bf64f93"
+        "news_e6ce4bf64f93",
+        "news_019823e0acdc",
+        "news_8a7196967621"
       ],
       "status": "developing",
       "summary": "高盛称年末养老金买盘缩水八成，CTA量化资金或接棒，美股资金面承压。",
@@ -159,7 +159,7 @@
       "clusterVersion": 2,
       "title": "A股三大股指早盘冲高回落，双创指数齐跌，中字头央企走强，网络安全再涨，恒指、恒科指均涨1%，半导体股调整",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-30T11:53:02.256Z",
+      "lastSeenAt": "2026-12-30T16:18:21.105Z",
       "latestItemPublishedAt": "2026-12-30T11:51:49.000Z",
       "primaryItemId": "news_1823878e8bb6",
       "evidenceItemIds": [
@@ -219,6 +219,150 @@
       "latestProgress": "半导体股调整，网络安全再涨，恒指、恒科指均涨1%"
     },
     {
+      "eventId": "event_588c973446e8",
+      "clusterVersion": 2,
+      "title": "ETF收盘：锂电池ETF工银领涨3.49% 机器人ETF鹏华领跌4.05%",
+      "firstSeenAt": "2026-12-30T07:16:41.748Z",
+      "lastSeenAt": "2026-12-30T16:18:21.105Z",
+      "latestItemPublishedAt": "2026-12-30T07:02:51.000Z",
+      "primaryItemId": "news_4281b76c041f",
+      "evidenceItemIds": [
+        "news_4281b76c041f",
+        "news_9605b975725b"
+      ],
+      "status": "developing",
+      "summary": "锂电池ETF工银涨3.49%领涨，机器人ETF鹏华跌4.05%领跌。",
+      "latestProgress": "当日收盘，锂电池ETF工银涨3.49%领涨，机器人ETF鹏华跌4.05%领跌。"
+    },
+    {
+      "eventId": "event_fd78ce7b9fda",
+      "clusterVersion": 2,
+      "title": "增额终身寿险在哪里买比较好?推荐奶爸保",
+      "firstSeenAt": "2026-12-30T07:16:41.748Z",
+      "lastSeenAt": "2026-12-30T16:18:21.105Z",
+      "latestItemPublishedAt": "2026-12-30T06:25:23.000Z",
+      "primaryItemId": "news_e33911ec224a",
+      "evidenceItemIds": [
+        "news_e33911ec224a",
+        "news_2879c8da6d2a"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_3c82204e7f6e",
+      "clusterVersion": 2,
+      "title": "美联储加息预期叠加年末“挤兑”，现货黄金退守3500美元关口",
+      "firstSeenAt": "2026-12-29T07:00:46.344Z",
+      "lastSeenAt": "2026-12-30T16:18:21.105Z",
+      "latestItemPublishedAt": "2026-12-30T12:35:30.000Z",
+      "primaryItemId": "news_4725dd2bca03",
+      "evidenceItemIds": [
+        "news_20303a267d7c",
+        "news_5a0be2416906",
+        "news_4725dd2bca03",
+        "news_38acbc039873",
+        "news_a6207c0d05f3"
+      ],
+      "status": "developing",
+      "summary": "美国四季度增长预估跌破1%，但未必能阻止美联储1月加息。",
+      "latestProgress": "截至12月29日，报道认为增长放缓未必能挡住美联储1月加息。"
+    },
+    {
+      "eventId": "event_0a116d471a70",
+      "clusterVersion": 2,
+      "title": "财联社12月30日电，纳指ETF易方达(159696)将于2026年12月31日开市起停牌，自2026年12月31日10",
+      "firstSeenAt": "2026-12-27T15:28:11.675Z",
+      "lastSeenAt": "2026-12-30T16:18:21.105Z",
+      "latestItemPublishedAt": "2026-12-30T11:11:07.000Z",
+      "primaryItemId": "news_f5af92165615",
+      "evidenceItemIds": [
+        "news_bc5fe30f4682",
+        "news_7bbd8e44870f",
+        "news_b8ec4c80b5bf",
+        "news_1a6019fbc7a3",
+        "news_59b52e7fef51",
+        "news_ac3d933a0787",
+        "news_50a49a0bc752",
+        "news_dcaa4fa53268",
+        "news_f11bb1754815",
+        "news_64feba8518dd",
+        "news_00c0daf80a24",
+        "news_56edad0c89e7",
+        "news_a4f571673753",
+        "news_f5af92165615",
+        "news_d5d6c1de2f95"
+      ],
+      "status": "developing",
+      "summary": "多只纳指ETF将于12月28日开市至10:30停牌，国泰等三只产品在列。",
+      "latestProgress": "纳指ETF国泰(513100)确认12月28日开市起至10:30停牌。"
+    },
+    {
+      "eventId": "event_baff0787e08c",
+      "clusterVersion": 2,
+      "title": "能源内参｜2027年汽车“国补”不再覆盖燃油车 新购新能源产品可享补贴；力勤资源拟56亿元收购坦桑尼亚卡班加镍矿",
+      "firstSeenAt": "2026-12-30T11:53:02.256Z",
+      "lastSeenAt": "2026-12-30T16:18:21.105Z",
+      "latestItemPublishedAt": "2026-12-30T07:40:18.000Z",
+      "primaryItemId": "news_cab108933b96",
+      "evidenceItemIds": [
+        "news_cab108933b96",
+        "news_3f2fedb35d33"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_9d6aa09ac292",
+      "clusterVersion": 2,
+      "title": "潮宏基(002345.SZ)终止发行H股股票并在香港联交所上市",
+      "firstSeenAt": "2026-12-30T11:53:02.256Z",
+      "lastSeenAt": "2026-12-30T16:18:21.105Z",
+      "latestItemPublishedAt": "2026-12-30T10:37:10.000Z",
+      "primaryItemId": "news_8ef4d9526e54",
+      "evidenceItemIds": [
+        "news_8ef4d9526e54",
+        "news_827b2fa12263"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_cf55445cd947",
+      "clusterVersion": 2,
+      "title": "从上半年狂热到下半年算账，大摩年终报告撕开2026美股真相：2027开年先过美联储和现金流两道关",
+      "firstSeenAt": "2026-12-30T16:18:21.105Z",
+      "lastSeenAt": "2026-12-30T16:18:21.105Z",
+      "latestItemPublishedAt": "2026-12-30T12:36:32.000Z",
+      "primaryItemId": "news_d70e718ce5ad",
+      "evidenceItemIds": [
+        "news_d70e718ce5ad",
+        "news_a4ff18c63133"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_bb740c64e5d5",
+      "clusterVersion": 2,
+      "title": "海南矿业：拟5000万元—1亿元回购公司股份",
+      "firstSeenAt": "2026-12-30T16:18:21.105Z",
+      "lastSeenAt": "2026-12-30T16:18:21.105Z",
+      "latestItemPublishedAt": "2026-12-30T11:55:17.000Z",
+      "primaryItemId": "news_f084731b3072",
+      "evidenceItemIds": [
+        "news_f084731b3072",
+        "news_49dccfd96a20"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
       "eventId": "event_b14b6a5624f3",
       "clusterVersion": 2,
       "title": "美元兑日元突发跳水！是日本央行“突袭”还是年末平仓潮？",
@@ -249,116 +393,6 @@
       "status": "developing",
       "summary": "现货白银日内波动加剧，先跌超2%后反弹至41.63美元/盎司。",
       "latestProgress": "12月30日现货白银日内涨幅扩大至1%，报41.63美元/盎司。"
-    },
-    {
-      "eventId": "event_588c973446e8",
-      "clusterVersion": 2,
-      "title": "ETF收盘：锂电池ETF工银领涨3.49% 机器人ETF鹏华领跌4.05%",
-      "firstSeenAt": "2026-12-30T07:16:41.748Z",
-      "lastSeenAt": "2026-12-30T11:53:02.256Z",
-      "latestItemPublishedAt": "2026-12-30T07:02:51.000Z",
-      "primaryItemId": "news_4281b76c041f",
-      "evidenceItemIds": [
-        "news_4281b76c041f",
-        "news_9605b975725b"
-      ],
-      "status": "developing",
-      "summary": "锂电池ETF工银涨3.49%领涨，机器人ETF鹏华跌4.05%领跌。",
-      "latestProgress": "当日收盘，锂电池ETF工银涨3.49%领涨，机器人ETF鹏华跌4.05%领跌。"
-    },
-    {
-      "eventId": "event_fd78ce7b9fda",
-      "clusterVersion": 2,
-      "title": "增额终身寿险在哪里买比较好?推荐奶爸保",
-      "firstSeenAt": "2026-12-30T07:16:41.748Z",
-      "lastSeenAt": "2026-12-30T11:53:02.256Z",
-      "latestItemPublishedAt": "2026-12-30T06:25:23.000Z",
-      "primaryItemId": "news_e33911ec224a",
-      "evidenceItemIds": [
-        "news_e33911ec224a",
-        "news_2879c8da6d2a"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_3c82204e7f6e",
-      "clusterVersion": 2,
-      "title": "美联储加息预期叠加年末“挤兑”，现货黄金退守3500美元关口",
-      "firstSeenAt": "2026-12-29T07:00:46.344Z",
-      "lastSeenAt": "2026-12-30T11:53:02.256Z",
-      "latestItemPublishedAt": "2026-12-30T11:21:30.000Z",
-      "primaryItemId": "news_4725dd2bca03",
-      "evidenceItemIds": [
-        "news_20303a267d7c",
-        "news_5a0be2416906",
-        "news_4725dd2bca03"
-      ],
-      "status": "developing",
-      "summary": "美国四季度增长预估跌破1%，但未必能阻止美联储1月加息。",
-      "latestProgress": "截至12月29日，报道认为增长放缓未必能挡住美联储1月加息。"
-    },
-    {
-      "eventId": "event_0a116d471a70",
-      "clusterVersion": 2,
-      "title": "财联社12月30日电，纳指ETF易方达(159696)将于2026年12月31日开市起停牌，自2026年12月31日10",
-      "firstSeenAt": "2026-12-27T15:28:11.675Z",
-      "lastSeenAt": "2026-12-30T11:53:02.256Z",
-      "latestItemPublishedAt": "2026-12-30T11:11:07.000Z",
-      "primaryItemId": "news_f5af92165615",
-      "evidenceItemIds": [
-        "news_bc5fe30f4682",
-        "news_7bbd8e44870f",
-        "news_b8ec4c80b5bf",
-        "news_1a6019fbc7a3",
-        "news_59b52e7fef51",
-        "news_ac3d933a0787",
-        "news_50a49a0bc752",
-        "news_dcaa4fa53268",
-        "news_f11bb1754815",
-        "news_64feba8518dd",
-        "news_00c0daf80a24",
-        "news_56edad0c89e7",
-        "news_a4f571673753",
-        "news_f5af92165615",
-        "news_d5d6c1de2f95"
-      ],
-      "status": "developing",
-      "summary": "多只纳指ETF将于12月28日开市至10:30停牌，国泰等三只产品在列。",
-      "latestProgress": "纳指ETF国泰(513100)确认12月28日开市起至10:30停牌。"
-    },
-    {
-      "eventId": "event_baff0787e08c",
-      "clusterVersion": 2,
-      "title": "能源内参｜2027年汽车“国补”不再覆盖燃油车 新购新能源产品可享补贴；力勤资源拟56亿元收购坦桑尼亚卡班加镍矿",
-      "firstSeenAt": "2026-12-30T11:53:02.256Z",
-      "lastSeenAt": "2026-12-30T11:53:02.256Z",
-      "latestItemPublishedAt": "2026-12-30T07:40:18.000Z",
-      "primaryItemId": "news_cab108933b96",
-      "evidenceItemIds": [
-        "news_cab108933b96",
-        "news_3f2fedb35d33"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_9d6aa09ac292",
-      "clusterVersion": 2,
-      "title": "潮宏基(002345.SZ)终止发行H股股票并在香港联交所上市",
-      "firstSeenAt": "2026-12-30T11:53:02.256Z",
-      "lastSeenAt": "2026-12-30T11:53:02.256Z",
-      "latestItemPublishedAt": "2026-12-30T10:37:10.000Z",
-      "primaryItemId": "news_8ef4d9526e54",
-      "evidenceItemIds": [
-        "news_8ef4d9526e54",
-        "news_827b2fa12263"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
     },
     {
       "eventId": "event_fc6d26b8bc9a",

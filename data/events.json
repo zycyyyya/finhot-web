@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-29T20:04:01.572Z",
+  "generatedAt": "2026-12-30T06:10:00.119Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
@@ -9,7 +9,7 @@
       "clusterVersion": 2,
       "title": "央行长短工具齐发 ，护资金面平稳跨年",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-29T20:04:01.572Z",
+      "lastSeenAt": "2026-12-30T06:10:00.119Z",
       "latestItemPublishedAt": "2026-12-29T12:23:40.000Z",
       "primaryItemId": "news_fcac7148b9b2",
       "evidenceItemIds": [
@@ -73,7 +73,7 @@
       "clusterVersion": 2,
       "title": "中国人民银行行长潘功胜与中国证监会主席吴清举行会谈",
       "firstSeenAt": "2026-12-25T11:31:33.325Z",
-      "lastSeenAt": "2026-12-29T20:04:01.572Z",
+      "lastSeenAt": "2026-12-30T06:10:00.119Z",
       "latestItemPublishedAt": "2026-12-25T03:10:26.000Z",
       "primaryItemId": "news_a2af3fb05e89",
       "evidenceItemIds": [
@@ -93,17 +93,12 @@
     {
       "eventId": "event_e18d06af4d92",
       "clusterVersion": 2,
-      "title": "智通港股投资日志|12月30日",
+      "title": "ETF异动 | 华夏富时港股高息ETF(03590)早盘涨超2% 低利率环境延续 港股红利资产配置价值凸显",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-29T20:04:01.572Z",
-      "latestItemPublishedAt": "2026-12-29T12:56:16.000Z",
-      "primaryItemId": "news_977c4a049b52",
+      "lastSeenAt": "2026-12-30T06:10:00.119Z",
+      "latestItemPublishedAt": "2026-12-30T06:08:03.000Z",
+      "primaryItemId": "news_c881c38f3fd0",
       "evidenceItemIds": [
-        "news_eb4bef43cc2f",
-        "news_610f2d30255d",
-        "news_90c3426ba37a",
-        "news_2857a766073d",
-        "news_4ba2afa1bece",
         "news_52e31f50d554",
         "news_ed2c826c973b",
         "news_fb790a48f65c",
@@ -148,7 +143,12 @@
         "news_63b0a4cb83d7",
         "news_77dfbefa1d73",
         "news_977c4a049b52",
-        "news_652b7c785960"
+        "news_652b7c785960",
+        "news_c881c38f3fd0",
+        "news_2aedadd5fc5a",
+        "news_dd0ee1308c66",
+        "news_51ebeff7b47e",
+        "news_8910cc53d6af"
       ],
       "status": "developing",
       "summary": "瑶芯微港股暗盘暴涨近一倍，公开发售超购逾3370倍，首日高开。",
@@ -157,15 +157,12 @@
     {
       "eventId": "event_b08feee93501",
       "clusterVersion": 2,
-      "title": "美股异动 | Anthropic(ANT.US)涨近3% 大摩看好Claude商业化落地",
+      "title": "美股年末还有钱进场吗？高盛：养老金买盘缩水八成，CTA量化资金或接棒",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-29T20:04:01.572Z",
-      "latestItemPublishedAt": "2026-12-29T13:28:58.000Z",
-      "primaryItemId": "news_14c5c596c36a",
+      "lastSeenAt": "2026-12-30T06:10:00.119Z",
+      "latestItemPublishedAt": "2026-12-30T02:37:20.000Z",
+      "primaryItemId": "news_a7ca336c9e07",
       "evidenceItemIds": [
-        "news_8d34dc3501a5",
-        "news_6f30c3833705",
-        "news_45d5aa281f22",
         "news_922f573227f6",
         "news_77e9753234a1",
         "news_e84d3eb13a97",
@@ -212,7 +209,10 @@
         "news_9ce64e31b969",
         "news_8eb3b6b05c0e",
         "news_14c5c596c36a",
-        "news_273bacf141ef"
+        "news_273bacf141ef",
+        "news_a7ca336c9e07",
+        "news_d0d15cead2f2",
+        "news_331dd51753dc"
       ],
       "status": "developing",
       "summary": "高盛预计2027年美股赚钱更难，将大幅震荡并至少经历一次重挫。",
@@ -223,7 +223,7 @@
       "clusterVersion": 2,
       "title": "财联社12月29日电，据深交所官网，延长中科（大连）能源科技股份有限公司审核状态变更为已问询。",
       "firstSeenAt": "2026-12-29T12:32:53.504Z",
-      "lastSeenAt": "2026-12-29T20:04:01.572Z",
+      "lastSeenAt": "2026-12-30T06:10:00.119Z",
       "latestItemPublishedAt": "2026-12-29T12:23:11.000Z",
       "primaryItemId": "news_1f75ce2c544a",
       "evidenceItemIds": [
@@ -239,7 +239,7 @@
       "clusterVersion": 2,
       "title": "2027年民主党正式接管国会两院，美国AI监管要动真格了？",
       "firstSeenAt": "2026-12-29T16:37:50.790Z",
-      "lastSeenAt": "2026-12-29T20:04:01.572Z",
+      "lastSeenAt": "2026-12-30T06:10:00.119Z",
       "latestItemPublishedAt": "2026-12-29T12:56:46.000Z",
       "primaryItemId": "news_bc08e05d86ac",
       "evidenceItemIds": [
@@ -255,7 +255,7 @@
       "clusterVersion": 2,
       "title": "财联社12月29日电，英国招聘机构警告AI正吞噬就业岗位，应届毕业生受冲击尤为严重。",
       "firstSeenAt": "2026-12-29T16:37:50.790Z",
-      "lastSeenAt": "2026-12-29T20:04:01.572Z",
+      "lastSeenAt": "2026-12-30T06:10:00.119Z",
       "latestItemPublishedAt": "2026-12-29T12:49:56.000Z",
       "primaryItemId": "news_0056823bbd56",
       "evidenceItemIds": [
@@ -271,7 +271,7 @@
       "clusterVersion": 2,
       "title": "财联社12月30日电，美联储周二隔夜逆回购协议（RRP）使用规模为7.25亿美元。",
       "firstSeenAt": "2026-12-29T20:04:01.572Z",
-      "lastSeenAt": "2026-12-29T20:04:01.572Z",
+      "lastSeenAt": "2026-12-30T06:10:00.119Z",
       "latestItemPublishedAt": "2026-12-29T18:17:15.000Z",
       "primaryItemId": "news_fd4e91ffdc08",
       "evidenceItemIds": [
@@ -287,7 +287,7 @@
       "clusterVersion": 2,
       "title": "财联社12月30日电，美国财政部拍卖440亿美元七年期国债，得标利率4.985%。",
       "firstSeenAt": "2026-12-29T20:04:01.572Z",
-      "lastSeenAt": "2026-12-29T20:04:01.572Z",
+      "lastSeenAt": "2026-12-30T06:10:00.119Z",
       "latestItemPublishedAt": "2026-12-29T18:16:33.000Z",
       "primaryItemId": "news_497435cf48dd",
       "evidenceItemIds": [
@@ -301,15 +301,12 @@
     {
       "eventId": "event_296acd2143ce",
       "clusterVersion": 2,
-      "title": "A股双创指数均涨超1%，网络安全再爆发，光模块“易中天”反弹，电池产业链下挫，恒科指涨超1%，半导体拉升",
+      "title": "A股三大股指早盘冲高回落，双创指数齐跌，中字头央企走强，网络安全再涨，恒指、恒科指均涨1%，半导体股调整",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-29T16:37:50.790Z",
-      "latestItemPublishedAt": "2026-12-29T08:31:27.000Z",
-      "primaryItemId": "news_b551f6c8d6f0",
+      "lastSeenAt": "2026-12-30T06:10:00.119Z",
+      "latestItemPublishedAt": "2026-12-30T05:42:20.000Z",
+      "primaryItemId": "news_1823878e8bb6",
       "evidenceItemIds": [
-        "news_cddfb5162889",
-        "news_26b8f58be6f7",
-        "news_0913f43705a8",
         "news_a424669e774f",
         "news_9b3b1157c50a",
         "news_5c858d49c41c",
@@ -356,11 +353,46 @@
         "news_b551f6c8d6f0",
         "news_7cbb57b544d3",
         "news_c6a00cbab06f",
-        "news_75cf8354ce47"
+        "news_75cf8354ce47",
+        "news_1823878e8bb6",
+        "news_632b4f5087ed",
+        "news_fcc687591533"
       ],
       "status": "developing",
       "summary": "双创指数涨超1%，网络安全爆发，光模块反弹，电池下挫，半导体拉升。",
       "latestProgress": "三大指数集体收涨，餐饮旅游领涨，恒科指涨超1%。"
+    },
+    {
+      "eventId": "event_b14b6a5624f3",
+      "clusterVersion": 2,
+      "title": "美元兑日元突发跳水！是日本央行“突袭”还是年末平仓潮？",
+      "firstSeenAt": "2026-12-30T06:10:00.119Z",
+      "lastSeenAt": "2026-12-30T06:10:00.119Z",
+      "latestItemPublishedAt": "2026-12-30T05:18:02.000Z",
+      "primaryItemId": "news_54e1902532a0",
+      "evidenceItemIds": [
+        "news_54e1902532a0",
+        "news_e44b844b70ed"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_4ea3cdd78e75",
+      "clusterVersion": 2,
+      "title": "财联社12月30日电，现货白银日内涨幅扩大至1%，报41.63美元/盎司。",
+      "firstSeenAt": "2026-12-30T06:10:00.119Z",
+      "lastSeenAt": "2026-12-30T06:10:00.119Z",
+      "latestItemPublishedAt": "2026-12-30T05:59:43.000Z",
+      "primaryItemId": "news_6402b931337f",
+      "evidenceItemIds": [
+        "news_6402b931337f",
+        "news_ff620337712b"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
     },
     {
       "eventId": "event_8257221967fe",

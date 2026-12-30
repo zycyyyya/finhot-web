@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-30T16:18:21.105Z",
+  "generatedAt": "2026-12-30T19:39:22.196Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
@@ -9,7 +9,7 @@
       "clusterVersion": 2,
       "title": "中国人民银行行长潘功胜与中国证监会主席吴清举行会谈",
       "firstSeenAt": "2026-12-25T11:31:33.325Z",
-      "lastSeenAt": "2026-12-30T16:18:21.105Z",
+      "lastSeenAt": "2026-12-30T19:39:22.196Z",
       "latestItemPublishedAt": "2026-12-25T03:10:26.000Z",
       "primaryItemId": "news_a2af3fb05e89",
       "evidenceItemIds": [
@@ -31,7 +31,7 @@
       "clusterVersion": 2,
       "title": "谁在买港股？",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-30T16:18:21.105Z",
+      "lastSeenAt": "2026-12-30T19:39:22.196Z",
       "latestItemPublishedAt": "2026-12-30T13:34:57.000Z",
       "primaryItemId": "news_3927c1cdc872",
       "evidenceItemIds": [
@@ -95,7 +95,7 @@
       "clusterVersion": 2,
       "title": "AI焦虑笼罩传媒行业！美股传媒娱乐指数今年跌4.6%，创2022年以来最差表现",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-30T16:18:21.105Z",
+      "lastSeenAt": "2026-12-30T19:39:22.196Z",
       "latestItemPublishedAt": "2026-12-30T14:59:52.000Z",
       "primaryItemId": "news_019823e0acdc",
       "evidenceItemIds": [
@@ -157,11 +157,11 @@
     {
       "eventId": "event_296acd2143ce",
       "clusterVersion": 2,
-      "title": "A股三大股指早盘冲高回落，双创指数齐跌，中字头央企走强，网络安全再涨，恒指、恒科指均涨1%，半导体股调整",
+      "title": "31省A股市值年度盘点：16省破万亿，北京居首、安徽连跃数级",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-30T16:18:21.105Z",
+      "lastSeenAt": "2026-12-30T19:39:22.196Z",
       "latestItemPublishedAt": "2026-12-30T11:51:49.000Z",
-      "primaryItemId": "news_1823878e8bb6",
+      "primaryItemId": "news_8365e6aaa051",
       "evidenceItemIds": [
         "news_9b3b1157c50a",
         "news_5c858d49c41c",
@@ -219,27 +219,11 @@
       "latestProgress": "半导体股调整，网络安全再涨，恒指、恒科指均涨1%"
     },
     {
-      "eventId": "event_588c973446e8",
-      "clusterVersion": 2,
-      "title": "ETF收盘：锂电池ETF工银领涨3.49% 机器人ETF鹏华领跌4.05%",
-      "firstSeenAt": "2026-12-30T07:16:41.748Z",
-      "lastSeenAt": "2026-12-30T16:18:21.105Z",
-      "latestItemPublishedAt": "2026-12-30T07:02:51.000Z",
-      "primaryItemId": "news_4281b76c041f",
-      "evidenceItemIds": [
-        "news_4281b76c041f",
-        "news_9605b975725b"
-      ],
-      "status": "developing",
-      "summary": "锂电池ETF工银涨3.49%领涨，机器人ETF鹏华跌4.05%领跌。",
-      "latestProgress": "当日收盘，锂电池ETF工银涨3.49%领涨，机器人ETF鹏华跌4.05%领跌。"
-    },
-    {
       "eventId": "event_fd78ce7b9fda",
       "clusterVersion": 2,
       "title": "增额终身寿险在哪里买比较好?推荐奶爸保",
       "firstSeenAt": "2026-12-30T07:16:41.748Z",
-      "lastSeenAt": "2026-12-30T16:18:21.105Z",
+      "lastSeenAt": "2026-12-30T19:39:22.196Z",
       "latestItemPublishedAt": "2026-12-30T06:25:23.000Z",
       "primaryItemId": "news_e33911ec224a",
       "evidenceItemIds": [
@@ -255,15 +239,16 @@
       "clusterVersion": 2,
       "title": "美联储加息预期叠加年末“挤兑”，现货黄金退守3500美元关口",
       "firstSeenAt": "2026-12-29T07:00:46.344Z",
-      "lastSeenAt": "2026-12-30T16:18:21.105Z",
-      "latestItemPublishedAt": "2026-12-30T12:35:30.000Z",
+      "lastSeenAt": "2026-12-30T19:39:22.196Z",
+      "latestItemPublishedAt": "2026-12-30T19:00:28.000Z",
       "primaryItemId": "news_4725dd2bca03",
       "evidenceItemIds": [
         "news_20303a267d7c",
         "news_5a0be2416906",
         "news_4725dd2bca03",
         "news_38acbc039873",
-        "news_a6207c0d05f3"
+        "news_a6207c0d05f3",
+        "news_a2365258bd3d"
       ],
       "status": "developing",
       "summary": "美国四季度增长预估跌破1%，但未必能阻止美联储1月加息。",
@@ -274,7 +259,7 @@
       "clusterVersion": 2,
       "title": "财联社12月30日电，纳指ETF易方达(159696)将于2026年12月31日开市起停牌，自2026年12月31日10",
       "firstSeenAt": "2026-12-27T15:28:11.675Z",
-      "lastSeenAt": "2026-12-30T16:18:21.105Z",
+      "lastSeenAt": "2026-12-30T19:39:22.196Z",
       "latestItemPublishedAt": "2026-12-30T11:11:07.000Z",
       "primaryItemId": "news_f5af92165615",
       "evidenceItemIds": [
@@ -299,27 +284,11 @@
       "latestProgress": "纳指ETF国泰(513100)确认12月28日开市起至10:30停牌。"
     },
     {
-      "eventId": "event_baff0787e08c",
-      "clusterVersion": 2,
-      "title": "能源内参｜2027年汽车“国补”不再覆盖燃油车 新购新能源产品可享补贴；力勤资源拟56亿元收购坦桑尼亚卡班加镍矿",
-      "firstSeenAt": "2026-12-30T11:53:02.256Z",
-      "lastSeenAt": "2026-12-30T16:18:21.105Z",
-      "latestItemPublishedAt": "2026-12-30T07:40:18.000Z",
-      "primaryItemId": "news_cab108933b96",
-      "evidenceItemIds": [
-        "news_cab108933b96",
-        "news_3f2fedb35d33"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
       "eventId": "event_9d6aa09ac292",
       "clusterVersion": 2,
       "title": "潮宏基(002345.SZ)终止发行H股股票并在香港联交所上市",
       "firstSeenAt": "2026-12-30T11:53:02.256Z",
-      "lastSeenAt": "2026-12-30T16:18:21.105Z",
+      "lastSeenAt": "2026-12-30T19:39:22.196Z",
       "latestItemPublishedAt": "2026-12-30T10:37:10.000Z",
       "primaryItemId": "news_8ef4d9526e54",
       "evidenceItemIds": [
@@ -335,7 +304,7 @@
       "clusterVersion": 2,
       "title": "从上半年狂热到下半年算账，大摩年终报告撕开2026美股真相：2027开年先过美联储和现金流两道关",
       "firstSeenAt": "2026-12-30T16:18:21.105Z",
-      "lastSeenAt": "2026-12-30T16:18:21.105Z",
+      "lastSeenAt": "2026-12-30T19:39:22.196Z",
       "latestItemPublishedAt": "2026-12-30T12:36:32.000Z",
       "primaryItemId": "news_d70e718ce5ad",
       "evidenceItemIds": [
@@ -351,12 +320,77 @@
       "clusterVersion": 2,
       "title": "海南矿业：拟5000万元—1亿元回购公司股份",
       "firstSeenAt": "2026-12-30T16:18:21.105Z",
-      "lastSeenAt": "2026-12-30T16:18:21.105Z",
+      "lastSeenAt": "2026-12-30T19:39:22.196Z",
       "latestItemPublishedAt": "2026-12-30T11:55:17.000Z",
       "primaryItemId": "news_f084731b3072",
       "evidenceItemIds": [
         "news_f084731b3072",
         "news_49dccfd96a20"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_fc6d26b8bc9a",
+      "clusterVersion": 2,
+      "title": "财联社12月31日电，美联储周三隔夜逆回购协议（RRP）使用规模为6亿美元。",
+      "firstSeenAt": "2026-12-29T20:04:01.572Z",
+      "lastSeenAt": "2026-12-30T19:39:22.196Z",
+      "latestItemPublishedAt": "2026-12-30T18:16:35.000Z",
+      "primaryItemId": "news_522aee8fe07c",
+      "evidenceItemIds": [
+        "news_fd4e91ffdc08",
+        "news_ad5c56c5ba6a",
+        "news_522aee8fe07c"
+      ],
+      "status": "developing",
+      "summary": "美联储隔夜逆回购协议使用规模为7.25亿美元。",
+      "latestProgress": "最新报道显示，美联储隔夜逆回购使用规模为7.25亿美元。"
+    },
+    {
+      "eventId": "event_daf91b423d38",
+      "clusterVersion": 2,
+      "title": "财联社12月31日电，上期所原油期货夜盘收跌3.16%，报549元/桶。沪金主力合约收跌1.26%，报759元/克，沪银",
+      "firstSeenAt": "2026-12-30T19:39:22.196Z",
+      "lastSeenAt": "2026-12-30T19:39:22.196Z",
+      "latestItemPublishedAt": "2026-12-30T18:31:51.000Z",
+      "primaryItemId": "news_788f3182407e",
+      "evidenceItemIds": [
+        "news_788f3182407e",
+        "news_9e0b37abe503"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_588c973446e8",
+      "clusterVersion": 2,
+      "title": "ETF收盘：锂电池ETF工银领涨3.49% 机器人ETF鹏华领跌4.05%",
+      "firstSeenAt": "2026-12-30T07:16:41.748Z",
+      "lastSeenAt": "2026-12-30T16:18:21.105Z",
+      "latestItemPublishedAt": "2026-12-30T07:02:51.000Z",
+      "primaryItemId": "news_4281b76c041f",
+      "evidenceItemIds": [
+        "news_4281b76c041f",
+        "news_9605b975725b"
+      ],
+      "status": "developing",
+      "summary": "锂电池ETF工银涨3.49%领涨，机器人ETF鹏华跌4.05%领跌。",
+      "latestProgress": "当日收盘，锂电池ETF工银涨3.49%领涨，机器人ETF鹏华跌4.05%领跌。"
+    },
+    {
+      "eventId": "event_baff0787e08c",
+      "clusterVersion": 2,
+      "title": "能源内参｜2027年汽车“国补”不再覆盖燃油车 新购新能源产品可享补贴；力勤资源拟56亿元收购坦桑尼亚卡班加镍矿",
+      "firstSeenAt": "2026-12-30T11:53:02.256Z",
+      "lastSeenAt": "2026-12-30T16:18:21.105Z",
+      "latestItemPublishedAt": "2026-12-30T07:40:18.000Z",
+      "primaryItemId": "news_cab108933b96",
+      "evidenceItemIds": [
+        "news_cab108933b96",
+        "news_3f2fedb35d33"
       ],
       "status": "developing",
       "summary": "",
@@ -393,22 +427,6 @@
       "status": "developing",
       "summary": "现货白银日内波动加剧，先跌超2%后反弹至41.63美元/盎司。",
       "latestProgress": "12月30日现货白银日内涨幅扩大至1%，报41.63美元/盎司。"
-    },
-    {
-      "eventId": "event_fc6d26b8bc9a",
-      "clusterVersion": 2,
-      "title": "财联社12月30日电，美联储周二隔夜逆回购协议（RRP）使用规模为7.25亿美元。",
-      "firstSeenAt": "2026-12-29T20:04:01.572Z",
-      "lastSeenAt": "2026-12-30T07:16:41.748Z",
-      "latestItemPublishedAt": "2026-12-29T18:17:15.000Z",
-      "primaryItemId": "news_fd4e91ffdc08",
-      "evidenceItemIds": [
-        "news_fd4e91ffdc08",
-        "news_ad5c56c5ba6a"
-      ],
-      "status": "developing",
-      "summary": "美联储隔夜逆回购协议使用规模为7.25亿美元。",
-      "latestProgress": "最新报道显示，美联储隔夜逆回购使用规模为7.25亿美元。"
     },
     {
       "eventId": "event_5e4512686eb4",

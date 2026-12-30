@@ -1,15 +1,20 @@
 // finhot auto-generated slim payload - do not edit by hand
-// Generated: 2026-12-30T06:10:00.119Z
+// Generated: 2026-12-30T07:16:41.748Z
 window.FINHOT_DATA = {
   "date": "2026-12-30",
-  "generatedAt": "2026-12-30T06:10:00.119Z",
-  "lead": "今日新增 151 条，共 150 条精选资讯",
+  "generatedAt": "2026-12-30T07:16:41.748Z",
+  "lead": "今日新增 86 条，共 150 条精选资讯",
   "aiAnalysis": {
     "schemaVersion": "2.0",
-    "generatedBy": "cached",
+    "generatedBy": "llm",
     "dailyTakeaway": {
-      "text": "AI攻击频率上升推动网络安全需求爆发，A股网络安全板块当日大涨，机构调研显示头部企业已将产品延伸至Agent安全检测。与此同时，英国金融监管机构发出警告，提醒消费者勿向AI智能体透露银行账户密码或登录信息，从监管侧印证AI安全风险的现实化。需求端与风险端同向强化，使网络安全从主题行情转向具备订单支撑的赛道。",
-      "evidenceItemIds": []
+      "text": "2026年12月30日，四项贷款贴息政策延续一年并新增100亿元中央财政补贴，同日发布的2027年以旧换新政策将清洁机器人纳入补贴、白电退出，财政刺激转向结构性支持；国家中小企业发展基金二期超400亿元成立，与贴息政策共同引导资金流向先进制造和消费新增长点，而审计整改近千亿不规范收入则强化了政策落地的合规约束。",
+      "evidenceItemIds": [
+        "news_e0a691bde2c4",
+        "news_c2a4da0a65ab",
+        "news_e178285e7765",
+        "news_06e27eaecc1c"
+      ]
     },
     "eventClusters": [
       {
@@ -25,34 +30,35 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 6,
         "firstSeenAt": "2026-12-25T11:31:33.325Z",
-        "lastSeenAt": "2026-12-30T06:10:00.119Z",
+        "lastSeenAt": "2026-12-30T07:16:41.748Z",
         "status": "developing",
-        "summary": "潘功胜与吴清举行会谈，就资本市场改革发展稳定等议题交流。",
-        "latestProgress": "证监会与人民银行、国资委、金融监管总局等就资本市场改革发展稳定工作交流。"
+        "summary": "潘功胜与吴清会谈，就资本市场改革发展稳定等议题沟通。",
+        "latestProgress": "证监会与人民银行、国资委、金融监管总局交流资本市场改革发展稳定工作。"
       },
       {
         "eventId": "event_e18d06af4d92",
-        "title": "ETF异动 | 华夏富时港股高息ETF(03590)早盘涨超2% 低利率环境延续 港股红利资产配置价值凸显",
-        "mainItemId": "news_c881c38f3fd0",
+        "title": "港股异动 | 安徽皖通高速公路(00995)午后涨超4% 公路法修正草案提请审议 公司为公路红利核心资产",
+        "mainItemId": "news_e1935643a37b",
         "relatedItemIds": [
           "news_2aedadd5fc5a",
           "news_dd0ee1308c66",
           "news_51ebeff7b47e",
-          "news_8910cc53d6af"
+          "news_8910cc53d6af",
+          "news_cb0ab9c6ac74"
         ],
         "evidenceItemIds": [
-          "news_c881c38f3fd0",
           "news_2aedadd5fc5a",
           "news_dd0ee1308c66",
           "news_51ebeff7b47e",
-          "news_8910cc53d6af"
+          "news_8910cc53d6af",
+          "news_cb0ab9c6ac74"
         ],
         "historicalEvidenceCount": 45,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-30T06:10:00.119Z",
+        "lastSeenAt": "2026-12-30T07:16:41.748Z",
         "status": "developing",
-        "summary": "瑶芯微港股暗盘暴涨近一倍，公开发售超购逾3370倍，首日高开。",
-        "latestProgress": "瑶芯微港股首日高开，公开发售超购逾3370倍。"
+        "summary": "公路法修正草案提请审议，安徽皖通高速午后涨超4%，被视为公路红利核心资产。",
+        "latestProgress": "12月29日午后涨超4%，低利率环境下港股红利资产配置价值凸显。"
       },
       {
         "eventId": "event_b08feee93501",
@@ -60,49 +66,19 @@ window.FINHOT_DATA = {
         "mainItemId": "news_a7ca336c9e07",
         "relatedItemIds": [
           "news_d0d15cead2f2",
-          "news_331dd51753dc"
+          "news_e6ce4bf64f93"
         ],
         "evidenceItemIds": [
           "news_a7ca336c9e07",
           "news_d0d15cead2f2",
-          "news_331dd51753dc"
+          "news_e6ce4bf64f93"
         ],
         "historicalEvidenceCount": 47,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-30T06:10:00.119Z",
+        "lastSeenAt": "2026-12-30T07:16:41.748Z",
         "status": "developing",
-        "summary": "高盛预计2027年美股赚钱更难，将大幅震荡并至少经历一次重挫。",
-        "latestProgress": "高盛最新报告称2027年美股波动加剧，至少经历一次重挫。"
-      },
-      {
-        "eventId": "event_fc6d26b8bc9a",
-        "title": "财联社12月30日电，美联储周二隔夜逆回购协议（RRP）使用规模为7.25亿美元。",
-        "mainItemId": "news_fd4e91ffdc08",
-        "relatedItemIds": [],
-        "evidenceItemIds": [
-          "news_fd4e91ffdc08"
-        ],
-        "historicalEvidenceCount": 1,
-        "firstSeenAt": "2026-12-29T20:04:01.572Z",
-        "lastSeenAt": "2026-12-30T06:10:00.119Z",
-        "status": "developing",
-        "summary": "",
-        "latestProgress": ""
-      },
-      {
-        "eventId": "event_5e4512686eb4",
-        "title": "财联社12月30日电，美国财政部拍卖440亿美元七年期国债，得标利率4.985%。",
-        "mainItemId": "news_497435cf48dd",
-        "relatedItemIds": [],
-        "evidenceItemIds": [
-          "news_497435cf48dd"
-        ],
-        "historicalEvidenceCount": 1,
-        "firstSeenAt": "2026-12-29T20:04:01.572Z",
-        "lastSeenAt": "2026-12-30T06:10:00.119Z",
-        "status": "developing",
-        "summary": "",
-        "latestProgress": ""
+        "summary": "高盛称年末养老金买盘缩水八成，CTA量化资金或接棒，美股资金面承压。",
+        "latestProgress": "付鹏推演美股定价，认为2027年美股很可能下跌，或先破后立。"
       },
       {
         "eventId": "event_296acd2143ce",
@@ -119,10 +95,10 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 47,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-30T06:10:00.119Z",
+        "lastSeenAt": "2026-12-30T07:16:41.748Z",
         "status": "developing",
-        "summary": "双创指数涨超1%，网络安全爆发，光模块反弹，电池下挫，半导体拉升。",
-        "latestProgress": "三大指数集体收涨，餐饮旅游领涨，恒科指涨超1%。"
+        "summary": "A股三大股指早盘冲高回落，双创齐跌，中字头央企走强，恒指恒科指涨1%",
+        "latestProgress": "半导体股调整，网络安全再涨，恒指、恒科指均涨1%"
       },
       {
         "eventId": "event_b14b6a5624f3",
@@ -134,111 +110,149 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 1,
         "firstSeenAt": "2026-12-30T06:10:00.119Z",
-        "lastSeenAt": "2026-12-30T06:10:00.119Z",
+        "lastSeenAt": "2026-12-30T07:16:41.748Z",
         "status": "developing",
-        "summary": "",
-        "latestProgress": ""
+        "summary": "美元兑日元突发跳水，市场猜测系日本央行干预或年末平仓潮所致。",
+        "latestProgress": "截至12月30日，跳水原因尚无定论，央行干预与年末平仓说法并存。"
       },
       {
         "eventId": "event_4ea3cdd78e75",
         "title": "财联社12月30日电，现货白银日内涨幅扩大至1%，报41.63美元/盎司。",
         "mainItemId": "news_6402b931337f",
+        "relatedItemIds": [],
+        "evidenceItemIds": [
+          "news_6402b931337f"
+        ],
+        "historicalEvidenceCount": 1,
+        "firstSeenAt": "2026-12-30T06:10:00.119Z",
+        "lastSeenAt": "2026-12-30T07:16:41.748Z",
+        "status": "developing",
+        "summary": "现货白银日内波动加剧，先跌超2%后反弹至41.63美元/盎司。",
+        "latestProgress": "12月30日现货白银日内涨幅扩大至1%，报41.63美元/盎司。"
+      },
+      {
+        "eventId": "event_588c973446e8",
+        "title": "ETF收盘：锂电池ETF工银领涨3.49% 机器人ETF鹏华领跌4.05%",
+        "mainItemId": "news_4281b76c041f",
+        "relatedItemIds": [],
+        "evidenceItemIds": [
+          "news_4281b76c041f"
+        ],
+        "historicalEvidenceCount": 1,
+        "firstSeenAt": "2026-12-30T07:16:41.748Z",
+        "lastSeenAt": "2026-12-30T07:16:41.748Z",
+        "status": "developing",
+        "summary": "锂电池ETF工银涨3.49%领涨，机器人ETF鹏华跌4.05%领跌。",
+        "latestProgress": "当日收盘，锂电池ETF工银涨3.49%领涨，机器人ETF鹏华跌4.05%领跌。"
+      },
+      {
+        "eventId": "event_ab30025c9977",
+        "title": "国家中小企业发展基金二期成立 先期规模超400亿元",
+        "mainItemId": "news_06e27eaecc1c",
         "relatedItemIds": [
-          "news_ff620337712b"
+          "news_4c7896de573d"
         ],
         "evidenceItemIds": [
-          "news_6402b931337f",
-          "news_ff620337712b"
+          "news_06e27eaecc1c",
+          "news_4c7896de573d"
         ],
         "historicalEvidenceCount": 0,
-        "firstSeenAt": "2026-12-30T06:10:00.119Z",
-        "lastSeenAt": "2026-12-30T06:10:00.119Z",
+        "firstSeenAt": "2026-12-30T07:16:41.748Z",
+        "lastSeenAt": "2026-12-30T07:16:41.748Z",
         "status": "developing",
-        "summary": "",
-        "latestProgress": ""
+        "summary": "国家中小企业发展基金二期成立，先期规模超400亿元。",
+        "latestProgress": "最新报道确认二期基金成立，先期规模超400亿元。"
       },
       {
-        "eventId": "event_686138d3f8c6",
-        "title": "中国证监会就《加强资信评级机构从事证券评级业务备案管理的规定（征求意见稿）》公开征求意见",
-        "mainItemId": "news_ec2609d9fcb4",
-        "relatedItemIds": [],
-        "evidenceItemIds": [
-          "news_ec2609d9fcb4"
+        "eventId": "event_b4787fb1cef8",
+        "title": "高盛：2026年至2029年 预计全球AI相关安全支出年增速或达50%",
+        "mainItemId": "news_dc6334bf7013",
+        "relatedItemIds": [
+          "news_6a327a5843d6"
         ],
-        "historicalEvidenceCount": 4,
-        "firstSeenAt": "2026-12-25T15:50:02.251Z",
-        "lastSeenAt": "2026-12-29T07:45:26.974Z",
+        "evidenceItemIds": [
+          "news_dc6334bf7013",
+          "news_6a327a5843d6"
+        ],
+        "historicalEvidenceCount": 0,
+        "firstSeenAt": "2026-12-30T07:16:41.748Z",
+        "lastSeenAt": "2026-12-30T07:16:41.748Z",
         "status": "developing",
-        "summary": "证监会就加强资信评级机构证券评级业务备案管理规定公开征求意见。",
-        "latestProgress": "证监会发布征求意见稿，规范资信评级机构证券评级业务备案管理。"
+        "summary": "高盛报告称网安支出已成刚性投资，AI相关安全支出增速或达50%。",
+        "latestProgress": "高盛最新研判：2026至2029年全球AI相关安全支出年增速或达50%。"
       },
       {
-        "eventId": "event_61a2e38e70ac",
-        "title": "中国证监会严肃查处中昊芯英、天普股份及相关主体重大违法案件",
-        "mainItemId": "news_a980443bbd52",
-        "relatedItemIds": [],
-        "evidenceItemIds": [
-          "news_a980443bbd52"
+        "eventId": "event_838e0f6a1acc",
+        "title": "日本今年IPO募资额缩水七成 退市数创下纪录",
+        "mainItemId": "news_f395aef9d9dc",
+        "relatedItemIds": [
+          "news_59a79400eea9"
         ],
-        "historicalEvidenceCount": 2,
-        "firstSeenAt": "2026-12-18T15:07:22.079Z",
-        "lastSeenAt": "2026-12-21T11:49:03.454Z",
+        "evidenceItemIds": [
+          "news_f395aef9d9dc",
+          "news_59a79400eea9"
+        ],
+        "historicalEvidenceCount": 0,
+        "firstSeenAt": "2026-12-30T07:16:41.748Z",
+        "lastSeenAt": "2026-12-30T07:16:41.748Z",
         "status": "developing",
-        "summary": "证监会严肃查处中昊芯英、天普股份及相关主体重大违法案件",
-        "latestProgress": "证监会通报查处中昊芯英、天普股份等重大违法案件"
+        "summary": "日本今年IPO募资额同比缩水七成，退市公司数量创下历史纪录。",
+        "latestProgress": "截至12月30日，多家媒体报道确认日本IPO募资额降七成、退市数创新高。"
       }
     ],
     "dailySummary": {
       "highlights": [
         {
-          "text": "A股四大股指集体收涨，沪指报3562.5点涨0.25%，创业板指涨超1%，网络安全板块领涨，光模块龙头反弹，电池产业链下挫。",
-          "evidenceItemIds": []
+          "text": "财政促消费组合拳落地：四项贷款贴息延续并新增100亿元，2027年以旧换新政策调整范围，更重资金效益",
+          "evidenceItemIds": [
+            "news_e0a691bde2c4",
+            "news_c2a4da0a65ab"
+          ]
         },
         {
-          "text": "英国金融监管机构12月29日提醒消费者不要向AI智能体提供银行账户密码或登录信息，为AI代理普及后的账户安全划定红线。",
-          "evidenceItemIds": []
+          "text": "清洁机器人首次被纳入国补，白电与消费电子退出，机构预计行业受益且格局优化",
+          "evidenceItemIds": [
+            "news_e178285e7765",
+            "news_41324f895bfd"
+          ]
         },
         {
-          "text": "借道股票型ETF入市资金过去3个月已超万亿元，操作节奏由早期尾盘集中放量转向盘中大单承接托底。",
-          "evidenceItemIds": []
-        },
-        {
-          "text": "沙特王国控股旗下公司套现逾20亿美元，减持阿里、腾讯、京东、Meta、Uber及花旗股票。",
-          "evidenceItemIds": []
+          "text": "国家中小企业发展基金二期成立，先期规模超400亿元，强化对中小微企业股权融资支持",
+          "evidenceItemIds": [
+            "news_06e27eaecc1c",
+            "news_4c7896de573d"
+          ]
         }
       ]
     },
     "eventChain": {
-      "summary": "AI安全事件与监管警示共同抬升网络安全需求，资金借道ETF流入并形成板块行情。",
+      "summary": "当日政策面形成促消费与财政规范两条主线，贴息延续、国补结构调整与中小企业基金成立共同指向精准支持实体，审计整改则同步强化合规基础。",
       "chains": [
         {
-          "title": "AI攻击频率上升→网络安全需求增加→板块上涨",
-          "causalLink": "机构调研指出攻击频率上升带动网络安全需求增加，公司产品能力延伸至Agent安全检测；同日A股网络安全板块大涨，均为原文直接陈述。",
-          "evidenceItemIds": [],
+          "title": "促消费政策组合拳：贴息延续+国补调结构+机构预期分化",
+          "causalLink": "财政贴息延续与国补范围调整直接改变行业补贴方向，机构据此调整对白电及受益板块的预期",
+          "evidenceItemIds": [
+            "news_e0a691bde2c4",
+            "news_c2a4da0a65ab",
+            "news_e178285e7765",
+            "news_41324f895bfd"
+          ],
           "nodes": [
-            "AI攻击频率上升",
-            "企业产品延伸至Agent安全检测",
-            "网络安全板块大涨"
+            "四项贷款贴息延续一年，中央财政增加100亿元",
+            "2027年以旧换新政策将清洁机器人纳入、白电消费电子退出",
+            "摩根大通预计白电股承压，花旗维持小米买入"
           ]
         },
         {
-          "title": "AI智能体普及→监管提示账户风险→安全合规要求抬升",
-          "causalLink": "英国金融监管机构警告勿向AI智能体提供银行账户密码或登录信息，与机构调研中Agent安全检测产品延伸同向，指向AI代理场景的安全合规需求。",
-          "evidenceItemIds": [],
+          "title": "财政规范与中小企业支持并行",
+          "causalLink": "在强化财政收入合规约束的同时，通过国家级基金引导社会资本投向中小企业，体现财政纪律与支持实体并重的政策取向",
+          "evidenceItemIds": [
+            "news_b64f252aa174",
+            "news_06e27eaecc1c"
+          ],
           "nodes": [
-            "AI智能体进入金融场景",
-            "英国监管警告勿透露银行账户信息",
-            "AI安全检测需求"
-          ]
-        },
-        {
-          "title": "稳市资金借道ETF入市→指数承接转强→市场情绪修复",
-          "causalLink": "报道指出本轮借道ETF入市资金已逾万亿，且资金节奏由早期尾盘集中放量转向盘中大单承接托底；当日四大股指集体收涨为同日事实，二者为同期市场现象，不作强因果推断。",
-          "evidenceItemIds": [],
-          "nodes": [
-            "ETF入市资金超万亿",
-            "操作由尾盘放量转向盘中大单托底",
-            "四大股指集体收涨"
+            "近千亿不规范组织财政收入行为已基本完成整改",
+            "国家中小企业发展基金二期成立，先期规模超400亿元"
           ]
         }
       ]
@@ -246,197 +260,283 @@ window.FINHOT_DATA = {
     "industryImpact": {
       "quadrants": {
         "insurance": {
-          "level": "low",
-          "summary": "当日无直接针对保险业的监管或政策变动，仅太保与游泳队合作属品牌活动，行业影响有限。",
+          "level": "medium",
+          "summary": "保险资讯聚焦产品差异化与分红实现率披露，监管提示客户勿盲目追求高演示利率，险企通过护理险等深耕保障本源。",
           "items": [
             {
-              "title": "人生赛场太保守护中国游泳队与中国太保客户面对面",
-              "impact": "属品牌与客户经营活动，不涉及产品条款、费率或监管口径变化。",
-              "suggestion": "作为客户经营案例参考，无需调整业务策略。",
+              "title": "港险分红实现率不是越高越好 演示假设会误导",
+              "impact": "提示分红险销售中片面强调高实现率的风险，有助于抑制不当销售",
+              "suggestion": "消费者应分开审视周年红利、复归红利、终期红利三条线的实现率，销售人员需完整披露演示假设",
               "evidenceItemIds": [
-                "news_8d80e8d3e1d0"
+                "news_81bee745329b"
+              ]
+            },
+            {
+              "title": "从保基本到保多样 富德生命臻爱保终身护理保险尊享版获认可",
+              "impact": "险企从传统保障向护理、长期照护等多样需求延伸，产品结构的调整获得市场认可",
+              "suggestion": "关注具备护理保障责任的终身产品，其长期现金流匹配能力可成为负债端新支撑",
+              "evidenceItemIds": [
+                "news_2a3ba0248772"
+              ]
+            },
+            {
+              "title": "一家中等体量险企如何穿越周期 渠道深耕资负联动与治理筑基",
+              "impact": "展示中等险企通过渠道深耕和资产负债联动应对行业周期，为同业提供经营参考",
+              "suggestion": "中型险企应强化资负联动管理和治理结构，避免同质化价格竞争",
+              "evidenceItemIds": [
+                "news_adc7ee7887bf"
               ]
             }
           ]
         },
         "pe": {
           "level": "high",
-          "summary": "监管对IPO及控制权交易造假从严，评级机构备案收紧，同时沙特主权资金大额减持中国科技资产，一级市场退出与跨境估值承压。",
+          "summary": "国家中小企业发展基金二期成立、清洁机器人纳入国补以及AI制药进入兑现期，为股权投资带来明确的方向指引和退出预期。",
           "items": [
             {
-              "title": "中国证监会严肃查处中昊芯英、天普股份及相关主体重大违法案件",
-              "impact": "控制权变更交易中的财务造假与信披违规被立案查处，投向拟上市企业及控股权交易需更严格核查历史财务与披露真实性。",
-              "suggestion": "在控股权收购与Pre-IPO项目中强化财务尽调与披露一致性核查，预留监管问询应对。",
+              "title": "国家中小企业发展基金二期成立 先期规模超400亿元",
+              "impact": "为早期和成长期中小企业提供大规模股权融资支持，引导社会资本流向先进制造与现代服务领域",
+              "suggestion": "关注基金二期重点布局的半导体、人工智能、绿色经济等赛道中的子基金合作机会",
               "evidenceItemIds": [
-                "news_a980443bbd52"
+                "news_06e27eaecc1c"
               ]
             },
             {
-              "title": "中国证监会就《加强资信评级机构从事证券评级业务备案管理的规定（征求意见稿）》公开征求意见",
-              "impact": "评级机构备案管理收紧，债券发行与增信环节的评级可用性可能受影响。",
-              "suggestion": "核查存量及在手项目的评级机构备案状态，提前评估备选评级安排。",
+              "title": "清洁机器人首次被纳入国补 机构：行业显著受益 明年格局有望优化",
+              "impact": "补贴直接刺激清洁机器人终端需求，行业销量与渗透率有望快速提升，具备核心技术的企业竞争优势放大",
+              "suggestion": "沿清洁机器人产业链布局，重点关注具备算法、高价核心零部件和渠道优势标的",
               "evidenceItemIds": [
-                "news_ec2609d9fcb4"
+                "news_e178285e7765"
               ]
             },
             {
-              "title": "“中东巴菲特”旗下公司套现逾20亿美元，减持阿里、腾讯、京东、Meta、Uber等",
-              "impact": "大型主权背景投资人集中减持中国互联网与全球科技股，对相关一级市场对标估值形成压力。",
-              "suggestion": "对互联网与科技赛道项目的退出估值假设下修，关注后续主权基金减持节奏。",
-              "evidenceItemIds": []
+              "title": "AI制药步入兑现期：短期看授权合作、中期看里程碑付款、长期看临床进展",
+              "impact": "AI制药从技术验证走向商业兑现，交易与收入开始放量，但临床成功率和盈利稳定性仍待检验",
+              "suggestion": "投资组合中区分授权合作活跃型和临床管线领先型标的，阶段匹配止盈与加码策略",
+              "evidenceItemIds": [
+                "news_8f9db8f0a2ae"
+              ]
             }
           ]
         },
         "banking": {
           "level": "medium",
-          "summary": "AI智能体账户安全与离岸金融制度建设两条线索直接影响银行账户管理、风控与跨境业务布局。",
+          "summary": "银行理财发行遇冷、成立失败增多，同时数字人民币运营机构扩容，老龄化利率环境下银行面临产品创新与场景拓展双重压力。",
           "items": [
             {
-              "title": "英国监管机构警告勿向AI智能体透露银行账户信息",
-              "impact": "AI代理场景下的账户授权与凭证管理成为监管关注点，银行需在客户教育与登录安全上加固。",
-              "suggestion": "排查APP与客服对AI代理授权的话术与风控规则，强化登录凭证保护。",
-              "evidenceItemIds": []
+              "title": "银行理财，连“成立”都保不了",
+              "impact": "12月以来理财产品不成立频率明显升高，反映市场利率低位下产品吸引力下降和同质化竞争困境",
+              "suggestion": "理财公司需提升投研差异化能力，开发符合利益需求的固收+及权益增强产品，同时加强投资者教育",
+              "evidenceItemIds": [
+                "news_ecf8386ab60a"
+              ]
             },
             {
-              "title": "上海离岸金融体系建设：业务机遇与竞争挑战",
-              "impact": "上海离岸金融体系对标纽约型，面向非居民、监管较宽松，为中资银行跨境与离岸业务提供空间，但制度套利风险需管控。",
-              "suggestion": "评估离岸账户与跨境资金池布局，同步建立非居民业务的合规与反洗钱框架。",
-              "evidenceItemIds": []
+              "title": "数字人民币运营机构年内扩容后，中信银行官宣获准“开业”",
+              "impact": "数字人民币运营机构扩容至更多银行，推动数字人民币生态体系完善，为场景拓展和支付基础设施升级提供动力",
+              "suggestion": "新入场运营机构应加快数字人民币在智慧民生、供应链金融、跨境支付等场景的应用落地",
+              "evidenceItemIds": [
+                "news_36e39f184180"
+              ]
             }
           ]
         },
         "trust": {
-          "level": "low",
-          "summary": "当日无直接涉及信托业的监管或市场事件，仅评级备案与处罚案例对底稿合规有间接参考意义。",
-          "items": [
-            {
-              "title": "中国证监会就《加强资信评级机构从事证券评级业务备案管理的规定（征求意见稿）》公开征求意见",
-              "impact": "评级备案趋严，涉及债券增信与评级依赖的信托项目需关注评级可用性。",
-              "suggestion": "对存量项目评级机构资质做一次排查。",
-              "evidenceItemIds": [
-                "news_ec2609d9fcb4"
-              ]
-            }
-          ]
+          "level": "none",
+          "summary": "当日及近7天资讯未涉及信托行业具体事件，信托业务暂未受到直接影响。",
+          "items": []
         }
       }
     },
     "weeklyTrends": {
-      "summary": "近7日主线集中在AI驱动的安全与算力行情、稳市资金入场、跨境资金动向三条线索，监管侧同步收紧IPO与评级备案。",
+      "summary": "近一周政策主线围绕促消费加码、财政规范整顿、金融监管强化三条脉络展开，市场关注点从总量刺激转向结构优化与合规建设。",
       "trends": [
         {
-          "topic": "AI带动网络安全需求",
-          "evidence": "网络安全板块当日大涨，机构调研称攻击频率上升带动需求增加、产品延伸至Agent安全检测，另有AI引爆网络安全需求的报道。",
-          "evidenceItemIds": [],
-          "direction": "上升"
-        },
-        {
-          "topic": "算力与半导体板块修复",
-          "evidence": "创业板指涨超1%，光模块龙头“易中天”反弹，科创50涨近2%，半导体拉升，而电池产业链下挫。",
-          "evidenceItemIds": [],
-          "direction": "上升"
-        },
-        {
-          "topic": "稳市资金借道ETF入市",
-          "evidence": "过去3个月借道股票型ETF入市资金超万亿元，操作由尾盘集中放量转向盘中大单承接托底。",
-          "evidenceItemIds": [],
-          "direction": "上升"
-        },
-        {
-          "topic": "跨境资金减持中国科技资产",
-          "evidence": "沙特王国控股旗下公司套现逾20亿美元，减持阿里、腾讯、京东、Meta、Uber等；超级牛散亦减持寒武纪、撤出光通信。",
-          "evidenceItemIds": [],
-          "direction": "下降"
-        },
-        {
-          "topic": "证券监管与评级备案收紧",
-          "evidence": "证监会查处控制权交易造假案，并就资信评级机构备案管理规定公开征求意见。",
+          "topic": "促消费政策持续加码且结构调优",
+          "evidence": "四项贷款贴息延续并新增100亿元，2027年以旧换新政策将清洁机器人纳入、白电消费电子退出，财政补贴更加注重资金效益和产业引导",
           "evidenceItemIds": [
-            "news_a980443bbd52",
-            "news_ec2609d9fcb4"
+            "news_e0a691bde2c4",
+            "news_c2a4da0a65ab",
+            "news_e178285e7765"
           ],
           "direction": "上升"
+        },
+        {
+          "topic": "金融监管强化，整治不规范收入与地方债问题",
+          "evidence": "近千亿不规范组织财政收入已整改，违规举债和虚假化债行为被审计点名并完成整改，融资平台退出和存量隐性债务化解力度加大",
+          "evidenceItemIds": [
+            "news_b64f252aa174",
+            "news_8ff47a2313a8",
+            "news_a70d4cfec42a"
+          ],
+          "direction": "上升"
+        },
+        {
+          "topic": "银行理财发行遇冷，成立失败增多",
+          "evidence": "12月1日至24日理财产品不成立数量明显上升，反映低利率环境下产品同质化严重、投资者风险偏好变化",
+          "evidenceItemIds": [
+            "news_ecf8386ab60a"
+          ],
+          "direction": "下降"
         }
       ]
     },
     "insurancePlanner": {
-      "summary": "结合个人养老金税优截止、上市公司违规查处及金融信息安全提示，建议高净值客户检视养老储备与资产配置风险。",
+      "summary": "2026年末监管趋严与产品创新并行，保险规划可围绕分红险正确解读、净值化理财下的确定性需求及护理保障升级展开沟通。",
       "talkingPoints": [
         {
-          "topic": "个人养老金税优窗口临近，需综合评估节税与流动性",
-          "point": "12月31日截止，年缴1.2万元在20%税率档可节税约2040元，但领取时需缴3%税款，税率较低者未必划算。",
-          "action": "协助客户测算自身税率档位，结合退休规划决定是否赶在年底前缴存，避免盲目跟风。",
-          "evidenceItemIds": []
-        },
-        {
-          "topic": "上市公司财务造假被查处，保险资金配置需穿透底层资产",
-          "point": "证监会严肃查处天普股份、中昊芯英等财务造假与信披违规，提示上市公司治理风险，保险理财产品若投连险、资管计划可能涉及相关主体。",
-          "action": "检视客户持有的保险资管产品底层资产，关注是否涉及违规主体，必要时提示风险并做好沟通预案。",
+          "topic": "港险分红实现率并非越高越好",
+          "point": "分红实现率必须分开看周年红利、复归红利、终期红利三条线，单一数字易被演示假设误导，应关注长期稳健性。",
+          "action": "与客户回顾分红演示时的假设条件，引导其理解波动存在的合理性，避免仅凭高实现率做决策。",
           "evidenceItemIds": [
-            "news_a980443bbd52"
+            "news_81bee745329b"
           ]
         },
         {
-          "topic": "英国警示勿向AI泄露银行信息，客户资金安全需多维度保护",
-          "point": "英金融监管机构提醒消费者勿向AI智能体提供银行账户密码，人工智能应用伴生新型诈骗与数据泄露风险。",
-          "action": "建议客户启用银行账户多重验证，谨慎授权AI操作，并考虑配置包含网络安全责任的保险产品作为补充。",
-          "evidenceItemIds": []
+          "topic": "理财募集失败增多凸显保险确定性价值",
+          "point": "银行理财连“成立”都难以保证，反映打破刚兑后市场风险，保险合同在确定性和长期保障上具有独特优势。",
+          "action": "结合客户资产状况，说明保险在底层配置中的稳定器作用，适度补充保障型产品。",
+          "evidenceItemIds": [
+            "news_ecf8386ab60a"
+          ]
+        },
+        {
+          "topic": "护理保险升级满足多样化长期保障",
+          "point": "富德生命臻爱保终身护理保险尊享版获市场认可，体现行业从保基本向保多样转变，契合老龄化下的护理规划需求。",
+          "action": "针对高净值及中老年客户，梳理其长期护理缺口，介绍升级产品的保障范围与长期价值。",
+          "evidenceItemIds": [
+            "news_2a3ba0248772"
+          ]
         }
       ]
     },
     "peOperations": {
-      "summary": "离岸金融体系建设、评级备案新规与ETF资金动态为私募股权运营提供合规与流动性参考。",
+      "summary": "财政贴息与以旧换新政策调整释放消费与产业新信号，中小企业基金二期扩容，运营端可据此优化客户活动与资产配置建议。",
       "talkingPoints": [
         {
-          "topic": "上海离岸金融体系建设带来跨境架构与资金运作新机遇",
-          "point": "上海离岸金融体系类似纽约型，主要服务非居民，监管宽松、税费优惠，但需警惕制度套利风险，合规建设是关键。",
-          "action": "关注上海离岸金融试点政策，评估在临港等区域搭建跨境投资架构的可行性，提前布局合规团队。",
-          "evidenceItemIds": []
-        },
-        {
-          "topic": "资信评级机构备案新规趋严，债券融资与退出估值需重审",
-          "point": "证监会就资信评级机构备案管理征求意见，强化评级质量与合规，未来债券发行评级成本与要求可能提升。",
-          "action": "梳理被投企业发债计划，提前与合规评级机构对接；在退出定价中更审慎参考评级结果。",
+          "topic": "四项贷款贴息延续，挖掘综合融资需求",
+          "point": "个人消费贷款、服务业经营主体、中小微企业及装修设备更新贷款贴息延续，服务业范围扩大，客户融资场景增多。",
+          "action": "联动行内贷款产品，针对消费及小微企业主客户设计“贴息+综合金融”方案，提升服务触达。",
           "evidenceItemIds": [
-            "news_ec2609d9fcb4"
+            "news_e0a691bde2c4"
           ]
         },
         {
-          "topic": "借道ETF入市资金逾万亿，二级市场流动性对退出节奏的影响",
-          "point": "近3个月股票型ETF净流入超万亿，资金从尾盘拉升转向盘中托底，显示稳市机制持续发力，市场流动性结构性改善。",
-          "action": "关注ETF资金流向的行业偏好，为被投企业IPO或减持退出选择更有利的二级市场窗口。",
-          "evidenceItemIds": []
+          "topic": "以旧换新补贴范围调整指引消费方向",
+          "point": "2027年国补新增新能源车、纳入清洁机器人，同时白电与消费电子退出，政策更重资金效益与绿色智能。",
+          "action": "向有购车或智能家电需求的客户传递政策窗口，并在资产配置中提示相关产业链的结构性机会。",
+          "evidenceItemIds": [
+            "news_c2a4da0a65ab",
+            "news_41324f895bfd",
+            "news_e178285e7765"
+          ]
+        },
+        {
+          "topic": "国家中小企业发展基金二期成立",
+          "point": "基金二期先期规模超400亿元，旨在引导社会资本服务中小企业，可为企业主客户提供股权融资视角。",
+          "action": "整理基金投向领域信息，面向民营企业主举办专题闭门会，连接股权投资与信贷服务。",
+          "evidenceItemIds": [
+            "news_06e27eaecc1c"
+          ]
         }
       ]
     },
     "marketOutlook": {
-      "summary": "美元指数上攻、A股科技板块分化与跨境资本减持交织，短期市场波动或加大，关注避险与结构性机会。",
+      "summary": "2027年政策聚焦内需与绿色智能升级，电子零件价格分歧、汇率波动加剧及AI制药商业化起步等因素交织，市场呈现结构性机会与风险并存格局。",
       "outlooks": [
         {
-          "topic": "美元指数年末上攻，明年走势受美联储与地缘风险主导",
-          "content": "美元指数逼近106.50，美国空袭古巴推升避险需求，美联储政策与AI投资主线交织，预计明年美元仍有波动，非美资产承压。",
-          "evidenceItemIds": []
+          "topic": "消费补贴更精准，绿色智能升级成主线",
+          "content": "以旧换新范围收窄但新增新能源车与清洁机器人，财政更重资金效益，预计相关制造业及智能消费品将直接受益，白电与消费电子则面临补贴退出压力。",
+          "evidenceItemIds": [
+            "news_c2a4da0a65ab",
+            "news_e178285e7765",
+            "news_41324f895bfd"
+          ]
         },
         {
-          "topic": "A股科技板块内部分化，网络安全与半导体获资金关注",
-          "content": "沪指小幅收涨，网络安全板块大涨，光模块与半导体反弹，但电池产业链下挫，资金在科技内部轮动，ETF流入超万亿提供支撑。",
-          "evidenceItemIds": []
+          "topic": "MLCC合约价分化，消费类需求存隐忧",
+          "content": "2027年第一季度MLCC合约价议价分歧较大，消费类现货价已出现警示信号，上游被动元件行业景气度可能持续分化。",
+          "evidenceItemIds": [
+            "news_3ed5f8a1910b"
+          ]
         },
         {
-          "topic": "中东资本大幅减持中国科技股，跨境资金流向需警惕",
-          "content": "沙特王国控股出售约20亿美元海外股权，涉及阿里、腾讯、京东等，反映部分国际资本获利了结，可能影响市场情绪。",
-          "evidenceItemIds": []
+          "topic": "汇率波动与AI制药兑现需跟踪",
+          "content": "美元兑日元年末突发跳水，日本央行问询与平仓盘交织，汇率不确定性仍高；同时AI制药进入商业兑现初期，短期可关注授权合作节奏。",
+          "evidenceItemIds": [
+            "news_54e1902532a0",
+            "news_8f9db8f0a2ae"
+          ]
         }
       ]
-    },
-    "sourceGeneratedBy": "llm"
+    }
   },
   "items": [
+    {
+      "id": "news_4281b76c041f",
+      "title": "ETF收盘：锂电池ETF工银领涨3.49% 机器人ETF鹏华领跌4.05%",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2576981"
+    },
+    {
+      "id": "news_4c7896de573d",
+      "title": "国家中小企业发展基金二期成立",
+      "sourceName": "36氪",
+      "sourceUrl": "https://www.36kr.com/newsflashes/4134351786354438"
+    },
+    {
+      "id": "news_06e27eaecc1c",
+      "title": "国家中小企业发展基金二期成立 先期规模超400亿元",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2576952"
+    },
+    {
+      "id": "news_dc6334bf7013",
+      "title": "高盛：2026年至2029年 预计全球AI相关安全支出年增速或达50%",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2576942"
+    },
+    {
+      "id": "news_f395aef9d9dc",
+      "title": "日本今年IPO募资额缩水七成 退市数创下纪录",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2576935"
+    },
+    {
+      "id": "news_2a3ba0248772",
+      "title": "从保基本到保多样富德生命臻爱保终身护理保险尊享版获认可",
+      "sourceName": "慧保天下",
+      "sourceUrl": "http://www.huibaoxian.com.cn//htm/pc/20261230/6373.html"
+    },
     {
       "id": "news_dd0ee1308c66",
       "title": "港股汽车股持续走高 比亚迪股份涨近7%",
       "sourceName": "财联社",
       "sourceUrl": "https://www.cls.cn/detail/2576902"
+    },
+    {
+      "id": "news_59a79400eea9",
+      "title": "日本IPO市场“大降温” 今年募资额缩水七成 退市数也创下纪录",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2576895"
+    },
+    {
+      "id": "news_3ed5f8a1910b",
+      "title": "集邦咨询：2027年一季度MLCC合约价定价分歧 消费类现货价已现警示",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2576901"
+    },
+    {
+      "id": "news_adc7ee7887bf",
+      "title": "一家中等体量险企如何穿越周期渠道深耕资负联动与治理筑基样本观察",
+      "sourceName": "慧保天下",
+      "sourceUrl": "http://www.huibaoxian.com.cn//htm/pc/20261230/6372.html"
+    },
+    {
+      "id": "news_81bee745329b",
+      "title": "港险分红实现率不是越高越好演示假设会误导",
+      "sourceName": "知乎",
+      "sourceUrl": "https://zhuanlan.zhihu.com/p/2121576633878459990"
     },
     {
       "id": "news_6402b931337f",
@@ -445,10 +545,22 @@ window.FINHOT_DATA = {
       "sourceUrl": "https://www.cls.cn/detail/2576891"
     },
     {
+      "id": "news_41324f895bfd",
+      "title": "2027年以旧换新补贴范围收窄 摩根大通预计白电股承压花旗维持小米买入",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2576832"
+    },
+    {
       "id": "news_51ebeff7b47e",
       "title": "财联社12月30日电，港股深演智能午后跌超40%，三个交易日累计跌超80%。",
       "sourceName": "财联社",
       "sourceUrl": "https://www.cls.cn/detail/2576875"
+    },
+    {
+      "id": "news_a70d4cfec42a",
+      "title": "两部门：将加大融资平台退出和存量隐性债务化解力度",
+      "sourceName": "华尔街见闻",
+      "sourceUrl": "https://wallstreetcn.com/articles/3789200"
     },
     {
       "id": "news_1823878e8bb6",
@@ -457,10 +569,40 @@ window.FINHOT_DATA = {
       "sourceUrl": "https://wallstreetcn.com/articles/3789187"
     },
     {
+      "id": "news_e6ce4bf64f93",
+      "title": "2027年的美股 很可能是下跌",
+      "sourceName": "华尔街见闻",
+      "sourceUrl": "https://wallstreetcn.com/member/articles/3789193"
+    },
+    {
       "id": "news_54e1902532a0",
       "title": "美元兑日元突发跳水！是日本央行“突袭”还是年末平仓潮？",
       "sourceName": "华尔街见闻",
       "sourceUrl": "https://wallstreetcn.com/articles/3789198"
+    },
+    {
+      "id": "news_e0a691bde2c4",
+      "title": "四项贷款贴息延续一年 中央财政增加100亿元促内需",
+      "sourceName": "财新网",
+      "sourceUrl": "https://finance.caixin.com/2026-12-30/102520452.html"
+    },
+    {
+      "id": "news_36e39f184180",
+      "title": "数字人民币运营机构年内扩容后，中信银行官宣获准“开业”",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2576720"
+    },
+    {
+      "id": "news_8f9db8f0a2ae",
+      "title": "AI制药步入兑现期：短期看授权合作、中期看里程碑付款、长期看临床进展",
+      "sourceName": "华尔街见闻",
+      "sourceUrl": "https://wallstreetcn.com/articles/3789188"
+    },
+    {
+      "id": "news_8ff47a2313a8",
+      "title": "审计署点名的违规举债、虚假化债等行为 整改情况如何？",
+      "sourceName": "财新网",
+      "sourceUrl": "https://finance.caixin.com/2026-12-30/102520426.html"
     },
     {
       "id": "news_fcc687591533",
@@ -475,6 +617,18 @@ window.FINHOT_DATA = {
       "sourceUrl": "https://www.cls.cn/detail/2576686"
     },
     {
+      "id": "news_b64f252aa174",
+      "title": "近千亿不规范组织财政收入已整改，相关部门强化监管",
+      "sourceName": "第一财经",
+      "sourceUrl": "https://www.yicai.com/news/103513171.html"
+    },
+    {
+      "id": "news_6a327a5843d6",
+      "title": "网安支出已成刚性投资？高盛研判：AI相关安全支出年增速或达50%",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2576684"
+    },
+    {
       "id": "news_d0d15cead2f2",
       "title": "付鹏：高温蒸煮下的美股定价——从 ERP 底层逻辑、历史复盘到 2027 年“先破后立”推演【付鹏说11】",
       "sourceName": "华尔街见闻",
@@ -487,10 +641,28 @@ window.FINHOT_DATA = {
       "sourceUrl": "https://wallstreetcn.com/member/articles/3788432"
     },
     {
+      "id": "news_ecf8386ab60a",
+      "title": "银行理财，连“成立”都保不了",
+      "sourceName": "华尔街见闻",
+      "sourceUrl": "https://wallstreetcn.com/articles/3789190"
+    },
+    {
       "id": "news_a7ca336c9e07",
       "title": "美股年末还有钱进场吗？高盛：养老金买盘缩水八成，CTA量化资金或接棒",
       "sourceName": "华尔街见闻",
       "sourceUrl": "https://wallstreetcn.com/articles/3789177"
+    },
+    {
+      "id": "news_e178285e7765",
+      "title": "清洁机器人首次被纳入国补 机构：行业显著受益 明年格局有望优化",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2576458"
+    },
+    {
+      "id": "news_c2a4da0a65ab",
+      "title": "详解2027年“国补”政策：新购新能源车纳入、更重资金效益",
+      "sourceName": "第一财经",
+      "sourceUrl": "https://www.yicai.com/news/103512778.html"
     },
     {
       "id": "news_632b4f5087ed",
@@ -499,40 +671,10 @@ window.FINHOT_DATA = {
       "sourceUrl": "https://www.yicai.com/news/103512958.html"
     },
     {
-      "id": "news_331dd51753dc",
-      "title": "“圣诞老人行情”告吹？美股三大股指两连跌，科技股走低，中概股普跌，金银油齐挫",
-      "sourceName": "第一财经",
-      "sourceUrl": "https://www.yicai.com/news/103512629.html"
-    },
-    {
-      "id": "news_c881c38f3fd0",
-      "title": "ETF异动 | 华夏富时港股高息ETF(03590)早盘涨超2% 低利率环境延续 港股红利资产配置价值凸显",
+      "id": "news_cb0ab9c6ac74",
+      "title": "港股异动 | 内房股显著分化 房企融资逻辑重构 未来融资竞争将是项目经营能力的竞争",
       "sourceName": "英为财情",
-      "sourceUrl": "https://cn.investing.com/news/stock-market-news/article-3731847"
-    },
-    {
-      "id": "news_ff620337712b",
-      "title": "财联社12月30日电，现货白银日内跌幅超2%，报41.037美元/盎司。",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2576293"
-    },
-    {
-      "id": "news_fd4e91ffdc08",
-      "title": "财联社12月30日电，美联储周二隔夜逆回购协议（RRP）使用规模为7.25亿美元。",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2576281"
-    },
-    {
-      "id": "news_497435cf48dd",
-      "title": "财联社12月30日电，美国财政部拍卖440亿美元七年期国债，得标利率4.985%。",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2576280"
-    },
-    {
-      "id": "news_8d80e8d3e1d0",
-      "title": "人生赛场太保守护中国游泳队与中国太保客户面对面",
-      "sourceName": "慧保天下",
-      "sourceUrl": "http://www.huibaoxian.com.cn//htm/pc/20261229/6371.html"
+      "sourceUrl": "https://cn.investing.com/news/stock-market-news/article-3731925"
     },
     {
       "id": "news_49dbfe57120a",
@@ -541,22 +683,10 @@ window.FINHOT_DATA = {
       "sourceUrl": "http://www.csrc.gov.cn/csrc/c100028/c7680206/content.shtml"
     },
     {
-      "id": "news_ec2609d9fcb4",
-      "title": "中国证监会就《加强资信评级机构从事证券评级业务备案管理的规定（征求意见稿）》公开征求意见",
-      "sourceName": "证监会",
-      "sourceUrl": "http://www.csrc.gov.cn/csrc/c100028/c7680149/content.shtml"
-    },
-    {
       "id": "news_a2af3fb05e89",
       "title": "中国人民银行行长潘功胜与中国证监会主席吴清举行会谈",
       "sourceName": "证监会",
       "sourceUrl": "http://www.csrc.gov.cn/csrc/c100028/c7679746/content.shtml"
-    },
-    {
-      "id": "news_a980443bbd52",
-      "title": "中国证监会严肃查处中昊芯英、天普股份及相关主体重大违法案件",
-      "sourceName": "证监会",
-      "sourceUrl": "http://www.csrc.gov.cn/csrc/c100028/c7678394/content.shtml"
     }
   ]
 };

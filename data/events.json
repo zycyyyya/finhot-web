@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-31T07:20:14.638Z",
+  "generatedAt": "2026-12-31T12:20:36.412Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
@@ -9,7 +9,7 @@
       "clusterVersion": 2,
       "title": "中国人民银行行长潘功胜与中国证监会主席吴清举行会谈",
       "firstSeenAt": "2026-12-25T11:31:33.325Z",
-      "lastSeenAt": "2026-12-31T07:20:14.638Z",
+      "lastSeenAt": "2026-12-31T12:20:36.412Z",
       "latestItemPublishedAt": "2026-12-25T03:10:26.000Z",
       "primaryItemId": "news_a2af3fb05e89",
       "evidenceItemIds": [
@@ -31,11 +31,10 @@
       "clusterVersion": 2,
       "title": "谁在买港股？",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-31T07:20:14.638Z",
-      "latestItemPublishedAt": "2026-12-30T11:28:21.000Z",
+      "lastSeenAt": "2026-12-31T12:20:36.412Z",
+      "latestItemPublishedAt": "2026-12-31T08:52:10.000Z",
       "primaryItemId": "news_3927c1cdc872",
       "evidenceItemIds": [
-        "news_d1b356ee83ad",
         "news_0bed04fb49d8",
         "news_e5bcaf7eb598",
         "news_d0ae64edbd0a",
@@ -84,7 +83,8 @@
         "news_3927c1cdc872",
         "news_a81523c482ca",
         "news_828b5dce381c",
-        "news_2c4c908329cc"
+        "news_2c4c908329cc",
+        "news_f3b4e2396327"
       ],
       "status": "developing",
       "summary": "港股年末解禁与IPO活跃，科技股全年走弱，智谱等新股受追捧。",
@@ -93,13 +93,12 @@
     {
       "eventId": "event_b08feee93501",
       "clusterVersion": 2,
-      "title": "AI焦虑笼罩传媒行业！美股传媒娱乐指数今年跌4.6%，创2022年以来最差表现",
+      "title": "付鹏：从失衡到重置，美股期权微观结构的年底出清与节后推演【付鹏说12】",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-31T07:20:14.638Z",
-      "latestItemPublishedAt": "2026-12-30T11:48:28.000Z",
-      "primaryItemId": "news_019823e0acdc",
+      "lastSeenAt": "2026-12-31T12:20:36.412Z",
+      "latestItemPublishedAt": "2026-12-31T09:03:28.000Z",
+      "primaryItemId": "news_8a7196967621",
       "evidenceItemIds": [
-        "news_6d35ce0aeefb",
         "news_ba3d855d1b99",
         "news_8c71581ffb18",
         "news_5f06ab79bd81",
@@ -148,7 +147,8 @@
         "news_331dd51753dc",
         "news_e6ce4bf64f93",
         "news_019823e0acdc",
-        "news_8a7196967621"
+        "news_8a7196967621",
+        "news_e01808cb1a7b"
       ],
       "status": "developing",
       "summary": "AI焦虑压制传媒股，美股传媒娱乐指数年内跌4.6%，创2022年以来最差。",
@@ -157,15 +157,12 @@
     {
       "eventId": "event_296acd2143ce",
       "clusterVersion": 2,
-      "title": "A股三大股指早盘集体走高，网络安全再爆发，铜金属大涨，恒指接近平盘，多只权重科网股临近午盘快速拉升",
+      "title": "【今日盘面】2026年A股收官 投资者坐了一趟过山车",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-31T07:20:14.638Z",
-      "latestItemPublishedAt": "2026-12-31T07:04:01.000Z",
-      "primaryItemId": "news_564d0be8636d",
+      "lastSeenAt": "2026-12-31T12:20:36.412Z",
+      "latestItemPublishedAt": "2026-12-31T10:35:30.000Z",
+      "primaryItemId": "news_f1e5e1567443",
       "evidenceItemIds": [
-        "news_0e28e9a7f6fd",
-        "news_197da7947100",
-        "news_4d6906ceddc6",
         "news_cb8dafc06358",
         "news_d13d7413a443",
         "news_d7e176f51719",
@@ -212,7 +209,10 @@
         "news_564d0be8636d",
         "news_76d14dd13e69",
         "news_a9b0e34b94ce",
-        "news_960ff9507478"
+        "news_960ff9507478",
+        "news_f1e5e1567443",
+        "news_5795a30d6983",
+        "news_f8a2f936a146"
       ],
       "status": "developing",
       "summary": "A股三大股指早盘集体走高，网络安全、铜金属大涨，恒指接近平盘，科网股午盘前拉升。",
@@ -223,7 +223,7 @@
       "clusterVersion": 2,
       "title": "增额终身寿险在哪里买比较好?推荐奶爸保",
       "firstSeenAt": "2026-12-30T07:16:41.748Z",
-      "lastSeenAt": "2026-12-31T07:20:14.638Z",
+      "lastSeenAt": "2026-12-31T12:20:36.412Z",
       "latestItemPublishedAt": "2026-12-30T06:25:23.000Z",
       "primaryItemId": "news_e33911ec224a",
       "evidenceItemIds": [
@@ -237,66 +237,34 @@
     {
       "eventId": "event_3c82204e7f6e",
       "clusterVersion": 2,
-      "title": "美联储会议纪要：所有与会者都支持加息，几乎所有人都说继续加息可能是适宜的",
+      "title": "美联储纪要全线放鹰，高盛却唱反调：1月再加息25基点后见顶，11月迎首次降息",
       "firstSeenAt": "2026-12-29T07:00:46.344Z",
-      "lastSeenAt": "2026-12-31T07:20:14.638Z",
-      "latestItemPublishedAt": "2026-12-30T19:00:28.000Z",
-      "primaryItemId": "news_a2365258bd3d",
+      "lastSeenAt": "2026-12-31T12:20:36.412Z",
+      "latestItemPublishedAt": "2026-12-31T11:26:57.000Z",
+      "primaryItemId": "news_166a619fc8dd",
       "evidenceItemIds": [
         "news_20303a267d7c",
         "news_5a0be2416906",
         "news_4725dd2bca03",
         "news_38acbc039873",
         "news_a6207c0d05f3",
-        "news_a2365258bd3d"
+        "news_a2365258bd3d",
+        "news_166a619fc8dd",
+        "news_531c1f05d128"
       ],
       "status": "developing",
       "summary": "美联储纪要：所有与会者支持加息，几乎所有人认为继续加息可能适宜",
       "latestProgress": "最新纪要显示所有与会者支持加息，多数人认为继续加息可能适宜"
     },
     {
-      "eventId": "event_fc6d26b8bc9a",
-      "clusterVersion": 2,
-      "title": "财联社12月31日电，美联储周三隔夜逆回购协议（RRP）使用规模为6亿美元。",
-      "firstSeenAt": "2026-12-29T20:04:01.572Z",
-      "lastSeenAt": "2026-12-31T07:20:14.638Z",
-      "latestItemPublishedAt": "2026-12-30T18:16:35.000Z",
-      "primaryItemId": "news_522aee8fe07c",
-      "evidenceItemIds": [
-        "news_fd4e91ffdc08",
-        "news_ad5c56c5ba6a",
-        "news_522aee8fe07c"
-      ],
-      "status": "developing",
-      "summary": "美联储隔夜逆回购协议（RRP）使用规模为6亿美元。",
-      "latestProgress": "据财联社12月31日报道，美联储周三隔夜逆回购使用规模为6亿美元。"
-    },
-    {
-      "eventId": "event_daf91b423d38",
-      "clusterVersion": 2,
-      "title": "财联社12月31日电，上期所原油期货夜盘收跌3.16%，报549元/桶。沪金主力合约收跌1.26%，报759元/克，沪银",
-      "firstSeenAt": "2026-12-30T19:39:22.196Z",
-      "lastSeenAt": "2026-12-31T07:20:14.638Z",
-      "latestItemPublishedAt": "2026-12-30T18:31:51.000Z",
-      "primaryItemId": "news_788f3182407e",
-      "evidenceItemIds": [
-        "news_788f3182407e",
-        "news_9e0b37abe503"
-      ],
-      "status": "developing",
-      "summary": "上期所夜盘原油、沪金、沪银主力合约集体收跌。",
-      "latestProgress": "原油跌3.16%报549元/桶，沪金跌1.26%报759元/克。"
-    },
-    {
       "eventId": "event_5dfc6f5d2bdd",
       "clusterVersion": 2,
       "title": "3次加息依旧控不住！通胀考验韩国央行",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-31T07:20:14.638Z",
-      "latestItemPublishedAt": "2026-12-31T02:02:09.000Z",
+      "lastSeenAt": "2026-12-31T12:20:36.412Z",
+      "latestItemPublishedAt": "2026-12-31T06:21:41.000Z",
       "primaryItemId": "news_7b2b24ed874e",
       "evidenceItemIds": [
-        "news_ce85cf1d72a9",
         "news_a1f0bf3ab556",
         "news_a5ae0b9db381",
         "news_d7ae04603ae6",
@@ -345,7 +313,8 @@
         "news_2ad88d191a3d",
         "news_fcac7148b9b2",
         "news_7b2b24ed874e",
-        "news_f19b5f4af153"
+        "news_f19b5f4af153",
+        "news_e6c3fd1038b0"
       ],
       "status": "developing",
       "summary": "韩国央行年内三次加息仍难抑通胀，紧缩压力持续。",
@@ -356,7 +325,7 @@
       "clusterVersion": 2,
       "title": "【华尔街原声】美联储会议纪要：部分官员上调未来利率预期",
       "firstSeenAt": "2026-12-31T06:10:07.122Z",
-      "lastSeenAt": "2026-12-31T07:20:14.638Z",
+      "lastSeenAt": "2026-12-31T12:20:36.412Z",
       "latestItemPublishedAt": "2026-12-31T02:55:57.000Z",
       "primaryItemId": "news_dc133be7d3c9",
       "evidenceItemIds": [
@@ -372,7 +341,7 @@
       "clusterVersion": 2,
       "title": "ETF收盘：大数据ETF前海开源领涨8.97% 银行ETF华泰柏瑞领跌1.82%",
       "firstSeenAt": "2026-12-30T07:16:41.748Z",
-      "lastSeenAt": "2026-12-31T07:20:14.638Z",
+      "lastSeenAt": "2026-12-31T12:20:36.412Z",
       "latestItemPublishedAt": "2026-12-31T07:12:21.000Z",
       "primaryItemId": "news_73c6a33804f0",
       "evidenceItemIds": [
@@ -383,6 +352,168 @@
       "status": "developing",
       "summary": "大数据ETF前海开源领涨8.97%，银行ETF华泰柏瑞领跌1.82%。",
       "latestProgress": "12月31日，大数据ETF前海开源涨8.97%，银行ETF华泰柏瑞跌1.82%。"
+    },
+    {
+      "eventId": "event_c2b0a15caae6",
+      "clusterVersion": 2,
+      "title": "财联社12月31日电，中国台湾地区今日股市交易呈现外资净卖超214.7亿元台币。",
+      "firstSeenAt": "2026-12-31T07:20:14.638Z",
+      "lastSeenAt": "2026-12-31T12:20:36.412Z",
+      "latestItemPublishedAt": "2026-12-31T07:06:05.000Z",
+      "primaryItemId": "news_1893d83b6b8a",
+      "evidenceItemIds": [
+        "news_1893d83b6b8a",
+        "news_7fc649078f93"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_bb740c64e5d5",
+      "clusterVersion": 2,
+      "title": "中国武夷：拟5000万元—1亿元回购公司股份",
+      "firstSeenAt": "2026-12-30T16:18:21.105Z",
+      "lastSeenAt": "2026-12-31T12:20:36.412Z",
+      "latestItemPublishedAt": "2026-12-31T11:38:26.000Z",
+      "primaryItemId": "news_a7ff20674391",
+      "evidenceItemIds": [
+        "news_f084731b3072",
+        "news_49dccfd96a20",
+        "news_a7ff20674391"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_49f20482a73a",
+      "clusterVersion": 2,
+      "title": "华发集团等6家珠海国企与多家银行签署战略合作协议",
+      "firstSeenAt": "2026-12-31T12:20:36.412Z",
+      "lastSeenAt": "2026-12-31T12:20:36.412Z",
+      "latestItemPublishedAt": "2026-12-31T07:33:55.000Z",
+      "primaryItemId": "news_9d16510b26ce",
+      "evidenceItemIds": [
+        "news_9d16510b26ce",
+        "news_186fd1e7c4e9"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_758d4e3351f3",
+      "clusterVersion": 2,
+      "title": "锐捷网络(301165.SZ)：2026年前三季度网络安全产品收入占营收比例约2.6%",
+      "firstSeenAt": "2026-12-31T12:20:36.412Z",
+      "lastSeenAt": "2026-12-31T12:20:36.412Z",
+      "latestItemPublishedAt": "2026-12-31T10:30:53.000Z",
+      "primaryItemId": "news_6b41b540055b",
+      "evidenceItemIds": [
+        "news_6b41b540055b",
+        "news_516389f47a2c"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_edb61de912ed",
+      "clusterVersion": 2,
+      "title": "上交所：本周对79起拉抬打压、虚假申报等证券异常交易行为采取了自律监管措施",
+      "firstSeenAt": "2026-12-31T12:20:36.412Z",
+      "lastSeenAt": "2026-12-31T12:20:36.412Z",
+      "latestItemPublishedAt": "2026-12-31T11:08:30.000Z",
+      "primaryItemId": "news_08e7c25fb222",
+      "evidenceItemIds": [
+        "news_08e7c25fb222",
+        "news_edecb817a2bc"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_a84ffeefae9a",
+      "clusterVersion": 2,
+      "title": "*ST瑞茂：公司股票将于2027年1月8日终止上市暨摘牌",
+      "firstSeenAt": "2026-12-31T12:20:36.412Z",
+      "lastSeenAt": "2026-12-31T12:20:36.412Z",
+      "latestItemPublishedAt": "2026-12-31T11:03:02.000Z",
+      "primaryItemId": "news_d917a2be4e2f",
+      "evidenceItemIds": [
+        "news_d917a2be4e2f",
+        "news_8f750b64024d"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_6c4a03f7af31",
+      "clusterVersion": 2,
+      "title": "证监会发布《证券市场先行赔付指导意见》",
+      "firstSeenAt": "2026-12-31T12:20:36.412Z",
+      "lastSeenAt": "2026-12-31T12:20:36.412Z",
+      "latestItemPublishedAt": "2026-12-31T03:38:07.000Z",
+      "primaryItemId": "news_5e3f05f020bf",
+      "evidenceItemIds": [
+        "news_5e3f05f020bf",
+        "news_0bc9773b4e20"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_ebb47060afe5",
+      "clusterVersion": 2,
+      "title": "财联社12月31日电，布伦特原油期货日内涨4.36%，突破88美元/桶。",
+      "firstSeenAt": "2026-12-31T12:20:36.412Z",
+      "lastSeenAt": "2026-12-31T12:20:36.412Z",
+      "latestItemPublishedAt": "2026-12-31T07:03:33.000Z",
+      "primaryItemId": "news_63714b489904",
+      "evidenceItemIds": [
+        "news_63714b489904",
+        "news_ea0ea5dfcb40"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_fc6d26b8bc9a",
+      "clusterVersion": 2,
+      "title": "财联社12月31日电，美联储周三隔夜逆回购协议（RRP）使用规模为6亿美元。",
+      "firstSeenAt": "2026-12-29T20:04:01.572Z",
+      "lastSeenAt": "2026-12-31T07:20:14.638Z",
+      "latestItemPublishedAt": "2026-12-30T18:16:35.000Z",
+      "primaryItemId": "news_522aee8fe07c",
+      "evidenceItemIds": [
+        "news_fd4e91ffdc08",
+        "news_ad5c56c5ba6a",
+        "news_522aee8fe07c"
+      ],
+      "status": "developing",
+      "summary": "美联储隔夜逆回购协议（RRP）使用规模为6亿美元。",
+      "latestProgress": "据财联社12月31日报道，美联储周三隔夜逆回购使用规模为6亿美元。"
+    },
+    {
+      "eventId": "event_daf91b423d38",
+      "clusterVersion": 2,
+      "title": "财联社12月31日电，上期所原油期货夜盘收跌3.16%，报549元/桶。沪金主力合约收跌1.26%，报759元/克，沪银",
+      "firstSeenAt": "2026-12-30T19:39:22.196Z",
+      "lastSeenAt": "2026-12-31T07:20:14.638Z",
+      "latestItemPublishedAt": "2026-12-30T18:31:51.000Z",
+      "primaryItemId": "news_788f3182407e",
+      "evidenceItemIds": [
+        "news_788f3182407e",
+        "news_9e0b37abe503"
+      ],
+      "status": "developing",
+      "summary": "上期所夜盘原油、沪金、沪银主力合约集体收跌。",
+      "latestProgress": "原油跌3.16%报549元/桶，沪金跌1.26%报759元/克。"
     },
     {
       "eventId": "event_b5253ff9418d",
@@ -399,22 +530,6 @@
       "status": "developing",
       "summary": "美国关税引爆铜价，纽铜一度飙升18%，美股期货下跌，布油黄金走强",
       "latestProgress": "关税消息推动纽铜一度飙升18%，美股期货下跌，布油、黄金走强"
-    },
-    {
-      "eventId": "event_c2b0a15caae6",
-      "clusterVersion": 2,
-      "title": "财联社12月31日电，中国台湾地区今日股市交易呈现外资净卖超214.7亿元台币。",
-      "firstSeenAt": "2026-12-31T07:20:14.638Z",
-      "lastSeenAt": "2026-12-31T07:20:14.638Z",
-      "latestItemPublishedAt": "2026-12-31T07:06:05.000Z",
-      "primaryItemId": "news_1893d83b6b8a",
-      "evidenceItemIds": [
-        "news_1893d83b6b8a",
-        "news_7fc649078f93"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
     },
     {
       "eventId": "event_64f00c3948c1",
@@ -536,22 +651,6 @@
       "evidenceItemIds": [
         "news_8ef4d9526e54",
         "news_827b2fa12263"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_bb740c64e5d5",
-      "clusterVersion": 2,
-      "title": "海南矿业：拟5000万元—1亿元回购公司股份",
-      "firstSeenAt": "2026-12-30T16:18:21.105Z",
-      "lastSeenAt": "2026-12-31T06:10:07.122Z",
-      "latestItemPublishedAt": "2026-12-30T11:55:17.000Z",
-      "primaryItemId": "news_f084731b3072",
-      "evidenceItemIds": [
-        "news_f084731b3072",
-        "news_49dccfd96a20"
       ],
       "status": "developing",
       "summary": "",

@@ -1,18 +1,16 @@
 // finhot auto-generated slim payload - do not edit by hand
-// Generated: 2026-12-31T07:20:14.638Z
+// Generated: 2026-12-31T12:20:36.412Z
 window.FINHOT_DATA = {
   "date": "2026-12-31",
-  "generatedAt": "2026-12-31T07:20:14.638Z",
-  "lead": "今日新增 152 条，共 150 条精选资讯",
+  "generatedAt": "2026-12-31T12:20:36.412Z",
+  "lead": "今日新增 163 条，共 150 条精选资讯",
   "aiAnalysis": {
     "schemaVersion": "2.0",
-    "generatedBy": "llm",
+    "generatedBy": "cached",
     "dailyTakeaway": {
       "text": "十四届全国人大常委会表决通过金融法、新修订的银行业监督管理法及修改央行法的决定，同日交易商协会细化承销定价自律规则，设一二级倒挂5BP上限。美联储会议纪要则显示，所有与会者支持12月加息，且部分官员上调未来利率预期。国内法律与自律体系加速补全，外部利率预期升温，金融机构需平衡合规与定价压力。",
       "evidenceItemIds": [
-        "news_85fb406fb976",
-        "news_37b224a34be8",
-        "news_dc133be7d3c9"
+        "news_85fb406fb976"
       ]
     },
     "eventClusters": [
@@ -29,7 +27,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 6,
         "firstSeenAt": "2026-12-25T11:31:33.325Z",
-        "lastSeenAt": "2026-12-31T07:20:14.638Z",
+        "lastSeenAt": "2026-12-31T12:20:36.412Z",
         "status": "developing",
         "summary": "央行行长潘功胜与证监会主席吴清举行会谈，就资本市场相关工作交流。",
         "latestProgress": "证监会与央行、国资委、金融监管总局等交流资本市场改革发展稳定工作。"
@@ -37,92 +35,74 @@ window.FINHOT_DATA = {
       {
         "eventId": "event_e18d06af4d92",
         "title": "谁在买港股？",
-        "mainItemId": "news_828b5dce381c",
-        "relatedItemIds": [
-          "news_2c4c908329cc"
-        ],
+        "mainItemId": "news_f3b4e2396327",
+        "relatedItemIds": [],
         "evidenceItemIds": [
-          "news_828b5dce381c",
-          "news_2c4c908329cc"
+          "news_f3b4e2396327"
         ],
-        "historicalEvidenceCount": 48,
+        "historicalEvidenceCount": 49,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-31T07:20:14.638Z",
+        "lastSeenAt": "2026-12-31T12:20:36.412Z",
         "status": "developing",
         "summary": "港股年末解禁与IPO活跃，科技股全年走弱，智谱等新股受追捧。",
         "latestProgress": "恒生科技全年跌36.03%，智谱累计涨超190%。"
       },
       {
         "eventId": "event_b08feee93501",
-        "title": "AI焦虑笼罩传媒行业！美股传媒娱乐指数今年跌4.6%，创2022年以来最差表现",
-        "mainItemId": "news_8a7196967621",
+        "title": "付鹏：从失衡到重置，美股期权微观结构的年底出清与节后推演【付鹏说12】",
+        "mainItemId": "news_e01808cb1a7b",
         "relatedItemIds": [],
         "evidenceItemIds": [
-          "news_8a7196967621"
+          "news_e01808cb1a7b"
         ],
         "historicalEvidenceCount": 49,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-31T07:20:14.638Z",
+        "lastSeenAt": "2026-12-31T12:20:36.412Z",
         "status": "developing",
         "summary": "AI焦虑压制传媒股，美股传媒娱乐指数年内跌4.6%，创2022年以来最差。",
         "latestProgress": "付鹏最新分析聚焦年底期权微观结构出清，节后市场走势待推演。"
       },
       {
         "eventId": "event_296acd2143ce",
-        "title": "A股三大股指早盘集体走高，网络安全再爆发，铜金属大涨，恒指接近平盘，多只权重科网股临近午盘快速拉升",
-        "mainItemId": "news_564d0be8636d",
+        "title": "【今日盘面】2026年A股收官 投资者坐了一趟过山车",
+        "mainItemId": "news_f1e5e1567443",
         "relatedItemIds": [
-          "news_ccf88dbadfe6",
-          "news_76d14dd13e69",
-          "news_a9b0e34b94ce",
-          "news_960ff9507478"
-        ],
-        "evidenceItemIds": [
-          "news_ccf88dbadfe6",
           "news_564d0be8636d",
           "news_76d14dd13e69",
           "news_a9b0e34b94ce",
-          "news_960ff9507478"
+          "news_5795a30d6983"
+        ],
+        "evidenceItemIds": [
+          "news_564d0be8636d",
+          "news_76d14dd13e69",
+          "news_a9b0e34b94ce",
+          "news_f1e5e1567443",
+          "news_5795a30d6983"
         ],
         "historicalEvidenceCount": 45,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-31T07:20:14.638Z",
+        "lastSeenAt": "2026-12-31T12:20:36.412Z",
         "status": "developing",
         "summary": "A股三大股指早盘集体走高，网络安全、铜金属大涨，恒指接近平盘，科网股午盘前拉升。",
         "latestProgress": "A股2026年红盘收官，全市场超4700股飘红。"
       },
       {
-        "eventId": "event_5dfc6f5d2bdd",
-        "title": "3次加息依旧控不住！通胀考验韩国央行",
-        "mainItemId": "news_7b2b24ed874e",
-        "relatedItemIds": [],
-        "evidenceItemIds": [
-          "news_7b2b24ed874e"
-        ],
-        "historicalEvidenceCount": 49,
-        "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-31T07:20:14.638Z",
-        "status": "developing",
-        "summary": "韩国央行年内三次加息仍难抑通胀，紧缩压力持续。",
-        "latestProgress": "12月CPI加速，央行维持紧缩，通胀考验韩国央行。"
-      },
-      {
-        "eventId": "event_46d3c6ed8ad7",
-        "title": "【华尔街原声】美联储会议纪要：部分官员上调未来利率预期",
-        "mainItemId": "news_dc133be7d3c9",
+        "eventId": "event_3c82204e7f6e",
+        "title": "美联储纪要全线放鹰，高盛却唱反调：1月再加息25基点后见顶，11月迎首次降息",
+        "mainItemId": "news_166a619fc8dd",
         "relatedItemIds": [
-          "news_96a7670d7df7"
+          "news_531c1f05d128"
         ],
         "evidenceItemIds": [
-          "news_dc133be7d3c9",
-          "news_96a7670d7df7"
+          "news_166a619fc8dd",
+          "news_531c1f05d128"
         ],
-        "historicalEvidenceCount": 0,
-        "firstSeenAt": "2026-12-31T06:10:07.122Z",
-        "lastSeenAt": "2026-12-31T07:20:14.638Z",
+        "historicalEvidenceCount": 6,
+        "firstSeenAt": "2026-12-29T07:00:46.344Z",
+        "lastSeenAt": "2026-12-31T12:20:36.412Z",
         "status": "developing",
-        "summary": "美联储会议纪要显示所有与会者支持12月加息，部分官员上调未来利率预期。",
-        "latestProgress": "纪要显示部分官员上调未来利率预期，此前所有与会者支持12月加息。"
+        "summary": "美联储纪要：所有与会者支持加息，几乎所有人认为继续加息可能适宜",
+        "latestProgress": "最新纪要显示所有与会者支持加息，多数人认为继续加息可能适宜"
       },
       {
         "eventId": "event_588c973446e8",
@@ -134,25 +114,10 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 2,
         "firstSeenAt": "2026-12-30T07:16:41.748Z",
-        "lastSeenAt": "2026-12-31T07:20:14.638Z",
+        "lastSeenAt": "2026-12-31T12:20:36.412Z",
         "status": "developing",
         "summary": "大数据ETF前海开源领涨8.97%，银行ETF华泰柏瑞领跌1.82%。",
         "latestProgress": "12月31日，大数据ETF前海开源涨8.97%，银行ETF华泰柏瑞跌1.82%。"
-      },
-      {
-        "eventId": "event_b5253ff9418d",
-        "title": "美国关税引爆铜价，纽铜一度飙升18%，美股期货下跌，美伊战事重燃风险推高布油，黄金走强",
-        "mainItemId": "news_555b10235daf",
-        "relatedItemIds": [],
-        "evidenceItemIds": [
-          "news_555b10235daf"
-        ],
-        "historicalEvidenceCount": 1,
-        "firstSeenAt": "2026-12-31T07:20:14.638Z",
-        "lastSeenAt": "2026-12-31T07:20:14.638Z",
-        "status": "developing",
-        "summary": "美国关税引爆铜价，纽铜一度飙升18%，美股期货下跌，布油黄金走强",
-        "latestProgress": "关税消息推动纽铜一度飙升18%，美股期货下跌，布油、黄金走强"
       },
       {
         "eventId": "event_c2b0a15caae6",
@@ -164,25 +129,55 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 1,
         "firstSeenAt": "2026-12-31T07:20:14.638Z",
-        "lastSeenAt": "2026-12-31T07:20:14.638Z",
+        "lastSeenAt": "2026-12-31T12:20:36.412Z",
         "status": "developing",
         "summary": "",
         "latestProgress": ""
       },
       {
-        "eventId": "event_64f00c3948c1",
-        "title": "美国精炼铜关税正式落地，自明年1月1日起加征15%关税",
-        "mainItemId": "news_d5e9e1dff4bd",
+        "eventId": "event_bb740c64e5d5",
+        "title": "中国武夷：拟5000万元—1亿元回购公司股份",
+        "mainItemId": "news_a7ff20674391",
+        "relatedItemIds": [],
+        "evidenceItemIds": [
+          "news_a7ff20674391"
+        ],
+        "historicalEvidenceCount": 2,
+        "firstSeenAt": "2026-12-30T16:18:21.105Z",
+        "lastSeenAt": "2026-12-31T12:20:36.412Z",
+        "status": "developing",
+        "summary": "",
+        "latestProgress": ""
+      },
+      {
+        "eventId": "event_49f20482a73a",
+        "title": "华发集团等6家珠海国企与多家银行签署战略合作协议",
+        "mainItemId": "news_9d16510b26ce",
+        "relatedItemIds": [],
+        "evidenceItemIds": [
+          "news_9d16510b26ce"
+        ],
+        "historicalEvidenceCount": 1,
+        "firstSeenAt": "2026-12-31T12:20:36.412Z",
+        "lastSeenAt": "2026-12-31T12:20:36.412Z",
+        "status": "developing",
+        "summary": "",
+        "latestProgress": ""
+      },
+      {
+        "eventId": "event_758d4e3351f3",
+        "title": "锐捷网络(301165.SZ)：2026年前三季度网络安全产品收入占营收比例约2.6%",
+        "mainItemId": "news_6b41b540055b",
         "relatedItemIds": [
-          "news_f55df0b19dbf"
+          "news_516389f47a2c"
         ],
         "evidenceItemIds": [
-          "news_d5e9e1dff4bd",
-          "news_f55df0b19dbf"
+          "news_6b41b540055b",
+          "news_516389f47a2c"
         ],
         "historicalEvidenceCount": 0,
-        "firstSeenAt": "2026-12-31T07:20:14.638Z",
-        "lastSeenAt": "2026-12-31T07:20:14.638Z",
+        "firstSeenAt": "2026-12-31T12:20:36.412Z",
+        "lastSeenAt": "2026-12-31T12:20:36.412Z",
         "status": "developing",
         "summary": "",
         "latestProgress": ""
@@ -198,15 +193,11 @@ window.FINHOT_DATA = {
         },
         {
           "text": "交易商协会细化承销定价自律规则，对债券一二级倒挂设5BP上限。",
-          "evidenceItemIds": [
-            "news_37b224a34be8"
-          ]
+          "evidenceItemIds": []
         },
         {
           "text": "美联储12月会议纪要显示所有与会者支持加息，部分官员上调未来利率预期。",
-          "evidenceItemIds": [
-            "news_dc133be7d3c9"
-          ]
+          "evidenceItemIds": []
         },
         {
           "text": "国际原油价格单日大涨，布伦特突破88美元/桶，WTI涨超4%。",
@@ -223,8 +214,7 @@ window.FINHOT_DATA = {
           "title": "金融监管法律与自律规则同日完善",
           "causalLink": "立法与自律规则同日落地，共同强化金融法治与债市定价纪律。",
           "evidenceItemIds": [
-            "news_85fb406fb976",
-            "news_37b224a34be8"
+            "news_85fb406fb976"
           ],
           "nodes": [
             "金融法及银行业监督管理法修订通过",
@@ -234,10 +224,7 @@ window.FINHOT_DATA = {
         {
           "title": "头部互联网公司加速AI布局",
           "causalLink": "两家头部互联网公司同日展示AI战略，行业竞争提速。",
-          "evidenceItemIds": [
-            "news_cbc6b815cd8c",
-            "news_86f5c84aed53"
-          ],
+          "evidenceItemIds": [],
           "nodes": [
             "腾讯要求核心业务全面接入AI",
             "阿里发布新一代语音模型Qwen-Audio-4"
@@ -291,9 +278,7 @@ window.FINHOT_DATA = {
               "title": "审计关注4家银行科技金融“叫好不叫座” 两部门公布整改情况",
               "impact": "科技金融政策执行不到位被点名，银行需实质性推动科技服务。",
               "suggestion": "优化创新积分应用，加强知识产权融资等科技金融产品落地。",
-              "evidenceItemIds": [
-                "news_f0b84c773bca"
-              ]
+              "evidenceItemIds": []
             }
           ]
         },
@@ -321,7 +306,6 @@ window.FINHOT_DATA = {
           "evidence": "金融法及银行法修订通过，交易商协会出台承销定价规则，证监会就资信评级备案征求意见。",
           "evidenceItemIds": [
             "news_85fb406fb976",
-            "news_37b224a34be8",
             "news_ec2609d9fcb4"
           ],
           "direction": "上升"
@@ -329,11 +313,7 @@ window.FINHOT_DATA = {
         {
           "topic": "科技巨头AI战略升级",
           "evidence": "腾讯发全员信要求核心业务全面AI化，阿里发布Qwen-Audio-4，1X交付家用机器人。",
-          "evidenceItemIds": [
-            "news_cbc6b815cd8c",
-            "news_86f5c84aed53",
-            "news_50d830074515"
-          ],
+          "evidenceItemIds": [],
           "direction": "上升"
         },
         {
@@ -341,7 +321,6 @@ window.FINHOT_DATA = {
           "evidence": "布伦特原油突破88美元/桶涨4.36%，WTI涨超4%，国内PTA、瓶片涨停。",
           "evidenceItemIds": [
             "news_63714b489904",
-            "news_52a003d9b132",
             "news_82b7f41f696f"
           ],
           "direction": "上升"
@@ -364,19 +343,13 @@ window.FINHOT_DATA = {
           "topic": "加息周期下关注家庭资产与保障配置",
           "point": "美联储加息预期升温，两次加息后通胀仍顽固，利率环境持续影响家庭资产配置决策。",
           "action": "建议提醒客户检视保障缺口与现金储备，必要时调整方案，但不得承诺任何收益。",
-          "evidenceItemIds": [
-            "news_dc133be7d3c9",
-            "news_96a7670d7df7"
-          ]
+          "evidenceItemIds": []
         },
         {
           "topic": "网络安全风险凸显家庭应急现金储备重要性",
           "point": "加拿大网络安全预警后现金需求激增，反映突发风险下流动性储备的必要性。",
           "action": "可结合网络安全事件与客户探讨家庭应急金规划与保障方案，作为内部服务参考。",
-          "evidenceItemIds": [
-            "news_43fe3869b8a8",
-            "news_6904908884a7"
-          ]
+          "evidenceItemIds": []
         }
       ]
     },
@@ -387,9 +360,7 @@ window.FINHOT_DATA = {
           "topic": "承销定价自律规则趋严，债券投资风控需同步升级",
           "point": "交易商协会设一二级倒挂5BP上限，债券市场乱象整治，定价透明度提升。",
           "action": "内部投资评估需关注债券定价合规性，防范倒挂风险。",
-          "evidenceItemIds": [
-            "news_37b224a34be8"
-          ]
+          "evidenceItemIds": []
         },
         {
           "topic": "证监会强化上市公司违规查处，PE投资标的需审慎尽调",
@@ -403,9 +374,7 @@ window.FINHOT_DATA = {
           "topic": "银行科技金融整改反映政策执行挑战，科技金融投资需关注落地",
           "point": "审计指出部分银行科技金融，政策体系不完善、数据共享不畅、执行政策不到位。",
           "action": "投资科技金融企业需关注政策落地和数据共享进展，避免政策套利风险。",
-          "evidenceItemIds": [
-            "news_f0b84c773bca"
-          ]
+          "evidenceItemIds": []
         }
       ]
     },
@@ -415,31 +384,83 @@ window.FINHOT_DATA = {
         {
           "topic": "全球加息周期延续，通胀压力成为央行政策核心考量",
           "content": "美联储部分官员上调利率预期，韩国央行三次加息后通胀仍顽固，全球通胀压力凸显AI数据中心建设、能源价格等因素影响，未来加息路径仍有不确定性。",
-          "evidenceItemIds": [
-            "news_dc133be7d3c9",
-            "news_96a7670d7df7",
-            "news_7b2b24ed874e"
-          ]
+          "evidenceItemIds": []
         },
         {
           "topic": "加密资产三大引擎熄火，比特币全年跌幅约50%",
           "content": "高盛数字资产团队指出，对冲基金基差交易、加密财库公司溢价、矿工引擎均回落，比特币全年下跌约50%，在跨资产排名中垫底。",
-          "evidenceItemIds": [
-            "news_a628bf58dfde"
-          ]
+          "evidenceItemIds": []
         },
         {
           "topic": "特斯拉欧洲市场复苏带动全年交付量反弹，港股恒指期货收跌",
           "content": "华尔街分析师预计特斯拉2026年迎来三年来首次年度交付量增长，欧洲市场复苏为主因。港股恒指期货夜盘收跌0.74%，报22599点，低水125点。",
-          "evidenceItemIds": [
-            "news_8b0295f8027f",
-            "news_b04cc9a7b3fd"
-          ]
+          "evidenceItemIds": []
         }
       ]
-    }
+    },
+    "sourceGeneratedBy": "llm"
   },
   "items": [
+    {
+      "id": "news_a7ff20674391",
+      "title": "中国武夷：拟5000万元—1亿元回购公司股份",
+      "sourceName": "36氪",
+      "sourceUrl": "https://www.36kr.com/newsflashes/4136060619286021"
+    },
+    {
+      "id": "news_531c1f05d128",
+      "title": "海外研选 | 高盛展望2027年：AI投资持续扩张，美联储或先加息后降息",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2578796"
+    },
+    {
+      "id": "news_166a619fc8dd",
+      "title": "美联储纪要全线放鹰，高盛却唱反调：1月再加息25基点后见顶，11月迎首次降息",
+      "sourceName": "华尔街见闻",
+      "sourceUrl": "https://wallstreetcn.com/articles/3789329"
+    },
+    {
+      "id": "news_516389f47a2c",
+      "title": "锐捷网络：前三季度网络安全产品收入占营业收入比例约2.6%",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2578764"
+    },
+    {
+      "id": "news_5795a30d6983",
+      "title": "晓数点｜一图回顾2026年A股大事记",
+      "sourceName": "第一财经",
+      "sourceUrl": "https://www.yicai.com/news/103515761.html"
+    },
+    {
+      "id": "news_e01808cb1a7b",
+      "title": "今年美股最佳是它？年涨781% 莫德纳凭一款癌症疫苗登顶",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2578625"
+    },
+    {
+      "id": "news_f3b4e2396327",
+      "title": "港股评级汇总｜申万宏源维持禾赛买入评级",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2578458"
+    },
+    {
+      "id": "news_564d0be8636d",
+      "title": "A股三大股指早盘集体走高，网络安全再爆发，铜金属大涨，恒指接近平盘，多只权重科网股临近午盘快速拉升",
+      "sourceName": "华尔街见闻",
+      "sourceUrl": "https://wallstreetcn.com/articles/3789286"
+    },
+    {
+      "id": "news_f1e5e1567443",
+      "title": "【今日盘面】2026年A股收官 投资者坐了一趟过山车",
+      "sourceName": "财新网",
+      "sourceUrl": "https://database.caixin.com/2026-12-31/102521035.html"
+    },
+    {
+      "id": "news_9d16510b26ce",
+      "title": "华发集团等6家珠海国企与多家银行签署战略合作协议",
+      "sourceName": "第一财经",
+      "sourceUrl": "https://www.yicai.com/news/103515533.html"
+    },
     {
       "id": "news_73c6a33804f0",
       "title": "ETF收盘：大数据ETF前海开源领涨8.97% 银行ETF华泰柏瑞领跌1.82%",
@@ -489,142 +510,10 @@ window.FINHOT_DATA = {
       "sourceUrl": "https://www.cls.cn/detail/2578378"
     },
     {
-      "id": "news_555b10235daf",
-      "title": "美国关税引爆铜价，纽铜一度飙升18%，美股期货下跌，美伊战事重燃风险推高布油，黄金走强",
-      "sourceName": "华尔街见闻",
-      "sourceUrl": "https://wallstreetcn.com/articles/3789302"
-    },
-    {
-      "id": "news_cbc6b815cd8c",
-      "title": "腾讯年终发全员信 推进组织变革、投入AI",
-      "sourceName": "财新网",
-      "sourceUrl": "https://www.caixin.com/2026-12-31/102520990.html"
-    },
-    {
-      "id": "news_564d0be8636d",
-      "title": "A股三大股指早盘集体走高，网络安全再爆发，铜金属大涨，恒指接近平盘，多只权重科网股临近午盘快速拉升",
-      "sourceName": "华尔街见闻",
-      "sourceUrl": "https://wallstreetcn.com/articles/3789286"
-    },
-    {
-      "id": "news_52a003d9b132",
-      "title": "WTI原油期货价格涨超4%",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2578308"
-    },
-    {
-      "id": "news_960ff9507478",
-      "title": "A股三大指数午后持续拉升，沪指重新站上3600点",
-      "sourceName": "36氪",
-      "sourceUrl": "https://www.36kr.com/newsflashes/4135725045245442"
-    },
-    {
-      "id": "news_8b0295f8027f",
-      "title": "三年来首次？特斯拉全年汽车交付量有望反弹 欧洲市场快速复苏",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2578262"
-    },
-    {
-      "id": "news_828b5dce381c",
-      "title": "港股收盘 | 恒生科技全年跌36.03% 智谱累计涨超190%",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2578238"
-    },
-    {
-      "id": "news_37b224a34be8",
-      "title": "交易商协会细化承销定价自律规则 一二级倒挂设5BP上限",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2578273"
-    },
-    {
-      "id": "news_6904908884a7",
-      "title": "财联社12月31日电，新加坡银行协会负责人称，受网络攻击风险上升影响，当地银行或临时关停部分公网面向客户的系统。",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2578263"
-    },
-    {
-      "id": "news_d5e9e1dff4bd",
-      "title": "美国精炼铜关税正式落地，自明年1月1日起加征15%关税",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2578186"
-    },
-    {
-      "id": "news_8a7196967621",
-      "title": "付鹏：从失衡到重置，美股期权微观结构的年底出清与节后推演【付鹏说12】",
-      "sourceName": "华尔街见闻",
-      "sourceUrl": "https://wallstreetcn.com/premium/articles/3789213?layout=wscn-layout"
-    },
-    {
-      "id": "news_f55df0b19dbf",
-      "title": "美国将从1月1日起对精炼铜征收15%关税",
-      "sourceName": "36氪",
-      "sourceUrl": "https://www.36kr.com/newsflashes/4135569203308293"
-    },
-    {
-      "id": "news_ccf88dbadfe6",
-      "title": "年营收突破70亿元，认养一头牛重启A股IPO辅导",
-      "sourceName": "华尔街见闻",
-      "sourceUrl": "https://wallstreetcn.com/articles/3789290"
-    },
-    {
-      "id": "news_dc133be7d3c9",
-      "title": "【华尔街原声】美联储会议纪要：部分官员上调未来利率预期",
-      "sourceName": "财新网",
-      "sourceUrl": "https://database.caixin.com/2026-12-31/102520823.html"
-    },
-    {
-      "id": "news_50d830074515",
-      "title": "家用人形机器人落地“+1”：OpenAI投资的1X交付首批产品 可靠自身算力完成任务",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2578028"
-    },
-    {
-      "id": "news_2c4c908329cc",
-      "title": "港股IPO早播报：泛半导体软件商哥瑞利开启招股",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2578019"
-    },
-    {
-      "id": "news_7b2b24ed874e",
-      "title": "3次加息依旧控不住！通胀考验韩国央行",
-      "sourceName": "华尔街见闻",
-      "sourceUrl": "https://wallstreetcn.com/articles/3789274"
-    },
-    {
-      "id": "news_f0b84c773bca",
-      "title": "审计关注4家银行科技金融“叫好不叫座” 两部门公布整改情况",
-      "sourceName": "财新网",
-      "sourceUrl": "https://finance.caixin.com/2026-12-31/102520802.html"
-    },
-    {
-      "id": "news_a628bf58dfde",
-      "title": "币圈至暗一年：网安冲击、对冲基金撤退、财库模式失灵，比特币旧引擎接连熄火",
-      "sourceName": "华尔街见闻",
-      "sourceUrl": "https://wallstreetcn.com/articles/3789279"
-    },
-    {
-      "id": "news_43fe3869b8a8",
-      "title": "网络安全预警后，加拿大流通纸币一周增加33亿加元，创1980年有统计以来纪录",
-      "sourceName": "华尔街见闻",
-      "sourceUrl": "https://wallstreetcn.com/articles/3789269"
-    },
-    {
-      "id": "news_b04cc9a7b3fd",
-      "title": "财联社12月31日电，恒指期货夜盘收跌0.74%，报22599点，低水125点。",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2577806"
-    },
-    {
-      "id": "news_96a7670d7df7",
-      "title": "美联储会议纪要：所有与会者均支持在12月会议上提高利率",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2577805"
-    },
-    {
-      "id": "news_86f5c84aed53",
-      "title": "AI进化速递丨阿里发布新一代语音模型Qwen-Audio-4",
-      "sourceName": "第一财经",
-      "sourceUrl": "https://www.yicai.com/news/103514229.html"
+      "id": "news_6b41b540055b",
+      "title": "锐捷网络(301165.SZ)：2026年前三季度网络安全产品收入占营收比例约2.6%",
+      "sourceName": "英为财情",
+      "sourceUrl": "https://cn.investing.com/news/stock-market-news/article-3733805"
     },
     {
       "id": "news_49dbfe57120a",

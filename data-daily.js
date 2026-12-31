@@ -1,9 +1,9 @@
 // finhot auto-generated slim payload - do not edit by hand
-// Generated: 2026-12-31T16:31:16.243Z
+// Generated: 2026-12-31T19:57:24.151Z
 window.FINHOT_DATA = {
   "date": "2027-01-01",
-  "generatedAt": "2026-12-31T16:31:16.243Z",
-  "lead": "今日新增 124 条，共 150 条精选资讯",
+  "generatedAt": "2026-12-31T19:57:24.151Z",
+  "lead": "今日新增 96 条，共 150 条精选资讯",
   "aiAnalysis": {
     "schemaVersion": "2.0",
     "generatedBy": "cached",
@@ -25,7 +25,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 6,
         "firstSeenAt": "2026-12-25T11:31:33.325Z",
-        "lastSeenAt": "2026-12-31T16:31:16.243Z",
+        "lastSeenAt": "2026-12-31T19:57:24.151Z",
         "status": "developing",
         "summary": "央行行长潘功胜与证监会主席吴清举行会谈，就资本市场相关工作交流。",
         "latestProgress": "证监会与央行、国资委、金融监管总局等交流资本市场改革发展稳定工作。"
@@ -43,37 +43,41 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 48,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-31T16:31:16.243Z",
+        "lastSeenAt": "2026-12-31T19:57:24.151Z",
         "status": "developing",
         "summary": "港股年末解禁与IPO活跃，科技股全年走弱，智谱等新股受追捧。",
         "latestProgress": "恒生科技全年跌36.03%，智谱累计涨超190%。"
       },
       {
         "eventId": "event_b08feee93501",
-        "title": "付鹏：从失衡到重置，美股期权微观结构的年底出清与节后推演【付鹏说12】",
-        "mainItemId": "news_1c11a4b494d9",
+        "title": "Gamma“缓冲垫”消失，美股直面宏观风险，标普跌破7300点或引发年末抛售",
+        "mainItemId": "news_2977f2bdefb7",
         "relatedItemIds": [
-          "news_f6640e2d6a0d"
+          "news_1c11a4b494d9",
+          "news_f6640e2d6a0d",
+          "news_04fd39220764"
         ],
         "evidenceItemIds": [
           "news_1c11a4b494d9",
-          "news_f6640e2d6a0d"
+          "news_f6640e2d6a0d",
+          "news_2977f2bdefb7",
+          "news_04fd39220764"
         ],
-        "historicalEvidenceCount": 48,
+        "historicalEvidenceCount": 46,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-31T16:31:16.243Z",
+        "lastSeenAt": "2026-12-31T19:57:24.151Z",
         "status": "developing",
         "summary": "AI焦虑压制传媒股，美股传媒娱乐指数年内跌4.6%，创2022年以来最差。",
         "latestProgress": "付鹏最新分析聚焦年底期权微观结构出清，节后市场走势待推演。"
       },
       {
         "eventId": "event_296acd2143ce",
-        "title": "【今日盘面】2026年A股收官 投资者坐了一趟过山车",
-        "mainItemId": "news_f8a2f936a146",
+        "title": "A股先行赔付21条落地！发方案前资金须足额入专户，会计所、律所亦可参照适用，先行赔付可纳入处罚裁量等考量",
+        "mainItemId": "news_f40ce38ab92a",
         "relatedItemIds": [
+          "news_f8a2f936a146",
           "news_d64b0468847c",
           "news_2166ffd34b1e",
-          "news_f40ce38ab92a",
           "news_5a703bcd7fc0"
         ],
         "evidenceItemIds": [
@@ -85,7 +89,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 45,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-31T16:31:16.243Z",
+        "lastSeenAt": "2026-12-31T19:57:24.151Z",
         "status": "developing",
         "summary": "A股三大股指早盘集体走高，网络安全、铜金属大涨，恒指接近平盘，科网股午盘前拉升。",
         "latestProgress": "A股2026年红盘收官，全市场超4700股飘红。"
@@ -105,7 +109,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 6,
         "firstSeenAt": "2026-12-29T07:00:46.344Z",
-        "lastSeenAt": "2026-12-31T16:31:16.243Z",
+        "lastSeenAt": "2026-12-31T19:57:24.151Z",
         "status": "developing",
         "summary": "美联储纪要：所有与会者支持加息，几乎所有人认为继续加息可能适宜",
         "latestProgress": "最新纪要显示所有与会者支持加息，多数人认为继续加息可能适宜"
@@ -120,7 +124,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 2,
         "firstSeenAt": "2026-12-30T16:18:21.105Z",
-        "lastSeenAt": "2026-12-31T16:31:16.243Z",
+        "lastSeenAt": "2026-12-31T19:57:24.151Z",
         "status": "developing",
         "summary": "",
         "latestProgress": ""
@@ -135,7 +139,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 1,
         "firstSeenAt": "2026-12-31T12:20:36.412Z",
-        "lastSeenAt": "2026-12-31T16:31:16.243Z",
+        "lastSeenAt": "2026-12-31T19:57:24.151Z",
         "status": "developing",
         "summary": "",
         "latestProgress": ""
@@ -153,22 +157,27 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 0,
         "firstSeenAt": "2026-12-31T12:20:36.412Z",
-        "lastSeenAt": "2026-12-31T16:31:16.243Z",
+        "lastSeenAt": "2026-12-31T19:57:24.151Z",
         "status": "developing",
         "summary": "",
         "latestProgress": ""
       },
       {
         "eventId": "event_6c4a03f7af31",
-        "title": "证监会：金通灵、美尚生态、锦州港等上市公司的证券虚假陈述行为，严重扰乱资本市场秩序，损害广大投资者合法权益，污染资本市场",
-        "mainItemId": "news_a084e68af48c",
-        "relatedItemIds": [],
+        "title": "中国证监会就《证券公司衍生品交易业务管理规定（征求意见稿）》公开征求意见",
+        "mainItemId": "news_0b190bc26a79",
+        "relatedItemIds": [
+          "news_a084e68af48c",
+          "news_0abbc723f252"
+        ],
         "evidenceItemIds": [
-          "news_a084e68af48c"
+          "news_a084e68af48c",
+          "news_0b190bc26a79",
+          "news_0abbc723f252"
         ],
         "historicalEvidenceCount": 2,
         "firstSeenAt": "2026-12-31T12:20:36.412Z",
-        "lastSeenAt": "2026-12-31T16:31:16.243Z",
+        "lastSeenAt": "2026-12-31T19:57:24.151Z",
         "status": "developing",
         "summary": "",
         "latestProgress": ""
@@ -183,7 +192,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 1,
         "firstSeenAt": "2026-12-31T16:31:16.243Z",
-        "lastSeenAt": "2026-12-31T16:31:16.243Z",
+        "lastSeenAt": "2026-12-31T19:57:24.151Z",
         "status": "developing",
         "summary": "",
         "latestProgress": ""
@@ -254,9 +263,7 @@ window.FINHOT_DATA = {
               "title": "中国证监会严肃查处中昊芯英、天普股份及相关主体重大违法案件",
               "impact": "控制权变更中财务造假被严查，PE参与并购需强化尽调。",
               "suggestion": "在并购交易中加强财务核查，防范合规风险。",
-              "evidenceItemIds": [
-                "news_a980443bbd52"
-              ]
+              "evidenceItemIds": []
             }
           ]
         },
@@ -353,9 +360,7 @@ window.FINHOT_DATA = {
           "topic": "证监会强化上市公司违规查处，PE投资标的需审慎尽调",
           "point": "证监会对财务造假、信披违规等行为立案调查，显示监管高压态势。",
           "action": "投前尽调需重点核查标的合规记录，尤其是控制权变更交易中潜在风险。",
-          "evidenceItemIds": [
-            "news_a980443bbd52"
-          ]
+          "evidenceItemIds": []
         },
         {
           "topic": "银行科技金融整改反映政策执行挑战，科技金融投资需关注落地",
@@ -388,6 +393,12 @@ window.FINHOT_DATA = {
     "sourceGeneratedBy": "llm"
   },
   "items": [
+    {
+      "id": "news_2977f2bdefb7",
+      "title": "Gamma“缓冲垫”消失，美股直面宏观风险，标普跌破7300点或引发年末抛售",
+      "sourceName": "华尔街见闻",
+      "sourceUrl": "https://wallstreetcn.com/articles/3789342"
+    },
     {
       "id": "news_434ac11326c4",
       "title": "财联社12月31日电，美国2年期国债收益率日内上涨10个基点，至4.95%。",
@@ -455,6 +466,12 @@ window.FINHOT_DATA = {
       "sourceUrl": "https://www.36kr.com/newsflashes/4136060619286021"
     },
     {
+      "id": "news_04fd39220764",
+      "title": "美股七巨头如何在2026年沦为\"七大落后股\"",
+      "sourceName": "英为财情",
+      "sourceUrl": "https://cn.investing.com/news/stock-market-news/article-3734151"
+    },
+    {
       "id": "news_531c1f05d128",
       "title": "海外研选 | 高盛展望2027年：AI投资持续扩张，美联储或先加息后降息",
       "sourceName": "财联社",
@@ -497,6 +514,18 @@ window.FINHOT_DATA = {
       "sourceUrl": "https://cn.investing.com/news/stock-market-news/article-3734103"
     },
     {
+      "id": "news_0abbc723f252",
+      "title": "中国证监会发布《证券市场先行赔付指导意见》",
+      "sourceName": "证监会",
+      "sourceUrl": "http://www.csrc.gov.cn/csrc/c100028/c7681676/content.shtml"
+    },
+    {
+      "id": "news_0b190bc26a79",
+      "title": "中国证监会就《证券公司衍生品交易业务管理规定（征求意见稿）》公开征求意见",
+      "sourceName": "证监会",
+      "sourceUrl": "http://www.csrc.gov.cn/csrc/c100028/c7681474/content.shtml"
+    },
+    {
       "id": "news_49dbfe57120a",
       "title": "中国证监会就资本市场改革发展稳定相关工作与中国人民银行、国务院国资委、金融监管总局等交流",
       "sourceName": "证监会",
@@ -513,12 +542,6 @@ window.FINHOT_DATA = {
       "title": "中国人民银行行长潘功胜与中国证监会主席吴清举行会谈",
       "sourceName": "证监会",
       "sourceUrl": "http://www.csrc.gov.cn/csrc/c100028/c7679746/content.shtml"
-    },
-    {
-      "id": "news_a980443bbd52",
-      "title": "中国证监会严肃查处中昊芯英、天普股份及相关主体重大违法案件",
-      "sourceName": "证监会",
-      "sourceUrl": "http://www.csrc.gov.cn/csrc/c100028/c7678394/content.shtml"
     }
   ]
 };

@@ -1,9 +1,9 @@
 // finhot auto-generated slim payload - do not edit by hand
-// Generated: 2026-12-30T19:39:22.196Z
+// Generated: 2026-12-31T06:10:07.122Z
 window.FINHOT_DATA = {
   "date": "2026-12-31",
-  "generatedAt": "2026-12-30T19:39:22.196Z",
-  "lead": "今日新增 97 条，共 150 条精选资讯",
+  "generatedAt": "2026-12-31T06:10:07.122Z",
+  "lead": "今日新增 160 条，共 150 条精选资讯",
   "aiAnalysis": {
     "schemaVersion": "2.0",
     "generatedBy": "cached",
@@ -25,7 +25,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 6,
         "firstSeenAt": "2026-12-25T11:31:33.325Z",
-        "lastSeenAt": "2026-12-30T19:39:22.196Z",
+        "lastSeenAt": "2026-12-31T06:10:07.122Z",
         "status": "developing",
         "summary": "潘功胜与吴清会谈，就资本市场改革发展稳定等议题沟通。",
         "latestProgress": "证监会与人民银行、国资委、金融监管总局交流资本市场改革发展稳定工作。"
@@ -33,17 +33,19 @@ window.FINHOT_DATA = {
       {
         "eventId": "event_e18d06af4d92",
         "title": "谁在买港股？",
-        "mainItemId": "news_3927c1cdc872",
+        "mainItemId": "news_a81523c482ca",
         "relatedItemIds": [
-          "news_a81523c482ca"
+          "news_828b5dce381c",
+          "news_2c4c908329cc"
         ],
         "evidenceItemIds": [
-          "news_3927c1cdc872",
-          "news_a81523c482ca"
+          "news_a81523c482ca",
+          "news_828b5dce381c",
+          "news_2c4c908329cc"
         ],
-        "historicalEvidenceCount": 48,
+        "historicalEvidenceCount": 47,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-30T19:39:22.196Z",
+        "lastSeenAt": "2026-12-31T06:10:07.122Z",
         "status": "developing",
         "summary": "公路法修正草案提请审议，安徽皖通高速午后涨超4%，被视为公路红利核心资产。",
         "latestProgress": "12月29日午后涨超4%，低利率环境下港股红利资产配置价值凸显。"
@@ -51,32 +53,32 @@ window.FINHOT_DATA = {
       {
         "eventId": "event_b08feee93501",
         "title": "AI焦虑笼罩传媒行业！美股传媒娱乐指数今年跌4.6%，创2022年以来最差表现",
-        "mainItemId": "news_019823e0acdc",
-        "relatedItemIds": [
-          "news_8a7196967621"
-        ],
+        "mainItemId": "news_8a7196967621",
+        "relatedItemIds": [],
         "evidenceItemIds": [
-          "news_019823e0acdc",
           "news_8a7196967621"
         ],
-        "historicalEvidenceCount": 48,
+        "historicalEvidenceCount": 49,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-30T19:39:22.196Z",
+        "lastSeenAt": "2026-12-31T06:10:07.122Z",
         "status": "developing",
         "summary": "高盛称年末养老金买盘缩水八成，CTA量化资金或接棒，美股资金面承压。",
         "latestProgress": "付鹏推演美股定价，认为2027年美股很可能下跌，或先破后立。"
       },
       {
         "eventId": "event_296acd2143ce",
-        "title": "31省A股市值年度盘点：16省破万亿，北京居首、安徽连跃数级",
-        "mainItemId": "news_8365e6aaa051",
-        "relatedItemIds": [],
-        "evidenceItemIds": [
-          "news_8365e6aaa051"
+        "title": "年营收突破70亿元，认养一头牛重启A股IPO辅导",
+        "mainItemId": "news_ccf88dbadfe6",
+        "relatedItemIds": [
+          "news_564d0be8636d"
         ],
-        "historicalEvidenceCount": 49,
+        "evidenceItemIds": [
+          "news_ccf88dbadfe6",
+          "news_564d0be8636d"
+        ],
+        "historicalEvidenceCount": 48,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-30T19:39:22.196Z",
+        "lastSeenAt": "2026-12-31T06:10:07.122Z",
         "status": "developing",
         "summary": "A股三大股指早盘冲高回落，双创齐跌，中字头央企走强，恒指恒科指涨1%",
         "latestProgress": "半导体股调整，网络安全再涨，恒指、恒科指均涨1%"
@@ -84,93 +86,17 @@ window.FINHOT_DATA = {
       {
         "eventId": "event_3c82204e7f6e",
         "title": "美联储加息预期叠加年末“挤兑”，现货黄金退守3500美元关口",
-        "mainItemId": "news_4725dd2bca03",
-        "relatedItemIds": [
-          "news_38acbc039873",
-          "news_a6207c0d05f3",
-          "news_a2365258bd3d"
-        ],
+        "mainItemId": "news_a2365258bd3d",
+        "relatedItemIds": [],
         "evidenceItemIds": [
-          "news_4725dd2bca03",
-          "news_38acbc039873",
-          "news_a6207c0d05f3",
           "news_a2365258bd3d"
         ],
-        "historicalEvidenceCount": 2,
+        "historicalEvidenceCount": 5,
         "firstSeenAt": "2026-12-29T07:00:46.344Z",
-        "lastSeenAt": "2026-12-30T19:39:22.196Z",
+        "lastSeenAt": "2026-12-31T06:10:07.122Z",
         "status": "developing",
         "summary": "美国四季度增长预估跌破1%，但未必能阻止美联储1月加息。",
         "latestProgress": "截至12月29日，报道认为增长放缓未必能挡住美联储1月加息。"
-      },
-      {
-        "eventId": "event_0a116d471a70",
-        "title": "财联社12月30日电，纳指ETF易方达(159696)将于2026年12月31日开市起停牌，自2026年12月31日10",
-        "mainItemId": "news_f5af92165615",
-        "relatedItemIds": [
-          "news_64feba8518dd",
-          "news_00c0daf80a24",
-          "news_56edad0c89e7",
-          "news_a4f571673753"
-        ],
-        "evidenceItemIds": [
-          "news_64feba8518dd",
-          "news_00c0daf80a24",
-          "news_56edad0c89e7",
-          "news_a4f571673753",
-          "news_f5af92165615"
-        ],
-        "historicalEvidenceCount": 10,
-        "firstSeenAt": "2026-12-27T15:28:11.675Z",
-        "lastSeenAt": "2026-12-30T19:39:22.196Z",
-        "status": "developing",
-        "summary": "多只纳指ETF将于12月28日开市至10:30停牌，国泰等三只产品在列。",
-        "latestProgress": "纳指ETF国泰(513100)确认12月28日开市起至10:30停牌。"
-      },
-      {
-        "eventId": "event_9d6aa09ac292",
-        "title": "潮宏基(002345.SZ)终止发行H股股票并在香港联交所上市",
-        "mainItemId": "news_827b2fa12263",
-        "relatedItemIds": [],
-        "evidenceItemIds": [
-          "news_827b2fa12263"
-        ],
-        "historicalEvidenceCount": 1,
-        "firstSeenAt": "2026-12-30T11:53:02.256Z",
-        "lastSeenAt": "2026-12-30T19:39:22.196Z",
-        "status": "developing",
-        "summary": "",
-        "latestProgress": ""
-      },
-      {
-        "eventId": "event_cf55445cd947",
-        "title": "从上半年狂热到下半年算账，大摩年终报告撕开2026美股真相：2027开年先过美联储和现金流两道关",
-        "mainItemId": "news_a4ff18c63133",
-        "relatedItemIds": [],
-        "evidenceItemIds": [
-          "news_a4ff18c63133"
-        ],
-        "historicalEvidenceCount": 1,
-        "firstSeenAt": "2026-12-30T16:18:21.105Z",
-        "lastSeenAt": "2026-12-30T19:39:22.196Z",
-        "status": "developing",
-        "summary": "",
-        "latestProgress": ""
-      },
-      {
-        "eventId": "event_bb740c64e5d5",
-        "title": "海南矿业：拟5000万元—1亿元回购公司股份",
-        "mainItemId": "news_f084731b3072",
-        "relatedItemIds": [],
-        "evidenceItemIds": [
-          "news_f084731b3072"
-        ],
-        "historicalEvidenceCount": 1,
-        "firstSeenAt": "2026-12-30T16:18:21.105Z",
-        "lastSeenAt": "2026-12-30T19:39:22.196Z",
-        "status": "developing",
-        "summary": "",
-        "latestProgress": ""
       },
       {
         "eventId": "event_fc6d26b8bc9a",
@@ -182,10 +108,76 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 2,
         "firstSeenAt": "2026-12-29T20:04:01.572Z",
-        "lastSeenAt": "2026-12-30T19:39:22.196Z",
+        "lastSeenAt": "2026-12-31T06:10:07.122Z",
         "status": "developing",
         "summary": "美联储隔夜逆回购协议使用规模为7.25亿美元。",
         "latestProgress": "最新报道显示，美联储隔夜逆回购使用规模为7.25亿美元。"
+      },
+      {
+        "eventId": "event_daf91b423d38",
+        "title": "财联社12月31日电，上期所原油期货夜盘收跌3.16%，报549元/桶。沪金主力合约收跌1.26%，报759元/克，沪银",
+        "mainItemId": "news_788f3182407e",
+        "relatedItemIds": [],
+        "evidenceItemIds": [
+          "news_788f3182407e"
+        ],
+        "historicalEvidenceCount": 1,
+        "firstSeenAt": "2026-12-30T19:39:22.196Z",
+        "lastSeenAt": "2026-12-31T06:10:07.122Z",
+        "status": "developing",
+        "summary": "",
+        "latestProgress": ""
+      },
+      {
+        "eventId": "event_5dfc6f5d2bdd",
+        "title": "3次加息依旧控不住！通胀考验韩国央行",
+        "mainItemId": "news_7b2b24ed874e",
+        "relatedItemIds": [
+          "news_f19b5f4af153"
+        ],
+        "evidenceItemIds": [
+          "news_7b2b24ed874e",
+          "news_f19b5f4af153"
+        ],
+        "historicalEvidenceCount": 48,
+        "firstSeenAt": "2026-12-15T09:51:44.409Z",
+        "lastSeenAt": "2026-12-31T06:10:07.122Z",
+        "status": "developing",
+        "summary": "所给报道均未涉及预付卡新规，无法提炼核心变化。",
+        "latestProgress": "最新报道仅提及全球央行购金挑价格，与预付卡新规无关。"
+      },
+      {
+        "eventId": "event_46d3c6ed8ad7",
+        "title": "【华尔街原声】美联储会议纪要：部分官员上调未来利率预期",
+        "mainItemId": "news_dc133be7d3c9",
+        "relatedItemIds": [
+          "news_96a7670d7df7"
+        ],
+        "evidenceItemIds": [
+          "news_dc133be7d3c9",
+          "news_96a7670d7df7"
+        ],
+        "historicalEvidenceCount": 0,
+        "firstSeenAt": "2026-12-31T06:10:07.122Z",
+        "lastSeenAt": "2026-12-31T06:10:07.122Z",
+        "status": "developing",
+        "summary": "",
+        "latestProgress": ""
+      },
+      {
+        "eventId": "event_686138d3f8c6",
+        "title": "中国证监会就《加强资信评级机构从事证券评级业务备案管理的规定（征求意见稿）》公开征求意见",
+        "mainItemId": "news_ec2609d9fcb4",
+        "relatedItemIds": [],
+        "evidenceItemIds": [
+          "news_ec2609d9fcb4"
+        ],
+        "historicalEvidenceCount": 4,
+        "firstSeenAt": "2026-12-25T15:50:02.251Z",
+        "lastSeenAt": "2026-12-29T07:45:26.974Z",
+        "status": "developing",
+        "summary": "证监会就加强资信评级机构证券评级业务备案管理规定公开征求意见。",
+        "latestProgress": "证监会发布征求意见稿，规范资信评级机构证券评级业务备案管理。"
       }
     ],
     "dailySummary": {
@@ -402,16 +394,16 @@ window.FINHOT_DATA = {
   },
   "items": [
     {
-      "id": "news_a2365258bd3d",
-      "title": "美联储会议纪要：所有与会者都支持加息，几乎所有人都说继续加息可能是适宜的",
-      "sourceName": "华尔街见闻",
-      "sourceUrl": "https://wallstreetcn.com/articles/3789260"
+      "id": "news_828b5dce381c",
+      "title": "港股收盘 | 恒生科技全年跌36.03% 智谱累计涨超190%",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2578238"
     },
     {
-      "id": "news_522aee8fe07c",
-      "title": "财联社12月31日电，美联储周三隔夜逆回购协议（RRP）使用规模为6亿美元。",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2577790"
+      "id": "news_564d0be8636d",
+      "title": "A股三大股指早盘集体走高，网络安全再爆发，铜金属大涨，恒指接近平盘，多只权重科网股临近午盘快速拉升",
+      "sourceName": "华尔街见闻",
+      "sourceUrl": "https://wallstreetcn.com/articles/3789286"
     },
     {
       "id": "news_8a7196967621",
@@ -420,94 +412,64 @@ window.FINHOT_DATA = {
       "sourceUrl": "https://wallstreetcn.com/premium/articles/3789213?layout=wscn-layout"
     },
     {
+      "id": "news_ccf88dbadfe6",
+      "title": "年营收突破70亿元，认养一头牛重启A股IPO辅导",
+      "sourceName": "华尔街见闻",
+      "sourceUrl": "https://wallstreetcn.com/articles/3789290"
+    },
+    {
+      "id": "news_dc133be7d3c9",
+      "title": "【华尔街原声】美联储会议纪要：部分官员上调未来利率预期",
+      "sourceName": "财新网",
+      "sourceUrl": "https://database.caixin.com/2026-12-31/102520823.html"
+    },
+    {
+      "id": "news_2c4c908329cc",
+      "title": "港股IPO早播报：泛半导体软件商哥瑞利开启招股",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2578019"
+    },
+    {
+      "id": "news_7b2b24ed874e",
+      "title": "3次加息依旧控不住！通胀考验韩国央行",
+      "sourceName": "华尔街见闻",
+      "sourceUrl": "https://wallstreetcn.com/articles/3789274"
+    },
+    {
+      "id": "news_96a7670d7df7",
+      "title": "美联储会议纪要：所有与会者均支持在12月会议上提高利率",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2577805"
+    },
+    {
+      "id": "news_a2365258bd3d",
+      "title": "美联储会议纪要：所有与会者都支持加息，几乎所有人都说继续加息可能是适宜的",
+      "sourceName": "华尔街见闻",
+      "sourceUrl": "https://wallstreetcn.com/articles/3789260"
+    },
+    {
+      "id": "news_788f3182407e",
+      "title": "财联社12月31日电，上期所原油期货夜盘收跌3.16%，报549元/桶。沪金主力合约收跌1.26%，报759元/克，沪银主力合约收跌2.71%，报9632元/千克。",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2577794"
+    },
+    {
+      "id": "news_522aee8fe07c",
+      "title": "财联社12月31日电，美联储周三隔夜逆回购协议（RRP）使用规模为6亿美元。",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2577790"
+    },
+    {
+      "id": "news_f19b5f4af153",
+      "title": "韩国12月CPI通胀加速，央行维持紧缩压力不减",
+      "sourceName": "英为财情",
+      "sourceUrl": "https://cn.investing.com/news/economic-indicators/article-3733012"
+    },
+    {
       "id": "news_a81523c482ca",
       "title": "港股公告精选｜中国中铁近期中标逾700亿元项目 龙蟠科技与宁德时代订立采购框架协议",
       "sourceName": "财联社",
       "sourceUrl": "https://www.cls.cn/detail/2577665"
-    },
-    {
-      "id": "news_a4ff18c63133",
-      "title": "美股三大期指小幅走高 市场静待美联储会议纪要 | 今夜看点",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2577572"
-    },
-    {
-      "id": "news_38acbc039873",
-      "title": "美联储会议纪要今夜揭晓，10年期美债收益率逼近5.1%关口，1月加息概率接近90%",
-      "sourceName": "华尔街见闻",
-      "sourceUrl": "https://wallstreetcn.com/articles/3789241"
-    },
-    {
-      "id": "news_a6207c0d05f3",
-      "title": "美军突袭委内瑞拉、中东战火冲击全球能源市场、美联储重启加息……一文盘点2026年全球十大宏观事件",
-      "sourceName": "华尔街见闻",
-      "sourceUrl": "https://wallstreetcn.com/articles/3789214"
-    },
-    {
-      "id": "news_f084731b3072",
-      "title": "海南矿业：拟5000万元—1亿元回购公司股份",
-      "sourceName": "36氪",
-      "sourceUrl": "https://www.36kr.com/newsflashes/4134661606696711"
-    },
-    {
-      "id": "news_8365e6aaa051",
-      "title": "31省A股市值年度盘点：16省破万亿，北京居首、安徽连跃数级",
-      "sourceName": "第一财经",
-      "sourceUrl": "https://www.yicai.com/news/103514162.html"
-    },
-    {
-      "id": "news_019823e0acdc",
-      "title": "AI焦虑笼罩传媒行业！美股传媒娱乐指数今年跌4.6%，创2022年以来最差表现",
-      "sourceName": "华尔街见闻",
-      "sourceUrl": "https://wallstreetcn.com/articles/3789235"
-    },
-    {
-      "id": "news_3927c1cdc872",
-      "title": "谁在买港股？",
-      "sourceName": "华尔街见闻",
-      "sourceUrl": "https://wallstreetcn.com/articles/3789231"
-    },
-    {
-      "id": "news_4725dd2bca03",
-      "title": "美联储加息预期叠加年末“挤兑”，现货黄金退守3500美元关口",
-      "sourceName": "第一财经",
-      "sourceUrl": "https://www.yicai.com/news/103514104.html"
-    },
-    {
-      "id": "news_64feba8518dd",
-      "title": "财联社12月30日电，纳斯达克ETF华夏(513300)将于2026年12月31日开市起至当日10:30停牌。",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2577484"
-    },
-    {
-      "id": "news_00c0daf80a24",
-      "title": "财联社12月30日电，纳指生物科技ETF汇添富(513290)将于2026年12月31日开市起至当日10:30停牌。",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2577490"
-    },
-    {
-      "id": "news_56edad0c89e7",
-      "title": "财联社12月30日电，纳指ETF华泰柏瑞(513110)将于2026年12月31日开市起至当日10:30停牌。",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2577488"
-    },
-    {
-      "id": "news_a4f571673753",
-      "title": "财联社12月30日电，纳指ETF国泰(513100)将于2026年12月31日开市起至当日10:30停牌。",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2577482"
-    },
-    {
-      "id": "news_f5af92165615",
-      "title": "财联社12月30日电，纳指ETF易方达(159696)将于2026年12月31日开市起停牌，自2026年12月31日10:30起复牌，停牌期间赎回业务照常办理。",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2577481"
-    },
-    {
-      "id": "news_827b2fa12263",
-      "title": "潮宏基：终止发行H股股票并在香港联交所上市",
-      "sourceName": "36氪",
-      "sourceUrl": "https://www.36kr.com/newsflashes/4134584823965191"
     },
     {
       "id": "news_2a3ba0248772",
@@ -526,6 +488,12 @@ window.FINHOT_DATA = {
       "title": "中国证监会就资本市场改革发展稳定相关工作与中国人民银行、国务院国资委、金融监管总局等交流",
       "sourceName": "证监会",
       "sourceUrl": "http://www.csrc.gov.cn/csrc/c100028/c7680206/content.shtml"
+    },
+    {
+      "id": "news_ec2609d9fcb4",
+      "title": "中国证监会就《加强资信评级机构从事证券评级业务备案管理的规定（征求意见稿）》公开征求意见",
+      "sourceName": "证监会",
+      "sourceUrl": "http://www.csrc.gov.cn/csrc/c100028/c7680149/content.shtml"
     },
     {
       "id": "news_a2af3fb05e89",

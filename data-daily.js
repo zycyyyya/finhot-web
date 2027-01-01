@@ -1,9 +1,9 @@
 // finhot auto-generated slim payload - do not edit by hand
-// Generated: 2026-12-31T19:57:24.151Z
+// Generated: 2027-01-01T06:44:25.279Z
 window.FINHOT_DATA = {
   "date": "2027-01-01",
-  "generatedAt": "2026-12-31T19:57:24.151Z",
-  "lead": "今日新增 96 条，共 150 条精选资讯",
+  "generatedAt": "2027-01-01T06:44:25.279Z",
+  "lead": "今日新增 118 条，共 150 条精选资讯",
   "aiAnalysis": {
     "schemaVersion": "2.0",
     "generatedBy": "cached",
@@ -25,7 +25,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 6,
         "firstSeenAt": "2026-12-25T11:31:33.325Z",
-        "lastSeenAt": "2026-12-31T19:57:24.151Z",
+        "lastSeenAt": "2027-01-01T06:44:25.279Z",
         "status": "developing",
         "summary": "央行行长潘功胜与证监会主席吴清举行会谈，就资本市场相关工作交流。",
         "latestProgress": "证监会与央行、国资委、金融监管总局等交流资本市场改革发展稳定工作。"
@@ -43,124 +43,80 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 48,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-31T19:57:24.151Z",
+        "lastSeenAt": "2027-01-01T06:44:25.279Z",
         "status": "developing",
         "summary": "港股年末解禁与IPO活跃，科技股全年走弱，智谱等新股受追捧。",
         "latestProgress": "恒生科技全年跌36.03%，智谱累计涨超190%。"
       },
       {
         "eventId": "event_b08feee93501",
-        "title": "Gamma“缓冲垫”消失，美股直面宏观风险，标普跌破7300点或引发年末抛售",
-        "mainItemId": "news_2977f2bdefb7",
+        "title": "2026年美股赢家输家大洗牌，能源股狂飙40%领跑，AI交易退潮、价值股逆袭",
+        "mainItemId": "news_2eecd730e913",
         "relatedItemIds": [
           "news_1c11a4b494d9",
           "news_f6640e2d6a0d",
+          "news_2977f2bdefb7",
           "news_04fd39220764"
         ],
         "evidenceItemIds": [
           "news_1c11a4b494d9",
           "news_f6640e2d6a0d",
           "news_2977f2bdefb7",
-          "news_04fd39220764"
+          "news_04fd39220764",
+          "news_2eecd730e913"
         ],
-        "historicalEvidenceCount": 46,
+        "historicalEvidenceCount": 45,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-31T19:57:24.151Z",
+        "lastSeenAt": "2027-01-01T06:44:25.279Z",
         "status": "developing",
         "summary": "AI焦虑压制传媒股，美股传媒娱乐指数年内跌4.6%，创2022年以来最差。",
         "latestProgress": "付鹏最新分析聚焦年底期权微观结构出清，节后市场走势待推演。"
       },
       {
         "eventId": "event_296acd2143ce",
-        "title": "A股先行赔付21条落地！发方案前资金须足额入专户，会计所、律所亦可参照适用，先行赔付可纳入处罚裁量等考量",
-        "mainItemId": "news_f40ce38ab92a",
+        "title": "博道基金董事长莫泰山：A股权益投资将重回阿尔法时代",
+        "mainItemId": "news_df9080217e28",
         "relatedItemIds": [
-          "news_f8a2f936a146",
-          "news_d64b0468847c",
-          "news_2166ffd34b1e",
-          "news_5a703bcd7fc0"
-        ],
-        "evidenceItemIds": [
-          "news_f8a2f936a146",
           "news_d64b0468847c",
           "news_2166ffd34b1e",
           "news_f40ce38ab92a",
           "news_5a703bcd7fc0"
         ],
+        "evidenceItemIds": [
+          "news_d64b0468847c",
+          "news_2166ffd34b1e",
+          "news_f40ce38ab92a",
+          "news_5a703bcd7fc0",
+          "news_df9080217e28"
+        ],
         "historicalEvidenceCount": 45,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2026-12-31T19:57:24.151Z",
+        "lastSeenAt": "2027-01-01T06:44:25.279Z",
         "status": "developing",
         "summary": "A股三大股指早盘集体走高，网络安全、铜金属大涨，恒指接近平盘，科网股午盘前拉升。",
         "latestProgress": "A股2026年红盘收官，全市场超4700股飘红。"
       },
       {
         "eventId": "event_3c82204e7f6e",
-        "title": "美联储纪要全线放鹰，高盛却唱反调：1月再加息25基点后见顶，11月迎首次降息",
-        "mainItemId": "news_166a619fc8dd",
+        "title": "原油与铜价携手大涨，美联储加息预期火速升温! 市场开始定价上半年加息三次",
+        "mainItemId": "news_7854b6402962",
         "relatedItemIds": [
-          "news_531c1f05d128",
-          "news_f52158d4a775"
+          "news_f52158d4a775",
+          "news_202dd1c70cec",
+          "news_b4b7200c2691"
         ],
         "evidenceItemIds": [
-          "news_166a619fc8dd",
-          "news_531c1f05d128",
-          "news_f52158d4a775"
+          "news_f52158d4a775",
+          "news_202dd1c70cec",
+          "news_7854b6402962",
+          "news_b4b7200c2691"
         ],
-        "historicalEvidenceCount": 6,
+        "historicalEvidenceCount": 8,
         "firstSeenAt": "2026-12-29T07:00:46.344Z",
-        "lastSeenAt": "2026-12-31T19:57:24.151Z",
+        "lastSeenAt": "2027-01-01T06:44:25.279Z",
         "status": "developing",
         "summary": "美联储纪要：所有与会者支持加息，几乎所有人认为继续加息可能适宜",
         "latestProgress": "最新纪要显示所有与会者支持加息，多数人认为继续加息可能适宜"
-      },
-      {
-        "eventId": "event_bb740c64e5d5",
-        "title": "中国武夷：拟5000万元—1亿元回购公司股份",
-        "mainItemId": "news_a7ff20674391",
-        "relatedItemIds": [],
-        "evidenceItemIds": [
-          "news_a7ff20674391"
-        ],
-        "historicalEvidenceCount": 2,
-        "firstSeenAt": "2026-12-30T16:18:21.105Z",
-        "lastSeenAt": "2026-12-31T19:57:24.151Z",
-        "status": "developing",
-        "summary": "",
-        "latestProgress": ""
-      },
-      {
-        "eventId": "event_758d4e3351f3",
-        "title": "锐捷网络(301165.SZ)：2026年前三季度网络安全产品收入占营收比例约2.6%",
-        "mainItemId": "news_516389f47a2c",
-        "relatedItemIds": [],
-        "evidenceItemIds": [
-          "news_516389f47a2c"
-        ],
-        "historicalEvidenceCount": 1,
-        "firstSeenAt": "2026-12-31T12:20:36.412Z",
-        "lastSeenAt": "2026-12-31T19:57:24.151Z",
-        "status": "developing",
-        "summary": "",
-        "latestProgress": ""
-      },
-      {
-        "eventId": "event_a84ffeefae9a",
-        "title": "*ST瑞茂：公司股票将于2027年1月8日终止上市暨摘牌",
-        "mainItemId": "news_d917a2be4e2f",
-        "relatedItemIds": [
-          "news_8f750b64024d"
-        ],
-        "evidenceItemIds": [
-          "news_d917a2be4e2f",
-          "news_8f750b64024d"
-        ],
-        "historicalEvidenceCount": 0,
-        "firstSeenAt": "2026-12-31T12:20:36.412Z",
-        "lastSeenAt": "2026-12-31T19:57:24.151Z",
-        "status": "developing",
-        "summary": "",
-        "latestProgress": ""
       },
       {
         "eventId": "event_6c4a03f7af31",
@@ -177,7 +133,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 2,
         "firstSeenAt": "2026-12-31T12:20:36.412Z",
-        "lastSeenAt": "2026-12-31T19:57:24.151Z",
+        "lastSeenAt": "2027-01-01T06:44:25.279Z",
         "status": "developing",
         "summary": "",
         "latestProgress": ""
@@ -192,7 +148,55 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 1,
         "firstSeenAt": "2026-12-31T16:31:16.243Z",
-        "lastSeenAt": "2026-12-31T19:57:24.151Z",
+        "lastSeenAt": "2027-01-01T06:44:25.279Z",
+        "status": "developing",
+        "summary": "",
+        "latestProgress": ""
+      },
+      {
+        "eventId": "event_993b8fd2d025",
+        "title": "汇丰调查：新兴市场投资者信心跌至两年最低，美国高利率和AI热潮消退是两大担忧",
+        "mainItemId": "news_2f625b26e603",
+        "relatedItemIds": [
+          "news_13ccaf03eded"
+        ],
+        "evidenceItemIds": [
+          "news_2f625b26e603",
+          "news_13ccaf03eded"
+        ],
+        "historicalEvidenceCount": 1,
+        "firstSeenAt": "2026-12-31T16:31:16.243Z",
+        "lastSeenAt": "2027-01-01T06:44:25.279Z",
+        "status": "developing",
+        "summary": "",
+        "latestProgress": ""
+      },
+      {
+        "eventId": "event_fc6d26b8bc9a",
+        "title": "财联社1月1日电，美联储周四隔夜逆回购协议（RRP）使用规模为222.76亿美元。",
+        "mainItemId": "news_1758e9b65037",
+        "relatedItemIds": [],
+        "evidenceItemIds": [
+          "news_1758e9b65037"
+        ],
+        "historicalEvidenceCount": 3,
+        "firstSeenAt": "2026-12-29T20:04:01.572Z",
+        "lastSeenAt": "2027-01-01T06:44:25.279Z",
+        "status": "developing",
+        "summary": "美联储隔夜逆回购协议（RRP）使用规模为6亿美元。",
+        "latestProgress": "据财联社12月31日报道，美联储周三隔夜逆回购使用规模为6亿美元。"
+      },
+      {
+        "eventId": "event_cf55445cd947",
+        "title": "“圣诞行情”恐落空！美股年末四连跌，AI泡沫担忧、鹰派美联储与油价冲击三重打压",
+        "mainItemId": "news_2e1dccb7077d",
+        "relatedItemIds": [],
+        "evidenceItemIds": [
+          "news_2e1dccb7077d"
+        ],
+        "historicalEvidenceCount": 2,
+        "firstSeenAt": "2026-12-30T16:18:21.105Z",
+        "lastSeenAt": "2027-01-01T06:44:25.279Z",
         "status": "developing",
         "summary": "",
         "latestProgress": ""
@@ -394,16 +398,70 @@ window.FINHOT_DATA = {
   },
   "items": [
     {
+      "id": "news_df9080217e28",
+      "title": "博道基金董事长莫泰山：A股权益投资将重回阿尔法时代",
+      "sourceName": "华尔街见闻",
+      "sourceUrl": "https://wallstreetcn.com/articles/3789364"
+    },
+    {
+      "id": "news_b4b7200c2691",
+      "title": "跨年夜“突生变局”！交易员火速押注美联储年中前加息三次",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2579103"
+    },
+    {
+      "id": "news_202dd1c70cec",
+      "title": "长江证券：黄金牛市尚未终结，2027年一季度或筑底，布局不必等美联储降息",
+      "sourceName": "华尔街见闻",
+      "sourceUrl": "https://wallstreetcn.com/articles/3789355"
+    },
+    {
+      "id": "news_2eecd730e913",
+      "title": "2026年美股赢家输家大洗牌，能源股狂飙40%领跑，AI交易退潮、价值股逆袭",
+      "sourceName": "华尔街见闻",
+      "sourceUrl": "https://wallstreetcn.com/articles/3789347"
+    },
+    {
+      "id": "news_7854b6402962",
+      "title": "原油与铜价携手大涨，美联储加息预期火速升温! 市场开始定价上半年加息三次",
+      "sourceName": "英为财情",
+      "sourceUrl": "https://cn.investing.com/news/stock-market-news/article-3734353"
+    },
+    {
       "id": "news_2977f2bdefb7",
       "title": "Gamma“缓冲垫”消失，美股直面宏观风险，标普跌破7300点或引发年末抛售",
       "sourceName": "华尔街见闻",
       "sourceUrl": "https://wallstreetcn.com/articles/3789342"
     },
     {
+      "id": "news_1758e9b65037",
+      "title": "财联社1月1日电，美联储周四隔夜逆回购协议（RRP）使用规模为222.76亿美元。",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2579057"
+    },
+    {
+      "id": "news_2e1dccb7077d",
+      "title": "“圣诞行情”恐落空！美股年末四连跌，AI泡沫担忧、鹰派美联储与油价冲击三重打压",
+      "sourceName": "华尔街见闻",
+      "sourceUrl": "https://wallstreetcn.com/articles/3789343"
+    },
+    {
+      "id": "news_13ccaf03eded",
+      "title": "财联社1月1日电，据美国联邦住宅贷款抵押公司房地美，美国上周30年期固定利率抵押贷款平均利率为7.25%，前值7.21%。",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2579048"
+    },
+    {
       "id": "news_434ac11326c4",
       "title": "财联社12月31日电，美国2年期国债收益率日内上涨10个基点，至4.95%。",
       "sourceName": "财联社",
       "sourceUrl": "https://www.cls.cn/detail/2579010"
+    },
+    {
+      "id": "news_2f625b26e603",
+      "title": "美国8周期国库券中标利率为4.290% 4周期为4.180%",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2578993"
     },
     {
       "id": "news_d64b0468847c",
@@ -460,52 +518,10 @@ window.FINHOT_DATA = {
       "sourceUrl": "https://www.cls.cn/detail/2578912"
     },
     {
-      "id": "news_a7ff20674391",
-      "title": "中国武夷：拟5000万元—1亿元回购公司股份",
-      "sourceName": "36氪",
-      "sourceUrl": "https://www.36kr.com/newsflashes/4136060619286021"
-    },
-    {
       "id": "news_04fd39220764",
       "title": "美股七巨头如何在2026年沦为\"七大落后股\"",
       "sourceName": "英为财情",
       "sourceUrl": "https://cn.investing.com/news/stock-market-news/article-3734151"
-    },
-    {
-      "id": "news_531c1f05d128",
-      "title": "海外研选 | 高盛展望2027年：AI投资持续扩张，美联储或先加息后降息",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2578796"
-    },
-    {
-      "id": "news_d917a2be4e2f",
-      "title": "*ST瑞茂：公司股票将于2027年1月8日终止上市暨摘牌",
-      "sourceName": "36氪",
-      "sourceUrl": "https://www.36kr.com/newsflashes/4136025817638661"
-    },
-    {
-      "id": "news_166a619fc8dd",
-      "title": "美联储纪要全线放鹰，高盛却唱反调：1月再加息25基点后见顶，11月迎首次降息",
-      "sourceName": "华尔街见闻",
-      "sourceUrl": "https://wallstreetcn.com/articles/3789329"
-    },
-    {
-      "id": "news_8f750b64024d",
-      "title": "*ST东珠：公司股票将于2027年1月8日终止上市暨摘牌",
-      "sourceName": "36氪",
-      "sourceUrl": "https://www.36kr.com/newsflashes/4136021384357638"
-    },
-    {
-      "id": "news_f8a2f936a146",
-      "title": "2026年A股成交总额超560万亿元",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2578770"
-    },
-    {
-      "id": "news_516389f47a2c",
-      "title": "锐捷网络：前三季度网络安全产品收入占营业收入比例约2.6%",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2578764"
     },
     {
       "id": "news_4564587e16f2",

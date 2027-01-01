@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-31T19:57:24.151Z",
+  "generatedAt": "2027-01-01T06:44:25.279Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
@@ -9,7 +9,7 @@
       "clusterVersion": 2,
       "title": "中国人民银行行长潘功胜与中国证监会主席吴清举行会谈",
       "firstSeenAt": "2026-12-25T11:31:33.325Z",
-      "lastSeenAt": "2026-12-31T19:57:24.151Z",
+      "lastSeenAt": "2027-01-01T06:44:25.279Z",
       "latestItemPublishedAt": "2026-12-25T03:10:26.000Z",
       "primaryItemId": "news_a2af3fb05e89",
       "evidenceItemIds": [
@@ -31,7 +31,7 @@
       "clusterVersion": 2,
       "title": "智通港股投资日志|1月1日",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-31T19:57:24.151Z",
+      "lastSeenAt": "2027-01-01T06:44:25.279Z",
       "latestItemPublishedAt": "2026-12-31T12:43:34.000Z",
       "primaryItemId": "news_4564587e16f2",
       "evidenceItemIds": [
@@ -93,15 +93,12 @@
     {
       "eventId": "event_b08feee93501",
       "clusterVersion": 2,
-      "title": "Gamma“缓冲垫”消失，美股直面宏观风险，标普跌破7300点或引发年末抛售",
+      "title": "2026年美股赢家输家大洗牌，能源股狂飙40%领跑，AI交易退潮、价值股逆袭",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-31T19:57:24.151Z",
-      "latestItemPublishedAt": "2026-12-31T18:45:29.000Z",
-      "primaryItemId": "news_2977f2bdefb7",
+      "lastSeenAt": "2027-01-01T06:44:25.279Z",
+      "latestItemPublishedAt": "2026-12-31T23:27:02.000Z",
+      "primaryItemId": "news_2eecd730e913",
       "evidenceItemIds": [
-        "news_f68de7838bab",
-        "news_72696eb42023",
-        "news_54a182445688",
         "news_53cc5067f743",
         "news_89fb4f0bbbe2",
         "news_a2d13b952e56",
@@ -148,7 +145,10 @@
         "news_1c11a4b494d9",
         "news_f6640e2d6a0d",
         "news_2977f2bdefb7",
-        "news_04fd39220764"
+        "news_04fd39220764",
+        "news_2eecd730e913",
+        "news_af254f74ca36",
+        "news_1b94112fc68b"
       ],
       "status": "developing",
       "summary": "AI焦虑压制传媒股，美股传媒娱乐指数年内跌4.6%，创2022年以来最差。",
@@ -157,13 +157,12 @@
     {
       "eventId": "event_296acd2143ce",
       "clusterVersion": 2,
-      "title": "A股先行赔付21条落地！发方案前资金须足额入专户，会计所、律所亦可参照适用，先行赔付可纳入处罚裁量等考量",
+      "title": "博道基金董事长莫泰山：A股权益投资将重回阿尔法时代",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-31T19:57:24.151Z",
-      "latestItemPublishedAt": "2026-12-31T14:21:43.000Z",
-      "primaryItemId": "news_f40ce38ab92a",
+      "lastSeenAt": "2027-01-01T06:44:25.279Z",
+      "latestItemPublishedAt": "2027-01-01T01:15:13.000Z",
+      "primaryItemId": "news_df9080217e28",
       "evidenceItemIds": [
-        "news_87b7ebcc1fe2",
         "news_c8990814ca55",
         "news_630411429be6",
         "news_5de386a6af82",
@@ -212,7 +211,8 @@
         "news_d64b0468847c",
         "news_2166ffd34b1e",
         "news_f40ce38ab92a",
-        "news_5a703bcd7fc0"
+        "news_5a703bcd7fc0",
+        "news_df9080217e28"
       ],
       "status": "developing",
       "summary": "A股三大股指早盘集体走高，网络安全、铜金属大涨，恒指接近平盘，科网股午盘前拉升。",
@@ -223,7 +223,7 @@
       "clusterVersion": 2,
       "title": "增额终身寿险在哪里买比较好?推荐奶爸保",
       "firstSeenAt": "2026-12-30T07:16:41.748Z",
-      "lastSeenAt": "2026-12-31T19:57:24.151Z",
+      "lastSeenAt": "2027-01-01T06:44:25.279Z",
       "latestItemPublishedAt": "2026-12-30T06:25:23.000Z",
       "primaryItemId": "news_e33911ec224a",
       "evidenceItemIds": [
@@ -237,11 +237,11 @@
     {
       "eventId": "event_3c82204e7f6e",
       "clusterVersion": 2,
-      "title": "美联储纪要全线放鹰，高盛却唱反调：1月再加息25基点后见顶，11月迎首次降息",
+      "title": "原油与铜价携手大涨，美联储加息预期火速升温! 市场开始定价上半年加息三次",
       "firstSeenAt": "2026-12-29T07:00:46.344Z",
-      "lastSeenAt": "2026-12-31T19:57:24.151Z",
-      "latestItemPublishedAt": "2026-12-31T12:44:35.000Z",
-      "primaryItemId": "news_166a619fc8dd",
+      "lastSeenAt": "2027-01-01T06:44:25.279Z",
+      "latestItemPublishedAt": "2026-12-31T23:52:51.000Z",
+      "primaryItemId": "news_7854b6402962",
       "evidenceItemIds": [
         "news_20303a267d7c",
         "news_5a0be2416906",
@@ -251,7 +251,10 @@
         "news_a2365258bd3d",
         "news_166a619fc8dd",
         "news_531c1f05d128",
-        "news_f52158d4a775"
+        "news_f52158d4a775",
+        "news_202dd1c70cec",
+        "news_7854b6402962",
+        "news_b4b7200c2691"
       ],
       "status": "developing",
       "summary": "美联储纪要：所有与会者支持加息，几乎所有人认为继续加息可能适宜",
@@ -262,7 +265,7 @@
       "clusterVersion": 2,
       "title": "韩国12月CPI通胀加速，央行维持紧缩压力不减",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2026-12-31T19:57:24.151Z",
+      "lastSeenAt": "2027-01-01T06:44:25.279Z",
       "latestItemPublishedAt": "2026-12-31T06:21:41.000Z",
       "primaryItemId": "news_f19b5f4af153",
       "evidenceItemIds": [
@@ -326,7 +329,7 @@
       "clusterVersion": 2,
       "title": "中国武夷：拟5000万元—1亿元回购公司股份",
       "firstSeenAt": "2026-12-30T16:18:21.105Z",
-      "lastSeenAt": "2026-12-31T19:57:24.151Z",
+      "lastSeenAt": "2027-01-01T06:44:25.279Z",
       "latestItemPublishedAt": "2026-12-31T11:38:26.000Z",
       "primaryItemId": "news_a7ff20674391",
       "evidenceItemIds": [
@@ -339,27 +342,11 @@
       "latestProgress": ""
     },
     {
-      "eventId": "event_49f20482a73a",
-      "clusterVersion": 2,
-      "title": "华发集团等6家珠海国企与多家银行签署战略合作协议",
-      "firstSeenAt": "2026-12-31T12:20:36.412Z",
-      "lastSeenAt": "2026-12-31T19:57:24.151Z",
-      "latestItemPublishedAt": "2026-12-31T07:33:55.000Z",
-      "primaryItemId": "news_9d16510b26ce",
-      "evidenceItemIds": [
-        "news_9d16510b26ce",
-        "news_186fd1e7c4e9"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
       "eventId": "event_758d4e3351f3",
       "clusterVersion": 2,
       "title": "锐捷网络(301165.SZ)：2026年前三季度网络安全产品收入占营收比例约2.6%",
       "firstSeenAt": "2026-12-31T12:20:36.412Z",
-      "lastSeenAt": "2026-12-31T19:57:24.151Z",
+      "lastSeenAt": "2027-01-01T06:44:25.279Z",
       "latestItemPublishedAt": "2026-12-31T10:30:53.000Z",
       "primaryItemId": "news_6b41b540055b",
       "evidenceItemIds": [
@@ -375,7 +362,7 @@
       "clusterVersion": 2,
       "title": "*ST瑞茂：公司股票将于2027年1月8日终止上市暨摘牌",
       "firstSeenAt": "2026-12-31T12:20:36.412Z",
-      "lastSeenAt": "2026-12-31T19:57:24.151Z",
+      "lastSeenAt": "2027-01-01T06:44:25.279Z",
       "latestItemPublishedAt": "2026-12-31T11:03:02.000Z",
       "primaryItemId": "news_d917a2be4e2f",
       "evidenceItemIds": [
@@ -391,7 +378,7 @@
       "clusterVersion": 2,
       "title": "中国证监会就《证券公司衍生品交易业务管理规定（征求意见稿）》公开征求意见",
       "firstSeenAt": "2026-12-31T12:20:36.412Z",
-      "lastSeenAt": "2026-12-31T19:57:24.151Z",
+      "lastSeenAt": "2027-01-01T06:44:25.279Z",
       "latestItemPublishedAt": "2026-12-31T13:07:09.000Z",
       "primaryItemId": "news_0b190bc26a79",
       "evidenceItemIds": [
@@ -410,7 +397,7 @@
       "clusterVersion": 2,
       "title": "财联社12月31日电，美国2年期国债收益率日内上涨10个基点，至4.95%。",
       "firstSeenAt": "2026-12-31T16:31:16.243Z",
-      "lastSeenAt": "2026-12-31T19:57:24.151Z",
+      "lastSeenAt": "2027-01-01T06:44:25.279Z",
       "latestItemPublishedAt": "2026-12-31T15:47:35.000Z",
       "primaryItemId": "news_434ac11326c4",
       "evidenceItemIds": [
@@ -426,7 +413,7 @@
       "clusterVersion": 2,
       "title": "汇丰调查：新兴市场投资者信心跌至两年最低，美国高利率和AI热潮消退是两大担忧",
       "firstSeenAt": "2026-12-31T16:31:16.243Z",
-      "lastSeenAt": "2026-12-31T19:57:24.151Z",
+      "lastSeenAt": "2027-01-01T06:44:25.279Z",
       "latestItemPublishedAt": "2026-12-31T17:02:51.000Z",
       "primaryItemId": "news_688bc51d726d",
       "evidenceItemIds": [
@@ -443,7 +430,7 @@
       "clusterVersion": 2,
       "title": "财联社1月1日电，美联储周四隔夜逆回购协议（RRP）使用规模为222.76亿美元。",
       "firstSeenAt": "2026-12-29T20:04:01.572Z",
-      "lastSeenAt": "2026-12-31T19:57:24.151Z",
+      "lastSeenAt": "2027-01-01T06:44:25.279Z",
       "latestItemPublishedAt": "2026-12-31T18:17:11.000Z",
       "primaryItemId": "news_1758e9b65037",
       "evidenceItemIds": [
@@ -461,7 +448,7 @@
       "clusterVersion": 2,
       "title": "“圣诞行情”恐落空！美股年末四连跌，AI泡沫担忧、鹰派美联储与油价冲击三重打压",
       "firstSeenAt": "2026-12-30T16:18:21.105Z",
-      "lastSeenAt": "2026-12-31T19:57:24.151Z",
+      "lastSeenAt": "2027-01-01T06:44:25.279Z",
       "latestItemPublishedAt": "2026-12-31T18:05:55.000Z",
       "primaryItemId": "news_2e1dccb7077d",
       "evidenceItemIds": [
@@ -478,7 +465,7 @@
       "clusterVersion": 2,
       "title": "三部金融领域重要法律完成制定修改",
       "firstSeenAt": "2026-12-31T19:57:24.151Z",
-      "lastSeenAt": "2026-12-31T19:57:24.151Z",
+      "lastSeenAt": "2027-01-01T06:44:25.279Z",
       "latestItemPublishedAt": "2026-12-31T07:14:27.000Z",
       "primaryItemId": "news_f57c8b696fd9",
       "evidenceItemIds": [
@@ -494,12 +481,77 @@
       "clusterVersion": 2,
       "title": "多家支付机构密集收到风险提示 要求关注AI网络攻击风险",
       "firstSeenAt": "2026-12-31T19:57:24.151Z",
-      "lastSeenAt": "2026-12-31T19:57:24.151Z",
+      "lastSeenAt": "2027-01-01T06:44:25.279Z",
       "latestItemPublishedAt": "2026-12-31T05:29:50.000Z",
       "primaryItemId": "news_02e78160da33",
       "evidenceItemIds": [
         "news_02e78160da33",
         "news_dbe1e59a9096"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_46d3c6ed8ad7",
+      "clusterVersion": 2,
+      "title": "美债利率 11 连涨施压 BTC，2027 年 1 月美联储决议成关键",
+      "firstSeenAt": "2026-12-31T06:10:07.122Z",
+      "lastSeenAt": "2027-01-01T06:44:25.279Z",
+      "latestItemPublishedAt": "2026-12-31T20:24:09.000Z",
+      "primaryItemId": "news_2a5147799788",
+      "evidenceItemIds": [
+        "news_dc133be7d3c9",
+        "news_96a7670d7df7",
+        "news_2a5147799788"
+      ],
+      "status": "developing",
+      "summary": "美联储会议纪要显示所有与会者支持12月加息，部分官员上调未来利率预期。",
+      "latestProgress": "纪要显示部分官员上调未来利率预期，此前所有与会者支持12月加息。"
+    },
+    {
+      "eventId": "event_d46fd4c3381e",
+      "clusterVersion": 2,
+      "title": "历时六年 《中国人民银行法》完成修订",
+      "firstSeenAt": "2027-01-01T06:44:25.279Z",
+      "lastSeenAt": "2027-01-01T06:44:25.279Z",
+      "latestItemPublishedAt": "2027-01-01T04:50:03.000Z",
+      "primaryItemId": "news_a32ac888372e",
+      "evidenceItemIds": [
+        "news_a32ac888372e",
+        "news_2761e45df84f"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_2855b95152f4",
+      "clusterVersion": 2,
+      "title": "广州中院裁定：恒大地产集团破产",
+      "firstSeenAt": "2027-01-01T06:44:25.279Z",
+      "lastSeenAt": "2027-01-01T06:44:25.279Z",
+      "latestItemPublishedAt": "2027-01-01T02:04:51.000Z",
+      "primaryItemId": "news_d198733d75d5",
+      "evidenceItemIds": [
+        "news_d198733d75d5",
+        "news_85e8b1dede88"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_49f20482a73a",
+      "clusterVersion": 2,
+      "title": "华发集团等6家珠海国企与多家银行签署战略合作协议",
+      "firstSeenAt": "2026-12-31T12:20:36.412Z",
+      "lastSeenAt": "2026-12-31T19:57:24.151Z",
+      "latestItemPublishedAt": "2026-12-31T07:33:55.000Z",
+      "primaryItemId": "news_9d16510b26ce",
+      "evidenceItemIds": [
+        "news_9d16510b26ce",
+        "news_186fd1e7c4e9"
       ],
       "status": "developing",
       "summary": "",
@@ -553,22 +605,6 @@
       "status": "developing",
       "summary": "",
       "latestProgress": ""
-    },
-    {
-      "eventId": "event_46d3c6ed8ad7",
-      "clusterVersion": 2,
-      "title": "【华尔街原声】美联储会议纪要：部分官员上调未来利率预期",
-      "firstSeenAt": "2026-12-31T06:10:07.122Z",
-      "lastSeenAt": "2026-12-31T12:20:36.412Z",
-      "latestItemPublishedAt": "2026-12-31T02:55:57.000Z",
-      "primaryItemId": "news_dc133be7d3c9",
-      "evidenceItemIds": [
-        "news_dc133be7d3c9",
-        "news_96a7670d7df7"
-      ],
-      "status": "developing",
-      "summary": "美联储会议纪要显示所有与会者支持12月加息，部分官员上调未来利率预期。",
-      "latestProgress": "纪要显示部分官员上调未来利率预期，此前所有与会者支持12月加息。"
     },
     {
       "eventId": "event_edb61de912ed",

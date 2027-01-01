@@ -1,17 +1,15 @@
 // finhot auto-generated slim payload - do not edit by hand
-// Generated: 2027-01-01T07:38:25.020Z
+// Generated: 2027-01-01T12:50:08.982Z
 window.FINHOT_DATA = {
   "date": "2027-01-01",
-  "generatedAt": "2027-01-01T07:38:25.020Z",
-  "lead": "今日新增 60 条，共 150 条精选资讯",
+  "generatedAt": "2027-01-01T12:50:08.982Z",
+  "lead": "今日新增 82 条，共 150 条精选资讯",
   "aiAnalysis": {
     "schemaVersion": "2.0",
-    "generatedBy": "llm",
+    "generatedBy": "cached",
     "dailyTakeaway": {
       "text": "2026年收官日监管密集落地：证监会发布《证券市场先行赔付指导意见》21条，明确出资入专户、扩大至会计所律所、纳入处罚裁量，结束十年试点进入制度化阶段；金融监管总局同步推出保险资管公司监管评级办法，6级机构业务将全面受限，直接约束险资管理平台；《中国人民银行法》修订版将于2027年4月施行，夯实中央银行法律基础。",
       "evidenceItemIds": [
-        "news_f40ce38ab92a",
-        "news_9a0899c5b59b",
         "news_f18f304e033e"
       ]
     },
@@ -29,31 +27,46 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 6,
         "firstSeenAt": "2026-12-25T11:31:33.325Z",
-        "lastSeenAt": "2027-01-01T07:38:25.020Z",
+        "lastSeenAt": "2027-01-01T12:50:08.982Z",
         "status": "developing",
         "summary": "潘功胜与吴清会谈，证监会与央行等就资本市场改革发展稳定工作交流",
         "latestProgress": "证监会与央行、国资委、金融监管总局等交流资本市场改革发展稳定工作"
+      },
+      {
+        "eventId": "event_e18d06af4d92",
+        "title": "智通港股52周新高、新低统计|1月1日",
+        "mainItemId": "news_a03510ef6103",
+        "relatedItemIds": [],
+        "evidenceItemIds": [
+          "news_a03510ef6103"
+        ],
+        "historicalEvidenceCount": 49,
+        "firstSeenAt": "2026-12-15T09:51:44.409Z",
+        "lastSeenAt": "2027-01-01T12:50:08.982Z",
+        "status": "developing",
+        "summary": "2026年港股IPO回暖，巨无霸项目再现，投行投入增加。",
+        "latestProgress": "12月31日港股公告精选：君实生物与复星医药达成BD合作。"
       },
       {
         "eventId": "event_b08feee93501",
         "title": "Gamma“缓冲垫”消失，美股直面宏观风险，标普跌破7300点或引发年末抛售",
         "mainItemId": "news_2977f2bdefb7",
         "relatedItemIds": [
-          "news_1c11a4b494d9",
-          "news_f6640e2d6a0d",
           "news_2eecd730e913",
-          "news_af254f74ca36"
+          "news_af254f74ca36",
+          "news_1b94112fc68b",
+          "news_cc9fc09639f2"
         ],
         "evidenceItemIds": [
-          "news_1c11a4b494d9",
-          "news_f6640e2d6a0d",
           "news_2977f2bdefb7",
           "news_2eecd730e913",
-          "news_af254f74ca36"
+          "news_af254f74ca36",
+          "news_1b94112fc68b",
+          "news_cc9fc09639f2"
         ],
         "historicalEvidenceCount": 45,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2027-01-01T07:38:25.020Z",
+        "lastSeenAt": "2027-01-01T12:50:08.982Z",
         "status": "developing",
         "summary": "2026年美股全年涨幅创四年最小，AI交易退潮、能源股领涨，七巨头沦为落后股",
         "latestProgress": "美股四连阴收官，半导体光通信低迷，铜矿股受关税提振，布油涨超7%"
@@ -62,22 +75,13 @@ window.FINHOT_DATA = {
         "eventId": "event_296acd2143ce",
         "title": "博道基金董事长莫泰山：A股权益投资将重回阿尔法时代",
         "mainItemId": "news_df9080217e28",
-        "relatedItemIds": [
-          "news_d64b0468847c",
-          "news_2166ffd34b1e",
-          "news_f40ce38ab92a",
-          "news_5a703bcd7fc0"
-        ],
+        "relatedItemIds": [],
         "evidenceItemIds": [
-          "news_d64b0468847c",
-          "news_2166ffd34b1e",
-          "news_f40ce38ab92a",
-          "news_5a703bcd7fc0",
           "news_df9080217e28"
         ],
-        "historicalEvidenceCount": 45,
+        "historicalEvidenceCount": 49,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2027-01-01T07:38:25.020Z",
+        "lastSeenAt": "2027-01-01T12:50:08.982Z",
         "status": "developing",
         "summary": "博道基金董事长莫泰山表示，A股权益投资将重回阿尔法时代。",
         "latestProgress": "莫泰山最新发声：A股权益投资将重回阿尔法时代。"
@@ -97,37 +101,50 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 9,
         "firstSeenAt": "2026-12-29T07:00:46.344Z",
-        "lastSeenAt": "2027-01-01T07:38:25.020Z",
+        "lastSeenAt": "2027-01-01T12:50:08.982Z",
         "status": "developing",
         "summary": "原油与铜价携手大涨，美联储加息预期升温，市场定价上半年加息三次。",
         "latestProgress": "跨年夜交易员火速押注美联储年中前加息三次。"
+      },
+      {
+        "eventId": "event_5dfc6f5d2bdd",
+        "title": "一图读懂｜2027全球央行路径全景图",
+        "mainItemId": "news_4a4c7adb4327",
+        "relatedItemIds": [],
+        "evidenceItemIds": [
+          "news_4a4c7adb4327"
+        ],
+        "historicalEvidenceCount": 49,
+        "firstSeenAt": "2026-12-15T09:51:44.409Z",
+        "lastSeenAt": "2027-01-01T12:50:08.982Z",
+        "status": "developing",
+        "summary": "韩国12月CPI通胀加速，央行维持紧缩压力不减。",
+        "latestProgress": "最新报道显示韩国12月CPI通胀加速，央行紧缩压力不减。"
       },
       {
         "eventId": "event_6c4a03f7af31",
         "title": "中国证监会发布《证券市场先行赔付指导意见》",
         "mainItemId": "news_0abbc723f252",
         "relatedItemIds": [
-          "news_a084e68af48c",
           "news_0b190bc26a79"
         ],
         "evidenceItemIds": [
-          "news_a084e68af48c",
           "news_0b190bc26a79",
           "news_0abbc723f252"
         ],
-        "historicalEvidenceCount": 2,
+        "historicalEvidenceCount": 3,
         "firstSeenAt": "2026-12-31T12:20:36.412Z",
-        "lastSeenAt": "2027-01-01T07:38:25.020Z",
+        "lastSeenAt": "2027-01-01T12:50:08.982Z",
         "status": "developing",
         "summary": "证监会发布《证券市场先行赔付指导意见》，完善投资者赔偿机制",
         "latestProgress": "证监会同日通报金通灵、美尚生态、锦州港虚假陈述案，已作出行政处罚"
       },
       {
         "eventId": "event_0c69dc480481",
-        "title": "财联社1月1日电，美国五年期国债收益率涨15个基点，刷新日高至5.04%。",
-        "mainItemId": "news_dc546851c5e5",
+        "title": "财联社12月31日电，美国2年期国债收益率日内上涨10个基点，至4.95%。",
+        "mainItemId": "news_434ac11326c4",
         "relatedItemIds": [
-          "news_434ac11326c4"
+          "news_dc546851c5e5"
         ],
         "evidenceItemIds": [
           "news_434ac11326c4",
@@ -135,7 +152,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 1,
         "firstSeenAt": "2026-12-31T16:31:16.243Z",
-        "lastSeenAt": "2027-01-01T07:38:25.020Z",
+        "lastSeenAt": "2027-01-01T12:50:08.982Z",
         "status": "developing",
         "summary": "美债收益率普遍上行，2年期涨10基点至4.95%，5年期涨15基点。",
         "latestProgress": "五年期美债收益率涨15个基点，刷新日高至5.04%。"
@@ -143,17 +160,14 @@ window.FINHOT_DATA = {
       {
         "eventId": "event_993b8fd2d025",
         "title": "汇丰调查：新兴市场投资者信心跌至两年最低，美国高利率和AI热潮消退是两大担忧",
-        "mainItemId": "news_2f625b26e603",
-        "relatedItemIds": [
-          "news_13ccaf03eded"
-        ],
+        "mainItemId": "news_13ccaf03eded",
+        "relatedItemIds": [],
         "evidenceItemIds": [
-          "news_2f625b26e603",
           "news_13ccaf03eded"
         ],
-        "historicalEvidenceCount": 1,
+        "historicalEvidenceCount": 2,
         "firstSeenAt": "2026-12-31T16:31:16.243Z",
-        "lastSeenAt": "2027-01-01T07:38:25.020Z",
+        "lastSeenAt": "2027-01-01T12:50:08.982Z",
         "status": "developing",
         "summary": "汇丰调查：新兴市场投资者信心跌至两年最低，担忧美国高利率与AI热潮消退。",
         "latestProgress": "美国30年期固定抵押贷款平均利率升至7.25%，8周期国库券中标利率4.290%。"
@@ -168,60 +182,21 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 3,
         "firstSeenAt": "2026-12-29T20:04:01.572Z",
-        "lastSeenAt": "2027-01-01T07:38:25.020Z",
+        "lastSeenAt": "2027-01-01T12:50:08.982Z",
         "status": "developing",
         "summary": "美联储隔夜逆回购协议（RRP）使用规模为222.76亿美元。",
         "latestProgress": "财联社1月1日报道，美联储周四隔夜逆回购使用规模为222.76亿美元。"
-      },
-      {
-        "eventId": "event_cf55445cd947",
-        "title": "“圣诞行情”恐落空！美股年末四连跌，AI泡沫担忧、鹰派美联储与油价冲击三重打压",
-        "mainItemId": "news_2e1dccb7077d",
-        "relatedItemIds": [
-          "news_9524f4c2d7f0"
-        ],
-        "evidenceItemIds": [
-          "news_2e1dccb7077d",
-          "news_9524f4c2d7f0"
-        ],
-        "historicalEvidenceCount": 2,
-        "firstSeenAt": "2026-12-30T16:18:21.105Z",
-        "lastSeenAt": "2027-01-01T07:38:25.020Z",
-        "status": "developing",
-        "summary": "美股年末四连跌，AI泡沫、鹰派美联储与油价三重打压，“圣诞行情”恐落空。",
-        "latestProgress": "2027年战火、AI黑客、大国科技博弈三大风险压顶，美联储兜底信仰恐遭颠覆。"
-      },
-      {
-        "eventId": "event_46d3c6ed8ad7",
-        "title": "美债利率 11 连涨施压 BTC，2027 年 1 月美联储决议成关键",
-        "mainItemId": "news_2a5147799788",
-        "relatedItemIds": [],
-        "evidenceItemIds": [
-          "news_2a5147799788"
-        ],
-        "historicalEvidenceCount": 2,
-        "firstSeenAt": "2026-12-31T06:10:07.122Z",
-        "lastSeenAt": "2027-01-01T07:38:25.020Z",
-        "status": "developing",
-        "summary": "美联储会议纪要显示所有与会者支持12月加息，部分官员上调未来利率预期。",
-        "latestProgress": "纪要显示部分官员上调未来利率预期，此前所有与会者支持12月加息。"
       }
     ],
     "dailySummary": {
       "highlights": [
         {
           "text": "A股先行赔付制度正式立法化，21条细则覆盖出资、追偿全流程，会计所律所纳入适用范围",
-          "evidenceItemIds": [
-            "news_f40ce38ab92a",
-            "news_7412f0cd5379",
-            "news_e3e387b9ed60"
-          ]
+          "evidenceItemIds": []
         },
         {
           "text": "保险资管监管评级办法落地，6级机构业务全面受限，险资管理平台面临分层约束",
-          "evidenceItemIds": [
-            "news_9a0899c5b59b"
-          ]
+          "evidenceItemIds": []
         },
         {
           "text": "《中国人民银行法》修订完成，2027年4月1日施行，明确中央银行职责分工与金融监管协调机制",
@@ -231,9 +206,7 @@ window.FINHOT_DATA = {
         },
         {
           "text": "碧桂园境外债重组刚满一年再度停止偿债，已聘请财务及法律顾问寻求新方案",
-          "evidenceItemIds": [
-            "news_286d2b96fa32"
-          ]
+          "evidenceItemIds": []
         }
       ]
     },
@@ -243,11 +216,7 @@ window.FINHOT_DATA = {
         {
           "title": "证券投资者保护制度升级",
           "causalLink": "十年实践案例推动证监会将先行赔付从零散试点上升为制度化规则，明确全流程规范",
-          "evidenceItemIds": [
-            "news_e3e387b9ed60",
-            "news_f40ce38ab92a",
-            "news_7412f0cd5379"
-          ],
+          "evidenceItemIds": [],
           "nodes": [
             "万福生科/晶华微等先赔付案例积累实践经验",
             "证监会发布《证券市场先行赔付指导意见》21条正式施行",
@@ -257,9 +226,7 @@ window.FINHOT_DATA = {
         {
           "title": "保险资管分层监管体系建立",
           "causalLink": "监管评级办法直接建立等级与业务权限的挂钩机制，低评级机构面临业务收缩压力",
-          "evidenceItemIds": [
-            "news_9a0899c5b59b"
-          ],
+          "evidenceItemIds": [],
           "nodes": [
             "金融监管总局发布《保险资产管理公司监管评级办法》",
             "评级结果与业务范围挂钩",
@@ -271,8 +238,7 @@ window.FINHOT_DATA = {
           "causalLink": "美债利率持续上行增加全球资产折现率压力，压制风险偏好",
           "evidenceItemIds": [
             "news_85ef98fe1ab1",
-            "news_2a5147799788",
-            "news_f6640e2d6a0d"
+            "news_2a5147799788"
           ],
           "nodes": [
             "月末美国国债各期限收益率进一步攀升至少10个基点",
@@ -292,9 +258,7 @@ window.FINHOT_DATA = {
               "title": "保险资管评级新规落地！6级机构业务将全面受限",
               "impact": "评级结果与业务范围直接挂钩，6级机构面临全面业务限制，行业分化加剧",
               "suggestion": "保险资管公司应对照评级指标提前优化合规与投资管理体系",
-              "evidenceItemIds": [
-                "news_9a0899c5b59b"
-              ]
+              "evidenceItemIds": []
             },
             {
               "title": "人保寿险重磅发布长期护理保障项目",
@@ -323,18 +287,13 @@ window.FINHOT_DATA = {
               "title": "A股先行赔付21条落地",
               "impact": "先行赔付纳入处罚裁量，券商直投及跟投机构需重新评估项目风险敞口",
               "suggestion": "关注先发赔付方案中出资主体认定与追偿顺序",
-              "evidenceItemIds": [
-                "news_f40ce38ab92a",
-                "news_7412f0cd5379"
-              ]
+              "evidenceItemIds": []
             },
             {
               "title": "REITs合并指引落地",
               "impact": "平台整合路径打通后，REITs底层资产并购重组更加便利，有利于PE通过REITs退出",
               "suggestion": "关注基础设施领域资产整合机会",
-              "evidenceItemIds": [
-                "news_94e010541b3c"
-              ]
+              "evidenceItemIds": []
             }
           ]
         },
@@ -354,9 +313,7 @@ window.FINHOT_DATA = {
               "title": "国有大行加速AI应用落地破解供应链金融痛点",
               "impact": "邮储银行发布'U链智融'体系，AI技术提升供应链金融风控效率与覆盖面",
               "suggestion": "关注AI在动产质押与贸易背景审核中的实际应用效果",
-              "evidenceItemIds": [
-                "news_b24fe181e562"
-              ]
+              "evidenceItemIds": []
             }
           ]
         },
@@ -368,9 +325,7 @@ window.FINHOT_DATA = {
               "title": "REITs合并指引落地",
               "impact": "信托公司参与REITs投顾与资产服务业务的操作空间拓宽",
               "suggestion": "关注基础设施类信托向公募REITs转化的可行性",
-              "evidenceItemIds": [
-                "news_94e010541b3c"
-              ]
+              "evidenceItemIds": []
             }
           ]
         }
@@ -383,19 +338,14 @@ window.FINHOT_DATA = {
           "topic": "证券投资者保护制度",
           "evidence": "证监会发布《证券市场先行赔付指导意见》21条正式施行，覆盖出资入专户至追偿全流程",
           "evidenceItemIds": [
-            "news_f40ce38ab92a",
-            "news_0abbc723f252",
-            "news_7412f0cd5379",
-            "news_e3e387b9ed60"
+            "news_0abbc723f252"
           ],
           "direction": "上升"
         },
         {
           "topic": "保险资管分层监管",
           "evidence": "金融监管总局发布评级办法，6级机构业务全面受限，行业准入门槛实质性提高",
-          "evidenceItemIds": [
-            "news_9a0899c5b59b"
-          ],
+          "evidenceItemIds": [],
           "direction": "上升"
         },
         {
@@ -409,9 +359,7 @@ window.FINHOT_DATA = {
         {
           "topic": "房地产境外债风险",
           "evidence": "碧桂园境外债重组刚满一年再度停止偿债，已聘请财务及法律顾问寻求新方案",
-          "evidenceItemIds": [
-            "news_286d2b96fa32"
-          ],
+          "evidenceItemIds": [],
           "direction": "上升"
         },
         {
@@ -431,9 +379,7 @@ window.FINHOT_DATA = {
           "topic": "保险资管评级6级机构业务受限，负债端影响几何",
           "point": "监管评级直接约束产品发行和投资范围，需关注合作资管机构的评级结果及合规资质",
           "action": "检视存量及在售产品合作方，提前评估潜在替代方案，与客户沟通时强调管理机构稳健性",
-          "evidenceItemIds": [
-            "news_9a0899c5b59b"
-          ]
+          "evidenceItemIds": []
         },
         {
           "topic": "增额终身寿险IRR演示与预定利率辨析",
@@ -460,19 +406,13 @@ window.FINHOT_DATA = {
           "topic": "A股先行赔付21条明确出资、追偿全流程，中介机构参照适用",
           "point": "赔付可纳入处罚裁量考量，发行人和中介机构责任加重，股权投资需更关注底层资产真实性及退出环节的赔付风险",
           "action": "加强投前尽调中对财务合规性的审核，研究项目退出阶段潜在赔付责任，必要时报备风控委员会",
-          "evidenceItemIds": [
-            "news_f40ce38ab92a",
-            "news_7412f0cd5379",
-            "news_e3e387b9ed60"
-          ]
+          "evidenceItemIds": []
         },
         {
           "topic": "REITs基金合并指引落地，市场从首发扩募进入平台整合阶段",
           "point": "合并指引提升存量REITs整合效率，为持有型资产提供价值重估和退出新渠道",
           "action": "梳理已投不动产基金项目，评估参与合并或发起合并的可行性，捕捉整合红利",
-          "evidenceItemIds": [
-            "news_94e010541b3c"
-          ]
+          "evidenceItemIds": []
         },
         {
           "topic": "券商衍生品交易管理规定征求意见，业务规范提至新高度",
@@ -509,9 +449,22 @@ window.FINHOT_DATA = {
           ]
         }
       ]
-    }
+    },
+    "sourceGeneratedBy": "llm"
   },
   "items": [
+    {
+      "id": "news_cc9fc09639f2",
+      "title": "2027年美股AI公司怎么选？晨星“低估值”清单和福布斯“低配七巨头”组合",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2579237"
+    },
+    {
+      "id": "news_4a4c7adb4327",
+      "title": "一图读懂｜2027全球央行路径全景图",
+      "sourceName": "第一财经",
+      "sourceUrl": "https://www.yicai.com/news/103516482.html"
+    },
     {
       "id": "news_cada49a8add2",
       "title": "增额终身寿险的实际收益怎么算?IRR达到多少算不错?奶爸保把“现金流表”和“预定利率”这两件事拆开说",
@@ -531,6 +484,12 @@ window.FINHOT_DATA = {
       "sourceUrl": "https://wallstreetcn.com/articles/3789364"
     },
     {
+      "id": "news_a03510ef6103",
+      "title": "智通港股52周新高、新低统计|1月1日",
+      "sourceName": "英为财情",
+      "sourceUrl": "https://cn.investing.com/news/stock-market-news/article-3734393"
+    },
+    {
       "id": "news_b4b7200c2691",
       "title": "跨年夜“突生变局”！交易员火速押注美联储年中前加息三次",
       "sourceName": "财联社",
@@ -543,12 +502,6 @@ window.FINHOT_DATA = {
       "sourceUrl": "https://wallstreetcn.com/articles/3789355"
     },
     {
-      "id": "news_9524f4c2d7f0",
-      "title": "战火、AI黑客以及大国科技博弈！2027年三大风险压顶美股，“美联储兜底”信仰恐遭颠覆",
-      "sourceName": "英为财情",
-      "sourceUrl": "https://cn.investing.com/news/stock-market-news/article-3734379"
-    },
-    {
       "id": "news_af254f74ca36",
       "title": "美股四连阴告别2026，半导体光通信持续低迷，关税引爆铜矿股，中东阴云再起布油涨超7%",
       "sourceName": "第一财经",
@@ -559,6 +512,12 @@ window.FINHOT_DATA = {
       "title": "2026年美股赢家输家大洗牌，能源股狂飙40%领跑，AI交易退潮、价值股逆袭",
       "sourceName": "华尔街见闻",
       "sourceUrl": "https://wallstreetcn.com/articles/3789347"
+    },
+    {
+      "id": "news_1b94112fc68b",
+      "title": "美股收盘：三大股指全年涨幅创四年来最小 AI交易疑虑与货币紧缩压制风险偏好",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2579083"
     },
     {
       "id": "news_2a5147799788",
@@ -597,12 +556,6 @@ window.FINHOT_DATA = {
       "sourceUrl": "https://www.cls.cn/detail/2579057"
     },
     {
-      "id": "news_2e1dccb7077d",
-      "title": "“圣诞行情”恐落空！美股年末四连跌，AI泡沫担忧、鹰派美联储与油价冲击三重打压",
-      "sourceName": "华尔街见闻",
-      "sourceUrl": "https://wallstreetcn.com/articles/3789343"
-    },
-    {
       "id": "news_13ccaf03eded",
       "title": "财联社1月1日电，据美国联邦住宅贷款抵押公司房地美，美国上周30年期固定利率抵押贷款平均利率为7.25%，前值7.21%。",
       "sourceName": "财联社",
@@ -619,90 +572,6 @@ window.FINHOT_DATA = {
       "title": "财联社12月31日电，美国2年期国债收益率日内上涨10个基点，至4.95%。",
       "sourceName": "财联社",
       "sourceUrl": "https://www.cls.cn/detail/2579010"
-    },
-    {
-      "id": "news_2f625b26e603",
-      "title": "美国8周期国库券中标利率为4.290% 4周期为4.180%",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2578993"
-    },
-    {
-      "id": "news_e3e387b9ed60",
-      "title": "从万福生科到晶华微，中国证券市场先行赔付制度“十年铸剑”",
-      "sourceName": "第一财经",
-      "sourceUrl": "https://www.yicai.com/news/103516197.html"
-    },
-    {
-      "id": "news_d64b0468847c",
-      "title": "2026年A股：从暴涨到暴跌、从科技转向红利",
-      "sourceName": "财新网",
-      "sourceUrl": "https://finance.caixin.com/2026-12-31/102521251.html"
-    },
-    {
-      "id": "news_2166ffd34b1e",
-      "title": "A股年度图鉴：天量成交、上半年AI狂飙、下半年红利逆袭，“股王”21次易主、茅台笑到最后",
-      "sourceName": "华尔街见闻",
-      "sourceUrl": "https://wallstreetcn.com/articles/3789337"
-    },
-    {
-      "id": "news_94e010541b3c",
-      "title": "从“首发扩募”走向“平台整合”，REITs合并指引落地",
-      "sourceName": "第一财经",
-      "sourceUrl": "https://www.yicai.com/news/103516189.html"
-    },
-    {
-      "id": "news_9a0899c5b59b",
-      "title": "保险资管评级新规落地！6级机构业务将全面受限",
-      "sourceName": "第一财经",
-      "sourceUrl": "https://www.yicai.com/news/103516172.html"
-    },
-    {
-      "id": "news_1c11a4b494d9",
-      "title": "英伟达跌落美股市值榜首 历史上类似遭遇者多在次年大幅反弹",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2578949"
-    },
-    {
-      "id": "news_b24fe181e562",
-      "title": "如何破解供应链金融痛点？国有大行加速AI应用落地",
-      "sourceName": "第一财经",
-      "sourceUrl": "https://www.yicai.com/news/103516104.html"
-    },
-    {
-      "id": "news_286d2b96fa32",
-      "title": "境外债重组刚满一年 碧桂园再度停止偿债",
-      "sourceName": "财新网",
-      "sourceUrl": "https://www.caixin.com/2026-12-31/102521235.html"
-    },
-    {
-      "id": "news_f6640e2d6a0d",
-      "title": "美股矿业、油气板块逆势走强 网络安全牛股再冲新高 | 今夜看点",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2578933"
-    },
-    {
-      "id": "news_f40ce38ab92a",
-      "title": "A股先行赔付21条落地！发方案前资金须足额入专户，会计所、律所亦可参照适用，先行赔付可纳入处罚裁量等考量",
-      "sourceName": "华尔街见闻",
-      "sourceUrl": "https://wallstreetcn.com/articles/3789338"
-    },
-    {
-      "id": "news_5a703bcd7fc0",
-      "title": "山鹰国际A股“最后一舞”曲终步未停：退市结局将定 要约博弈继续",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2578934"
-    },
-    {
-      "id": "news_a084e68af48c",
-      "title": "证监会：金通灵、美尚生态、锦州港等上市公司的证券虚假陈述行为，严重扰乱资本市场秩序，损害广大投资者合法权益，污染资本市场生态。证监会依法作出行政处罚，...",
-      "sourceName": "华尔街见闻",
-      "sourceUrl": "https://wallstreetcn.com/articles/3789336"
-    },
-    {
-      "id": "news_7412f0cd5379",
-      "title": "先行赔付21条出台，证监会明确从出资到追偿全流程规范",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2578915"
     },
     {
       "id": "news_4d7ee2772f2a",

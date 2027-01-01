@@ -1,9 +1,9 @@
 // finhot auto-generated slim payload - do not edit by hand
-// Generated: 2027-01-01T12:50:08.982Z
+// Generated: 2027-01-01T16:48:59.184Z
 window.FINHOT_DATA = {
-  "date": "2027-01-01",
-  "generatedAt": "2027-01-01T12:50:08.982Z",
-  "lead": "今日新增 82 条，共 150 条精选资讯",
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-01T16:48:59.184Z",
+  "lead": "今日新增 65 条，共 150 条精选资讯",
   "aiAnalysis": {
     "schemaVersion": "2.0",
     "generatedBy": "cached",
@@ -27,7 +27,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 6,
         "firstSeenAt": "2026-12-25T11:31:33.325Z",
-        "lastSeenAt": "2027-01-01T12:50:08.982Z",
+        "lastSeenAt": "2027-01-01T16:48:59.184Z",
         "status": "developing",
         "summary": "潘功胜与吴清会谈，证监会与央行等就资本市场改革发展稳定工作交流",
         "latestProgress": "证监会与央行、国资委、金融监管总局等交流资本市场改革发展稳定工作"
@@ -42,7 +42,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 49,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2027-01-01T12:50:08.982Z",
+        "lastSeenAt": "2027-01-01T16:48:59.184Z",
         "status": "developing",
         "summary": "2026年港股IPO回暖，巨无霸项目再现，投行投入增加。",
         "latestProgress": "12月31日港股公告精选：君实生物与复星医药达成BD合作。"
@@ -66,7 +66,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 45,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2027-01-01T12:50:08.982Z",
+        "lastSeenAt": "2027-01-01T16:48:59.184Z",
         "status": "developing",
         "summary": "2026年美股全年涨幅创四年最小，AI交易退潮、能源股领涨，七巨头沦为落后股",
         "latestProgress": "美股四连阴收官，半导体光通信低迷，铜矿股受关税提振，布油涨超7%"
@@ -81,7 +81,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 49,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2027-01-01T12:50:08.982Z",
+        "lastSeenAt": "2027-01-01T16:48:59.184Z",
         "status": "developing",
         "summary": "博道基金董事长莫泰山表示，A股权益投资将重回阿尔法时代。",
         "latestProgress": "莫泰山最新发声：A股权益投资将重回阿尔法时代。"
@@ -101,7 +101,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 9,
         "firstSeenAt": "2026-12-29T07:00:46.344Z",
-        "lastSeenAt": "2027-01-01T12:50:08.982Z",
+        "lastSeenAt": "2027-01-01T16:48:59.184Z",
         "status": "developing",
         "summary": "原油与铜价携手大涨，美联储加息预期升温，市场定价上半年加息三次。",
         "latestProgress": "跨年夜交易员火速押注美联储年中前加息三次。"
@@ -116,7 +116,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 49,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2027-01-01T12:50:08.982Z",
+        "lastSeenAt": "2027-01-01T16:48:59.184Z",
         "status": "developing",
         "summary": "韩国12月CPI通胀加速，央行维持紧缩压力不减。",
         "latestProgress": "最新报道显示韩国12月CPI通胀加速，央行紧缩压力不减。"
@@ -134,7 +134,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 3,
         "firstSeenAt": "2026-12-31T12:20:36.412Z",
-        "lastSeenAt": "2027-01-01T12:50:08.982Z",
+        "lastSeenAt": "2027-01-01T16:48:59.184Z",
         "status": "developing",
         "summary": "证监会发布《证券市场先行赔付指导意见》，完善投资者赔偿机制",
         "latestProgress": "证监会同日通报金通灵、美尚生态、锦州港虚假陈述案，已作出行政处罚"
@@ -142,17 +142,14 @@ window.FINHOT_DATA = {
       {
         "eventId": "event_0c69dc480481",
         "title": "财联社12月31日电，美国2年期国债收益率日内上涨10个基点，至4.95%。",
-        "mainItemId": "news_434ac11326c4",
-        "relatedItemIds": [
-          "news_dc546851c5e5"
-        ],
+        "mainItemId": "news_dc546851c5e5",
+        "relatedItemIds": [],
         "evidenceItemIds": [
-          "news_434ac11326c4",
           "news_dc546851c5e5"
         ],
-        "historicalEvidenceCount": 1,
+        "historicalEvidenceCount": 2,
         "firstSeenAt": "2026-12-31T16:31:16.243Z",
-        "lastSeenAt": "2027-01-01T12:50:08.982Z",
+        "lastSeenAt": "2027-01-01T16:48:59.184Z",
         "status": "developing",
         "summary": "美债收益率普遍上行，2年期涨10基点至4.95%，5年期涨15基点。",
         "latestProgress": "五年期美债收益率涨15个基点，刷新日高至5.04%。"
@@ -167,7 +164,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 2,
         "firstSeenAt": "2026-12-31T16:31:16.243Z",
-        "lastSeenAt": "2027-01-01T12:50:08.982Z",
+        "lastSeenAt": "2027-01-01T16:48:59.184Z",
         "status": "developing",
         "summary": "汇丰调查：新兴市场投资者信心跌至两年最低，担忧美国高利率与AI热潮消退。",
         "latestProgress": "美国30年期固定抵押贷款平均利率升至7.25%，8周期国库券中标利率4.290%。"
@@ -182,7 +179,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 3,
         "firstSeenAt": "2026-12-29T20:04:01.572Z",
-        "lastSeenAt": "2027-01-01T12:50:08.982Z",
+        "lastSeenAt": "2027-01-01T16:48:59.184Z",
         "status": "developing",
         "summary": "美联储隔夜逆回购协议（RRP）使用规模为222.76亿美元。",
         "latestProgress": "财联社1月1日报道，美联储周四隔夜逆回购使用规模为222.76亿美元。"
@@ -566,12 +563,6 @@ window.FINHOT_DATA = {
       "title": "夯实中央银行法律基础，加快建设金融强国",
       "sourceName": "华尔街见闻",
       "sourceUrl": "https://wallstreetcn.com/articles/3789341"
-    },
-    {
-      "id": "news_434ac11326c4",
-      "title": "财联社12月31日电，美国2年期国债收益率日内上涨10个基点，至4.95%。",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2579010"
     },
     {
       "id": "news_4d7ee2772f2a",

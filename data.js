@@ -1,5 +1,5 @@
 // finhot auto-generated data - powered by RSSHub + financial sources + Zhihu OpenAPI
-// Generated: 2027-01-01T12:50:08.982Z
+// Generated: 2027-01-01T16:48:59.184Z
 // Practitioner value scoring: relevance(30) + impact(25) + evidence(20) + recency(15) + actionability(10)
 // Source tier decides the selection gate only (S0 50 / S1 55 / S2 60 / S3 70), not the score.
 // P1 model selection: full mode double-scores via LLM (both passes >= FINHOT_LLM_GATE, default 60; displayed = average); any failure falls back to heuristic.
@@ -96,10 +96,504 @@ window.CATEGORY_CONFIG = {
 };
 
 window.FINHOT_DATA = {
-  "date": "2027-01-01",
-  "generatedAt": "2027-01-01T12:50:08.982Z",
-  "lead": "今日新增 82 条，共 150 条精选资讯",
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-01T16:48:59.184Z",
+  "lead": "今日新增 65 条，共 150 条精选资讯",
   "items": [
+    {
+      "title": "AI网络攻击席卷美国政府系统 已有五州宣布进入紧急状态",
+      "sourceUrl": "https://www.cls.cn/detail/2579286",
+      "publishedAt": "2027-01-01T16:34:22.000Z",
+      "fetchedAt": "2027-01-01T16:48:15.088Z",
+      "timeConfidence": "source",
+      "summary": "【AI网络攻击席卷美国政府系统 已有五州宣布进入紧急状态】财联社1月2日电，人工智能(AI)正在成为网络安全领域的一把“双刃剑”。随着黑客利用AI工具提高攻击效率，美国多个州的政府系统接连遭到网络攻击，失业救济、社会福利及公共服务平台受到波及。当地时间周四，美国弗吉尼亚州州长阿比盖尔·斯潘伯格宣布进入紧急状态，并动员州国民警卫队协助应对网络安全威胁。至此，弗吉尼亚州成为当月第五个因网络攻击及相关威",
+      "sourceName": "财联社",
+      "category": "industry",
+      "tags": [
+        "行业动态"
+      ],
+      "evidenceType": "news_flash",
+      "discoveredVia": "RSSHub",
+      "id": "news_dfbce2484607",
+      "tier": "S3",
+      "sourceTier": "S3",
+      "sourceTierLabel": "快讯/观点线索",
+      "score": 48,
+      "rawScore": 48,
+      "scoreLabel": "从业价值",
+      "scoreBreakdown": {
+        "relevance": 12,
+        "impact": 8,
+        "evidence": 9,
+        "recency": 15,
+        "actionability": 4
+      },
+      "evidenceBreakdown": {
+        "namedSubject": 6,
+        "explicitDate": 3
+      },
+      "noiseCaps": [],
+      "tierGate": 70,
+      "passesTierGate": false,
+      "confidence": "medium",
+      "why": [
+        "快讯线索，需结合原文判断",
+        "时效性高"
+      ],
+      "scenarioScores": {
+        "insurance": {
+          "score": 17,
+          "reasons": [
+            "与该场景关联度较弱"
+          ]
+        },
+        "marketEducation": {
+          "score": 17,
+          "reasons": [
+            "与该场景关联度较弱"
+          ]
+        },
+        "privateFundSales": {
+          "score": 17,
+          "reasons": [
+            "与该场景关联度较弱"
+          ]
+        }
+      },
+      "primaryScene": "insurance",
+      "selectedForFeatured": false,
+      "contentTags": [
+        "行业动态",
+        "快讯"
+      ],
+      "eventId": null
+    },
+    {
+      "title": "美国已有5个州因网络攻击宣布进入紧急状态",
+      "sourceUrl": "https://wallstreetcn.com/articles/3789377",
+      "publishedAt": "2027-01-01T16:07:39.000Z",
+      "fetchedAt": "2027-01-01T16:48:47.179Z",
+      "timeConfidence": "source",
+      "summary": "美国弗吉尼亚州的社会保障系统相关网站遭遇网络攻击后，州政府2026年12月31日宣布进入为期45天的紧急状态。这是美国近期第5个因网络攻击而宣布进入紧急状态的州。\n弗吉尼亚州州长阿比盖尔·斯潘伯格当天在社交媒体上说，持续升级的网络攻击对该州各政府机构造成严重威胁。她已签署一项行政命令，授权该州动用最高1200万美元的应急资金，以调配资源、加速技术采购并部署国民警卫队人员投入网络安全行动。\n弗吉尼亚",
+      "sourceName": "华尔街见闻",
+      "category": "industry",
+      "tags": [
+        "行业动态"
+      ],
+      "evidenceType": "financial_media",
+      "discoveredVia": "RSSHub",
+      "id": "news_2a4ede6edd15",
+      "tier": "S2",
+      "sourceTier": "S2",
+      "sourceTierLabel": "专业财经媒体",
+      "score": 53,
+      "rawScore": 53,
+      "scoreLabel": "从业价值",
+      "scoreBreakdown": {
+        "relevance": 12,
+        "impact": 8,
+        "evidence": 14,
+        "recency": 15,
+        "actionability": 4
+      },
+      "evidenceBreakdown": {
+        "namedSubject": 6,
+        "quantity": 5,
+        "explicitDate": 3
+      },
+      "noiseCaps": [],
+      "tierGate": 60,
+      "passesTierGate": false,
+      "confidence": "medium",
+      "why": [
+        "专业财经媒体跟进",
+        "含机构、文号或可核对数据",
+        "时效性高"
+      ],
+      "scenarioScores": {
+        "insurance": {
+          "score": 20,
+          "reasons": [
+            "含可核对要素"
+          ]
+        },
+        "marketEducation": {
+          "score": 20,
+          "reasons": [
+            "含可核对要素"
+          ]
+        },
+        "privateFundSales": {
+          "score": 20,
+          "reasons": [
+            "含可核对要素"
+          ]
+        }
+      },
+      "primaryScene": "insurance",
+      "selectedForFeatured": false,
+      "contentTags": [
+        "行业动态"
+      ],
+      "eventId": null
+    },
+    {
+      "title": "秘鲁通胀超出所有市场预期 12月首都利马物价涨幅加快",
+      "sourceUrl": "https://www.cls.cn/detail/2579284",
+      "publishedAt": "2027-01-01T14:56:39.000Z",
+      "fetchedAt": "2027-01-01T16:48:15.088Z",
+      "timeConfidence": "source",
+      "summary": "【秘鲁通胀超出所有市场预期 12月首都利马物价涨幅加快】财联社1月1日电，秘鲁首都利马通胀加速幅度超出预期，达到2023年以来最高水平。2026年利马消费者价格累计上涨7.46%，高于调查中全部8位经济学家的预期。此前，秘鲁央行货币政策委员会于12月意外决定将基准利率维持在4.50%不变。秘鲁央行下一次货币政策会议定于1月14日举行。",
+      "sourceName": "财联社",
+      "category": "industry",
+      "tags": [
+        "行业动态"
+      ],
+      "evidenceType": "news_flash",
+      "discoveredVia": "RSSHub",
+      "id": "news_74effd04faa8",
+      "tier": "S3",
+      "sourceTier": "S3",
+      "sourceTierLabel": "快讯/观点线索",
+      "score": 30,
+      "rawScore": 65,
+      "scoreLabel": "从业价值",
+      "scoreBreakdown": {
+        "relevance": 20,
+        "impact": 8,
+        "evidence": 14,
+        "recency": 15,
+        "actionability": 8
+      },
+      "evidenceBreakdown": {
+        "namedSubject": 6,
+        "quantity": 5,
+        "explicitDate": 3
+      },
+      "noiseCaps": [
+        "无口径收益宣传"
+      ],
+      "tierGate": 70,
+      "passesTierGate": false,
+      "confidence": "medium",
+      "why": [
+        "快讯线索，需结合原文判断",
+        "可转化为客户沟通或投研关注",
+        "含机构、文号或可核对数据"
+      ],
+      "scenarioScores": {
+        "insurance": {
+          "score": 29,
+          "reasons": [
+            "命中关联主题 1 项",
+            "含可核对要素"
+          ]
+        },
+        "marketEducation": {
+          "score": 100,
+          "reasons": [
+            "命中二级市场投教核心主题 4 项",
+            "含可核对要素"
+          ]
+        },
+        "privateFundSales": {
+          "score": 29,
+          "reasons": [
+            "命中关联主题 1 项",
+            "含可核对要素"
+          ]
+        }
+      },
+      "primaryScene": "marketEducation",
+      "selectedForFeatured": false,
+      "contentTags": [
+        "行业动态",
+        "快讯"
+      ],
+      "eventId": null
+    },
+    {
+      "title": "美国称扣押数亿美元“关联伊朗”的加密货币资产",
+      "sourceUrl": "https://www.cls.cn/detail/2579279",
+      "publishedAt": "2027-01-01T13:33:13.000Z",
+      "fetchedAt": "2027-01-01T16:48:15.088Z",
+      "timeConfidence": "source",
+      "summary": "【美国称扣押数亿美元“关联伊朗”的加密货币资产】财联社1月1日电，美军中央司令部2026年12月31日通报，美方过去2个月内查获一批关联伊朗中央银行的加密货币资产，价值1.25亿美元。加上2026年10月通报的一批，美国政府过去一年扣押的“关联伊朗”加密货币资产累计达4.75亿美元。",
+      "sourceName": "财联社",
+      "category": "industry",
+      "tags": [
+        "行业动态"
+      ],
+      "evidenceType": "news_flash",
+      "discoveredVia": "RSSHub",
+      "id": "news_61bc0c64cb49",
+      "tier": "S3",
+      "sourceTier": "S3",
+      "sourceTierLabel": "快讯/观点线索",
+      "score": 61,
+      "rawScore": 61,
+      "scoreLabel": "从业价值",
+      "scoreBreakdown": {
+        "relevance": 20,
+        "impact": 8,
+        "evidence": 14,
+        "recency": 15,
+        "actionability": 4
+      },
+      "evidenceBreakdown": {
+        "namedSubject": 6,
+        "quantity": 5,
+        "explicitDate": 3
+      },
+      "noiseCaps": [],
+      "tierGate": 70,
+      "passesTierGate": false,
+      "confidence": "medium",
+      "why": [
+        "快讯线索，需结合原文判断",
+        "含机构、文号或可核对数据",
+        "时效性高"
+      ],
+      "scenarioScores": {
+        "insurance": {
+          "score": 29,
+          "reasons": [
+            "命中关联主题 1 项",
+            "含可核对要素"
+          ]
+        },
+        "marketEducation": {
+          "score": 20,
+          "reasons": [
+            "含可核对要素"
+          ]
+        },
+        "privateFundSales": {
+          "score": 20,
+          "reasons": [
+            "含可核对要素"
+          ]
+        }
+      },
+      "primaryScene": "insurance",
+      "selectedForFeatured": false,
+      "contentTags": [
+        "行业动态",
+        "快讯"
+      ],
+      "eventId": null
+    },
+    {
+      "title": "财联社1月1日电，巴基斯坦12月进口额同比增长16.48%，出口同比增长26.06%，贸易逆差42.24亿美元。",
+      "sourceUrl": "https://www.cls.cn/detail/2579277",
+      "publishedAt": "2027-01-01T13:11:53.000Z",
+      "fetchedAt": "2027-01-01T16:48:15.088Z",
+      "timeConfidence": "source",
+      "summary": "财联社1月1日电，巴基斯坦12月进口额同比增长16.48%，出口同比增长26.06%，贸易逆差42.24亿美元。",
+      "sourceName": "财联社",
+      "category": "industry",
+      "tags": [
+        "行业动态"
+      ],
+      "evidenceType": "news_flash",
+      "discoveredVia": "RSSHub",
+      "id": "news_a7a95ca06763",
+      "tier": "S3",
+      "sourceTier": "S3",
+      "sourceTierLabel": "快讯/观点线索",
+      "score": 47,
+      "rawScore": 47,
+      "scoreLabel": "从业价值",
+      "scoreBreakdown": {
+        "relevance": 12,
+        "impact": 8,
+        "evidence": 8,
+        "recency": 15,
+        "actionability": 4
+      },
+      "evidenceBreakdown": {
+        "quantity": 5,
+        "explicitDate": 3
+      },
+      "noiseCaps": [],
+      "tierGate": 70,
+      "passesTierGate": false,
+      "confidence": "medium",
+      "why": [
+        "快讯线索，需结合原文判断",
+        "时效性高"
+      ],
+      "scenarioScores": {
+        "insurance": {
+          "score": 17,
+          "reasons": [
+            "与该场景关联度较弱"
+          ]
+        },
+        "marketEducation": {
+          "score": 17,
+          "reasons": [
+            "与该场景关联度较弱"
+          ]
+        },
+        "privateFundSales": {
+          "score": 17,
+          "reasons": [
+            "与该场景关联度较弱"
+          ]
+        }
+      },
+      "primaryScene": "insurance",
+      "selectedForFeatured": false,
+      "contentTags": [
+        "行业动态",
+        "快讯"
+      ],
+      "eventId": null
+    },
+    {
+      "title": "上海人身保险犹豫期退保,遇医疗纠纷如何维权?新规避坑指南",
+      "sourceUrl": "https://zhuanlan.zhihu.com/p/2122438914774517010",
+      "sourceUrlRaw": "https://zhuanlan.zhihu.com/p/2122438914774517010?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "publishedAt": "2027-01-01T13:08:17.000Z",
+      "fetchedAt": "2027-01-01T16:48:14.182Z",
+      "timeConfidence": "edited",
+      "summary": "上海人身保险犹豫期退保，遇医疗纠纷如何维权？新规避坑指南 在上海，人身保险犹豫期退保与医疗纠纷交织的情形并不少见。不少投保人是在住院治疗期间或出院后才发现保险方案与自身需求错配，想趁犹豫期退保，却又担心退保后医疗费用无人承担；也有消费者在退保过程中与保险公司就“是否在犹豫期内”“销售人员是否误导”产生争议，同时还要应对医疗机构诊疗过错引发的损害赔偿问题。两类法律关系看似独立，实务中却常因证据交叉、时效紧迫而互相牵制。上海各区法院及保险行业协会调解组织在处理此类纠纷时，通常聚焦",
+      "zhihuContentId": "-2277148039557426677",
+      "zhihuContentType": "Article",
+      "zhihuAuthority": "4",
+      "authorName": "上海杨杰律师",
+      "heat": {
+        "voteUp": 0,
+        "comment": 0,
+        "rankingScore": 1.7101951
+      },
+      "sourceName": "知乎",
+      "category": "insights",
+      "tags": [
+        "观点"
+      ],
+      "evidenceType": "ugc_opinion",
+      "discoveredVia": "Zhihu OpenAPI",
+      "id": "news_8573106950ae",
+      "tier": "S3",
+      "sourceTier": "S3",
+      "sourceTierLabel": "从业者观点",
+      "score": 69,
+      "rawScore": 69,
+      "scoreLabel": "从业价值",
+      "scoreBreakdown": {
+        "relevance": 30,
+        "impact": 16,
+        "evidence": 0,
+        "recency": 15,
+        "actionability": 8
+      },
+      "evidenceBreakdown": {},
+      "noiseCaps": [],
+      "tierGate": 70,
+      "passesTierGate": false,
+      "confidence": "low",
+      "why": [
+        "从业者实操视角，需自行判断",
+        "可转化为客户沟通或投研关注",
+        "时效性高"
+      ],
+      "scenarioScores": {
+        "insurance": {
+          "score": 39,
+          "reasons": [
+            "命中保险运营核心主题 1 项",
+            "业务影响较高"
+          ]
+        },
+        "marketEducation": {
+          "score": 17,
+          "reasons": [
+            "业务影响较高"
+          ]
+        },
+        "privateFundSales": {
+          "score": 17,
+          "reasons": [
+            "业务影响较高"
+          ]
+        }
+      },
+      "primaryScene": "insurance",
+      "selectedForFeatured": false,
+      "contentTags": [
+        "观点"
+      ],
+      "eventId": null
+    },
+    {
+      "title": "特朗普签署网联汽车安全法案 对中国汽车关上大门",
+      "sourceUrl": "https://www.caixin.com/2027-01-01/102521364.html",
+      "publishedAt": "2027-01-01T12:47:32.000Z",
+      "fetchedAt": "2027-01-01T16:48:15.604Z",
+      "timeConfidence": "source",
+      "summary": "中国汽车工业协会称，汽车产业高度全球化，各国产业链供应链相互融合，禁令将迫使企业在短期内重构既有体系\n    \n     \n     当地时间2026年12月23日，美国犹他州盐湖城，停车场内的车辆。图：视觉中国\n    \n   \n       　　【财新网】美国总统特朗普于2026年12月30日签署了《2026网联汽车安全法案》（下称《法案》）\n　　当地时间12月31日，美国白宫发布上述信息。\n",
+      "sourceName": "财新网",
+      "category": "industry",
+      "tags": [
+        "行业动态"
+      ],
+      "evidenceType": "financial_media",
+      "discoveredVia": "RSSHub",
+      "id": "news_f9ee4d7b5231",
+      "tier": "S2",
+      "sourceTier": "S2",
+      "sourceTierLabel": "专业财经媒体",
+      "score": 48,
+      "rawScore": 48,
+      "scoreLabel": "从业价值",
+      "scoreBreakdown": {
+        "relevance": 12,
+        "impact": 8,
+        "evidence": 9,
+        "recency": 15,
+        "actionability": 4
+      },
+      "evidenceBreakdown": {
+        "namedSubject": 6,
+        "explicitDate": 3
+      },
+      "noiseCaps": [],
+      "tierGate": 60,
+      "passesTierGate": false,
+      "confidence": "medium",
+      "why": [
+        "专业财经媒体跟进",
+        "时效性高"
+      ],
+      "scenarioScores": {
+        "insurance": {
+          "score": 17,
+          "reasons": [
+            "与该场景关联度较弱"
+          ]
+        },
+        "marketEducation": {
+          "score": 17,
+          "reasons": [
+            "与该场景关联度较弱"
+          ]
+        },
+        "privateFundSales": {
+          "score": 17,
+          "reasons": [
+            "与该场景关联度较弱"
+          ]
+        }
+      },
+      "primaryScene": "insurance",
+      "selectedForFeatured": false,
+      "contentTags": [
+        "行业动态"
+      ],
+      "eventId": null
+    },
     {
       "title": "沃尔沃汽车韩国公司称客户个人信息可能在黑客攻击中泄露",
       "sourceUrl": "https://www.cls.cn/detail/2579272",
@@ -592,14 +1086,14 @@ window.FINHOT_DATA = {
       "tier": "S2",
       "sourceTier": "S2",
       "sourceTierLabel": "专业财经媒体",
-      "score": 53,
-      "rawScore": 53,
+      "score": 51,
+      "rawScore": 51,
       "scoreLabel": "从业价值",
       "scoreBreakdown": {
         "relevance": 12,
         "impact": 8,
         "evidence": 14,
-        "recency": 15,
+        "recency": 13,
         "actionability": 4
       },
       "evidenceBreakdown": {
@@ -618,19 +1112,19 @@ window.FINHOT_DATA = {
       ],
       "scenarioScores": {
         "insurance": {
-          "score": 20,
+          "score": 19,
           "reasons": [
             "含可核对要素"
           ]
         },
         "marketEducation": {
-          "score": 20,
+          "score": 19,
           "reasons": [
             "含可核对要素"
           ]
         },
         "privateFundSales": {
-          "score": 20,
+          "score": 19,
           "reasons": [
             "含可核对要素"
           ]
@@ -661,14 +1155,14 @@ window.FINHOT_DATA = {
       "tier": "S2",
       "sourceTier": "S2",
       "sourceTierLabel": "专业财经媒体",
-      "score": 53,
-      "rawScore": 53,
+      "score": 51,
+      "rawScore": 51,
       "scoreLabel": "从业价值",
       "scoreBreakdown": {
         "relevance": 20,
         "impact": 8,
         "evidence": 6,
-        "recency": 15,
+        "recency": 13,
         "actionability": 4
       },
       "evidenceBreakdown": {
@@ -684,19 +1178,19 @@ window.FINHOT_DATA = {
       ],
       "scenarioScores": {
         "insurance": {
-          "score": 16,
+          "score": 15,
           "reasons": [
             "与该场景关联度较弱"
           ]
         },
         "marketEducation": {
-          "score": 38,
+          "score": 37,
           "reasons": [
             "命中二级市场投教核心主题 1 项"
           ]
         },
         "privateFundSales": {
-          "score": 16,
+          "score": 15,
           "reasons": [
             "与该场景关联度较弱"
           ]
@@ -728,13 +1222,13 @@ window.FINHOT_DATA = {
       "sourceTier": "S3",
       "sourceTierLabel": "快讯/观点线索",
       "score": 30,
-      "rawScore": 53,
+      "rawScore": 51,
       "scoreLabel": "从业价值",
       "scoreBreakdown": {
         "relevance": 12,
         "impact": 8,
         "evidence": 14,
-        "recency": 15,
+        "recency": 13,
         "actionability": 4
       },
       "evidenceBreakdown": {
@@ -755,20 +1249,20 @@ window.FINHOT_DATA = {
       ],
       "scenarioScores": {
         "insurance": {
-          "score": 20,
+          "score": 19,
           "reasons": [
             "含可核对要素"
           ]
         },
         "marketEducation": {
-          "score": 42,
+          "score": 41,
           "reasons": [
             "命中二级市场投教核心主题 1 项",
             "含可核对要素"
           ]
         },
         "privateFundSales": {
-          "score": 20,
+          "score": 19,
           "reasons": [
             "含可核对要素"
           ]
@@ -800,14 +1294,14 @@ window.FINHOT_DATA = {
       "tier": "S3",
       "sourceTier": "S3",
       "sourceTierLabel": "快讯/观点线索",
-      "score": 75,
-      "rawScore": 75,
+      "score": 73,
+      "rawScore": 73,
       "scoreLabel": "从业价值",
       "scoreBreakdown": {
         "relevance": 26,
         "impact": 16,
         "evidence": 8,
-        "recency": 15,
+        "recency": 13,
         "actionability": 10
       },
       "evidenceBreakdown": {
@@ -831,14 +1325,14 @@ window.FINHOT_DATA = {
           ]
         },
         "marketEducation": {
-          "score": 31,
+          "score": 30,
           "reasons": [
             "命中关联主题 1 项",
             "业务影响较高"
           ]
         },
         "privateFundSales": {
-          "score": 53,
+          "score": 52,
           "reasons": [
             "命中私募销售运营核心主题 1 项",
             "命中关联主题 1 项",
@@ -871,14 +1365,14 @@ window.FINHOT_DATA = {
       "tier": "S3",
       "sourceTier": "S3",
       "sourceTierLabel": "快讯/观点线索",
-      "score": 42,
-      "rawScore": 42,
+      "score": 40,
+      "rawScore": 40,
       "scoreLabel": "从业价值",
       "scoreBreakdown": {
         "relevance": 12,
         "impact": 8,
         "evidence": 3,
-        "recency": 15,
+        "recency": 13,
         "actionability": 4
       },
       "evidenceBreakdown": {
@@ -894,19 +1388,19 @@ window.FINHOT_DATA = {
       ],
       "scenarioScores": {
         "insurance": {
-          "score": 14,
+          "score": 13,
           "reasons": [
             "与该场景关联度较弱"
           ]
         },
         "marketEducation": {
-          "score": 14,
+          "score": 13,
           "reasons": [
             "与该场景关联度较弱"
           ]
         },
         "privateFundSales": {
-          "score": 14,
+          "score": 13,
           "reasons": [
             "与该场景关联度较弱"
           ]
@@ -937,14 +1431,14 @@ window.FINHOT_DATA = {
       "tier": "S3",
       "sourceTier": "S3",
       "sourceTierLabel": "快讯/观点线索",
-      "score": 61,
-      "rawScore": 61,
+      "score": 59,
+      "rawScore": 59,
       "scoreLabel": "从业价值",
       "scoreBreakdown": {
         "relevance": 26,
         "impact": 16,
         "evidence": 0,
-        "recency": 15,
+        "recency": 13,
         "actionability": 4
       },
       "evidenceBreakdown": {},
@@ -958,20 +1452,20 @@ window.FINHOT_DATA = {
       ],
       "scenarioScores": {
         "insurance": {
-          "score": 17,
+          "score": 16,
           "reasons": [
             "业务影响较高"
           ]
         },
         "marketEducation": {
-          "score": 26,
+          "score": 25,
           "reasons": [
             "命中关联主题 1 项",
             "业务影响较高"
           ]
         },
         "privateFundSales": {
-          "score": 61,
+          "score": 60,
           "reasons": [
             "命中私募销售运营核心主题 2 项",
             "业务影响较高"
@@ -1003,14 +1497,14 @@ window.FINHOT_DATA = {
       "tier": "S2",
       "sourceTier": "S2",
       "sourceTierLabel": "专业财经媒体",
-      "score": 64,
-      "rawScore": 64,
+      "score": 62,
+      "rawScore": 62,
       "scoreLabel": "从业价值",
       "scoreBreakdown": {
         "relevance": 12,
         "impact": 25,
         "evidence": 8,
-        "recency": 15,
+        "recency": 13,
         "actionability": 4
       },
       "evidenceBreakdown": {
@@ -1034,14 +1528,14 @@ window.FINHOT_DATA = {
           ]
         },
         "marketEducation": {
-          "score": 51,
+          "score": 50,
           "reasons": [
             "命中二级市场投教核心主题 1 项",
             "业务影响较高"
           ]
         },
         "privateFundSales": {
-          "score": 38,
+          "score": 37,
           "reasons": [
             "命中关联主题 1 项",
             "业务影响较高"
@@ -1073,14 +1567,14 @@ window.FINHOT_DATA = {
       "tier": "S3",
       "sourceTier": "S3",
       "sourceTierLabel": "快讯/观点线索",
-      "score": 80,
-      "rawScore": 80,
+      "score": 78,
+      "rawScore": 78,
       "scoreLabel": "从业价值",
       "scoreBreakdown": {
         "relevance": 26,
         "impact": 21,
         "evidence": 8,
-        "recency": 15,
+        "recency": 13,
         "actionability": 10
       },
       "evidenceBreakdown": {
@@ -1104,7 +1598,7 @@ window.FINHOT_DATA = {
           ]
         },
         "marketEducation": {
-          "score": 57,
+          "score": 56,
           "reasons": [
             "命中二级市场投教核心主题 1 项",
             "命中关联主题 1 项",
@@ -1112,7 +1606,7 @@ window.FINHOT_DATA = {
           ]
         },
         "privateFundSales": {
-          "score": 79,
+          "score": 78,
           "reasons": [
             "命中私募销售运营核心主题 2 项",
             "命中关联主题 1 项",
@@ -1145,14 +1639,14 @@ window.FINHOT_DATA = {
       "tier": "S3",
       "sourceTier": "S3",
       "sourceTierLabel": "快讯/观点线索",
-      "score": 73,
-      "rawScore": 73,
+      "score": 71,
+      "rawScore": 71,
       "scoreLabel": "从业价值",
       "scoreBreakdown": {
         "relevance": 20,
         "impact": 25,
         "evidence": 9,
-        "recency": 15,
+        "recency": 13,
         "actionability": 4
       },
       "evidenceBreakdown": {
@@ -1170,7 +1664,7 @@ window.FINHOT_DATA = {
       ],
       "scenarioScores": {
         "insurance": {
-          "score": 38,
+          "score": 37,
           "reasons": [
             "命中关联主题 1 项",
             "业务影响较高"
@@ -1183,7 +1677,7 @@ window.FINHOT_DATA = {
           ]
         },
         "privateFundSales": {
-          "score": 38,
+          "score": 37,
           "reasons": [
             "命中关联主题 1 项",
             "业务影响较高"
@@ -1215,14 +1709,14 @@ window.FINHOT_DATA = {
       "tier": "S3",
       "sourceTier": "S3",
       "sourceTierLabel": "快讯/观点线索",
-      "score": 61,
-      "rawScore": 61,
+      "score": 59,
+      "rawScore": 59,
       "scoreLabel": "从业价值",
       "scoreBreakdown": {
         "relevance": 26,
         "impact": 8,
         "evidence": 8,
-        "recency": 15,
+        "recency": 13,
         "actionability": 4
       },
       "evidenceBreakdown": {
@@ -1239,19 +1733,19 @@ window.FINHOT_DATA = {
       ],
       "scenarioScores": {
         "insurance": {
-          "score": 17,
+          "score": 16,
           "reasons": [
             "与该场景关联度较弱"
           ]
         },
         "marketEducation": {
-          "score": 26,
+          "score": 25,
           "reasons": [
             "命中关联主题 1 项"
           ]
         },
         "privateFundSales": {
-          "score": 26,
+          "score": 25,
           "reasons": [
             "命中关联主题 1 项"
           ]
@@ -1282,14 +1776,14 @@ window.FINHOT_DATA = {
       "tier": "S3",
       "sourceTier": "S3",
       "sourceTierLabel": "快讯/观点线索",
-      "score": 48,
-      "rawScore": 48,
+      "score": 46,
+      "rawScore": 46,
       "scoreLabel": "从业价值",
       "scoreBreakdown": {
         "relevance": 12,
         "impact": 8,
         "evidence": 3,
-        "recency": 15,
+        "recency": 13,
         "actionability": 10
       },
       "evidenceBreakdown": {
@@ -1306,19 +1800,19 @@ window.FINHOT_DATA = {
       ],
       "scenarioScores": {
         "insurance": {
-          "score": 14,
+          "score": 13,
           "reasons": [
             "与该场景关联度较弱"
           ]
         },
         "marketEducation": {
-          "score": 14,
+          "score": 13,
           "reasons": [
             "与该场景关联度较弱"
           ]
         },
         "privateFundSales": {
-          "score": 23,
+          "score": 22,
           "reasons": [
             "命中关联主题 1 项"
           ]
@@ -1349,14 +1843,14 @@ window.FINHOT_DATA = {
       "tier": "S3",
       "sourceTier": "S3",
       "sourceTierLabel": "快讯/观点线索",
-      "score": 76,
-      "rawScore": 76,
+      "score": 74,
+      "rawScore": 74,
       "scoreLabel": "从业价值",
       "scoreBreakdown": {
         "relevance": 26,
         "impact": 16,
         "evidence": 9,
-        "recency": 15,
+        "recency": 13,
         "actionability": 10
       },
       "evidenceBreakdown": {
@@ -1380,7 +1874,7 @@ window.FINHOT_DATA = {
           ]
         },
         "marketEducation": {
-          "score": 75,
+          "score": 74,
           "reasons": [
             "命中二级市场投教核心主题 2 项",
             "命中关联主题 1 项",
@@ -1388,7 +1882,7 @@ window.FINHOT_DATA = {
           ]
         },
         "privateFundSales": {
-          "score": 62,
+          "score": 61,
           "reasons": [
             "命中私募销售运营核心主题 1 项",
             "命中关联主题 2 项",
@@ -1421,14 +1915,14 @@ window.FINHOT_DATA = {
       "tier": "S3",
       "sourceTier": "S3",
       "sourceTierLabel": "快讯/观点线索",
-      "score": 75,
-      "rawScore": 75,
+      "score": 73,
+      "rawScore": 73,
       "scoreLabel": "从业价值",
       "scoreBreakdown": {
         "relevance": 26,
         "impact": 16,
         "evidence": 8,
-        "recency": 15,
+        "recency": 13,
         "actionability": 10
       },
       "evidenceBreakdown": {
@@ -1452,7 +1946,7 @@ window.FINHOT_DATA = {
           ]
         },
         "marketEducation": {
-          "score": 75,
+          "score": 74,
           "reasons": [
             "命中二级市场投教核心主题 2 项",
             "命中关联主题 1 项",
@@ -1460,7 +1954,7 @@ window.FINHOT_DATA = {
           ]
         },
         "privateFundSales": {
-          "score": 84,
+          "score": 83,
           "reasons": [
             "命中私募销售运营核心主题 2 项",
             "命中关联主题 2 项",
@@ -1493,14 +1987,14 @@ window.FINHOT_DATA = {
       "tier": "S3",
       "sourceTier": "S3",
       "sourceTierLabel": "快讯/观点线索",
-      "score": 47,
-      "rawScore": 47,
+      "score": 45,
+      "rawScore": 45,
       "scoreLabel": "从业价值",
       "scoreBreakdown": {
         "relevance": 12,
         "impact": 8,
         "evidence": 8,
-        "recency": 15,
+        "recency": 13,
         "actionability": 4
       },
       "evidenceBreakdown": {
@@ -1517,19 +2011,19 @@ window.FINHOT_DATA = {
       ],
       "scenarioScores": {
         "insurance": {
-          "score": 17,
+          "score": 16,
           "reasons": [
             "与该场景关联度较弱"
           ]
         },
         "marketEducation": {
-          "score": 17,
+          "score": 16,
           "reasons": [
             "与该场景关联度较弱"
           ]
         },
         "privateFundSales": {
-          "score": 17,
+          "score": 16,
           "reasons": [
             "与该场景关联度较弱"
           ]
@@ -1562,13 +2056,13 @@ window.FINHOT_DATA = {
       "sourceTier": "S2",
       "sourceTierLabel": "专业财经媒体",
       "score": 20,
-      "rawScore": 61,
+      "rawScore": 59,
       "scoreLabel": "从业价值",
       "scoreBreakdown": {
         "relevance": 26,
         "impact": 8,
         "evidence": 8,
-        "recency": 15,
+        "recency": 13,
         "actionability": 4
       },
       "evidenceBreakdown": {
@@ -1588,7 +2082,7 @@ window.FINHOT_DATA = {
       ],
       "scenarioScores": {
         "insurance": {
-          "score": 17,
+          "score": 16,
           "reasons": [
             "与该场景关联度较弱"
           ]
@@ -1601,7 +2095,7 @@ window.FINHOT_DATA = {
           ]
         },
         "privateFundSales": {
-          "score": 79,
+          "score": 78,
           "reasons": [
             "命中私募销售运营核心主题 2 项",
             "命中关联主题 2 项"
@@ -1633,14 +2127,14 @@ window.FINHOT_DATA = {
       "tier": "S2",
       "sourceTier": "S2",
       "sourceTierLabel": "专业财经媒体",
-      "score": 67,
-      "rawScore": 67,
+      "score": 65,
+      "rawScore": 65,
       "scoreLabel": "从业价值",
       "scoreBreakdown": {
         "relevance": 26,
         "impact": 8,
         "evidence": 14,
-        "recency": 15,
+        "recency": 13,
         "actionability": 4
       },
       "evidenceBreakdown": {
@@ -1659,13 +2153,13 @@ window.FINHOT_DATA = {
       ],
       "scenarioScores": {
         "insurance": {
-          "score": 20,
+          "score": 19,
           "reasons": [
             "含可核对要素"
           ]
         },
         "marketEducation": {
-          "score": 51,
+          "score": 50,
           "reasons": [
             "命中二级市场投教核心主题 1 项",
             "命中关联主题 1 项",
@@ -1673,7 +2167,7 @@ window.FINHOT_DATA = {
           ]
         },
         "privateFundSales": {
-          "score": 51,
+          "score": 50,
           "reasons": [
             "命中私募销售运营核心主题 1 项",
             "命中关联主题 1 项",
@@ -1706,14 +2200,14 @@ window.FINHOT_DATA = {
       "tier": "S3",
       "sourceTier": "S3",
       "sourceTierLabel": "快讯/观点线索",
-      "score": 48,
-      "rawScore": 48,
+      "score": 46,
+      "rawScore": 46,
       "scoreLabel": "从业价值",
       "scoreBreakdown": {
         "relevance": 12,
         "impact": 8,
         "evidence": 9,
-        "recency": 15,
+        "recency": 13,
         "actionability": 4
       },
       "evidenceBreakdown": {
@@ -1730,19 +2224,19 @@ window.FINHOT_DATA = {
       ],
       "scenarioScores": {
         "insurance": {
-          "score": 17,
+          "score": 16,
           "reasons": [
             "与该场景关联度较弱"
           ]
         },
         "marketEducation": {
-          "score": 17,
+          "score": 16,
           "reasons": [
             "与该场景关联度较弱"
           ]
         },
         "privateFundSales": {
-          "score": 17,
+          "score": 16,
           "reasons": [
             "与该场景关联度较弱"
           ]
@@ -1774,14 +2268,14 @@ window.FINHOT_DATA = {
       "tier": "S2",
       "sourceTier": "S2",
       "sourceTierLabel": "专业财经媒体",
-      "score": 47,
-      "rawScore": 47,
+      "score": 45,
+      "rawScore": 45,
       "scoreLabel": "从业价值",
       "scoreBreakdown": {
         "relevance": 12,
         "impact": 8,
         "evidence": 8,
-        "recency": 15,
+        "recency": 13,
         "actionability": 4
       },
       "evidenceBreakdown": {
@@ -1798,19 +2292,19 @@ window.FINHOT_DATA = {
       ],
       "scenarioScores": {
         "insurance": {
-          "score": 17,
+          "score": 16,
           "reasons": [
             "与该场景关联度较弱"
           ]
         },
         "marketEducation": {
-          "score": 17,
+          "score": 16,
           "reasons": [
             "与该场景关联度较弱"
           ]
         },
         "privateFundSales": {
-          "score": 17,
+          "score": 16,
           "reasons": [
             "与该场景关联度较弱"
           ]
@@ -1841,14 +2335,14 @@ window.FINHOT_DATA = {
       "tier": "S2",
       "sourceTier": "S2",
       "sourceTierLabel": "专业财经媒体",
-      "score": 70,
-      "rawScore": 70,
+      "score": 68,
+      "rawScore": 68,
       "scoreLabel": "从业价值",
       "scoreBreakdown": {
         "relevance": 26,
         "impact": 16,
         "evidence": 9,
-        "recency": 15,
+        "recency": 13,
         "actionability": 4
       },
       "evidenceBreakdown": {
@@ -1879,7 +2373,7 @@ window.FINHOT_DATA = {
           ]
         },
         "privateFundSales": {
-          "score": 75,
+          "score": 74,
           "reasons": [
             "命中私募销售运营核心主题 2 项",
             "命中关联主题 1 项",
@@ -1912,14 +2406,14 @@ window.FINHOT_DATA = {
       "tier": "S2",
       "sourceTier": "S2",
       "sourceTierLabel": "专业财经媒体",
-      "score": 39,
-      "rawScore": 39,
+      "score": 37,
+      "rawScore": 37,
       "scoreLabel": "从业价值",
       "scoreBreakdown": {
         "relevance": 12,
         "impact": 8,
         "evidence": 0,
-        "recency": 15,
+        "recency": 13,
         "actionability": 4
       },
       "evidenceBreakdown": {},
@@ -1933,25 +2427,94 @@ window.FINHOT_DATA = {
       ],
       "scenarioScores": {
         "insurance": {
-          "score": 12,
+          "score": 11,
           "reasons": [
             "与该场景关联度较弱"
           ]
         },
         "marketEducation": {
-          "score": 12,
+          "score": 11,
           "reasons": [
             "与该场景关联度较弱"
           ]
         },
         "privateFundSales": {
-          "score": 12,
+          "score": 11,
           "reasons": [
             "与该场景关联度较弱"
           ]
         }
       },
       "primaryScene": "insurance",
+      "selectedForFeatured": false,
+      "contentTags": [
+        "行业动态"
+      ],
+      "eventId": null
+    },
+    {
+      "title": "以色列股市收低；截至收盘特拉维夫TA35指数下跌0.09%",
+      "sourceUrl": "https://cn.investing.com/news/stock-market-news/article-3734436",
+      "publishedAt": "2027-01-01T07:55:12.000Z",
+      "fetchedAt": "2027-01-01T16:48:14.851Z",
+      "timeConfidence": "source",
+      "summary": "",
+      "sourceName": "英为财情",
+      "category": "industry",
+      "tags": [
+        "行业动态"
+      ],
+      "evidenceType": "financial_media",
+      "discoveredVia": "Investing.com",
+      "id": "news_f23a3b36614c",
+      "tier": "S2",
+      "sourceTier": "S2",
+      "sourceTierLabel": "专业财经媒体",
+      "score": 30,
+      "rawScore": 48,
+      "scoreLabel": "从业价值",
+      "scoreBreakdown": {
+        "relevance": 12,
+        "impact": 8,
+        "evidence": 11,
+        "recency": 13,
+        "actionability": 4
+      },
+      "evidenceBreakdown": {
+        "namedSubject": 6,
+        "quantity": 5
+      },
+      "noiseCaps": [
+        "行情播报"
+      ],
+      "tierGate": 60,
+      "passesTierGate": false,
+      "confidence": "medium",
+      "why": [
+        "专业财经媒体跟进",
+        "时效性高"
+      ],
+      "scenarioScores": {
+        "insurance": {
+          "score": 18,
+          "reasons": [
+            "与该场景关联度较弱"
+          ]
+        },
+        "marketEducation": {
+          "score": 40,
+          "reasons": [
+            "命中二级市场投教核心主题 1 项"
+          ]
+        },
+        "privateFundSales": {
+          "score": 18,
+          "reasons": [
+            "与该场景关联度较弱"
+          ]
+        }
+      },
+      "primaryScene": "marketEducation",
       "selectedForFeatured": false,
       "contentTags": [
         "行业动态"
@@ -1976,14 +2539,14 @@ window.FINHOT_DATA = {
       "tier": "S3",
       "sourceTier": "S3",
       "sourceTierLabel": "快讯/观点线索",
-      "score": 47,
-      "rawScore": 47,
+      "score": 45,
+      "rawScore": 45,
       "scoreLabel": "从业价值",
       "scoreBreakdown": {
         "relevance": 12,
         "impact": 8,
         "evidence": 8,
-        "recency": 15,
+        "recency": 13,
         "actionability": 4
       },
       "evidenceBreakdown": {
@@ -2000,19 +2563,19 @@ window.FINHOT_DATA = {
       ],
       "scenarioScores": {
         "insurance": {
-          "score": 17,
+          "score": 16,
           "reasons": [
             "与该场景关联度较弱"
           ]
         },
         "marketEducation": {
-          "score": 17,
+          "score": 16,
           "reasons": [
             "与该场景关联度较弱"
           ]
         },
         "privateFundSales": {
-          "score": 17,
+          "score": 16,
           "reasons": [
             "与该场景关联度较弱"
           ]
@@ -2043,14 +2606,14 @@ window.FINHOT_DATA = {
       "tier": "S2",
       "sourceTier": "S2",
       "sourceTierLabel": "专业财经媒体",
-      "score": 53,
-      "rawScore": 53,
+      "score": 51,
+      "rawScore": 51,
       "scoreLabel": "从业价值",
       "scoreBreakdown": {
         "relevance": 12,
         "impact": 8,
         "evidence": 14,
-        "recency": 15,
+        "recency": 13,
         "actionability": 4
       },
       "evidenceBreakdown": {
@@ -2069,20 +2632,20 @@ window.FINHOT_DATA = {
       ],
       "scenarioScores": {
         "insurance": {
-          "score": 20,
+          "score": 19,
           "reasons": [
             "含可核对要素"
           ]
         },
         "marketEducation": {
-          "score": 42,
+          "score": 41,
           "reasons": [
             "命中二级市场投教核心主题 1 项",
             "含可核对要素"
           ]
         },
         "privateFundSales": {
-          "score": 29,
+          "score": 28,
           "reasons": [
             "命中关联主题 1 项",
             "含可核对要素"
@@ -2114,14 +2677,14 @@ window.FINHOT_DATA = {
       "tier": "S3",
       "sourceTier": "S3",
       "sourceTierLabel": "快讯/观点线索",
-      "score": 53,
-      "rawScore": 53,
+      "score": 51,
+      "rawScore": 51,
       "scoreLabel": "从业价值",
       "scoreBreakdown": {
         "relevance": 12,
         "impact": 8,
         "evidence": 14,
-        "recency": 15,
+        "recency": 13,
         "actionability": 4
       },
       "evidenceBreakdown": {
@@ -2140,19 +2703,19 @@ window.FINHOT_DATA = {
       ],
       "scenarioScores": {
         "insurance": {
-          "score": 20,
+          "score": 19,
           "reasons": [
             "含可核对要素"
           ]
         },
         "marketEducation": {
-          "score": 20,
+          "score": 19,
           "reasons": [
             "含可核对要素"
           ]
         },
         "privateFundSales": {
-          "score": 20,
+          "score": 19,
           "reasons": [
             "含可核对要素"
           ]
@@ -2184,14 +2747,14 @@ window.FINHOT_DATA = {
       "tier": "S2",
       "sourceTier": "S2",
       "sourceTierLabel": "专业财经媒体",
-      "score": 60,
-      "rawScore": 60,
+      "score": 58,
+      "rawScore": 58,
       "scoreLabel": "从业价值",
       "scoreBreakdown": {
         "relevance": 30,
         "impact": 8,
         "evidence": 3,
-        "recency": 15,
+        "recency": 13,
         "actionability": 4
       },
       "evidenceBreakdown": {
@@ -2199,7 +2762,7 @@ window.FINHOT_DATA = {
       },
       "noiseCaps": [],
       "tierGate": 60,
-      "passesTierGate": true,
+      "passesTierGate": false,
       "confidence": "low",
       "why": [
         "专业财经媒体跟进",
@@ -2207,26 +2770,26 @@ window.FINHOT_DATA = {
       ],
       "scenarioScores": {
         "insurance": {
-          "score": 36,
+          "score": 35,
           "reasons": [
             "命中保险运营核心主题 1 项"
           ]
         },
         "marketEducation": {
-          "score": 14,
+          "score": 13,
           "reasons": [
             "与该场景关联度较弱"
           ]
         },
         "privateFundSales": {
-          "score": 14,
+          "score": 13,
           "reasons": [
             "与该场景关联度较弱"
           ]
         }
       },
       "primaryScene": "insurance",
-      "selectedForFeatured": true,
+      "selectedForFeatured": false,
       "contentTags": [
         "行业动态"
       ],
@@ -2250,14 +2813,14 @@ window.FINHOT_DATA = {
       "tier": "S3",
       "sourceTier": "S3",
       "sourceTierLabel": "快讯/观点线索",
-      "score": 53,
-      "rawScore": 53,
+      "score": 51,
+      "rawScore": 51,
       "scoreLabel": "从业价值",
       "scoreBreakdown": {
         "relevance": 12,
         "impact": 8,
         "evidence": 14,
-        "recency": 15,
+        "recency": 13,
         "actionability": 4
       },
       "evidenceBreakdown": {
@@ -2276,19 +2839,19 @@ window.FINHOT_DATA = {
       ],
       "scenarioScores": {
         "insurance": {
-          "score": 20,
+          "score": 19,
           "reasons": [
             "含可核对要素"
           ]
         },
         "marketEducation": {
-          "score": 20,
+          "score": 19,
           "reasons": [
             "含可核对要素"
           ]
         },
         "privateFundSales": {
-          "score": 20,
+          "score": 19,
           "reasons": [
             "含可核对要素"
           ]
@@ -8481,13 +9044,13 @@ window.FINHOT_DATA = {
       "sourceTier": "S2",
       "sourceTierLabel": "专业财经媒体",
       "score": 75,
-      "rawScore": 77,
+      "rawScore": 74,
       "scoreLabel": "从业价值",
       "scoreBreakdown": {
         "relevance": 20,
         "impact": 25,
         "evidence": 9,
-        "recency": 13,
+        "recency": 10,
         "actionability": 10
       },
       "evidenceBreakdown": {
@@ -8505,14 +9068,14 @@ window.FINHOT_DATA = {
       ],
       "scenarioScores": {
         "insurance": {
-          "score": 46,
+          "score": 45,
           "reasons": [
             "命中关联主题 2 项",
             "业务影响较高"
           ]
         },
         "marketEducation": {
-          "score": 81,
+          "score": 80,
           "reasons": [
             "命中二级市场投教核心主题 2 项",
             "命中关联主题 1 项",
@@ -8520,7 +9083,7 @@ window.FINHOT_DATA = {
           ]
         },
         "privateFundSales": {
-          "score": 46,
+          "score": 45,
           "reasons": [
             "命中关联主题 2 项",
             "业务影响较高"
@@ -8559,14 +9122,14 @@ window.FINHOT_DATA = {
       "tier": "S2",
       "sourceTier": "S2",
       "sourceTierLabel": "专业财经媒体",
-      "score": 43,
-      "rawScore": 43,
+      "score": 40,
+      "rawScore": 40,
       "scoreLabel": "从业价值",
       "scoreBreakdown": {
         "relevance": 12,
         "impact": 8,
         "evidence": 6,
-        "recency": 13,
+        "recency": 10,
         "actionability": 4
       },
       "evidenceBreakdown": {
@@ -8577,24 +9140,23 @@ window.FINHOT_DATA = {
       "passesTierGate": false,
       "confidence": "low",
       "why": [
-        "专业财经媒体跟进",
-        "时效性高"
+        "专业财经媒体跟进"
       ],
       "scenarioScores": {
         "insurance": {
-          "score": 15,
+          "score": 14,
           "reasons": [
             "与该场景关联度较弱"
           ]
         },
         "marketEducation": {
-          "score": 15,
+          "score": 14,
           "reasons": [
             "与该场景关联度较弱"
           ]
         },
         "privateFundSales": {
-          "score": 15,
+          "score": 14,
           "reasons": [
             "与该场景关联度较弱"
           ]
@@ -8626,13 +9188,13 @@ window.FINHOT_DATA = {
       "sourceTier": "S3",
       "sourceTierLabel": "快讯/观点线索",
       "score": 31,
-      "rawScore": 64,
+      "rawScore": 61,
       "scoreLabel": "从业价值",
       "scoreBreakdown": {
         "relevance": 12,
         "impact": 21,
         "evidence": 14,
-        "recency": 13,
+        "recency": 10,
         "actionability": 4
       },
       "evidenceBreakdown": {
@@ -8702,13 +9264,13 @@ window.FINHOT_DATA = {
       "sourceTier": "S3",
       "sourceTierLabel": "快讯/观点线索",
       "score": 30,
-      "rawScore": 51,
+      "rawScore": 48,
       "scoreLabel": "从业价值",
       "scoreBreakdown": {
         "relevance": 12,
         "impact": 8,
         "evidence": 14,
-        "recency": 13,
+        "recency": 10,
         "actionability": 4
       },
       "evidenceBreakdown": {
@@ -8724,25 +9286,24 @@ window.FINHOT_DATA = {
       "confidence": "medium",
       "why": [
         "快讯线索，需结合原文判断",
-        "含机构、文号或可核对数据",
-        "时效性高"
+        "含机构、文号或可核对数据"
       ],
       "scenarioScores": {
         "insurance": {
-          "score": 19,
+          "score": 18,
           "reasons": [
             "含可核对要素"
           ]
         },
         "marketEducation": {
-          "score": 63,
+          "score": 62,
           "reasons": [
             "命中二级市场投教核心主题 2 项",
             "含可核对要素"
           ]
         },
         "privateFundSales": {
-          "score": 19,
+          "score": 18,
           "reasons": [
             "含可核对要素"
           ]
@@ -8774,14 +9335,14 @@ window.FINHOT_DATA = {
       "tier": "S2",
       "sourceTier": "S2",
       "sourceTierLabel": "专业财经媒体",
-      "score": 40,
-      "rawScore": 40,
+      "score": 37,
+      "rawScore": 37,
       "scoreLabel": "从业价值",
       "scoreBreakdown": {
         "relevance": 12,
         "impact": 8,
         "evidence": 3,
-        "recency": 13,
+        "recency": 10,
         "actionability": 4
       },
       "evidenceBreakdown": {
@@ -8792,24 +9353,23 @@ window.FINHOT_DATA = {
       "passesTierGate": false,
       "confidence": "low",
       "why": [
-        "专业财经媒体跟进",
-        "时效性高"
+        "专业财经媒体跟进"
       ],
       "scenarioScores": {
         "insurance": {
-          "score": 13,
+          "score": 12,
           "reasons": [
             "与该场景关联度较弱"
           ]
         },
         "marketEducation": {
-          "score": 13,
+          "score": 12,
           "reasons": [
             "与该场景关联度较弱"
           ]
         },
         "privateFundSales": {
-          "score": 13,
+          "score": 12,
           "reasons": [
             "与该场景关联度较弱"
           ]
@@ -8840,14 +9400,14 @@ window.FINHOT_DATA = {
       "tier": "S3",
       "sourceTier": "S3",
       "sourceTierLabel": "快讯/观点线索",
-      "score": 46,
-      "rawScore": 46,
+      "score": 43,
+      "rawScore": 43,
       "scoreLabel": "从业价值",
       "scoreBreakdown": {
         "relevance": 12,
         "impact": 8,
         "evidence": 9,
-        "recency": 13,
+        "recency": 10,
         "actionability": 4
       },
       "evidenceBreakdown": {
@@ -8859,24 +9419,23 @@ window.FINHOT_DATA = {
       "passesTierGate": false,
       "confidence": "medium",
       "why": [
-        "快讯线索，需结合原文判断",
-        "时效性高"
+        "快讯线索，需结合原文判断"
       ],
       "scenarioScores": {
         "insurance": {
-          "score": 16,
+          "score": 15,
           "reasons": [
             "与该场景关联度较弱"
           ]
         },
         "marketEducation": {
-          "score": 16,
+          "score": 15,
           "reasons": [
             "与该场景关联度较弱"
           ]
         },
         "privateFundSales": {
-          "score": 16,
+          "score": 15,
           "reasons": [
             "与该场景关联度较弱"
           ]
@@ -8909,13 +9468,13 @@ window.FINHOT_DATA = {
       "sourceTier": "S3",
       "sourceTierLabel": "快讯/观点线索",
       "score": 30,
-      "rawScore": 51,
+      "rawScore": 48,
       "scoreLabel": "从业价值",
       "scoreBreakdown": {
         "relevance": 12,
         "impact": 8,
         "evidence": 14,
-        "recency": 13,
+        "recency": 10,
         "actionability": 4
       },
       "evidenceBreakdown": {
@@ -8931,24 +9490,23 @@ window.FINHOT_DATA = {
       "confidence": "medium",
       "why": [
         "快讯线索，需结合原文判断",
-        "含机构、文号或可核对数据",
-        "时效性高"
+        "含机构、文号或可核对数据"
       ],
       "scenarioScores": {
         "insurance": {
-          "score": 19,
+          "score": 18,
           "reasons": [
             "含可核对要素"
           ]
         },
         "marketEducation": {
-          "score": 19,
+          "score": 18,
           "reasons": [
             "含可核对要素"
           ]
         },
         "privateFundSales": {
-          "score": 19,
+          "score": 18,
           "reasons": [
             "含可核对要素"
           ]
@@ -8980,14 +9538,14 @@ window.FINHOT_DATA = {
       "tier": "S2",
       "sourceTier": "S2",
       "sourceTierLabel": "专业财经媒体",
-      "score": 51,
-      "rawScore": 51,
+      "score": 48,
+      "rawScore": 48,
       "scoreLabel": "从业价值",
       "scoreBreakdown": {
         "relevance": 12,
         "impact": 8,
         "evidence": 14,
-        "recency": 13,
+        "recency": 10,
         "actionability": 4
       },
       "evidenceBreakdown": {
@@ -9001,24 +9559,23 @@ window.FINHOT_DATA = {
       "confidence": "medium",
       "why": [
         "专业财经媒体跟进",
-        "含机构、文号或可核对数据",
-        "时效性高"
+        "含机构、文号或可核对数据"
       ],
       "scenarioScores": {
         "insurance": {
-          "score": 19,
+          "score": 18,
           "reasons": [
             "含可核对要素"
           ]
         },
         "marketEducation": {
-          "score": 19,
+          "score": 18,
           "reasons": [
             "含可核对要素"
           ]
         },
         "privateFundSales": {
-          "score": 19,
+          "score": 18,
           "reasons": [
             "含可核对要素"
           ]
@@ -9028,489 +9585,6 @@ window.FINHOT_DATA = {
       "selectedForFeatured": false,
       "contentTags": [
         "行业动态"
-      ],
-      "eventId": null
-    },
-    {
-      "title": "财联社12月31日电，美国2年期国债收益率日内上涨10个基点，至4.95%。",
-      "sourceUrl": "https://www.cls.cn/detail/2579010",
-      "publishedAt": "2026-12-31T15:47:35.000Z",
-      "fetchedAt": "2026-12-31T16:30:25.904Z",
-      "timeConfidence": "source",
-      "summary": "财联社12月31日电，美国2年期国债收益率日内上涨10个基点，至4.95%。",
-      "sourceName": "财联社",
-      "category": "industry",
-      "tags": [
-        "行业动态"
-      ],
-      "evidenceType": "news_flash",
-      "discoveredVia": "RSSHub",
-      "id": "news_434ac11326c4",
-      "tier": "S3",
-      "sourceTier": "S3",
-      "sourceTierLabel": "快讯/观点线索",
-      "score": 51,
-      "rawScore": 51,
-      "scoreLabel": "从业价值",
-      "scoreBreakdown": {
-        "relevance": 12,
-        "impact": 8,
-        "evidence": 14,
-        "recency": 13,
-        "actionability": 4
-      },
-      "evidenceBreakdown": {
-        "namedSubject": 6,
-        "quantity": 5,
-        "explicitDate": 3
-      },
-      "noiseCaps": [],
-      "tierGate": 70,
-      "passesTierGate": false,
-      "confidence": "medium",
-      "why": [
-        "快讯线索，需结合原文判断",
-        "含机构、文号或可核对数据",
-        "时效性高"
-      ],
-      "scenarioScores": {
-        "insurance": {
-          "score": 19,
-          "reasons": [
-            "含可核对要素"
-          ]
-        },
-        "marketEducation": {
-          "score": 19,
-          "reasons": [
-            "含可核对要素"
-          ]
-        },
-        "privateFundSales": {
-          "score": 19,
-          "reasons": [
-            "含可核对要素"
-          ]
-        }
-      },
-      "primaryScene": "insurance",
-      "selectedForFeatured": false,
-      "contentTags": [
-        "行业动态",
-        "快讯"
-      ],
-      "eventId": "event_0c69dc480481"
-    },
-    {
-      "title": "纳指跌幅扩大至1%",
-      "sourceUrl": "https://www.cls.cn/detail/2579002",
-      "publishedAt": "2026-12-31T15:37:34.000Z",
-      "fetchedAt": "2026-12-31T16:30:25.904Z",
-      "timeConfidence": "source",
-      "summary": "【纳指跌幅扩大至1%】财联社12月31日电，美股跌幅扩大，道琼斯指数跌0.83%，标普500指数跌0.88%，纳斯达克综合指数跌1.09%。",
-      "sourceName": "财联社",
-      "category": "industry",
-      "tags": [
-        "行业动态"
-      ],
-      "evidenceType": "news_flash",
-      "discoveredVia": "RSSHub",
-      "id": "news_cdf954a36305",
-      "tier": "S3",
-      "sourceTier": "S3",
-      "sourceTierLabel": "快讯/观点线索",
-      "score": 51,
-      "rawScore": 51,
-      "scoreLabel": "从业价值",
-      "scoreBreakdown": {
-        "relevance": 12,
-        "impact": 8,
-        "evidence": 14,
-        "recency": 13,
-        "actionability": 4
-      },
-      "evidenceBreakdown": {
-        "namedSubject": 6,
-        "quantity": 5,
-        "explicitDate": 3
-      },
-      "noiseCaps": [],
-      "tierGate": 70,
-      "passesTierGate": false,
-      "confidence": "medium",
-      "why": [
-        "快讯线索，需结合原文判断",
-        "含机构、文号或可核对数据",
-        "时效性高"
-      ],
-      "scenarioScores": {
-        "insurance": {
-          "score": 19,
-          "reasons": [
-            "含可核对要素"
-          ]
-        },
-        "marketEducation": {
-          "score": 63,
-          "reasons": [
-            "命中二级市场投教核心主题 2 项",
-            "含可核对要素"
-          ]
-        },
-        "privateFundSales": {
-          "score": 19,
-          "reasons": [
-            "含可核对要素"
-          ]
-        }
-      },
-      "primaryScene": "marketEducation",
-      "selectedForFeatured": false,
-      "contentTags": [
-        "行业动态",
-        "快讯"
-      ],
-      "eventId": null
-    },
-    {
-      "title": "财联社12月31日电，美国2年至5年期国债收益率延续涨势，升至当日最高水平。",
-      "sourceUrl": "https://www.cls.cn/detail/2579001",
-      "publishedAt": "2026-12-31T15:36:41.000Z",
-      "fetchedAt": "2026-12-31T16:30:25.904Z",
-      "timeConfidence": "source",
-      "summary": "财联社12月31日电，美国2年至5年期国债收益率延续涨势，升至当日最高水平。",
-      "sourceName": "财联社",
-      "category": "industry",
-      "tags": [
-        "行业动态"
-      ],
-      "evidenceType": "news_flash",
-      "discoveredVia": "RSSHub",
-      "id": "news_b1bed2cdef10",
-      "tier": "S3",
-      "sourceTier": "S3",
-      "sourceTierLabel": "快讯/观点线索",
-      "score": 46,
-      "rawScore": 46,
-      "scoreLabel": "从业价值",
-      "scoreBreakdown": {
-        "relevance": 12,
-        "impact": 8,
-        "evidence": 9,
-        "recency": 13,
-        "actionability": 4
-      },
-      "evidenceBreakdown": {
-        "namedSubject": 6,
-        "explicitDate": 3
-      },
-      "noiseCaps": [],
-      "tierGate": 70,
-      "passesTierGate": false,
-      "confidence": "medium",
-      "why": [
-        "快讯线索，需结合原文判断",
-        "时效性高"
-      ],
-      "scenarioScores": {
-        "insurance": {
-          "score": 16,
-          "reasons": [
-            "与该场景关联度较弱"
-          ]
-        },
-        "marketEducation": {
-          "score": 16,
-          "reasons": [
-            "与该场景关联度较弱"
-          ]
-        },
-        "privateFundSales": {
-          "score": 16,
-          "reasons": [
-            "与该场景关联度较弱"
-          ]
-        }
-      },
-      "primaryScene": "insurance",
-      "selectedForFeatured": false,
-      "contentTags": [
-        "行业动态",
-        "快讯"
-      ],
-      "eventId": "event_71e1c42ae309"
-    },
-    {
-      "title": "央行：本次中国人民银行法修改健全了货币政策和宏观审慎政策双支柱调控框架",
-      "sourceUrl": "https://www.cls.cn/detail/2579000",
-      "publishedAt": "2026-12-31T15:35:12.000Z",
-      "fetchedAt": "2026-12-31T16:30:25.904Z",
-      "timeConfidence": "source",
-      "summary": "【央行：本次中国人民银行法修改健全了货币政策和宏观审慎政策双支柱调控框架】财联社12月31日电，央行网站发文称，本次中国人民银行法修改，系统总结金融改革发展稳定实践经验，深刻把握新时代金融发展规律和中央银行使命任务，主要从以下方面完善中央银行制度：\n\n一是明确中央银行工作总体要求。践行金融工作的政治性、人民性，明确中国人民银行坚持党中央对金融工作的集中统一领导，贯彻落实党和国家路线方针政策、决策部",
-      "sourceName": "财联社",
-      "category": "industry",
-      "tags": [
-        "行业动态"
-      ],
-      "evidenceType": "news_flash",
-      "discoveredVia": "RSSHub",
-      "id": "news_2761e45df84f",
-      "tier": "S3",
-      "sourceTier": "S3",
-      "sourceTierLabel": "快讯/观点线索",
-      "score": 54,
-      "rawScore": 54,
-      "scoreLabel": "从业价值",
-      "scoreBreakdown": {
-        "relevance": 20,
-        "impact": 8,
-        "evidence": 9,
-        "recency": 13,
-        "actionability": 4
-      },
-      "evidenceBreakdown": {
-        "namedSubject": 6,
-        "explicitDate": 3
-      },
-      "noiseCaps": [],
-      "tierGate": 70,
-      "passesTierGate": false,
-      "confidence": "medium",
-      "why": [
-        "快讯线索，需结合原文判断",
-        "时效性高"
-      ],
-      "scenarioScores": {
-        "insurance": {
-          "score": 25,
-          "reasons": [
-            "命中关联主题 1 项"
-          ]
-        },
-        "marketEducation": {
-          "score": 69,
-          "reasons": [
-            "命中二级市场投教核心主题 2 项",
-            "命中关联主题 1 项"
-          ]
-        },
-        "privateFundSales": {
-          "score": 16,
-          "reasons": [
-            "与该场景关联度较弱"
-          ]
-        }
-      },
-      "primaryScene": "marketEducation",
-      "selectedForFeatured": false,
-      "contentTags": [
-        "行业动态",
-        "快讯"
-      ],
-      "eventId": "event_d46fd4c3381e"
-    },
-    {
-      "title": "亿纬锂能全年销售收入超千亿 Q4净利润预计环比下降最高近六成 | 财报解读",
-      "sourceUrl": "https://www.cls.cn/detail/2578997",
-      "publishedAt": "2026-12-31T15:22:02.000Z",
-      "fetchedAt": "2026-12-31T16:31:03.628Z",
-      "timeConfidence": "source",
-      "summary": "财联社12月31日讯（记者 刘梦然）电池消费税恢复征收与出口退税退坡两项税费政策调整，或将逐步在锂电上市公司业绩中体现。\n今日晚间，亿纬锂能（300014.SZ）发布公告，预计2026年实现归属于上市公司股东的净利润60.36亿元至64.50亿元，同比增长46%至56%；扣非净利润43.34亿元至49.53亿元，同比增长40%至60%；全年销售收入超过1000亿元。\n财联社记者注意到，公司今年前三",
-      "sourceName": "财联社",
-      "category": "research",
-      "tags": [
-        "研究报告"
-      ],
-      "evidenceType": "financial_media",
-      "discoveredVia": "RSSHub",
-      "id": "news_2722fb1274a7",
-      "tier": "S3",
-      "sourceTier": "S3",
-      "sourceTierLabel": "快讯/观点线索",
-      "score": 58,
-      "rawScore": 58,
-      "scoreLabel": "从业价值",
-      "scoreBreakdown": {
-        "relevance": 12,
-        "impact": 21,
-        "evidence": 8,
-        "recency": 13,
-        "actionability": 4
-      },
-      "evidenceBreakdown": {
-        "quantity": 5,
-        "explicitDate": 3
-      },
-      "noiseCaps": [],
-      "tierGate": 70,
-      "passesTierGate": false,
-      "confidence": "medium",
-      "why": [
-        "快讯线索，需结合原文判断",
-        "对展业/配置/合规有直接影响",
-        "时效性高"
-      ],
-      "scenarioScores": {
-        "insurance": {
-          "score": 20,
-          "reasons": [
-            "业务影响较高"
-          ]
-        },
-        "marketEducation": {
-          "score": 47,
-          "reasons": [
-            "命中二级市场投教核心主题 1 项",
-            "业务影响较高"
-          ]
-        },
-        "privateFundSales": {
-          "score": 20,
-          "reasons": [
-            "业务影响较高"
-          ]
-        }
-      },
-      "primaryScene": "marketEducation",
-      "selectedForFeatured": false,
-      "contentTags": [
-        "深度研究"
-      ],
-      "eventId": null
-    },
-    {
-      "title": "财联社12月31日电，美国白宫经济顾问哈塞特谈网络安全问题时表示，正尽可能密切地关注事态发展；建议转向后量子加密技术。目前的风险似乎低于MYTHOS最初构成威胁...",
-      "sourceUrl": "https://www.cls.cn/detail/2578996",
-      "publishedAt": "2026-12-31T15:17:16.000Z",
-      "fetchedAt": "2026-12-31T16:30:25.904Z",
-      "timeConfidence": "source",
-      "summary": "财联社12月31日电，美国白宫经济顾问哈塞特谈网络安全问题时表示，正尽可能密切地关注事态发展；建议转向后量子加密技术。目前的风险似乎低于MYTHOS最初构成威胁时的水平。",
-      "sourceName": "财联社",
-      "category": "industry",
-      "tags": [
-        "行业动态"
-      ],
-      "evidenceType": "news_flash",
-      "discoveredVia": "RSSHub",
-      "id": "news_23e23ab89cb9",
-      "tier": "S3",
-      "sourceTier": "S3",
-      "sourceTierLabel": "快讯/观点线索",
-      "score": 46,
-      "rawScore": 46,
-      "scoreLabel": "从业价值",
-      "scoreBreakdown": {
-        "relevance": 12,
-        "impact": 8,
-        "evidence": 9,
-        "recency": 13,
-        "actionability": 4
-      },
-      "evidenceBreakdown": {
-        "namedSubject": 6,
-        "explicitDate": 3
-      },
-      "noiseCaps": [],
-      "tierGate": 70,
-      "passesTierGate": false,
-      "confidence": "medium",
-      "why": [
-        "快讯线索，需结合原文判断",
-        "时效性高"
-      ],
-      "scenarioScores": {
-        "insurance": {
-          "score": 16,
-          "reasons": [
-            "与该场景关联度较弱"
-          ]
-        },
-        "marketEducation": {
-          "score": 16,
-          "reasons": [
-            "与该场景关联度较弱"
-          ]
-        },
-        "privateFundSales": {
-          "score": 16,
-          "reasons": [
-            "与该场景关联度较弱"
-          ]
-        }
-      },
-      "primaryScene": "insurance",
-      "selectedForFeatured": false,
-      "contentTags": [
-        "行业动态",
-        "快讯"
-      ],
-      "eventId": null
-    },
-    {
-      "title": "财联社12月31日电，美国白宫经济顾问哈塞特表示，特朗普相信凯文·沃什能够在美联储内部协调各方、推动形成共识。",
-      "sourceUrl": "https://www.cls.cn/detail/2578995",
-      "publishedAt": "2026-12-31T15:10:29.000Z",
-      "fetchedAt": "2026-12-31T16:30:25.904Z",
-      "timeConfidence": "source",
-      "summary": "财联社12月31日电，美国白宫经济顾问哈塞特表示，特朗普相信凯文·沃什能够在美联储内部协调各方、推动形成共识。",
-      "sourceName": "财联社",
-      "category": "industry",
-      "tags": [
-        "行业动态"
-      ],
-      "evidenceType": "news_flash",
-      "discoveredVia": "RSSHub",
-      "id": "news_485954053e31",
-      "tier": "S3",
-      "sourceTier": "S3",
-      "sourceTierLabel": "快讯/观点线索",
-      "score": 46,
-      "rawScore": 46,
-      "scoreLabel": "从业价值",
-      "scoreBreakdown": {
-        "relevance": 12,
-        "impact": 8,
-        "evidence": 9,
-        "recency": 13,
-        "actionability": 4
-      },
-      "evidenceBreakdown": {
-        "namedSubject": 6,
-        "explicitDate": 3
-      },
-      "noiseCaps": [],
-      "tierGate": 70,
-      "passesTierGate": false,
-      "confidence": "medium",
-      "why": [
-        "快讯线索，需结合原文判断",
-        "时效性高"
-      ],
-      "scenarioScores": {
-        "insurance": {
-          "score": 16,
-          "reasons": [
-            "与该场景关联度较弱"
-          ]
-        },
-        "marketEducation": {
-          "score": 16,
-          "reasons": [
-            "与该场景关联度较弱"
-          ]
-        },
-        "privateFundSales": {
-          "score": 16,
-          "reasons": [
-            "与该场景关联度较弱"
-          ]
-        }
-      },
-      "primaryScene": "insurance",
-      "selectedForFeatured": false,
-      "contentTags": [
-        "行业动态",
-        "快讯"
       ],
       "eventId": null
     },
@@ -9543,13 +9617,13 @@ window.FINHOT_DATA = {
       "sourceTier": "S3",
       "sourceTierLabel": "从业者观点",
       "score": 22,
-      "rawScore": 79,
+      "rawScore": 77,
       "scoreLabel": "从业价值",
       "scoreBreakdown": {
         "relevance": 30,
         "impact": 21,
         "evidence": 3,
-        "recency": 15,
+        "recency": 13,
         "actionability": 10
       },
       "evidenceBreakdown": {
@@ -9566,7 +9640,7 @@ window.FINHOT_DATA = {
       ],
       "scenarioScores": {
         "insurance": {
-          "score": 67,
+          "score": 66,
           "reasons": [
             "命中保险运营核心主题 2 项",
             "业务影响较高"
@@ -9884,89 +9958,6 @@ window.FINHOT_DATA = {
       "llmScores": [
         39,
         48
-      ],
-      "scoredBy": "llm",
-      "llmScorePromptHash": "d510b826460f26d0"
-    },
-    {
-      "title": "港险风险分析",
-      "sourceUrl": "https://zhuanlan.zhihu.com/p/2121996437697323959",
-      "sourceUrlRaw": "https://zhuanlan.zhihu.com/p/2121996437697323959?utm_medium=openapi_platform&utm_source=b38f6831b176",
-      "publishedAt": "2026-12-31T08:11:12.000Z",
-      "fetchedAt": "2026-12-31T12:18:54.973Z",
-      "timeConfidence": "edited",
-      "summary": "家里老人被网上的理财分析师劝说，迷上了香港的某款网红人寿保险，号称“投资百万人民币，每年可以无风险坐收六万红利”。吵吵着一定要去香港签约，怎么劝都不听。 没办法，只好花两天时间研究了一下这款网红港险公司周XX保险的网红产品【匠X.飞Y】，做了一份分析报告出来。 其实我对保险也不懂，好在这年头人工智能比较好用，搜集资料很方便。看到知乎上面挺多关于这款产品的推介，欢迎专业人士来指点斧正。 一 人员风险 香港保险业的中介必须事先获得香港保监局（IA）牌照，分保险代理和保险经纪两大类",
-      "zhihuContentId": "-2340418734048538336",
-      "zhihuContentType": "Article",
-      "zhihuAuthority": "4",
-      "authorName": "平喵盛",
-      "heat": {
-        "voteUp": 1,
-        "comment": 0,
-        "rankingScore": 1.8211284
-      },
-      "sourceName": "知乎",
-      "category": "insights",
-      "tags": [
-        "观点"
-      ],
-      "evidenceType": "ugc_opinion",
-      "discoveredVia": "Zhihu OpenAPI",
-      "id": "news_398e35df186f",
-      "tier": "S3",
-      "sourceTier": "S3",
-      "sourceTierLabel": "从业者观点",
-      "score": 35,
-      "rawScore": 69,
-      "scoreLabel": "从业价值",
-      "scoreBreakdown": {
-        "relevance": 30,
-        "impact": 16,
-        "evidence": 0,
-        "recency": 13,
-        "actionability": 10
-      },
-      "evidenceBreakdown": {},
-      "noiseCaps": [],
-      "tierGate": 70,
-      "passesTierGate": false,
-      "confidence": "low",
-      "why": [
-        "从业者实操视角，需自行判断",
-        "可转化为客户沟通或投研关注",
-        "时效性高"
-      ],
-      "scenarioScores": {
-        "insurance": {
-          "score": 38,
-          "reasons": [
-            "命中保险运营核心主题 1 项",
-            "业务影响较高"
-          ]
-        },
-        "marketEducation": {
-          "score": 16,
-          "reasons": [
-            "业务影响较高"
-          ]
-        },
-        "privateFundSales": {
-          "score": 16,
-          "reasons": [
-            "业务影响较高"
-          ]
-        }
-      },
-      "primaryScene": "insurance",
-      "selectedForFeatured": false,
-      "contentTags": [
-        "观点"
-      ],
-      "eventId": null,
-      "attentionScore": 35,
-      "llmScores": [
-        37,
-        32
       ],
       "scoredBy": "llm",
       "llmScorePromptHash": "d510b826460f26d0"
@@ -10647,22 +10638,22 @@ window.FINHOT_DATA = {
   ],
   "curationStats": {
     "scenes": {
-      "insurance": 85,
+      "insurance": 86,
       "privateFundSales": 9,
-      "marketEducation": 56
+      "marketEducation": 55
     },
-    "featured": 21,
+    "featured": 20,
     "gate": {
-      "passed": 21,
+      "passed": 20,
       "total": 150,
       "byTier": {
         "S3": {
-          "total": 74,
+          "total": 71,
           "passed": 11
         },
         "S2": {
-          "total": 70,
-          "passed": 7
+          "total": 73,
+          "passed": 6
         },
         "S0": {
           "total": 6,
@@ -10682,16 +10673,16 @@ window.FINHOT_DATA = {
     ],
     "products": [],
     "industry": [
+      "news_dfbce2484607",
+      "news_2a4ede6edd15",
+      "news_74effd04faa8",
+      "news_61bc0c64cb49",
+      "news_a7a95ca06763",
+      "news_f9ee4d7b5231",
       "news_7cff5df084a2",
       "news_cb27a9d71444",
       "news_49474a86b439",
-      "news_ced15a5b5685",
-      "news_caed99fb0a61",
-      "news_4299fccce928",
-      "news_4a4c7adb4327",
-      "news_1d693c0ed8de",
-      "news_59d01e854643",
-      "news_b2707a5dce90"
+      "news_ced15a5b5685"
     ],
     "research": [
       "news_0ef5eade0c95",
@@ -10706,6 +10697,7 @@ window.FINHOT_DATA = {
       "news_5399e3913edb"
     ],
     "insights": [
+      "news_8573106950ae",
       "news_cada49a8add2",
       "news_53f5e9af264f",
       "news_b01cbce53da4",
@@ -10714,52 +10706,51 @@ window.FINHOT_DATA = {
       "news_b7f5e349cf94",
       "news_4050c8de8271",
       "news_85e8b1dede88",
-      "news_a3c90aa594cc",
-      "news_a9eb261678ea"
+      "news_a3c90aa594cc"
     ]
   },
   "flashes": [
     {
+      "id": "news_dfbce2484607",
+      "dotClass": "flash-dot-blue"
+    },
+    {
+      "id": "news_2a4ede6edd15",
+      "dotClass": "flash-dot-blue"
+    },
+    {
+      "id": "news_74effd04faa8",
+      "dotClass": "flash-dot-blue"
+    },
+    {
+      "id": "news_61bc0c64cb49",
+      "dotClass": "flash-dot-blue"
+    },
+    {
+      "id": "news_a7a95ca06763",
+      "dotClass": "flash-dot-blue"
+    },
+    {
+      "id": "news_8573106950ae",
+      "dotClass": "flash-dot-blue"
+    },
+    {
+      "id": "news_f9ee4d7b5231",
+      "dotClass": "flash-dot-blue"
+    },
+    {
       "id": "news_7cff5df084a2",
-      "dotClass": "flash-dot-blue"
-    },
-    {
-      "id": "news_0ef5eade0c95",
-      "dotClass": "flash-dot-blue"
-    },
-    {
-      "id": "news_cb27a9d71444",
-      "dotClass": "flash-dot-blue"
-    },
-    {
-      "id": "news_49474a86b439",
-      "dotClass": "flash-dot-blue"
-    },
-    {
-      "id": "news_cc9fc09639f2",
-      "dotClass": "flash-dot-blue"
-    },
-    {
-      "id": "news_ced15a5b5685",
-      "dotClass": "flash-dot-blue"
-    },
-    {
-      "id": "news_caed99fb0a61",
-      "dotClass": "flash-dot-blue"
-    },
-    {
-      "id": "news_4299fccce928",
       "dotClass": "flash-dot-blue"
     }
   ],
   "keywordIndex": {
     "保险": [
+      "news_8573106950ae",
       "news_982da34e9929",
       "news_b7f5e349cf94",
       "news_54d53c798e84",
       "news_f70b5442036a",
       "news_9a64442c4eab",
-      "news_398e35df186f",
       "news_24e132df3732",
       "news_2a3ba0248772"
     ],
@@ -10772,10 +10763,8 @@ window.FINHOT_DATA = {
     "保额": [
       "news_cada49a8add2"
     ],
-    "保险业": [
-      "news_398e35df186f"
-    ],
     "保险公司": [
+      "news_8573106950ae",
       "news_f70b5442036a",
       "news_9a64442c4eab"
     ],
@@ -10807,19 +10796,20 @@ window.FINHOT_DATA = {
       "news_24e132df3732"
     ],
     "银行": [
+      "news_61bc0c64cb49",
       "news_a32ac888372e",
       "news_f18f304e033e",
-      "news_2761e45df84f",
       "news_24e132df3732",
       "news_49dbfe57120a",
       "news_a2af3fb05e89"
     ],
     "央行": [
+      "news_74effd04faa8",
       "news_4a4c7adb4327",
-      "news_202dd1c70cec",
-      "news_2761e45df84f"
+      "news_202dd1c70cec"
     ],
     "利率": [
+      "news_74effd04faa8",
       "news_cada49a8add2",
       "news_beca3b5138bc",
       "news_523f42d4c106",
@@ -10849,9 +10839,6 @@ window.FINHOT_DATA = {
     "流动性": [
       "news_a2af3fb05e89"
     ],
-    "理财": [
-      "news_398e35df186f"
-    ],
     "股票": [
       "news_cc9fc09639f2",
       "news_3ae51d93dde4",
@@ -10880,13 +10867,13 @@ window.FINHOT_DATA = {
       "news_2977f2bdefb7",
       "news_fbd48ec331fc",
       "news_2e1dccb7077d",
-      "news_4d326c2bca4c",
-      "news_cdf954a36305"
+      "news_4d326c2bca4c"
     ],
     "指数": [
       "news_1d693c0ed8de",
       "news_3ae51d93dde4",
       "news_52e34decee5d",
+      "news_f23a3b36614c",
       "news_857cdf6f2800",
       "news_7ed3895238e6",
       "news_523f42d4c106",
@@ -10897,8 +10884,7 @@ window.FINHOT_DATA = {
       "news_8cd6faf78dc3",
       "news_1b94112fc68b",
       "news_2e1dccb7077d",
-      "news_4d326c2bca4c",
-      "news_cdf954a36305"
+      "news_4d326c2bca4c"
     ],
     "沪深300": [
       "news_df9080217e28"
@@ -10928,8 +10914,6 @@ window.FINHOT_DATA = {
       "news_85ef98fe1ab1",
       "news_2e1dccb7077d",
       "news_0240819e6262",
-      "news_434ac11326c4",
-      "news_b1bed2cdef10",
       "news_fbbf653b54c0"
     ],
     "期货": [
@@ -10952,7 +10936,6 @@ window.FINHOT_DATA = {
       "news_59d01e854643",
       "news_53f5e9af264f",
       "news_fbd48ec331fc",
-      "news_2722fb1274a7",
       "news_f0045aee5f23"
     ],
     "减持": [
@@ -10973,9 +10956,6 @@ window.FINHOT_DATA = {
     "投行": [
       "news_4afe56cc6c17"
     ],
-    "经纪": [
-      "news_398e35df186f"
-    ],
     "投资者": [
       "news_cc9fc09639f2",
       "news_53ce916977a4",
@@ -10987,6 +10967,8 @@ window.FINHOT_DATA = {
       "news_0b190bc26a79"
     ],
     "机构": [
+      "news_2a4ede6edd15",
+      "news_8573106950ae",
       "news_1f364cfc9a85",
       "news_b868a8635b87",
       "news_3ae51d93dde4",
@@ -11043,6 +11025,7 @@ window.FINHOT_DATA = {
       "news_bfbc43911183"
     ],
     "通报": [
+      "news_61bc0c64cb49",
       "news_6d6c2d9bc57c",
       "news_846c7ce244cb",
       "news_b01cbce53da4",
@@ -11059,7 +11042,6 @@ window.FINHOT_DATA = {
     ],
     "办法": [
       "news_b7f5e349cf94",
-      "news_398e35df186f",
       "news_0b190bc26a79",
       "news_ec2609d9fcb4"
     ],
@@ -11093,16 +11075,13 @@ window.FINHOT_DATA = {
       "news_ec2609d9fcb4"
     ],
     "解读": [
-      "news_43a97aa520b2",
-      "news_2722fb1274a7"
-    ],
-    "牌照": [
-      "news_398e35df186f"
+      "news_43a97aa520b2"
     ],
     "返佣": [
       "news_be2cd97ee46f"
     ],
     "经济": [
+      "news_74effd04faa8",
       "news_ced15a5b5685",
       "news_09a20b798fe9",
       "news_67ddc9056c44",
@@ -11112,8 +11091,6 @@ window.FINHOT_DATA = {
       "news_937b2c1e0d30",
       "news_b389d184e3ca",
       "news_3edf72c5a82d",
-      "news_23e23ab89cb9",
-      "news_485954053e31",
       "news_0b190bc26a79",
       "news_49dbfe57120a"
     ],
@@ -11130,21 +11107,23 @@ window.FINHOT_DATA = {
       "news_4afe56cc6c17"
     ],
     "货币政策": [
+      "news_74effd04faa8",
       "news_a32ac888372e",
       "news_b4b7200c2691",
       "news_ff4666898cb0",
-      "news_f18f304e033e",
-      "news_2761e45df84f"
+      "news_f18f304e033e"
     ],
     "汇率": [
       "news_52e34decee5d"
     ],
     "人民币": [
       "news_52e34decee5d",
-      "news_a32ac888372e",
-      "news_398e35df186f"
+      "news_a32ac888372e"
     ],
     "美元": [
+      "news_2a4ede6edd15",
+      "news_61bc0c64cb49",
+      "news_a7a95ca06763",
       "news_53ce916977a4",
       "news_52e34decee5d",
       "news_f36de29a6229",
@@ -11176,6 +11155,7 @@ window.FINHOT_DATA = {
       "news_523f42d4c106"
     ],
     "通胀": [
+      "news_74effd04faa8",
       "news_f36de29a6229",
       "news_b4b7200c2691",
       "news_2eecd730e913",
@@ -11204,6 +11184,8 @@ window.FINHOT_DATA = {
       "news_c60a85fd8a96"
     ],
     "消费": [
+      "news_74effd04faa8",
+      "news_8573106950ae",
       "news_cb27a9d71444",
       "news_caed99fb0a61",
       "news_b2707a5dce90",
@@ -11212,8 +11194,7 @@ window.FINHOT_DATA = {
       "news_e98794f47c8b",
       "news_97af5fe47166",
       "news_e4ebed5611c4",
-      "news_2eecd730e913",
-      "news_2722fb1274a7"
+      "news_2eecd730e913"
     ],
     "投资": [
       "news_cc9fc09639f2",
@@ -11240,11 +11221,11 @@ window.FINHOT_DATA = {
       "news_27b532486410",
       "news_3edf72c5a82d",
       "news_bfbc43911183",
-      "news_398e35df186f",
       "news_f0045aee5f23",
       "news_0b190bc26a79"
     ],
     "出口": [
+      "news_a7a95ca06763",
       "news_0ef5eade0c95",
       "news_49474a86b439",
       "news_268bbb5e5cf8",
@@ -11253,10 +11234,10 @@ window.FINHOT_DATA = {
       "news_347dcc16b487",
       "news_97af5fe47166",
       "news_a3c90aa594cc",
-      "news_06e56880ce74",
-      "news_2722fb1274a7"
+      "news_06e56880ce74"
     ],
     "进口": [
+      "news_a7a95ca06763",
       "news_4299fccce928",
       "news_b2707a5dce90",
       "news_a3c90aa594cc",
@@ -11264,6 +11245,7 @@ window.FINHOT_DATA = {
       "news_e80fe2841368"
     ],
     "贸易": [
+      "news_a7a95ca06763",
       "news_4299fccce928",
       "news_6d6c2d9bc57c",
       "news_19a0ffe39674",
@@ -11272,12 +11254,14 @@ window.FINHOT_DATA = {
       "news_06e56880ce74"
     ],
     "产业链": [
+      "news_f9ee4d7b5231",
       "news_884af954883b",
       "news_be7508d431a7",
       "news_4c94be03f53d",
       "news_ff4666898cb0"
     ],
     "供应链": [
+      "news_f9ee4d7b5231",
       "news_884af954883b",
       "news_be7508d431a7",
       "news_3edf72c5a82d"
@@ -11289,13 +11273,15 @@ window.FINHOT_DATA = {
       "news_831589ff79e3",
       "news_54d53c798e84"
     ],
+    "失业": [
+      "news_dfbce2484607"
+    ],
     "收入": [
       "news_3982e6027012",
       "news_8887ec667de6",
       "news_45c88b0efd8e",
       "news_831589ff79e3",
-      "news_a5a9aaba9544",
-      "news_2722fb1274a7"
+      "news_a5a9aaba9544"
     ],
     "黄金": [
       "news_52e34decee5d",
@@ -11329,6 +11315,7 @@ window.FINHOT_DATA = {
       "news_555b10235daf"
     ],
     "工业": [
+      "news_f9ee4d7b5231",
       "news_fc6f4ae35625",
       "news_b0fa53de01bd",
       "news_988a85c3cb54",
@@ -11340,11 +11327,11 @@ window.FINHOT_DATA = {
     "利润": [
       "news_cc9fc09639f2",
       "news_4299fccce928",
-      "news_347dcc16b487",
-      "news_2722fb1274a7"
+      "news_347dcc16b487"
     ],
     "股市": [
       "news_edce2f6bf4fa",
+      "news_f23a3b36614c",
       "news_639f75ca52ec",
       "news_df9080217e28",
       "news_82ddd2d357c3",
@@ -11367,11 +11354,7 @@ window.FINHOT_DATA = {
       "news_7854b6402962",
       "news_2977f2bdefb7",
       "news_1758e9b65037",
-      "news_2e1dccb7077d",
-      "news_485954053e31"
-    ],
-    "财报": [
-      "news_2722fb1274a7"
+      "news_2e1dccb7077d"
     ],
     "资产配置": [
       "news_0b190bc26a79"
@@ -11411,16 +11394,16 @@ window.FINHOT_DATA = {
     ]
   },
   "sourceHealth": {
-    "generatedAt": "2027-01-01T12:50:08.982Z",
+    "generatedAt": "2027-01-01T16:48:59.184Z",
     "status": "healthy",
     "totalSources": 12,
-    "successfulSources": 11,
-    "usableSources": 11,
-    "failedSources": 1,
+    "successfulSources": 12,
+    "usableSources": 12,
+    "failedSources": 0,
     "staleSources": 0,
     "fetchLimitReachedSources": 0,
-    "coverageRate": 0.9167,
-    "freshestPublishedAt": "2027-01-01T12:36:55.000Z",
+    "coverageRate": 1,
+    "freshestPublishedAt": "2027-01-01T16:34:22.000Z",
     "sources": [
       {
         "sourceId": "source_a6a2153c0b",
@@ -11438,9 +11421,9 @@ window.FINHOT_DATA = {
         "fetchLimit": 30,
         "fetchLimitExpanded": false,
         "fetchLimitReached": false,
-        "addedCount": 2,
-        "durationMs": 1349,
-        "latestPublishedAt": "2027-01-01T11:19:00.000Z",
+        "addedCount": 4,
+        "durationMs": 1440,
+        "latestPublishedAt": "2027-01-01T12:47:32.000Z",
         "usedEndpoint": "rsshub.rssforever.com"
       },
       {
@@ -11459,9 +11442,9 @@ window.FINHOT_DATA = {
         "fetchLimit": 50,
         "fetchLimitExpanded": true,
         "fetchLimitReached": false,
-        "addedCount": 5,
-        "durationMs": 17308,
-        "latestPublishedAt": "2027-01-01T12:08:09.000Z",
+        "addedCount": 1,
+        "durationMs": 33006,
+        "latestPublishedAt": "2027-01-01T16:07:39.000Z",
         "usedEndpoint": "rsshub.rssforever.com"
       },
       {
@@ -11480,10 +11463,10 @@ window.FINHOT_DATA = {
         "fetchLimit": 50,
         "fetchLimitExpanded": true,
         "fetchLimitReached": false,
-        "addedCount": 7,
-        "durationMs": 66911,
-        "latestPublishedAt": "2027-01-01T12:11:50.000Z",
-        "usedEndpoint": "rsshub-balancer.virworks.moe"
+        "addedCount": 8,
+        "durationMs": 38751,
+        "latestPublishedAt": "2027-01-01T15:24:00.000Z",
+        "usedEndpoint": "rsshub.rssforever.com"
       },
       {
         "sourceId": "source_dae28d24f5",
@@ -11501,10 +11484,10 @@ window.FINHOT_DATA = {
         "fetchLimit": 30,
         "fetchLimitExpanded": false,
         "fetchLimitReached": false,
-        "addedCount": 6,
-        "durationMs": 51434,
-        "latestPublishedAt": "2027-01-01T12:36:55.000Z",
-        "usedEndpoint": "rsshub-balancer.virworks.moe"
+        "addedCount": 4,
+        "durationMs": 912,
+        "latestPublishedAt": "2027-01-01T16:34:22.000Z",
+        "usedEndpoint": "rsshub.rssforever.com"
       },
       {
         "sourceId": "source_7b954bfc72",
@@ -11515,16 +11498,16 @@ window.FINHOT_DATA = {
         "success": true,
         "usable": true,
         "stale": false,
-        "itemCount": 33,
-        "rawItemCount": 33,
-        "acceptedItemCount": 33,
+        "itemCount": 34,
+        "rawItemCount": 34,
+        "acceptedItemCount": 34,
         "initialFetchLimit": 30,
         "fetchLimit": 50,
         "fetchLimitExpanded": true,
         "fetchLimitReached": false,
-        "addedCount": 12,
-        "durationMs": 16975,
-        "latestPublishedAt": "2027-01-01T12:27:48.000Z",
+        "addedCount": 0,
+        "durationMs": 38873,
+        "latestPublishedAt": "2027-01-01T16:32:52.000Z",
         "usedEndpoint": "rsshub.rssforever.com"
       },
       {
@@ -11544,9 +11527,9 @@ window.FINHOT_DATA = {
         "fetchLimitExpanded": false,
         "fetchLimitReached": false,
         "addedCount": 0,
-        "durationMs": 51607,
+        "durationMs": 1067,
         "latestPublishedAt": "2027-01-01T07:51:28.000Z",
-        "usedEndpoint": "rsshub-balancer.virworks.moe"
+        "usedEndpoint": "rsshub.rssforever.com"
       },
       {
         "sourceId": "source_0ac92ff106",
@@ -11565,9 +11548,9 @@ window.FINHOT_DATA = {
         "fetchLimitExpanded": false,
         "fetchLimitReached": false,
         "addedCount": 0,
-        "durationMs": 51430,
+        "durationMs": 1510,
         "latestPublishedAt": "2026-12-29T16:00:00.000Z",
-        "usedEndpoint": "rsshub-balancer.virworks.moe"
+        "usedEndpoint": "rsshub.rssforever.com"
       },
       {
         "sourceId": "source_adf9a67b7f",
@@ -11575,20 +11558,20 @@ window.FINHOT_DATA = {
         "tier": "S0",
         "category": "regulatory",
         "transport": "rsshub",
-        "success": false,
-        "usable": false,
+        "success": true,
+        "usable": true,
         "stale": false,
-        "itemCount": 0,
-        "rawItemCount": 0,
-        "acceptedItemCount": 0,
-        "initialFetchLimit": 1,
-        "fetchLimit": 1,
+        "itemCount": 18,
+        "rawItemCount": 18,
+        "acceptedItemCount": 18,
+        "initialFetchLimit": 30,
+        "fetchLimit": 30,
         "fetchLimitExpanded": false,
         "fetchLimitReached": false,
         "addedCount": 0,
-        "durationMs": 100977,
-        "latestPublishedAt": null,
-        "usedEndpoint": null
+        "durationMs": 35116,
+        "latestPublishedAt": "2026-12-31T04:53:12.000Z",
+        "usedEndpoint": "rsshub.rssforever.com"
       },
       {
         "sourceId": "source_0936db37cf",
@@ -11606,9 +11589,9 @@ window.FINHOT_DATA = {
         "fetchLimit": 30,
         "fetchLimitExpanded": false,
         "fetchLimitReached": false,
-        "addedCount": 4,
-        "durationMs": 464,
-        "latestPublishedAt": "2027-01-01T03:00:16.000Z",
+        "addedCount": 1,
+        "durationMs": 671,
+        "latestPublishedAt": "2027-01-01T07:55:12.000Z",
         "usedEndpoint": "cn.investing.com"
       },
       {
@@ -11628,7 +11611,7 @@ window.FINHOT_DATA = {
         "fetchLimitExpanded": false,
         "fetchLimitReached": false,
         "addedCount": 7,
-        "durationMs": 442,
+        "durationMs": 679,
         "latestPublishedAt": "2026-12-31T16:09:49.000Z",
         "usedEndpoint": "cn.investing.com"
       },
@@ -11648,9 +11631,9 @@ window.FINHOT_DATA = {
         "fetchLimit": 40,
         "fetchLimitExpanded": false,
         "fetchLimitReached": false,
-        "addedCount": 34,
-        "durationMs": 33021,
-        "latestPublishedAt": "2027-01-01T05:54:23.000Z",
+        "addedCount": 35,
+        "durationMs": 44751,
+        "latestPublishedAt": "2027-01-01T13:08:17.000Z",
         "usedEndpoint": "developer.zhihu.com"
       },
       {
@@ -11670,23 +11653,23 @@ window.FINHOT_DATA = {
         "fetchLimitExpanded": false,
         "fetchLimitReached": false,
         "addedCount": 5,
-        "durationMs": 9454,
+        "durationMs": 8034,
         "latestPublishedAt": "2026-12-31T08:59:00.000Z",
         "usedEndpoint": null
       }
     ],
     "phaseTimings": {
-      "load": 8,
-      "sources": 100988,
-      "cpu-merge": 18,
-      "llm-select": 160,
-      "cpu-curation": 53,
-      "llm-events-judge": 19,
-      "cpu-events": 333,
+      "load": 11,
+      "sources": 44770,
+      "cpu-merge": 19,
+      "llm-select": 172,
+      "cpu-curation": 59,
+      "llm-events-judge": 27,
+      "cpu-events": 386,
       "llm-events-summary": 0,
-      "cpu-history": 9,
-      "macro": 1791,
-      "llm-analysis": 19
+      "cpu-history": 11,
+      "macro": 1499,
+      "llm-analysis": 24
     }
   },
   "historyStats": {
@@ -11695,7 +11678,7 @@ window.FINHOT_DATA = {
     "retentionDays": 90
   },
   "macro": {
-    "updatedAt": "2027-01-01T12:50:08.982Z",
+    "updatedAt": "2027-01-01T16:48:59.184Z",
     "indicators": [
       {
         "key": "lpr1y",
@@ -11908,7 +11891,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 6,
         "firstSeenAt": "2026-12-25T11:31:33.325Z",
-        "lastSeenAt": "2027-01-01T12:50:08.982Z",
+        "lastSeenAt": "2027-01-01T16:48:59.184Z",
         "status": "developing",
         "summary": "潘功胜与吴清会谈，证监会与央行等就资本市场改革发展稳定工作交流",
         "latestProgress": "证监会与央行、国资委、金融监管总局等交流资本市场改革发展稳定工作"
@@ -11923,7 +11906,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 49,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2027-01-01T12:50:08.982Z",
+        "lastSeenAt": "2027-01-01T16:48:59.184Z",
         "status": "developing",
         "summary": "2026年港股IPO回暖，巨无霸项目再现，投行投入增加。",
         "latestProgress": "12月31日港股公告精选：君实生物与复星医药达成BD合作。"
@@ -11947,7 +11930,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 45,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2027-01-01T12:50:08.982Z",
+        "lastSeenAt": "2027-01-01T16:48:59.184Z",
         "status": "developing",
         "summary": "2026年美股全年涨幅创四年最小，AI交易退潮、能源股领涨，七巨头沦为落后股",
         "latestProgress": "美股四连阴收官，半导体光通信低迷，铜矿股受关税提振，布油涨超7%"
@@ -11962,7 +11945,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 49,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2027-01-01T12:50:08.982Z",
+        "lastSeenAt": "2027-01-01T16:48:59.184Z",
         "status": "developing",
         "summary": "博道基金董事长莫泰山表示，A股权益投资将重回阿尔法时代。",
         "latestProgress": "莫泰山最新发声：A股权益投资将重回阿尔法时代。"
@@ -11982,7 +11965,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 9,
         "firstSeenAt": "2026-12-29T07:00:46.344Z",
-        "lastSeenAt": "2027-01-01T12:50:08.982Z",
+        "lastSeenAt": "2027-01-01T16:48:59.184Z",
         "status": "developing",
         "summary": "原油与铜价携手大涨，美联储加息预期升温，市场定价上半年加息三次。",
         "latestProgress": "跨年夜交易员火速押注美联储年中前加息三次。"
@@ -11997,7 +11980,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 49,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2027-01-01T12:50:08.982Z",
+        "lastSeenAt": "2027-01-01T16:48:59.184Z",
         "status": "developing",
         "summary": "韩国12月CPI通胀加速，央行维持紧缩压力不减。",
         "latestProgress": "最新报道显示韩国12月CPI通胀加速，央行紧缩压力不减。"
@@ -12015,7 +11998,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 3,
         "firstSeenAt": "2026-12-31T12:20:36.412Z",
-        "lastSeenAt": "2027-01-01T12:50:08.982Z",
+        "lastSeenAt": "2027-01-01T16:48:59.184Z",
         "status": "developing",
         "summary": "证监会发布《证券市场先行赔付指导意见》，完善投资者赔偿机制",
         "latestProgress": "证监会同日通报金通灵、美尚生态、锦州港虚假陈述案，已作出行政处罚"
@@ -12023,17 +12006,14 @@ window.FINHOT_DATA = {
       {
         "eventId": "event_0c69dc480481",
         "title": "财联社12月31日电，美国2年期国债收益率日内上涨10个基点，至4.95%。",
-        "mainItemId": "news_434ac11326c4",
-        "relatedItemIds": [
-          "news_dc546851c5e5"
-        ],
+        "mainItemId": "news_dc546851c5e5",
+        "relatedItemIds": [],
         "evidenceItemIds": [
-          "news_434ac11326c4",
           "news_dc546851c5e5"
         ],
-        "historicalEvidenceCount": 1,
+        "historicalEvidenceCount": 2,
         "firstSeenAt": "2026-12-31T16:31:16.243Z",
-        "lastSeenAt": "2027-01-01T12:50:08.982Z",
+        "lastSeenAt": "2027-01-01T16:48:59.184Z",
         "status": "developing",
         "summary": "美债收益率普遍上行，2年期涨10基点至4.95%，5年期涨15基点。",
         "latestProgress": "五年期美债收益率涨15个基点，刷新日高至5.04%。"
@@ -12048,7 +12028,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 2,
         "firstSeenAt": "2026-12-31T16:31:16.243Z",
-        "lastSeenAt": "2027-01-01T12:50:08.982Z",
+        "lastSeenAt": "2027-01-01T16:48:59.184Z",
         "status": "developing",
         "summary": "汇丰调查：新兴市场投资者信心跌至两年最低，担忧美国高利率与AI热潮消退。",
         "latestProgress": "美国30年期固定抵押贷款平均利率升至7.25%，8周期国库券中标利率4.290%。"
@@ -12063,7 +12043,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 3,
         "firstSeenAt": "2026-12-29T20:04:01.572Z",
-        "lastSeenAt": "2027-01-01T12:50:08.982Z",
+        "lastSeenAt": "2027-01-01T16:48:59.184Z",
         "status": "developing",
         "summary": "美联储隔夜逆回购协议（RRP）使用规模为222.76亿美元。",
         "latestProgress": "财联社1月1日报道，美联储周四隔夜逆回购使用规模为222.76亿美元。"
@@ -12336,12 +12316,12 @@ window.FINHOT_DATA = {
 };
 window.KEYWORD_INDEX = {
   "保险": [
+    "news_8573106950ae",
     "news_982da34e9929",
     "news_b7f5e349cf94",
     "news_54d53c798e84",
     "news_f70b5442036a",
     "news_9a64442c4eab",
-    "news_398e35df186f",
     "news_24e132df3732",
     "news_2a3ba0248772"
   ],
@@ -12354,10 +12334,8 @@ window.KEYWORD_INDEX = {
   "保额": [
     "news_cada49a8add2"
   ],
-  "保险业": [
-    "news_398e35df186f"
-  ],
   "保险公司": [
+    "news_8573106950ae",
     "news_f70b5442036a",
     "news_9a64442c4eab"
   ],
@@ -12389,19 +12367,20 @@ window.KEYWORD_INDEX = {
     "news_24e132df3732"
   ],
   "银行": [
+    "news_61bc0c64cb49",
     "news_a32ac888372e",
     "news_f18f304e033e",
-    "news_2761e45df84f",
     "news_24e132df3732",
     "news_49dbfe57120a",
     "news_a2af3fb05e89"
   ],
   "央行": [
+    "news_74effd04faa8",
     "news_4a4c7adb4327",
-    "news_202dd1c70cec",
-    "news_2761e45df84f"
+    "news_202dd1c70cec"
   ],
   "利率": [
+    "news_74effd04faa8",
     "news_cada49a8add2",
     "news_beca3b5138bc",
     "news_523f42d4c106",
@@ -12431,9 +12410,6 @@ window.KEYWORD_INDEX = {
   "流动性": [
     "news_a2af3fb05e89"
   ],
-  "理财": [
-    "news_398e35df186f"
-  ],
   "股票": [
     "news_cc9fc09639f2",
     "news_3ae51d93dde4",
@@ -12462,13 +12438,13 @@ window.KEYWORD_INDEX = {
     "news_2977f2bdefb7",
     "news_fbd48ec331fc",
     "news_2e1dccb7077d",
-    "news_4d326c2bca4c",
-    "news_cdf954a36305"
+    "news_4d326c2bca4c"
   ],
   "指数": [
     "news_1d693c0ed8de",
     "news_3ae51d93dde4",
     "news_52e34decee5d",
+    "news_f23a3b36614c",
     "news_857cdf6f2800",
     "news_7ed3895238e6",
     "news_523f42d4c106",
@@ -12479,8 +12455,7 @@ window.KEYWORD_INDEX = {
     "news_8cd6faf78dc3",
     "news_1b94112fc68b",
     "news_2e1dccb7077d",
-    "news_4d326c2bca4c",
-    "news_cdf954a36305"
+    "news_4d326c2bca4c"
   ],
   "沪深300": [
     "news_df9080217e28"
@@ -12510,8 +12485,6 @@ window.KEYWORD_INDEX = {
     "news_85ef98fe1ab1",
     "news_2e1dccb7077d",
     "news_0240819e6262",
-    "news_434ac11326c4",
-    "news_b1bed2cdef10",
     "news_fbbf653b54c0"
   ],
   "期货": [
@@ -12534,7 +12507,6 @@ window.KEYWORD_INDEX = {
     "news_59d01e854643",
     "news_53f5e9af264f",
     "news_fbd48ec331fc",
-    "news_2722fb1274a7",
     "news_f0045aee5f23"
   ],
   "减持": [
@@ -12555,9 +12527,6 @@ window.KEYWORD_INDEX = {
   "投行": [
     "news_4afe56cc6c17"
   ],
-  "经纪": [
-    "news_398e35df186f"
-  ],
   "投资者": [
     "news_cc9fc09639f2",
     "news_53ce916977a4",
@@ -12569,6 +12538,8 @@ window.KEYWORD_INDEX = {
     "news_0b190bc26a79"
   ],
   "机构": [
+    "news_2a4ede6edd15",
+    "news_8573106950ae",
     "news_1f364cfc9a85",
     "news_b868a8635b87",
     "news_3ae51d93dde4",
@@ -12625,6 +12596,7 @@ window.KEYWORD_INDEX = {
     "news_bfbc43911183"
   ],
   "通报": [
+    "news_61bc0c64cb49",
     "news_6d6c2d9bc57c",
     "news_846c7ce244cb",
     "news_b01cbce53da4",
@@ -12641,7 +12613,6 @@ window.KEYWORD_INDEX = {
   ],
   "办法": [
     "news_b7f5e349cf94",
-    "news_398e35df186f",
     "news_0b190bc26a79",
     "news_ec2609d9fcb4"
   ],
@@ -12675,16 +12646,13 @@ window.KEYWORD_INDEX = {
     "news_ec2609d9fcb4"
   ],
   "解读": [
-    "news_43a97aa520b2",
-    "news_2722fb1274a7"
-  ],
-  "牌照": [
-    "news_398e35df186f"
+    "news_43a97aa520b2"
   ],
   "返佣": [
     "news_be2cd97ee46f"
   ],
   "经济": [
+    "news_74effd04faa8",
     "news_ced15a5b5685",
     "news_09a20b798fe9",
     "news_67ddc9056c44",
@@ -12694,8 +12662,6 @@ window.KEYWORD_INDEX = {
     "news_937b2c1e0d30",
     "news_b389d184e3ca",
     "news_3edf72c5a82d",
-    "news_23e23ab89cb9",
-    "news_485954053e31",
     "news_0b190bc26a79",
     "news_49dbfe57120a"
   ],
@@ -12712,21 +12678,23 @@ window.KEYWORD_INDEX = {
     "news_4afe56cc6c17"
   ],
   "货币政策": [
+    "news_74effd04faa8",
     "news_a32ac888372e",
     "news_b4b7200c2691",
     "news_ff4666898cb0",
-    "news_f18f304e033e",
-    "news_2761e45df84f"
+    "news_f18f304e033e"
   ],
   "汇率": [
     "news_52e34decee5d"
   ],
   "人民币": [
     "news_52e34decee5d",
-    "news_a32ac888372e",
-    "news_398e35df186f"
+    "news_a32ac888372e"
   ],
   "美元": [
+    "news_2a4ede6edd15",
+    "news_61bc0c64cb49",
+    "news_a7a95ca06763",
     "news_53ce916977a4",
     "news_52e34decee5d",
     "news_f36de29a6229",
@@ -12758,6 +12726,7 @@ window.KEYWORD_INDEX = {
     "news_523f42d4c106"
   ],
   "通胀": [
+    "news_74effd04faa8",
     "news_f36de29a6229",
     "news_b4b7200c2691",
     "news_2eecd730e913",
@@ -12786,6 +12755,8 @@ window.KEYWORD_INDEX = {
     "news_c60a85fd8a96"
   ],
   "消费": [
+    "news_74effd04faa8",
+    "news_8573106950ae",
     "news_cb27a9d71444",
     "news_caed99fb0a61",
     "news_b2707a5dce90",
@@ -12794,8 +12765,7 @@ window.KEYWORD_INDEX = {
     "news_e98794f47c8b",
     "news_97af5fe47166",
     "news_e4ebed5611c4",
-    "news_2eecd730e913",
-    "news_2722fb1274a7"
+    "news_2eecd730e913"
   ],
   "投资": [
     "news_cc9fc09639f2",
@@ -12822,11 +12792,11 @@ window.KEYWORD_INDEX = {
     "news_27b532486410",
     "news_3edf72c5a82d",
     "news_bfbc43911183",
-    "news_398e35df186f",
     "news_f0045aee5f23",
     "news_0b190bc26a79"
   ],
   "出口": [
+    "news_a7a95ca06763",
     "news_0ef5eade0c95",
     "news_49474a86b439",
     "news_268bbb5e5cf8",
@@ -12835,10 +12805,10 @@ window.KEYWORD_INDEX = {
     "news_347dcc16b487",
     "news_97af5fe47166",
     "news_a3c90aa594cc",
-    "news_06e56880ce74",
-    "news_2722fb1274a7"
+    "news_06e56880ce74"
   ],
   "进口": [
+    "news_a7a95ca06763",
     "news_4299fccce928",
     "news_b2707a5dce90",
     "news_a3c90aa594cc",
@@ -12846,6 +12816,7 @@ window.KEYWORD_INDEX = {
     "news_e80fe2841368"
   ],
   "贸易": [
+    "news_a7a95ca06763",
     "news_4299fccce928",
     "news_6d6c2d9bc57c",
     "news_19a0ffe39674",
@@ -12854,12 +12825,14 @@ window.KEYWORD_INDEX = {
     "news_06e56880ce74"
   ],
   "产业链": [
+    "news_f9ee4d7b5231",
     "news_884af954883b",
     "news_be7508d431a7",
     "news_4c94be03f53d",
     "news_ff4666898cb0"
   ],
   "供应链": [
+    "news_f9ee4d7b5231",
     "news_884af954883b",
     "news_be7508d431a7",
     "news_3edf72c5a82d"
@@ -12871,13 +12844,15 @@ window.KEYWORD_INDEX = {
     "news_831589ff79e3",
     "news_54d53c798e84"
   ],
+  "失业": [
+    "news_dfbce2484607"
+  ],
   "收入": [
     "news_3982e6027012",
     "news_8887ec667de6",
     "news_45c88b0efd8e",
     "news_831589ff79e3",
-    "news_a5a9aaba9544",
-    "news_2722fb1274a7"
+    "news_a5a9aaba9544"
   ],
   "黄金": [
     "news_52e34decee5d",
@@ -12911,6 +12886,7 @@ window.KEYWORD_INDEX = {
     "news_555b10235daf"
   ],
   "工业": [
+    "news_f9ee4d7b5231",
     "news_fc6f4ae35625",
     "news_b0fa53de01bd",
     "news_988a85c3cb54",
@@ -12922,11 +12898,11 @@ window.KEYWORD_INDEX = {
   "利润": [
     "news_cc9fc09639f2",
     "news_4299fccce928",
-    "news_347dcc16b487",
-    "news_2722fb1274a7"
+    "news_347dcc16b487"
   ],
   "股市": [
     "news_edce2f6bf4fa",
+    "news_f23a3b36614c",
     "news_639f75ca52ec",
     "news_df9080217e28",
     "news_82ddd2d357c3",
@@ -12949,11 +12925,7 @@ window.KEYWORD_INDEX = {
     "news_7854b6402962",
     "news_2977f2bdefb7",
     "news_1758e9b65037",
-    "news_2e1dccb7077d",
-    "news_485954053e31"
-  ],
-  "财报": [
-    "news_2722fb1274a7"
+    "news_2e1dccb7077d"
   ],
   "资产配置": [
     "news_0b190bc26a79"

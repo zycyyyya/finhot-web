@@ -1,9 +1,9 @@
 // finhot auto-generated slim payload - do not edit by hand
-// Generated: 2027-01-01T16:48:59.184Z
+// Generated: 2027-01-01T19:57:12.700Z
 window.FINHOT_DATA = {
   "date": "2027-01-02",
-  "generatedAt": "2027-01-01T16:48:59.184Z",
-  "lead": "今日新增 65 条，共 150 条精选资讯",
+  "generatedAt": "2027-01-01T19:57:12.700Z",
+  "lead": "今日新增 60 条，共 150 条精选资讯",
   "aiAnalysis": {
     "schemaVersion": "2.0",
     "generatedBy": "cached",
@@ -27,7 +27,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 6,
         "firstSeenAt": "2026-12-25T11:31:33.325Z",
-        "lastSeenAt": "2027-01-01T16:48:59.184Z",
+        "lastSeenAt": "2027-01-01T19:57:12.700Z",
         "status": "developing",
         "summary": "潘功胜与吴清会谈，证监会与央行等就资本市场改革发展稳定工作交流",
         "latestProgress": "证监会与央行、国资委、金融监管总局等交流资本市场改革发展稳定工作"
@@ -42,7 +42,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 49,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2027-01-01T16:48:59.184Z",
+        "lastSeenAt": "2027-01-01T19:57:12.700Z",
         "status": "developing",
         "summary": "2026年港股IPO回暖，巨无霸项目再现，投行投入增加。",
         "latestProgress": "12月31日港股公告精选：君实生物与复星医药达成BD合作。"
@@ -66,7 +66,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 45,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2027-01-01T16:48:59.184Z",
+        "lastSeenAt": "2027-01-01T19:57:12.700Z",
         "status": "developing",
         "summary": "2026年美股全年涨幅创四年最小，AI交易退潮、能源股领涨，七巨头沦为落后股",
         "latestProgress": "美股四连阴收官，半导体光通信低迷，铜矿股受关税提振，布油涨超7%"
@@ -81,7 +81,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 49,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2027-01-01T16:48:59.184Z",
+        "lastSeenAt": "2027-01-01T19:57:12.700Z",
         "status": "developing",
         "summary": "博道基金董事长莫泰山表示，A股权益投资将重回阿尔法时代。",
         "latestProgress": "莫泰山最新发声：A股权益投资将重回阿尔法时代。"
@@ -101,7 +101,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 9,
         "firstSeenAt": "2026-12-29T07:00:46.344Z",
-        "lastSeenAt": "2027-01-01T16:48:59.184Z",
+        "lastSeenAt": "2027-01-01T19:57:12.700Z",
         "status": "developing",
         "summary": "原油与铜价携手大涨，美联储加息预期升温，市场定价上半年加息三次。",
         "latestProgress": "跨年夜交易员火速押注美联储年中前加息三次。"
@@ -116,7 +116,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 49,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2027-01-01T16:48:59.184Z",
+        "lastSeenAt": "2027-01-01T19:57:12.700Z",
         "status": "developing",
         "summary": "韩国12月CPI通胀加速，央行维持紧缩压力不减。",
         "latestProgress": "最新报道显示韩国12月CPI通胀加速，央行紧缩压力不减。"
@@ -134,25 +134,10 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 3,
         "firstSeenAt": "2026-12-31T12:20:36.412Z",
-        "lastSeenAt": "2027-01-01T16:48:59.184Z",
+        "lastSeenAt": "2027-01-01T19:57:12.700Z",
         "status": "developing",
         "summary": "证监会发布《证券市场先行赔付指导意见》，完善投资者赔偿机制",
         "latestProgress": "证监会同日通报金通灵、美尚生态、锦州港虚假陈述案，已作出行政处罚"
-      },
-      {
-        "eventId": "event_0c69dc480481",
-        "title": "财联社12月31日电，美国2年期国债收益率日内上涨10个基点，至4.95%。",
-        "mainItemId": "news_dc546851c5e5",
-        "relatedItemIds": [],
-        "evidenceItemIds": [
-          "news_dc546851c5e5"
-        ],
-        "historicalEvidenceCount": 2,
-        "firstSeenAt": "2026-12-31T16:31:16.243Z",
-        "lastSeenAt": "2027-01-01T16:48:59.184Z",
-        "status": "developing",
-        "summary": "美债收益率普遍上行，2年期涨10基点至4.95%，5年期涨15基点。",
-        "latestProgress": "五年期美债收益率涨15个基点，刷新日高至5.04%。"
       },
       {
         "eventId": "event_993b8fd2d025",
@@ -164,7 +149,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 2,
         "firstSeenAt": "2026-12-31T16:31:16.243Z",
-        "lastSeenAt": "2027-01-01T16:48:59.184Z",
+        "lastSeenAt": "2027-01-01T19:57:12.700Z",
         "status": "developing",
         "summary": "汇丰调查：新兴市场投资者信心跌至两年最低，担忧美国高利率与AI热潮消退。",
         "latestProgress": "美国30年期固定抵押贷款平均利率升至7.25%，8周期国库券中标利率4.290%。"
@@ -179,10 +164,28 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 3,
         "firstSeenAt": "2026-12-29T20:04:01.572Z",
-        "lastSeenAt": "2027-01-01T16:48:59.184Z",
+        "lastSeenAt": "2027-01-01T19:57:12.700Z",
         "status": "developing",
         "summary": "美联储隔夜逆回购协议（RRP）使用规模为222.76亿美元。",
         "latestProgress": "财联社1月1日报道，美联储周四隔夜逆回购使用规模为222.76亿美元。"
+      },
+      {
+        "eventId": "event_cf55445cd947",
+        "title": "“圣诞行情”恐落空！美股年末四连跌，AI泡沫担忧、鹰派美联储与油价冲击三重打压",
+        "mainItemId": "news_2e1dccb7077d",
+        "relatedItemIds": [
+          "news_9524f4c2d7f0"
+        ],
+        "evidenceItemIds": [
+          "news_2e1dccb7077d",
+          "news_9524f4c2d7f0"
+        ],
+        "historicalEvidenceCount": 2,
+        "firstSeenAt": "2026-12-30T16:18:21.105Z",
+        "lastSeenAt": "2027-01-01T19:57:12.700Z",
+        "status": "developing",
+        "summary": "美股年末四连跌，AI泡沫、鹰派美联储与油价三重打压，“圣诞行情”恐落空。",
+        "latestProgress": "2027年战火、AI黑客、大国科技博弈三大风险压顶，美联储兜底信仰恐遭颠覆。"
       }
     ],
     "dailySummary": {
@@ -499,6 +502,12 @@ window.FINHOT_DATA = {
       "sourceUrl": "https://wallstreetcn.com/articles/3789355"
     },
     {
+      "id": "news_9524f4c2d7f0",
+      "title": "战火、AI黑客以及大国科技博弈！2027年三大风险压顶美股，“美联储兜底”信仰恐遭颠覆",
+      "sourceName": "英为财情",
+      "sourceUrl": "https://cn.investing.com/news/stock-market-news/article-3734379"
+    },
+    {
       "id": "news_af254f74ca36",
       "title": "美股四连阴告别2026，半导体光通信持续低迷，关税引爆铜矿股，中东阴云再起布油涨超7%",
       "sourceName": "第一财经",
@@ -529,12 +538,6 @@ window.FINHOT_DATA = {
       "sourceUrl": "https://cn.investing.com/news/stock-market-news/article-3734353"
     },
     {
-      "id": "news_dc546851c5e5",
-      "title": "财联社1月1日电，美国五年期国债收益率涨15个基点，刷新日高至5.04%。",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2579064"
-    },
-    {
       "id": "news_85ef98fe1ab1",
       "title": "美国国债在月末延续跌势 期货成交量巨大",
       "sourceName": "财联社",
@@ -551,6 +554,12 @@ window.FINHOT_DATA = {
       "title": "财联社1月1日电，美联储周四隔夜逆回购协议（RRP）使用规模为222.76亿美元。",
       "sourceName": "财联社",
       "sourceUrl": "https://www.cls.cn/detail/2579057"
+    },
+    {
+      "id": "news_2e1dccb7077d",
+      "title": "“圣诞行情”恐落空！美股年末四连跌，AI泡沫担忧、鹰派美联储与油价冲击三重打压",
+      "sourceName": "华尔街见闻",
+      "sourceUrl": "https://wallstreetcn.com/articles/3789343"
     },
     {
       "id": "news_13ccaf03eded",

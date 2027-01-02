@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2027-01-01T19:57:12.700Z",
+  "generatedAt": "2027-01-02T05:59:26.455Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
@@ -9,7 +9,7 @@
       "clusterVersion": 2,
       "title": "中国人民银行行长潘功胜与中国证监会主席吴清举行会谈",
       "firstSeenAt": "2026-12-25T11:31:33.325Z",
-      "lastSeenAt": "2027-01-01T19:57:12.700Z",
+      "lastSeenAt": "2027-01-02T05:59:26.455Z",
       "latestItemPublishedAt": "2026-12-25T03:10:26.000Z",
       "primaryItemId": "news_a2af3fb05e89",
       "evidenceItemIds": [
@@ -31,7 +31,7 @@
       "clusterVersion": 2,
       "title": "智通港股52周新高、新低统计|1月1日",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2027-01-01T19:57:12.700Z",
+      "lastSeenAt": "2027-01-02T05:59:26.455Z",
       "latestItemPublishedAt": "2027-01-01T00:58:37.000Z",
       "primaryItemId": "news_a03510ef6103",
       "evidenceItemIds": [
@@ -95,7 +95,7 @@
       "clusterVersion": 2,
       "title": "Gamma“缓冲垫”消失，美股直面宏观风险，标普跌破7300点或引发年末抛售",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2027-01-01T19:57:12.700Z",
+      "lastSeenAt": "2027-01-02T05:59:26.455Z",
       "latestItemPublishedAt": "2027-01-01T11:10:19.000Z",
       "primaryItemId": "news_2977f2bdefb7",
       "evidenceItemIds": [
@@ -159,11 +159,10 @@
       "clusterVersion": 2,
       "title": "博道基金董事长莫泰山：A股权益投资将重回阿尔法时代",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2027-01-01T19:57:12.700Z",
-      "latestItemPublishedAt": "2027-01-01T01:15:13.000Z",
+      "lastSeenAt": "2027-01-02T05:59:26.455Z",
+      "latestItemPublishedAt": "2027-01-02T02:03:42.000Z",
       "primaryItemId": "news_df9080217e28",
       "evidenceItemIds": [
-        "news_c8990814ca55",
         "news_630411429be6",
         "news_5de386a6af82",
         "news_4872095d2194",
@@ -212,7 +211,8 @@
         "news_2166ffd34b1e",
         "news_f40ce38ab92a",
         "news_5a703bcd7fc0",
-        "news_df9080217e28"
+        "news_df9080217e28",
+        "news_3dde4fd8cc02"
       ],
       "status": "developing",
       "summary": "博道基金董事长莫泰山表示，A股权益投资将重回阿尔法时代。",
@@ -223,7 +223,7 @@
       "clusterVersion": 2,
       "title": "增额终身寿险在哪里买比较好?推荐奶爸保",
       "firstSeenAt": "2026-12-30T07:16:41.748Z",
-      "lastSeenAt": "2027-01-01T19:57:12.700Z",
+      "lastSeenAt": "2027-01-02T05:59:26.455Z",
       "latestItemPublishedAt": "2026-12-30T06:25:23.000Z",
       "primaryItemId": "news_e33911ec224a",
       "evidenceItemIds": [
@@ -239,7 +239,7 @@
       "clusterVersion": 2,
       "title": "原油与铜价携手大涨，美联储加息预期火速升温! 市场开始定价上半年加息三次",
       "firstSeenAt": "2026-12-29T07:00:46.344Z",
-      "lastSeenAt": "2027-01-01T19:57:12.700Z",
+      "lastSeenAt": "2027-01-02T05:59:26.455Z",
       "latestItemPublishedAt": "2026-12-31T23:52:51.000Z",
       "primaryItemId": "news_7854b6402962",
       "evidenceItemIds": [
@@ -265,7 +265,7 @@
       "clusterVersion": 2,
       "title": "一图读懂｜2027全球央行路径全景图",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2027-01-01T19:57:12.700Z",
+      "lastSeenAt": "2027-01-02T05:59:26.455Z",
       "latestItemPublishedAt": "2027-01-01T10:38:21.000Z",
       "primaryItemId": "news_4a4c7adb4327",
       "evidenceItemIds": [
@@ -329,7 +329,7 @@
       "clusterVersion": 2,
       "title": "中国证监会发布《证券市场先行赔付指导意见》",
       "firstSeenAt": "2026-12-31T12:20:36.412Z",
-      "lastSeenAt": "2027-01-01T19:57:12.700Z",
+      "lastSeenAt": "2027-01-02T05:59:26.455Z",
       "latestItemPublishedAt": "2026-12-31T13:07:09.000Z",
       "primaryItemId": "news_0abbc723f252",
       "evidenceItemIds": [
@@ -348,7 +348,7 @@
       "clusterVersion": 2,
       "title": "汇丰调查：新兴市场投资者信心跌至两年最低，美国高利率和AI热潮消退是两大担忧",
       "firstSeenAt": "2026-12-31T16:31:16.243Z",
-      "lastSeenAt": "2027-01-01T19:57:12.700Z",
+      "lastSeenAt": "2027-01-02T05:59:26.455Z",
       "latestItemPublishedAt": "2026-12-31T17:02:51.000Z",
       "primaryItemId": "news_688bc51d726d",
       "evidenceItemIds": [
@@ -365,7 +365,7 @@
       "clusterVersion": 2,
       "title": "财联社1月1日电，美联储周四隔夜逆回购协议（RRP）使用规模为222.76亿美元。",
       "firstSeenAt": "2026-12-29T20:04:01.572Z",
-      "lastSeenAt": "2027-01-01T19:57:12.700Z",
+      "lastSeenAt": "2027-01-02T05:59:26.455Z",
       "latestItemPublishedAt": "2026-12-31T18:17:11.000Z",
       "primaryItemId": "news_1758e9b65037",
       "evidenceItemIds": [
@@ -383,7 +383,7 @@
       "clusterVersion": 2,
       "title": "“圣诞行情”恐落空！美股年末四连跌，AI泡沫担忧、鹰派美联储与油价冲击三重打压",
       "firstSeenAt": "2026-12-30T16:18:21.105Z",
-      "lastSeenAt": "2027-01-01T19:57:12.700Z",
+      "lastSeenAt": "2027-01-02T05:59:26.455Z",
       "latestItemPublishedAt": "2026-12-31T23:27:05.000Z",
       "primaryItemId": "news_2e1dccb7077d",
       "evidenceItemIds": [
@@ -401,7 +401,7 @@
       "clusterVersion": 2,
       "title": "美债利率 11 连涨施压 BTC，2027 年 1 月美联储决议成关键",
       "firstSeenAt": "2026-12-31T06:10:07.122Z",
-      "lastSeenAt": "2027-01-01T19:57:12.700Z",
+      "lastSeenAt": "2027-01-02T05:59:26.455Z",
       "latestItemPublishedAt": "2026-12-31T20:24:09.000Z",
       "primaryItemId": "news_2a5147799788",
       "evidenceItemIds": [
@@ -418,7 +418,7 @@
       "clusterVersion": 2,
       "title": "历时六年 《中国人民银行法》完成修订",
       "firstSeenAt": "2027-01-01T06:44:25.279Z",
-      "lastSeenAt": "2027-01-01T19:57:12.700Z",
+      "lastSeenAt": "2027-01-02T05:59:26.455Z",
       "latestItemPublishedAt": "2027-01-01T04:50:03.000Z",
       "primaryItemId": "news_a32ac888372e",
       "evidenceItemIds": [
@@ -434,7 +434,7 @@
       "clusterVersion": 2,
       "title": "广州中院裁定：恒大地产集团破产",
       "firstSeenAt": "2027-01-01T06:44:25.279Z",
-      "lastSeenAt": "2027-01-01T19:57:12.700Z",
+      "lastSeenAt": "2027-01-02T05:59:26.455Z",
       "latestItemPublishedAt": "2027-01-01T02:04:51.000Z",
       "primaryItemId": "news_d198733d75d5",
       "evidenceItemIds": [
@@ -450,12 +450,28 @@
       "clusterVersion": 2,
       "title": "全球主权基金2026年减配美国，加码亚洲市场，对华投资翻四倍",
       "firstSeenAt": "2027-01-01T12:50:08.982Z",
-      "lastSeenAt": "2027-01-01T19:57:12.700Z",
+      "lastSeenAt": "2027-01-02T05:59:26.455Z",
       "latestItemPublishedAt": "2027-01-01T08:25:15.000Z",
       "primaryItemId": "news_53ce916977a4",
       "evidenceItemIds": [
         "news_53ce916977a4",
         "news_89beab1c6c7f"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_dc113316adb9",
+      "clusterVersion": 2,
+      "title": "华尔街见闻早餐FM-Radio | 2027年1月1日",
+      "firstSeenAt": "2027-01-02T05:59:26.455Z",
+      "lastSeenAt": "2027-01-02T05:59:26.455Z",
+      "latestItemPublishedAt": "2027-01-01T23:23:53.000Z",
+      "primaryItemId": "news_2a71d2cb43e9",
+      "evidenceItemIds": [
+        "news_2a71d2cb43e9",
+        "news_50611456d58f"
       ],
       "status": "developing",
       "summary": "",

@@ -1,17 +1,15 @@
 // finhot auto-generated slim payload - do not edit by hand
-// Generated: 2027-01-01T19:57:12.700Z
+// Generated: 2027-01-02T05:59:26.455Z
 window.FINHOT_DATA = {
   "date": "2027-01-02",
-  "generatedAt": "2027-01-01T19:57:12.700Z",
-  "lead": "今日新增 60 条，共 150 条精选资讯",
+  "generatedAt": "2027-01-02T05:59:26.455Z",
+  "lead": "今日新增 102 条，共 150 条精选资讯",
   "aiAnalysis": {
     "schemaVersion": "2.0",
     "generatedBy": "cached",
     "dailyTakeaway": {
       "text": "2026年收官日监管密集落地：证监会发布《证券市场先行赔付指导意见》21条，明确出资入专户、扩大至会计所律所、纳入处罚裁量，结束十年试点进入制度化阶段；金融监管总局同步推出保险资管公司监管评级办法，6级机构业务将全面受限，直接约束险资管理平台；《中国人民银行法》修订版将于2027年4月施行，夯实中央银行法律基础。",
-      "evidenceItemIds": [
-        "news_f18f304e033e"
-      ]
+      "evidenceItemIds": []
     },
     "eventClusters": [
       {
@@ -27,7 +25,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 6,
         "firstSeenAt": "2026-12-25T11:31:33.325Z",
-        "lastSeenAt": "2027-01-01T19:57:12.700Z",
+        "lastSeenAt": "2027-01-02T05:59:26.455Z",
         "status": "developing",
         "summary": "潘功胜与吴清会谈，证监会与央行等就资本市场改革发展稳定工作交流",
         "latestProgress": "证监会与央行、国资委、金融监管总局等交流资本市场改革发展稳定工作"
@@ -42,7 +40,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 49,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2027-01-01T19:57:12.700Z",
+        "lastSeenAt": "2027-01-02T05:59:26.455Z",
         "status": "developing",
         "summary": "2026年港股IPO回暖，巨无霸项目再现，投行投入增加。",
         "latestProgress": "12月31日港股公告精选：君实生物与复星医药达成BD合作。"
@@ -50,23 +48,17 @@ window.FINHOT_DATA = {
       {
         "eventId": "event_b08feee93501",
         "title": "Gamma“缓冲垫”消失，美股直面宏观风险，标普跌破7300点或引发年末抛售",
-        "mainItemId": "news_2977f2bdefb7",
+        "mainItemId": "news_af254f74ca36",
         "relatedItemIds": [
-          "news_2eecd730e913",
-          "news_af254f74ca36",
-          "news_1b94112fc68b",
           "news_cc9fc09639f2"
         ],
         "evidenceItemIds": [
-          "news_2977f2bdefb7",
-          "news_2eecd730e913",
           "news_af254f74ca36",
-          "news_1b94112fc68b",
           "news_cc9fc09639f2"
         ],
-        "historicalEvidenceCount": 45,
+        "historicalEvidenceCount": 48,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2027-01-01T19:57:12.700Z",
+        "lastSeenAt": "2027-01-02T05:59:26.455Z",
         "status": "developing",
         "summary": "2026年美股全年涨幅创四年最小，AI交易退潮、能源股领涨，七巨头沦为落后股",
         "latestProgress": "美股四连阴收官，半导体光通信低迷，铜矿股受关税提振，布油涨超7%"
@@ -75,13 +67,16 @@ window.FINHOT_DATA = {
         "eventId": "event_296acd2143ce",
         "title": "博道基金董事长莫泰山：A股权益投资将重回阿尔法时代",
         "mainItemId": "news_df9080217e28",
-        "relatedItemIds": [],
-        "evidenceItemIds": [
-          "news_df9080217e28"
+        "relatedItemIds": [
+          "news_3dde4fd8cc02"
         ],
-        "historicalEvidenceCount": 49,
+        "evidenceItemIds": [
+          "news_df9080217e28",
+          "news_3dde4fd8cc02"
+        ],
+        "historicalEvidenceCount": 48,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2027-01-01T19:57:12.700Z",
+        "lastSeenAt": "2027-01-02T05:59:26.455Z",
         "status": "developing",
         "summary": "博道基金董事长莫泰山表示，A股权益投资将重回阿尔法时代。",
         "latestProgress": "莫泰山最新发声：A股权益投资将重回阿尔法时代。"
@@ -89,19 +84,17 @@ window.FINHOT_DATA = {
       {
         "eventId": "event_3c82204e7f6e",
         "title": "原油与铜价携手大涨，美联储加息预期火速升温! 市场开始定价上半年加息三次",
-        "mainItemId": "news_7854b6402962",
+        "mainItemId": "news_202dd1c70cec",
         "relatedItemIds": [
-          "news_202dd1c70cec",
           "news_b4b7200c2691"
         ],
         "evidenceItemIds": [
           "news_202dd1c70cec",
-          "news_7854b6402962",
           "news_b4b7200c2691"
         ],
-        "historicalEvidenceCount": 9,
+        "historicalEvidenceCount": 10,
         "firstSeenAt": "2026-12-29T07:00:46.344Z",
-        "lastSeenAt": "2027-01-01T19:57:12.700Z",
+        "lastSeenAt": "2027-01-02T05:59:26.455Z",
         "status": "developing",
         "summary": "原油与铜价携手大涨，美联储加息预期升温，市场定价上半年加息三次。",
         "latestProgress": "跨年夜交易员火速押注美联储年中前加息三次。"
@@ -116,7 +109,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 49,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2027-01-01T19:57:12.700Z",
+        "lastSeenAt": "2027-01-02T05:59:26.455Z",
         "status": "developing",
         "summary": "韩国12月CPI通胀加速，央行维持紧缩压力不减。",
         "latestProgress": "最新报道显示韩国12月CPI通胀加速，央行紧缩压力不减。"
@@ -134,58 +127,58 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 3,
         "firstSeenAt": "2026-12-31T12:20:36.412Z",
-        "lastSeenAt": "2027-01-01T19:57:12.700Z",
+        "lastSeenAt": "2027-01-02T05:59:26.455Z",
         "status": "developing",
         "summary": "证监会发布《证券市场先行赔付指导意见》，完善投资者赔偿机制",
         "latestProgress": "证监会同日通报金通灵、美尚生态、锦州港虚假陈述案，已作出行政处罚"
       },
       {
-        "eventId": "event_993b8fd2d025",
-        "title": "汇丰调查：新兴市场投资者信心跌至两年最低，美国高利率和AI热潮消退是两大担忧",
-        "mainItemId": "news_13ccaf03eded",
-        "relatedItemIds": [],
-        "evidenceItemIds": [
-          "news_13ccaf03eded"
-        ],
-        "historicalEvidenceCount": 2,
-        "firstSeenAt": "2026-12-31T16:31:16.243Z",
-        "lastSeenAt": "2027-01-01T19:57:12.700Z",
-        "status": "developing",
-        "summary": "汇丰调查：新兴市场投资者信心跌至两年最低，担忧美国高利率与AI热潮消退。",
-        "latestProgress": "美国30年期固定抵押贷款平均利率升至7.25%，8周期国库券中标利率4.290%。"
-      },
-      {
-        "eventId": "event_fc6d26b8bc9a",
-        "title": "财联社1月1日电，美联储周四隔夜逆回购协议（RRP）使用规模为222.76亿美元。",
-        "mainItemId": "news_1758e9b65037",
-        "relatedItemIds": [],
-        "evidenceItemIds": [
-          "news_1758e9b65037"
-        ],
-        "historicalEvidenceCount": 3,
-        "firstSeenAt": "2026-12-29T20:04:01.572Z",
-        "lastSeenAt": "2027-01-01T19:57:12.700Z",
-        "status": "developing",
-        "summary": "美联储隔夜逆回购协议（RRP）使用规模为222.76亿美元。",
-        "latestProgress": "财联社1月1日报道，美联储周四隔夜逆回购使用规模为222.76亿美元。"
-      },
-      {
         "eventId": "event_cf55445cd947",
         "title": "“圣诞行情”恐落空！美股年末四连跌，AI泡沫担忧、鹰派美联储与油价冲击三重打压",
-        "mainItemId": "news_2e1dccb7077d",
-        "relatedItemIds": [
-          "news_9524f4c2d7f0"
-        ],
+        "mainItemId": "news_9524f4c2d7f0",
+        "relatedItemIds": [],
         "evidenceItemIds": [
-          "news_2e1dccb7077d",
           "news_9524f4c2d7f0"
         ],
-        "historicalEvidenceCount": 2,
+        "historicalEvidenceCount": 3,
         "firstSeenAt": "2026-12-30T16:18:21.105Z",
-        "lastSeenAt": "2027-01-01T19:57:12.700Z",
+        "lastSeenAt": "2027-01-02T05:59:26.455Z",
         "status": "developing",
         "summary": "美股年末四连跌，AI泡沫、鹰派美联储与油价三重打压，“圣诞行情”恐落空。",
         "latestProgress": "2027年战火、AI黑客、大国科技博弈三大风险压顶，美联储兜底信仰恐遭颠覆。"
+      },
+      {
+        "eventId": "event_d46fd4c3381e",
+        "title": "历时六年 《中国人民银行法》完成修订",
+        "mainItemId": "news_a32ac888372e",
+        "relatedItemIds": [],
+        "evidenceItemIds": [
+          "news_a32ac888372e"
+        ],
+        "historicalEvidenceCount": 1,
+        "firstSeenAt": "2027-01-01T06:44:25.279Z",
+        "lastSeenAt": "2027-01-02T05:59:26.455Z",
+        "status": "developing",
+        "summary": "",
+        "latestProgress": ""
+      },
+      {
+        "eventId": "event_2855b95152f4",
+        "title": "广州中院裁定：恒大地产集团破产",
+        "mainItemId": "news_d198733d75d5",
+        "relatedItemIds": [
+          "news_85e8b1dede88"
+        ],
+        "evidenceItemIds": [
+          "news_d198733d75d5",
+          "news_85e8b1dede88"
+        ],
+        "historicalEvidenceCount": 0,
+        "firstSeenAt": "2027-01-01T06:44:25.279Z",
+        "lastSeenAt": "2027-01-02T05:59:26.455Z",
+        "status": "developing",
+        "summary": "",
+        "latestProgress": ""
       }
     ],
     "dailySummary": {
@@ -200,9 +193,7 @@ window.FINHOT_DATA = {
         },
         {
           "text": "《中国人民银行法》修订完成，2027年4月1日施行，明确中央银行职责分工与金融监管协调机制",
-          "evidenceItemIds": [
-            "news_f18f304e033e"
-          ]
+          "evidenceItemIds": []
         },
         {
           "text": "碧桂园境外债重组刚满一年再度停止偿债，已聘请财务及法律顾问寻求新方案",
@@ -236,10 +227,7 @@ window.FINHOT_DATA = {
         {
           "title": "美债收益率攀升施压风险资产",
           "causalLink": "美债利率持续上行增加全球资产折现率压力，压制风险偏好",
-          "evidenceItemIds": [
-            "news_85ef98fe1ab1",
-            "news_2a5147799788"
-          ],
+          "evidenceItemIds": [],
           "nodes": [
             "月末美国国债各期限收益率进一步攀升至少10个基点",
             "美债10年期收益率达5.21%",
@@ -305,9 +293,7 @@ window.FINHOT_DATA = {
               "title": "夯实中央银行法律基础，加快建设金融强国",
               "impact": "新央行法明确中央银行职责分工与宏观审慎管理职能，银行业监管协调机制将更顺畅",
               "suggestion": "关注央行与金融监管总局职责分工调整对银行监管检查流程的影响",
-              "evidenceItemIds": [
-                "news_f18f304e033e"
-              ]
+              "evidenceItemIds": []
             },
             {
               "title": "国有大行加速AI应用落地破解供应链金融痛点",
@@ -351,9 +337,7 @@ window.FINHOT_DATA = {
         {
           "topic": "央行法治化建设",
           "evidence": "《中国人民银行法》修订历时六年完成，2027年4月1日施行",
-          "evidenceItemIds": [
-            "news_f18f304e033e"
-          ],
+          "evidenceItemIds": [],
           "direction": "上升"
         },
         {
@@ -365,9 +349,7 @@ window.FINHOT_DATA = {
         {
           "topic": "美债收益率",
           "evidence": "月末美债各期限收益率进一步攀升至少10个基点，10年期达5.21%",
-          "evidenceItemIds": [
-            "news_85ef98fe1ab1"
-          ],
+          "evidenceItemIds": [],
           "direction": "上升"
         }
       ]
@@ -437,22 +419,24 @@ window.FINHOT_DATA = {
         {
           "topic": "美国国债月末延续跌势，期货成交量急剧放大",
           "content": "各期限收益率日内上行至少10个基点，月末提前收盘放大波动，债市卖压反映市场对利率路径的再定价，留意久期风险",
-          "evidenceItemIds": [
-            "news_85ef98fe1ab1"
-          ]
+          "evidenceItemIds": []
         },
         {
           "topic": "新中国人民银行法2027年4月施行，中央银行制度基础进一步夯实",
           "content": "法律明确央行职责定位，金融强国建设进入法治化轨道，中长期有助于提升货币政策传导效率和市场稳定性",
-          "evidenceItemIds": [
-            "news_f18f304e033e"
-          ]
+          "evidenceItemIds": []
         }
       ]
     },
     "sourceGeneratedBy": "llm"
   },
   "items": [
+    {
+      "id": "news_3dde4fd8cc02",
+      "title": "2026年A股上市公司分红回购总额达2.71万亿元，连续2年超过2.7万亿元",
+      "sourceName": "36氪",
+      "sourceUrl": "https://www.36kr.com/newsflashes/4138281362744834"
+    },
     {
       "id": "news_cc9fc09639f2",
       "title": "2027年美股AI公司怎么选？晨星“低估值”清单和福布斯“低配七巨头”组合",
@@ -472,10 +456,28 @@ window.FINHOT_DATA = {
       "sourceUrl": "https://zhuanlan.zhihu.com/p/2122329527644955568"
     },
     {
+      "id": "news_a32ac888372e",
+      "title": "历时六年 《中国人民银行法》完成修订",
+      "sourceName": "财新网",
+      "sourceUrl": "https://finance.caixin.com/2027-01-01/102521323.html"
+    },
+    {
+      "id": "news_d198733d75d5",
+      "title": "广州中院裁定：恒大地产集团破产",
+      "sourceName": "华尔街见闻",
+      "sourceUrl": "https://wallstreetcn.com/articles/3789362"
+    },
+    {
       "id": "news_523f42d4c106",
       "title": "强势美元 VS 金银 VS 比特币",
       "sourceName": "华尔街见闻",
       "sourceUrl": "https://wallstreetcn.com/charts/41960481"
+    },
+    {
+      "id": "news_85e8b1dede88",
+      "title": "法院裁定：恒大地产集团破产",
+      "sourceName": "36氪",
+      "sourceUrl": "https://www.36kr.com/newsflashes/4136831724709639"
     },
     {
       "id": "news_df9080217e28",
@@ -512,66 +514,6 @@ window.FINHOT_DATA = {
       "title": "美股四连阴告别2026，半导体光通信持续低迷，关税引爆铜矿股，中东阴云再起布油涨超7%",
       "sourceName": "第一财经",
       "sourceUrl": "https://www.yicai.com/news/103516257.html"
-    },
-    {
-      "id": "news_2eecd730e913",
-      "title": "2026年美股赢家输家大洗牌，能源股狂飙40%领跑，AI交易退潮、价值股逆袭",
-      "sourceName": "华尔街见闻",
-      "sourceUrl": "https://wallstreetcn.com/articles/3789347"
-    },
-    {
-      "id": "news_1b94112fc68b",
-      "title": "美股收盘：三大股指全年涨幅创四年来最小 AI交易疑虑与货币紧缩压制风险偏好",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2579083"
-    },
-    {
-      "id": "news_2a5147799788",
-      "title": "美债利率 11 连涨施压 BTC，2027 年 1 月美联储决议成关键",
-      "sourceName": "英为财情",
-      "sourceUrl": "https://cn.investing.com/news/stock-market-news/article-3734352"
-    },
-    {
-      "id": "news_7854b6402962",
-      "title": "原油与铜价携手大涨，美联储加息预期火速升温! 市场开始定价上半年加息三次",
-      "sourceName": "英为财情",
-      "sourceUrl": "https://cn.investing.com/news/stock-market-news/article-3734353"
-    },
-    {
-      "id": "news_85ef98fe1ab1",
-      "title": "美国国债在月末延续跌势 期货成交量巨大",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2579061"
-    },
-    {
-      "id": "news_2977f2bdefb7",
-      "title": "Gamma“缓冲垫”消失，美股直面宏观风险，标普跌破7300点或引发年末抛售",
-      "sourceName": "华尔街见闻",
-      "sourceUrl": "https://wallstreetcn.com/articles/3789342"
-    },
-    {
-      "id": "news_1758e9b65037",
-      "title": "财联社1月1日电，美联储周四隔夜逆回购协议（RRP）使用规模为222.76亿美元。",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2579057"
-    },
-    {
-      "id": "news_2e1dccb7077d",
-      "title": "“圣诞行情”恐落空！美股年末四连跌，AI泡沫担忧、鹰派美联储与油价冲击三重打压",
-      "sourceName": "华尔街见闻",
-      "sourceUrl": "https://wallstreetcn.com/articles/3789343"
-    },
-    {
-      "id": "news_13ccaf03eded",
-      "title": "财联社1月1日电，据美国联邦住宅贷款抵押公司房地美，美国上周30年期固定利率抵押贷款平均利率为7.25%，前值7.21%。",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2579048"
-    },
-    {
-      "id": "news_f18f304e033e",
-      "title": "夯实中央银行法律基础，加快建设金融强国",
-      "sourceName": "华尔街见闻",
-      "sourceUrl": "https://wallstreetcn.com/articles/3789341"
     },
     {
       "id": "news_4d7ee2772f2a",

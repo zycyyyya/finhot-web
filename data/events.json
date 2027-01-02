@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2027-01-02T05:59:26.455Z",
+  "generatedAt": "2027-01-02T07:06:04.892Z",
   "retentionDays": 120,
   "maxEvents": 1000,
   "events": [
@@ -9,7 +9,7 @@
       "clusterVersion": 2,
       "title": "中国人民银行行长潘功胜与中国证监会主席吴清举行会谈",
       "firstSeenAt": "2026-12-25T11:31:33.325Z",
-      "lastSeenAt": "2027-01-02T05:59:26.455Z",
+      "lastSeenAt": "2027-01-02T07:06:04.892Z",
       "latestItemPublishedAt": "2026-12-25T03:10:26.000Z",
       "primaryItemId": "news_a2af3fb05e89",
       "evidenceItemIds": [
@@ -23,7 +23,7 @@
         "news_6953f597fc9a"
       ],
       "status": "developing",
-      "summary": "潘功胜与吴清会谈，证监会与央行等就资本市场改革发展稳定工作交流",
+      "summary": "潘功胜与吴清举行会谈，证监会就资本市场改革发展稳定工作与央行等交流",
       "latestProgress": "证监会与央行、国资委、金融监管总局等交流资本市场改革发展稳定工作"
     },
     {
@@ -31,7 +31,7 @@
       "clusterVersion": 2,
       "title": "智通港股52周新高、新低统计|1月1日",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2027-01-02T05:59:26.455Z",
+      "lastSeenAt": "2027-01-02T07:06:04.892Z",
       "latestItemPublishedAt": "2027-01-01T00:58:37.000Z",
       "primaryItemId": "news_a03510ef6103",
       "evidenceItemIds": [
@@ -87,17 +87,17 @@
         "news_a03510ef6103"
       ],
       "status": "developing",
-      "summary": "2026年港股IPO回暖，巨无霸项目再现，投行投入增加。",
-      "latestProgress": "12月31日港股公告精选：君实生物与复星医药达成BD合作。"
+      "summary": "智通港股52周新高新低统计，1月1日数据发布。",
+      "latestProgress": "1月1日港股52周新高新低统计已公布。"
     },
     {
       "eventId": "event_b08feee93501",
       "clusterVersion": 2,
-      "title": "Gamma“缓冲垫”消失，美股直面宏观风险，标普跌破7300点或引发年末抛售",
+      "title": "美股四连阴告别2026，半导体光通信持续低迷，关税引爆铜矿股，中东阴云再起布油涨超7%",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2027-01-02T05:59:26.455Z",
-      "latestItemPublishedAt": "2027-01-01T11:10:19.000Z",
-      "primaryItemId": "news_2977f2bdefb7",
+      "lastSeenAt": "2027-01-02T07:06:04.892Z",
+      "latestItemPublishedAt": "2026-12-31T23:27:02.000Z",
+      "primaryItemId": "news_af254f74ca36",
       "evidenceItemIds": [
         "news_89fb4f0bbbe2",
         "news_a2d13b952e56",
@@ -151,17 +151,17 @@
         "news_cc9fc09639f2"
       ],
       "status": "developing",
-      "summary": "2026年美股全年涨幅创四年最小，AI交易退潮、能源股领涨，七巨头沦为落后股",
-      "latestProgress": "美股四连阴收官，半导体光通信低迷，铜矿股受关税提振，布油涨超7%"
+      "summary": "美股四连阴收官2026，半导体光通信低迷，关税推升铜矿股，布油涨超7%",
+      "latestProgress": "晨星发布2027年AI低估值清单，福布斯建议低配七巨头"
     },
     {
       "eventId": "event_296acd2143ce",
       "clusterVersion": 2,
-      "title": "博道基金董事长莫泰山：A股权益投资将重回阿尔法时代",
+      "title": "2026年A股：从暴涨到暴跌、从科技转向红利",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2027-01-02T05:59:26.455Z",
+      "lastSeenAt": "2027-01-02T07:06:04.892Z",
       "latestItemPublishedAt": "2027-01-02T02:03:42.000Z",
-      "primaryItemId": "news_df9080217e28",
+      "primaryItemId": "news_d64b0468847c",
       "evidenceItemIds": [
         "news_630411429be6",
         "news_5de386a6af82",
@@ -215,15 +215,15 @@
         "news_3dde4fd8cc02"
       ],
       "status": "developing",
-      "summary": "博道基金董事长莫泰山表示，A股权益投资将重回阿尔法时代。",
-      "latestProgress": "莫泰山最新发声：A股权益投资将重回阿尔法时代。"
+      "summary": "2026年A股从暴涨到暴跌，风格由科技转向红利。",
+      "latestProgress": "2026年A股分红回购总额2.71万亿元，连续2年超2.7万亿元。"
     },
     {
       "eventId": "event_fd78ce7b9fda",
       "clusterVersion": 2,
       "title": "增额终身寿险在哪里买比较好?推荐奶爸保",
       "firstSeenAt": "2026-12-30T07:16:41.748Z",
-      "lastSeenAt": "2027-01-02T05:59:26.455Z",
+      "lastSeenAt": "2027-01-02T07:06:04.892Z",
       "latestItemPublishedAt": "2026-12-30T06:25:23.000Z",
       "primaryItemId": "news_e33911ec224a",
       "evidenceItemIds": [
@@ -231,15 +231,15 @@
         "news_2879c8da6d2a"
       ],
       "status": "developing",
-      "summary": "多篇报道讨论增额终身寿险购买渠道，均推荐奶爸保。",
-      "latestProgress": "最新报道关注购买是否靠谱，仍推荐奶爸保。"
+      "summary": "多篇报道推荐通过奶爸保平台购买增额终身寿险，称其渠道较靠谱。",
+      "latestProgress": "最新报道聚焦购买渠道是否靠谱，仍推荐奶爸保。"
     },
     {
       "eventId": "event_3c82204e7f6e",
       "clusterVersion": 2,
       "title": "原油与铜价携手大涨，美联储加息预期火速升温! 市场开始定价上半年加息三次",
       "firstSeenAt": "2026-12-29T07:00:46.344Z",
-      "lastSeenAt": "2027-01-02T05:59:26.455Z",
+      "lastSeenAt": "2027-01-02T07:06:04.892Z",
       "latestItemPublishedAt": "2026-12-31T23:52:51.000Z",
       "primaryItemId": "news_7854b6402962",
       "evidenceItemIds": [
@@ -257,17 +257,17 @@
         "news_b4b7200c2691"
       ],
       "status": "developing",
-      "summary": "原油与铜价携手大涨，美联储加息预期升温，市场定价上半年加息三次。",
-      "latestProgress": "跨年夜交易员火速押注美联储年中前加息三次。"
+      "summary": "原油与铜价携手大涨，交易员押注美联储上半年加息三次。",
+      "latestProgress": "跨年夜交易员火速押注美联储年中前加息三次，加息预期升温。"
     },
     {
       "eventId": "event_5dfc6f5d2bdd",
       "clusterVersion": 2,
-      "title": "一图读懂｜2027全球央行路径全景图",
+      "title": "韩国12月CPI通胀加速，央行维持紧缩压力不减",
       "firstSeenAt": "2026-12-15T09:51:44.409Z",
-      "lastSeenAt": "2027-01-02T05:59:26.455Z",
-      "latestItemPublishedAt": "2027-01-01T10:38:21.000Z",
-      "primaryItemId": "news_4a4c7adb4327",
+      "lastSeenAt": "2027-01-02T07:06:04.892Z",
+      "latestItemPublishedAt": "2026-12-31T06:21:41.000Z",
+      "primaryItemId": "news_f19b5f4af153",
       "evidenceItemIds": [
         "news_a5ae0b9db381",
         "news_d7ae04603ae6",
@@ -321,15 +321,15 @@
         "news_4a4c7adb4327"
       ],
       "status": "developing",
-      "summary": "韩国12月CPI通胀加速，央行维持紧缩压力不减。",
-      "latestProgress": "最新报道显示韩国12月CPI通胀加速，央行紧缩压力不减。"
+      "summary": "韩国12月CPI通胀加速，央行紧缩压力不减。",
+      "latestProgress": "2027全球央行路径全景图发布，韩国紧缩压力延续。"
     },
     {
       "eventId": "event_6c4a03f7af31",
       "clusterVersion": 2,
       "title": "中国证监会发布《证券市场先行赔付指导意见》",
       "firstSeenAt": "2026-12-31T12:20:36.412Z",
-      "lastSeenAt": "2027-01-02T05:59:26.455Z",
+      "lastSeenAt": "2027-01-02T07:06:04.892Z",
       "latestItemPublishedAt": "2026-12-31T13:07:09.000Z",
       "primaryItemId": "news_0abbc723f252",
       "evidenceItemIds": [
@@ -340,8 +340,122 @@
         "news_0abbc723f252"
       ],
       "status": "developing",
-      "summary": "证监会发布《证券市场先行赔付指导意见》，完善投资者赔偿机制",
-      "latestProgress": "证监会同日通报金通灵、美尚生态、锦州港虚假陈述案，已作出行政处罚"
+      "summary": "证监会发布《证券市场先行赔付指导意见》，规范先行赔付机制。",
+      "latestProgress": "12月31日，证监会正式发布该指导意见。"
+    },
+    {
+      "eventId": "event_cf55445cd947",
+      "clusterVersion": 2,
+      "title": "战火、AI黑客以及大国科技博弈！2027年三大风险压顶美股，“美联储兜底”信仰恐遭颠覆",
+      "firstSeenAt": "2026-12-30T16:18:21.105Z",
+      "lastSeenAt": "2027-01-02T07:06:04.892Z",
+      "latestItemPublishedAt": "2026-12-31T23:27:05.000Z",
+      "primaryItemId": "news_9524f4c2d7f0",
+      "evidenceItemIds": [
+        "news_d70e718ce5ad",
+        "news_a4ff18c63133",
+        "news_2e1dccb7077d",
+        "news_9524f4c2d7f0"
+      ],
+      "status": "developing",
+      "summary": "战火、AI黑客、科技博弈三大风险压顶美股，“美联储兜底”信仰恐遭颠覆。",
+      "latestProgress": "2027年三大风险压顶美股，“美联储兜底”信仰恐遭颠覆。"
+    },
+    {
+      "eventId": "event_d46fd4c3381e",
+      "clusterVersion": 2,
+      "title": "历时六年 《中国人民银行法》完成修订",
+      "firstSeenAt": "2027-01-01T06:44:25.279Z",
+      "lastSeenAt": "2027-01-02T07:06:04.892Z",
+      "latestItemPublishedAt": "2027-01-01T04:50:03.000Z",
+      "primaryItemId": "news_a32ac888372e",
+      "evidenceItemIds": [
+        "news_a32ac888372e",
+        "news_2761e45df84f"
+      ],
+      "status": "developing",
+      "summary": "历时六年，《中国人民银行法》完成修订。",
+      "latestProgress": "《中国人民银行法》修订完成，历时六年。"
+    },
+    {
+      "eventId": "event_2855b95152f4",
+      "clusterVersion": 2,
+      "title": "广州中院裁定：恒大地产集团破产",
+      "firstSeenAt": "2027-01-01T06:44:25.279Z",
+      "lastSeenAt": "2027-01-02T07:06:04.892Z",
+      "latestItemPublishedAt": "2027-01-01T02:04:51.000Z",
+      "primaryItemId": "news_d198733d75d5",
+      "evidenceItemIds": [
+        "news_d198733d75d5",
+        "news_85e8b1dede88"
+      ],
+      "status": "developing",
+      "summary": "广州中院裁定恒大地产集团破产，多条报道内容一致。",
+      "latestProgress": "截至2027年1月1日，广州中院已裁定恒大地产集团破产。"
+    },
+    {
+      "eventId": "event_f6f26630e11b",
+      "clusterVersion": 2,
+      "title": "全球主权基金2026年减配美国，加码亚洲市场，对华投资翻四倍",
+      "firstSeenAt": "2027-01-01T12:50:08.982Z",
+      "lastSeenAt": "2027-01-02T07:06:04.892Z",
+      "latestItemPublishedAt": "2027-01-01T08:25:15.000Z",
+      "primaryItemId": "news_53ce916977a4",
+      "evidenceItemIds": [
+        "news_53ce916977a4",
+        "news_89beab1c6c7f"
+      ],
+      "status": "developing",
+      "summary": "全球主权基金2026年减配美国，加码亚洲市场，对华投资翻四倍。",
+      "latestProgress": "最新报道确认，主权基金2026年减配美国、加码亚洲，对华投资翻四倍。"
+    },
+    {
+      "eventId": "event_dc113316adb9",
+      "clusterVersion": 2,
+      "title": "华尔街见闻早餐FM-Radio | 2027年1月2日",
+      "firstSeenAt": "2027-01-02T05:59:26.455Z",
+      "lastSeenAt": "2027-01-02T07:06:04.892Z",
+      "latestItemPublishedAt": "2027-01-01T23:23:53.000Z",
+      "primaryItemId": "news_50611456d58f",
+      "evidenceItemIds": [
+        "news_2a71d2cb43e9",
+        "news_50611456d58f"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_325545e927c4",
+      "clusterVersion": 2,
+      "title": "科技巨头将与美国会对峙最明确信号！候任众议长呼吁暂停先进AI模型开发",
+      "firstSeenAt": "2027-01-02T07:06:04.892Z",
+      "lastSeenAt": "2027-01-02T07:06:04.892Z",
+      "latestItemPublishedAt": "2027-01-02T02:35:18.000Z",
+      "primaryItemId": "news_6b282d49f6c7",
+      "evidenceItemIds": [
+        "news_6b282d49f6c7",
+        "news_4f721b772d8a"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
+    },
+    {
+      "eventId": "event_f2760a72a80b",
+      "clusterVersion": 2,
+      "title": "美国已有5个州因网络攻击宣布进入紧急状态",
+      "firstSeenAt": "2027-01-02T07:06:04.892Z",
+      "lastSeenAt": "2027-01-02T07:06:04.892Z",
+      "latestItemPublishedAt": "2027-01-01T16:34:22.000Z",
+      "primaryItemId": "news_2a4ede6edd15",
+      "evidenceItemIds": [
+        "news_2a4ede6edd15",
+        "news_dfbce2484607"
+      ],
+      "status": "developing",
+      "summary": "",
+      "latestProgress": ""
     },
     {
       "eventId": "event_993b8fd2d025",
@@ -379,24 +493,6 @@
       "latestProgress": "财联社1月1日报道，美联储周四隔夜逆回购使用规模为222.76亿美元。"
     },
     {
-      "eventId": "event_cf55445cd947",
-      "clusterVersion": 2,
-      "title": "“圣诞行情”恐落空！美股年末四连跌，AI泡沫担忧、鹰派美联储与油价冲击三重打压",
-      "firstSeenAt": "2026-12-30T16:18:21.105Z",
-      "lastSeenAt": "2027-01-02T05:59:26.455Z",
-      "latestItemPublishedAt": "2026-12-31T23:27:05.000Z",
-      "primaryItemId": "news_2e1dccb7077d",
-      "evidenceItemIds": [
-        "news_d70e718ce5ad",
-        "news_a4ff18c63133",
-        "news_2e1dccb7077d",
-        "news_9524f4c2d7f0"
-      ],
-      "status": "developing",
-      "summary": "美股年末四连跌，AI泡沫、鹰派美联储与油价三重打压，“圣诞行情”恐落空。",
-      "latestProgress": "2027年战火、AI黑客、大国科技博弈三大风险压顶，美联储兜底信仰恐遭颠覆。"
-    },
-    {
       "eventId": "event_46d3c6ed8ad7",
       "clusterVersion": 2,
       "title": "美债利率 11 连涨施压 BTC，2027 年 1 月美联储决议成关键",
@@ -412,70 +508,6 @@
       "status": "developing",
       "summary": "美联储会议纪要显示所有与会者支持12月加息，部分官员上调未来利率预期。",
       "latestProgress": "纪要显示部分官员上调未来利率预期，此前所有与会者支持12月加息。"
-    },
-    {
-      "eventId": "event_d46fd4c3381e",
-      "clusterVersion": 2,
-      "title": "历时六年 《中国人民银行法》完成修订",
-      "firstSeenAt": "2027-01-01T06:44:25.279Z",
-      "lastSeenAt": "2027-01-02T05:59:26.455Z",
-      "latestItemPublishedAt": "2027-01-01T04:50:03.000Z",
-      "primaryItemId": "news_a32ac888372e",
-      "evidenceItemIds": [
-        "news_a32ac888372e",
-        "news_2761e45df84f"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_2855b95152f4",
-      "clusterVersion": 2,
-      "title": "广州中院裁定：恒大地产集团破产",
-      "firstSeenAt": "2027-01-01T06:44:25.279Z",
-      "lastSeenAt": "2027-01-02T05:59:26.455Z",
-      "latestItemPublishedAt": "2027-01-01T02:04:51.000Z",
-      "primaryItemId": "news_d198733d75d5",
-      "evidenceItemIds": [
-        "news_d198733d75d5",
-        "news_85e8b1dede88"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_f6f26630e11b",
-      "clusterVersion": 2,
-      "title": "全球主权基金2026年减配美国，加码亚洲市场，对华投资翻四倍",
-      "firstSeenAt": "2027-01-01T12:50:08.982Z",
-      "lastSeenAt": "2027-01-02T05:59:26.455Z",
-      "latestItemPublishedAt": "2027-01-01T08:25:15.000Z",
-      "primaryItemId": "news_53ce916977a4",
-      "evidenceItemIds": [
-        "news_53ce916977a4",
-        "news_89beab1c6c7f"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
-    },
-    {
-      "eventId": "event_dc113316adb9",
-      "clusterVersion": 2,
-      "title": "华尔街见闻早餐FM-Radio | 2027年1月1日",
-      "firstSeenAt": "2027-01-02T05:59:26.455Z",
-      "lastSeenAt": "2027-01-02T05:59:26.455Z",
-      "latestItemPublishedAt": "2027-01-01T23:23:53.000Z",
-      "primaryItemId": "news_2a71d2cb43e9",
-      "evidenceItemIds": [
-        "news_2a71d2cb43e9",
-        "news_50611456d58f"
-      ],
-      "status": "developing",
-      "summary": "",
-      "latestProgress": ""
     },
     {
       "eventId": "event_0c69dc480481",

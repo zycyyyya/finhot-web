@@ -1,15 +1,19 @@
 // finhot auto-generated slim payload - do not edit by hand
-// Generated: 2027-01-02T05:59:26.455Z
+// Generated: 2027-01-02T07:06:04.892Z
 window.FINHOT_DATA = {
   "date": "2027-01-02",
-  "generatedAt": "2027-01-02T05:59:26.455Z",
-  "lead": "今日新增 102 条，共 150 条精选资讯",
+  "generatedAt": "2027-01-02T07:06:04.892Z",
+  "lead": "今日新增 62 条，共 150 条精选资讯",
   "aiAnalysis": {
     "schemaVersion": "2.0",
-    "generatedBy": "cached",
+    "generatedBy": "llm",
     "dailyTakeaway": {
-      "text": "2026年收官日监管密集落地：证监会发布《证券市场先行赔付指导意见》21条，明确出资入专户、扩大至会计所律所、纳入处罚裁量，结束十年试点进入制度化阶段；金融监管总局同步推出保险资管公司监管评级办法，6级机构业务将全面受限，直接约束险资管理平台；《中国人民银行法》修订版将于2027年4月施行，夯实中央银行法律基础。",
-      "evidenceItemIds": []
+      "text": "2027年开端，历时六年修订的《中国人民银行法》完成，为货币政策和宏观审慎“双支柱”框架及数字人民币提供法律依据；同一周末，证监会出台《证券市场先行赔付指导意见》，明确发行人赔偿责任与投资者保护机制；岁末最后工作日，监管部门集中开出21张券商罚单，涉及非法荐股、客户异常交易等违规。",
+      "evidenceItemIds": [
+        "news_a32ac888372e",
+        "news_0abbc723f252",
+        "news_0a05766d4115"
+      ]
     },
     "eventClusters": [
       {
@@ -25,9 +29,9 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 6,
         "firstSeenAt": "2026-12-25T11:31:33.325Z",
-        "lastSeenAt": "2027-01-02T05:59:26.455Z",
+        "lastSeenAt": "2027-01-02T07:06:04.892Z",
         "status": "developing",
-        "summary": "潘功胜与吴清会谈，证监会与央行等就资本市场改革发展稳定工作交流",
+        "summary": "潘功胜与吴清举行会谈，证监会就资本市场改革发展稳定工作与央行等交流",
         "latestProgress": "证监会与央行、国资委、金融监管总局等交流资本市场改革发展稳定工作"
       },
       {
@@ -40,32 +44,29 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 49,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2027-01-02T05:59:26.455Z",
+        "lastSeenAt": "2027-01-02T07:06:04.892Z",
         "status": "developing",
-        "summary": "2026年港股IPO回暖，巨无霸项目再现，投行投入增加。",
-        "latestProgress": "12月31日港股公告精选：君实生物与复星医药达成BD合作。"
+        "summary": "智通港股52周新高新低统计，1月1日数据发布。",
+        "latestProgress": "1月1日港股52周新高新低统计已公布。"
       },
       {
         "eventId": "event_b08feee93501",
-        "title": "Gamma“缓冲垫”消失，美股直面宏观风险，标普跌破7300点或引发年末抛售",
-        "mainItemId": "news_af254f74ca36",
-        "relatedItemIds": [
-          "news_cc9fc09639f2"
-        ],
+        "title": "美股四连阴告别2026，半导体光通信持续低迷，关税引爆铜矿股，中东阴云再起布油涨超7%",
+        "mainItemId": "news_cc9fc09639f2",
+        "relatedItemIds": [],
         "evidenceItemIds": [
-          "news_af254f74ca36",
           "news_cc9fc09639f2"
         ],
-        "historicalEvidenceCount": 48,
+        "historicalEvidenceCount": 49,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2027-01-02T05:59:26.455Z",
+        "lastSeenAt": "2027-01-02T07:06:04.892Z",
         "status": "developing",
-        "summary": "2026年美股全年涨幅创四年最小，AI交易退潮、能源股领涨，七巨头沦为落后股",
-        "latestProgress": "美股四连阴收官，半导体光通信低迷，铜矿股受关税提振，布油涨超7%"
+        "summary": "美股四连阴收官2026，半导体光通信低迷，关税推升铜矿股，布油涨超7%",
+        "latestProgress": "晨星发布2027年AI低估值清单，福布斯建议低配七巨头"
       },
       {
         "eventId": "event_296acd2143ce",
-        "title": "博道基金董事长莫泰山：A股权益投资将重回阿尔法时代",
+        "title": "2026年A股：从暴涨到暴跌、从科技转向红利",
         "mainItemId": "news_df9080217e28",
         "relatedItemIds": [
           "news_3dde4fd8cc02"
@@ -76,32 +77,14 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 48,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2027-01-02T05:59:26.455Z",
+        "lastSeenAt": "2027-01-02T07:06:04.892Z",
         "status": "developing",
-        "summary": "博道基金董事长莫泰山表示，A股权益投资将重回阿尔法时代。",
-        "latestProgress": "莫泰山最新发声：A股权益投资将重回阿尔法时代。"
-      },
-      {
-        "eventId": "event_3c82204e7f6e",
-        "title": "原油与铜价携手大涨，美联储加息预期火速升温! 市场开始定价上半年加息三次",
-        "mainItemId": "news_202dd1c70cec",
-        "relatedItemIds": [
-          "news_b4b7200c2691"
-        ],
-        "evidenceItemIds": [
-          "news_202dd1c70cec",
-          "news_b4b7200c2691"
-        ],
-        "historicalEvidenceCount": 10,
-        "firstSeenAt": "2026-12-29T07:00:46.344Z",
-        "lastSeenAt": "2027-01-02T05:59:26.455Z",
-        "status": "developing",
-        "summary": "原油与铜价携手大涨，美联储加息预期升温，市场定价上半年加息三次。",
-        "latestProgress": "跨年夜交易员火速押注美联储年中前加息三次。"
+        "summary": "2026年A股从暴涨到暴跌，风格由科技转向红利。",
+        "latestProgress": "2026年A股分红回购总额2.71万亿元，连续2年超2.7万亿元。"
       },
       {
         "eventId": "event_5dfc6f5d2bdd",
-        "title": "一图读懂｜2027全球央行路径全景图",
+        "title": "韩国12月CPI通胀加速，央行维持紧缩压力不减",
         "mainItemId": "news_4a4c7adb4327",
         "relatedItemIds": [],
         "evidenceItemIds": [
@@ -109,10 +92,10 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 49,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2027-01-02T05:59:26.455Z",
+        "lastSeenAt": "2027-01-02T07:06:04.892Z",
         "status": "developing",
-        "summary": "韩国12月CPI通胀加速，央行维持紧缩压力不减。",
-        "latestProgress": "最新报道显示韩国12月CPI通胀加速，央行紧缩压力不减。"
+        "summary": "韩国12月CPI通胀加速，央行紧缩压力不减。",
+        "latestProgress": "2027全球央行路径全景图发布，韩国紧缩压力延续。"
       },
       {
         "eventId": "event_6c4a03f7af31",
@@ -127,25 +110,10 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 3,
         "firstSeenAt": "2026-12-31T12:20:36.412Z",
-        "lastSeenAt": "2027-01-02T05:59:26.455Z",
+        "lastSeenAt": "2027-01-02T07:06:04.892Z",
         "status": "developing",
-        "summary": "证监会发布《证券市场先行赔付指导意见》，完善投资者赔偿机制",
-        "latestProgress": "证监会同日通报金通灵、美尚生态、锦州港虚假陈述案，已作出行政处罚"
-      },
-      {
-        "eventId": "event_cf55445cd947",
-        "title": "“圣诞行情”恐落空！美股年末四连跌，AI泡沫担忧、鹰派美联储与油价冲击三重打压",
-        "mainItemId": "news_9524f4c2d7f0",
-        "relatedItemIds": [],
-        "evidenceItemIds": [
-          "news_9524f4c2d7f0"
-        ],
-        "historicalEvidenceCount": 3,
-        "firstSeenAt": "2026-12-30T16:18:21.105Z",
-        "lastSeenAt": "2027-01-02T05:59:26.455Z",
-        "status": "developing",
-        "summary": "美股年末四连跌，AI泡沫、鹰派美联储与油价三重打压，“圣诞行情”恐落空。",
-        "latestProgress": "2027年战火、AI黑客、大国科技博弈三大风险压顶，美联储兜底信仰恐遭颠覆。"
+        "summary": "证监会发布《证券市场先行赔付指导意见》，规范先行赔付机制。",
+        "latestProgress": "12月31日，证监会正式发布该指导意见。"
       },
       {
         "eventId": "event_d46fd4c3381e",
@@ -157,10 +125,10 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 1,
         "firstSeenAt": "2027-01-01T06:44:25.279Z",
-        "lastSeenAt": "2027-01-02T05:59:26.455Z",
+        "lastSeenAt": "2027-01-02T07:06:04.892Z",
         "status": "developing",
-        "summary": "",
-        "latestProgress": ""
+        "summary": "历时六年，《中国人民银行法》完成修订。",
+        "latestProgress": "《中国人民银行法》修订完成，历时六年。"
       },
       {
         "eventId": "event_2855b95152f4",
@@ -175,7 +143,37 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 0,
         "firstSeenAt": "2027-01-01T06:44:25.279Z",
-        "lastSeenAt": "2027-01-02T05:59:26.455Z",
+        "lastSeenAt": "2027-01-02T07:06:04.892Z",
+        "status": "developing",
+        "summary": "广州中院裁定恒大地产集团破产，多条报道内容一致。",
+        "latestProgress": "截至2027年1月1日，广州中院已裁定恒大地产集团破产。"
+      },
+      {
+        "eventId": "event_f6f26630e11b",
+        "title": "全球主权基金2026年减配美国，加码亚洲市场，对华投资翻四倍",
+        "mainItemId": "news_53ce916977a4",
+        "relatedItemIds": [],
+        "evidenceItemIds": [
+          "news_53ce916977a4"
+        ],
+        "historicalEvidenceCount": 1,
+        "firstSeenAt": "2027-01-01T12:50:08.982Z",
+        "lastSeenAt": "2027-01-02T07:06:04.892Z",
+        "status": "developing",
+        "summary": "全球主权基金2026年减配美国，加码亚洲市场，对华投资翻四倍。",
+        "latestProgress": "最新报道确认，主权基金2026年减配美国、加码亚洲，对华投资翻四倍。"
+      },
+      {
+        "eventId": "event_dc113316adb9",
+        "title": "华尔街见闻早餐FM-Radio | 2027年1月2日",
+        "mainItemId": "news_50611456d58f",
+        "relatedItemIds": [],
+        "evidenceItemIds": [
+          "news_50611456d58f"
+        ],
+        "historicalEvidenceCount": 1,
+        "firstSeenAt": "2027-01-02T05:59:26.455Z",
+        "lastSeenAt": "2027-01-02T07:06:04.892Z",
         "status": "developing",
         "summary": "",
         "latestProgress": ""
@@ -184,54 +182,54 @@ window.FINHOT_DATA = {
     "dailySummary": {
       "highlights": [
         {
-          "text": "A股先行赔付制度正式立法化，21条细则覆盖出资、追偿全流程，会计所律所纳入适用范围",
-          "evidenceItemIds": []
+          "text": "《中国人民银行法》完成修订，明确“双支柱”调控框架、充实中央银行维护金融稳定职能，并确立数字人民币的法律地位",
+          "evidenceItemIds": [
+            "news_a32ac888372e"
+          ]
         },
         {
-          "text": "保险资管监管评级办法落地，6级机构业务全面受限，险资管理平台面临分层约束",
-          "evidenceItemIds": []
+          "text": "证监会发布《证券市场先行赔付指导意见》，自公布之日起施行，建立起先行赔付制度以强化投资者权益保护",
+          "evidenceItemIds": [
+            "news_0abbc723f252"
+          ]
         },
         {
-          "text": "《中国人民银行法》修订完成，2027年4月1日施行，明确中央银行职责分工与金融监管协调机制",
-          "evidenceItemIds": []
-        },
-        {
-          "text": "碧桂园境外债重组刚满一年再度停止偿债，已聘请财务及法律顾问寻求新方案",
-          "evidenceItemIds": []
+          "text": "监管岁末重拳出击：一日披露21张券商罚单，集中整治非法荐股、客户频繁异常交易等违规行为",
+          "evidenceItemIds": [
+            "news_0a05766d4115"
+          ]
         }
       ]
     },
     "eventChain": {
-      "summary": "年末政策集中释放，围绕投资者保护与机构监管两条主线推进",
+      "summary": "政策制定与执行部门在2027年初密集的立法、制度建设和执法行动，共同推进金融监管强化；同时，低利率环境下保险行业加速向保障与服务融合转型。",
       "chains": [
         {
-          "title": "证券投资者保护制度升级",
-          "causalLink": "十年实践案例推动证监会将先行赔付从零散试点上升为制度化规则，明确全流程规范",
-          "evidenceItemIds": [],
+          "title": "金融监管“立法+制度+执法”协同强化",
+          "causalLink": "《中国人民银行法》夯实宏观审慎与金融稳定的法律基础，证监会随后建立先行赔付制度完善民事赔偿，同期密集罚单体现出行政监管高压，形成宏观审慎与行为监管并行的格局",
+          "evidenceItemIds": [
+            "news_a32ac888372e",
+            "news_0abbc723f252",
+            "news_0a05766d4115"
+          ],
           "nodes": [
-            "万福生科/晶华微等先赔付案例积累实践经验",
-            "证监会发布《证券市场先行赔付指导意见》21条正式施行",
-            "出资须足额入专户、会计所律所参照适用、纳入处罚裁量"
+            "《中国人民银行法》修订完成",
+            "证监会发布证券市场先行赔付指导意见",
+            "监管部门单日开出21张券商罚单"
           ]
         },
         {
-          "title": "保险资管分层监管体系建立",
-          "causalLink": "监管评级办法直接建立等级与业务权限的挂钩机制，低评级机构面临业务收缩压力",
-          "evidenceItemIds": [],
+          "title": "低利率下保险业务向保障与服务融合转型",
+          "causalLink": "10年期国债收益率处于低位环境下，增额终身寿险的收益演示受到投保人关注，险企顺势推出长期护理保障项目，行业同时探讨经办模式创新，推动保险从储蓄预期转向保障服务",
+          "evidenceItemIds": [
+            "news_cada49a8add2",
+            "news_4d7ee2772f2a",
+            "news_9a64442c4eab"
+          ],
           "nodes": [
-            "金融监管总局发布《保险资产管理公司监管评级办法》",
-            "评级结果与业务范围挂钩",
-            "6级机构业务全面受限"
-          ]
-        },
-        {
-          "title": "美债收益率攀升施压风险资产",
-          "causalLink": "美债利率持续上行增加全球资产折现率压力，压制风险偏好",
-          "evidenceItemIds": [],
-          "nodes": [
-            "月末美国国债各期限收益率进一步攀升至少10个基点",
-            "美债10年期收益率达5.21%",
-            "BTC受压、美股期指走弱"
+            "增额终身寿险实际收益与IRR引发行业讨论",
+            "人保寿险发布长期护理保障项目",
+            "长护险全面建制后经办模式面临转型"
           ]
         }
       ]
@@ -240,202 +238,260 @@ window.FINHOT_DATA = {
       "quadrants": {
         "insurance": {
           "level": "high",
-          "summary": "保险资管评级新规直接重塑行业格局，低评级机构业务受限；长护险全面建制后保险公司经办模式需转型",
+          "summary": "低利率与强监管双重背景下，保险产品收益演示的透明性、长期护理保障创新及销售行为可回溯管理成为行业焦点。",
           "items": [
             {
-              "title": "保险资管评级新规落地！6级机构业务将全面受限",
-              "impact": "评级结果与业务范围直接挂钩，6级机构面临全面业务限制，行业分化加剧",
-              "suggestion": "保险资管公司应对照评级指标提前优化合规与投资管理体系",
-              "evidenceItemIds": []
-            },
-            {
-              "title": "人保寿险重磅发布长期护理保障项目",
-              "impact": "长护险进入全面建制阶段，保险公司经办业务需从政策驱动转向精细化运营",
-              "suggestion": "关注长护险经办模式中保险公司的风险分担与服务能力建设",
+              "title": "增额终身寿险的实际收益怎么算？IRR达到多少算不错？",
+              "impact": "引导消费者理性认识预定利率与现金流关系，弱化片面宣传，倒逼产品利益演示更加清晰。",
+              "suggestion": "保险公司与中介机构应将现金流分析纳入投保提示流程，强化信息披露的实绩性与可理解性。",
               "evidenceItemIds": [
-                "news_4d7ee2772f2a",
-                "news_9a64442c4eab"
+                "news_cada49a8add2"
               ]
             },
             {
-              "title": "增额终身寿险实际收益分析",
-              "impact": "预定利率下行环境下，增额终身寿险IRR接近2%水平，产品吸引力面临考验",
-              "suggestion": "投保人需区分演示利率与实际IRR，关注现金流表前十年数据",
+              "title": "人保寿险重磅发布长期护理保障项目",
+              "impact": "险企以长期护理保障切入老龄化市场，推动保险从风险补偿延伸至持续照护服务。",
+              "suggestion": "加快护理服务网络建设与医保长护险衔接，探索可持续的经办与支付模式。",
               "evidenceItemIds": [
-                "news_cada49a8add2"
+                "news_4d7ee2772f2a",
+                "news_9a64442c4eab"
               ]
             }
           ]
         },
         "pe": {
           "level": "medium",
-          "summary": "先行赔付规则影响券商直投与PE跟投机制；REITs合并指引拓宽退出渠道",
+          "summary": "上市公司认购私募证券产品规模明显上升，显示产业资本对私募管理能力的需求增长；券商衍生品交易新规亦间接影响私募衍生品使用规范。",
           "items": [
             {
-              "title": "A股先行赔付21条落地",
-              "impact": "先行赔付纳入处罚裁量，券商直投及跟投机构需重新评估项目风险敞口",
-              "suggestion": "关注先发赔付方案中出资主体认定与追偿顺序",
-              "evidenceItemIds": []
+              "title": "2026年上市公司买私募规模同比翻倍，哪些私募更入眼？",
+              "impact": "上市公司现金管理需求向私募证券基金集中，为私募行业提供增量资金来源。",
+              "suggestion": "私募管理人需加强业绩归因和风险控制披露，以吸引产业资本进行长期配置。",
+              "evidenceItemIds": [
+                "news_abfc61d64bf0"
+              ]
             },
             {
-              "title": "REITs合并指引落地",
-              "impact": "平台整合路径打通后，REITs底层资产并购重组更加便利，有利于PE通过REITs退出",
-              "suggestion": "关注基础设施领域资产整合机会",
-              "evidenceItemIds": []
+              "title": "证监会就《证券公司衍生品交易业务管理规定（征求意见稿）》公开征求意见",
+              "impact": "规范券商衍生品交易行为，对私募作为交易对手或使用者提出更高的合规与信息披露要求。",
+              "suggestion": "私募机构应重新评估场外衍生品交易的对手方资质与合约合规性，完善内部风控。",
+              "evidenceItemIds": [
+                "news_0b190bc26a79"
+              ]
             }
           ]
         },
         "banking": {
-          "level": "medium",
-          "summary": "《中国人民银行法》修订强化央行金融监管协调职能；国有大行加速AI供应链金融落地",
+          "level": "high",
+          "summary": "《中国人民银行法》修订赋予数字人民币法偿地位并强化宏观审慎管理，商业银行需调整数字货币战略和资本规划；评级机构备案新规有助提升银行信用风险定价能力。",
           "items": [
             {
-              "title": "夯实中央银行法律基础，加快建设金融强国",
-              "impact": "新央行法明确中央银行职责分工与宏观审慎管理职能，银行业监管协调机制将更顺畅",
-              "suggestion": "关注央行与金融监管总局职责分工调整对银行监管检查流程的影响",
-              "evidenceItemIds": []
+              "title": "历时六年 《中国人民银行法》完成修订",
+              "impact": "数字人民币法律地位明确，银行须加快数字人民币钱包与应用场景建设；双支柱框架下宏观审慎评估将更加严格。",
+              "suggestion": "商业银行应不对称推进数字人民币生态建设，并优化资产负债表结构以满足宏观审慎要求。",
+              "evidenceItemIds": [
+                "news_a32ac888372e"
+              ]
             },
             {
-              "title": "国有大行加速AI应用落地破解供应链金融痛点",
-              "impact": "邮储银行发布'U链智融'体系，AI技术提升供应链金融风控效率与覆盖面",
-              "suggestion": "关注AI在动产质押与贸易背景审核中的实际应用效果",
-              "evidenceItemIds": []
+              "title": "证监会就《加强资信评级机构从事证券评级业务备案管理的规定（征求意见稿）》公开征求意见",
+              "impact": "评级机构备案管理强化，将提高债券市场信用评级质量，为银行信用风险内部评级提供更好外部基准。",
+              "suggestion": "银行可借助更高透明度的外部评级结果，优化内部评级模型和信用风险管理流程。",
+              "evidenceItemIds": [
+                "news_ec2609d9fcb4"
+              ]
             }
           ]
         },
         "trust": {
           "level": "low",
-          "summary": "信托行业直接政策信号有限，但REITs合并指引与先行赔付规则间接影响信托参与资本市场业务",
-          "items": [
-            {
-              "title": "REITs合并指引落地",
-              "impact": "信托公司参与REITs投顾与资产服务业务的操作空间拓宽",
-              "suggestion": "关注基础设施类信托向公募REITs转化的可行性",
-              "evidenceItemIds": []
-            }
-          ]
+          "summary": "本周无直接针对信托行业的重磅政策或事件，但证券市场先行赔付制度与小程序合规指引可能间接影响信托产品投资者保护与渠道展业规范。",
+          "items": []
         }
       }
     },
     "weeklyTrends": {
-      "summary": "本周（2026年末至2027年初）政策密度高、监管主线清晰，涵盖投资者保护、保险资管分层、央行法治化三大方向",
+      "summary": "近7天金融监管呈现立法、制度建设与执法同步推进的态势，低利率环境下保险保障功能和长期护理创新受到关注，国际地缘政治紧张加剧，同时新能源车联网与人工智能领域监管规则持续落地。",
       "trends": [
         {
-          "topic": "证券投资者保护制度",
-          "evidence": "证监会发布《证券市场先行赔付指导意见》21条正式施行，覆盖出资入专户至追偿全流程",
+          "topic": "金融监管强化",
+          "evidence": "《中国人民银行法》修订完成、证券市场先行赔付制度出台、单日21张券商罚单落地，叠加衍生品及资信评级新规征求意见",
           "evidenceItemIds": [
-            "news_0abbc723f252"
+            "news_a32ac888372e",
+            "news_0abbc723f252",
+            "news_0a05766d4115",
+            "news_0b190bc26a79",
+            "news_ec2609d9fcb4"
           ],
           "direction": "上升"
         },
         {
-          "topic": "保险资管分层监管",
-          "evidence": "金融监管总局发布评级办法，6级机构业务全面受限，行业准入门槛实质性提高",
-          "evidenceItemIds": [],
+          "topic": "保障型保险与长护险创新",
+          "evidence": "增额终身寿险实际收益计算引发关注，人保寿险发布长期护理保障项目，行业探讨长护险经办运营模式转型",
+          "evidenceItemIds": [
+            "news_cada49a8add2",
+            "news_4d7ee2772f2a",
+            "news_9a64442c4eab"
+          ],
           "direction": "上升"
         },
         {
-          "topic": "央行法治化建设",
-          "evidence": "《中国人民银行法》修订历时六年完成，2027年4月1日施行",
-          "evidenceItemIds": [],
+          "topic": "地缘政治紧张",
+          "evidence": "特朗普下令对伊朗发动新一轮大规模空袭，美以袭击伊境内多个目标，伊朗强硬回击",
+          "evidenceItemIds": [
+            "news_549079d0e7ef",
+            "news_bbd7bb6dbfe8"
+          ],
           "direction": "上升"
         },
         {
-          "topic": "房地产境外债风险",
-          "evidence": "碧桂园境外债重组刚满一年再度停止偿债，已聘请财务及法律顾问寻求新方案",
-          "evidenceItemIds": [],
+          "topic": "智能网联汽车与新能源汽车规范",
+          "evidence": "2027年首日实施L2辅助驾驶、隐藏式门把手等新标准，江苏省推动新能源汽车“车电一体报废”回收拆解",
+          "evidenceItemIds": [
+            "news_43a97aa520b2",
+            "news_38952b641523"
+          ],
           "direction": "上升"
         },
         {
-          "topic": "美债收益率",
-          "evidence": "月末美债各期限收益率进一步攀升至少10个基点，10年期达5.21%",
-          "evidenceItemIds": [],
+          "topic": "AI安全监管",
+          "evidence": "美国纽约州《负责任人工智能安全与教育法》正式生效，开发者需公开模型安全架构并定期评估，OpenAI、Anthropic等须72小时内报告重大事故",
+          "evidenceItemIds": [
+            "news_c542e357b5d7",
+            "news_56f5988c39f0"
+          ],
           "direction": "上升"
         }
       ]
     },
     "insurancePlanner": {
-      "summary": "保险资管评级新规落地，保障型产品与养老规划需求升温，客户教育关键词是『实际收益率』。",
+      "summary": "本期资讯涵盖央行法修订、增额终身寿收益解读及长期护理保障动态，为保险规划师提供法规背景与客户沟通切入点。",
       "talkingPoints": [
         {
-          "topic": "保险资管评级6级机构业务受限，负债端影响几何",
-          "point": "监管评级直接约束产品发行和投资范围，需关注合作资管机构的评级结果及合规资质",
-          "action": "检视存量及在售产品合作方，提前评估潜在替代方案，与客户沟通时强调管理机构稳健性",
-          "evidenceItemIds": []
-        },
-        {
-          "topic": "增额终身寿险IRR演示与预定利率辨析",
-          "point": "客户容易将预定利率等同于实际收益，需借助现金流表演示不同缴费期和持有期的真实IRR水平",
-          "action": "制作客户教育材料，拆分预定利率、现金价值增长与IRR的关系，避免收益误解",
+          "topic": "央行法修订夯实金融稳定基础",
+          "point": "《中国人民银行法》完成修订，明确健全货币政策和宏观审慎政策双支柱调控框架，充实央行维护金融稳定职能，明确数字人民币法律地位。这为整个金融体系包括保险业的稳健运行提供了更坚实的法律保障。",
+          "action": "可与客户分享金融法律体系完善的信息，增强客户对金融安全环境的信心，作为保险配置话题的引入点。",
           "evidenceItemIds": [
-            "news_cada49a8add2"
+            "news_a32ac888372e"
           ]
         },
         {
-          "topic": "人保寿险发布长期护理保障项目，老龄化需求加速释放",
-          "point": "商业长护险产品定位清晰，可作为家庭养老规划的补充工具，衔接护理服务和资金安排",
-          "action": "跟进长护险政策试点动态，针对高净值及中老年客户设计“护理+支付”一体化保障方案",
+          "topic": "科学解读增额终身寿实际收益",
+          "point": "增额终身寿险宣传中常说的IRR（内部收益率）反映的是现金流的综合收益表现，而非年度利率。与客户沟通时需区分'现金流表'和'预定利率'两个概念，帮助客户理性看待产品收益特征，结合自身流动性需求做出选择。",
+          "action": "主动为客户演示现金流表，用IRR工具客观呈现不同持有期限下的收益水平，做好预期管理和需求分析。",
           "evidenceItemIds": [
-            "news_4d7ee2772f2a"
+            "news_cada49a8add2",
+            "news_67b4c5d3b53f"
           ]
         }
       ]
     },
     "peOperations": {
-      "summary": "先行赔付制度全流程规范落地，REITs合并指引拓宽退出路径，券商衍生品新规引导合规经营。",
+      "summary": "私募基金运营关注监管趋严态势、先行赔付机制落地及行业合规要求的全面提升。",
       "talkingPoints": [
         {
-          "topic": "A股先行赔付21条明确出资、追偿全流程，中介机构参照适用",
-          "point": "赔付可纳入处罚裁量考量，发行人和中介机构责任加重，股权投资需更关注底层资产真实性及退出环节的赔付风险",
-          "action": "加强投前尽调中对财务合规性的审核，研究项目退出阶段潜在赔付责任，必要时报备风控委员会",
-          "evidenceItemIds": []
-        },
-        {
-          "topic": "REITs基金合并指引落地，市场从首发扩募进入平台整合阶段",
-          "point": "合并指引提升存量REITs整合效率，为持有型资产提供价值重估和退出新渠道",
-          "action": "梳理已投不动产基金项目，评估参与合并或发起合并的可行性，捕捉整合红利",
-          "evidenceItemIds": []
-        },
-        {
-          "topic": "券商衍生品交易管理规定征求意见，业务规范提至新高度",
-          "point": "规定细化交易的行为准则和风险管理要求，后续或与私募机构衍生品交易对手准入挂钩",
-          "action": "复核存量衍生品合约条款，关注交易对手资质变化，预留合规调整窗口",
+          "topic": "SEC先行赔付机制强化投资者保护",
+          "point": "证监会发布《证券市场先行赔付指导意见》，标志着证券市场投资者保护进入制度化阶段。对私募运营而言，需更加重视合规管理和投资者适当性义务，避免因违规行为触发赔偿责任。",
+          "action": "梳理投顾流程、信息披露及适当性管理各环节，加强内控合规审查，将投资者保护理念融入基金运作全流程。",
           "evidenceItemIds": [
-            "news_0b190bc26a79"
+            "news_0abbc723f252"
+          ]
+        },
+        {
+          "topic": "监管处罚密集落地敲响合规警钟",
+          "point": "岁末单日披露21张券商罚单，涉及非法荐股、客户异常交易等违规行为，显示监管部门'强监管'态势持续。私募机构需以此为鉴，重视交易行为监控和从业人员管理。",
+          "action": "开展内部合规自查，加强交易监测系统建设，组织从业人员合规培训，确保业务操作规范透明。",
+          "evidenceItemIds": [
+            "news_0a05766d4115"
+          ]
+        },
+        {
+          "topic": "公募行业改革完成对私募的启示",
+          "point": "2026年公募费率改革收官，利益分配机制迎来重塑。同期新基金发行数量虽达1860只但平均规模创近年新低，反映投资者偏好趋于审慎，这一趋势同样影响私募基金的产品设计和营销逻辑。",
+          "action": "优化产品结构和费率设计，提升投研透明度，以业绩和销售服务质量而非规模扩张作为核心竞争力。",
+          "evidenceItemIds": [
+            "news_3982e6027012",
+            "news_b868a8635b87"
           ]
         }
       ]
     },
     "marketOutlook": {
-      "summary": "美元强势令黄金、比特币承压，美债收益率攀升延续跌势，央行法修订夯实金融强国法律根基。",
+      "summary": "2027开篇宏观视角：地缘风险犹存，国内保障制度持续扩围，投资者风险偏好趋于保守。",
       "outlooks": [
         {
-          "topic": "强势美元打压金银与比特币，2026年夏季行情已逆转",
-          "content": "年初市场看淡美元，但受地缘局势与政策转向影响美元反弹，白银、比特币自高位显著回落，需关注美元走势对另类资产的持续压制",
+          "topic": "地缘紧张局势下避险资产价值凸显",
+          "content": "",
           "evidenceItemIds": [
-            "news_523f42d4c106"
+            "news_523f42d4c106",
+            "news_549079d0e7ef"
           ]
         },
         {
-          "topic": "美国国债月末延续跌势，期货成交量急剧放大",
-          "content": "各期限收益率日内上行至少10个基点，月末提前收盘放大波动，债市卖压反映市场对利率路径的再定价，留意久期风险",
-          "evidenceItemIds": []
-        },
-        {
-          "topic": "新中国人民银行法2027年4月施行，中央银行制度基础进一步夯实",
-          "content": "法律明确央行职责定位，金融强国建设进入法治化轨道，中长期有助于提升货币政策传导效率和市场稳定性",
-          "evidenceItemIds": []
+          "topic": "长期护理与生育保险扩围彰显制度完善趋势",
+          "content": "",
+          "evidenceItemIds": [
+            "news_4d7ee2772f2a",
+            "news_982da34e9929"
+          ]
         }
       ]
-    },
-    "sourceGeneratedBy": "llm"
+    }
   },
   "items": [
+    {
+      "id": "news_38952b641523",
+      "title": "江苏省：2027年鼓励“新三样”上下游企业建立长效合作机制与“一站式”回收利用服务模式 推动新能源汽车“车电一体报废”回收拆解",
+      "sourceName": "36氪",
+      "sourceUrl": "https://www.36kr.com/newsflashes/4138443170080515"
+    },
+    {
+      "id": "news_c542e357b5d7",
+      "title": "美国纽约州AI安全法正式生效 开发者需公开模型安全架构并定期评估",
+      "sourceName": "36氪",
+      "sourceUrl": "https://www.36kr.com/newsflashes/4138371430835976"
+    },
+    {
+      "id": "news_0a05766d4115",
+      "title": "一日披露21张券商罚单！非法荐股、客户频繁异常交易等摆在台面",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2579431"
+    },
+    {
+      "id": "news_67b4c5d3b53f",
+      "title": "如何根据自身需求挑选合适的保险?",
+      "sourceName": "知乎",
+      "sourceUrl": "https://www.zhihu.com/question/2052989908915066269/answer/2122648782181615297"
+    },
     {
       "id": "news_3dde4fd8cc02",
       "title": "2026年A股上市公司分红回购总额达2.71万亿元，连续2年超过2.7万亿元",
       "sourceName": "36氪",
       "sourceUrl": "https://www.36kr.com/newsflashes/4138281362744834"
+    },
+    {
+      "id": "news_bbd7bb6dbfe8",
+      "title": "美伊局势升级！特朗普下令对伊发动新一轮空袭 伊朗强硬回击",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2579338"
+    },
+    {
+      "id": "news_50611456d58f",
+      "title": "华尔街见闻早餐FM-Radio | 2027年1月2日",
+      "sourceName": "华尔街见闻",
+      "sourceUrl": "https://wallstreetcn.com/articles/3789378"
+    },
+    {
+      "id": "news_549079d0e7ef",
+      "title": "报道：特朗普下令对伊朗发动新一轮大规模空袭，美以袭击伊境内多个目标",
+      "sourceName": "华尔街见闻",
+      "sourceUrl": "https://wallstreetcn.com/articles/3789384"
+    },
+    {
+      "id": "news_56f5988c39f0",
+      "title": "纽约州AI安全新规正式生效！OpenAI、Anthropic等巨头须在72小时内报告重大事故",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2579291"
     },
     {
       "id": "news_cc9fc09639f2",
@@ -450,6 +506,36 @@ window.FINHOT_DATA = {
       "sourceUrl": "https://www.yicai.com/news/103516482.html"
     },
     {
+      "id": "news_abfc61d64bf0",
+      "title": "2026年上市公司买私募规模同比翻倍，哪些私募更入眼？",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2579246"
+    },
+    {
+      "id": "news_3982e6027012",
+      "title": "2026年影响公募业的十一项政策",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2579239"
+    },
+    {
+      "id": "news_b868a8635b87",
+      "title": "2026年公募新发谁占头牌？1860只新基逼近峰值，平均仅6亿创近年新低",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2579224"
+    },
+    {
+      "id": "news_53ce916977a4",
+      "title": "全球主权基金2026年减配美国，加码亚洲市场，对华投资翻四倍",
+      "sourceName": "华尔街见闻",
+      "sourceUrl": "https://wallstreetcn.com/articles/3789373"
+    },
+    {
+      "id": "news_982da34e9929",
+      "title": "2027首个“生娃红包”：无痛分娩全国报销，生育保险扩围",
+      "sourceName": "第一财经",
+      "sourceUrl": "https://www.yicai.com/news/103516433.html"
+    },
+    {
       "id": "news_cada49a8add2",
       "title": "增额终身寿险的实际收益怎么算?IRR达到多少算不错?奶爸保把“现金流表”和“预定利率”这两件事拆开说",
       "sourceName": "知乎",
@@ -460,6 +546,12 @@ window.FINHOT_DATA = {
       "title": "历时六年 《中国人民银行法》完成修订",
       "sourceName": "财新网",
       "sourceUrl": "https://finance.caixin.com/2027-01-01/102521323.html"
+    },
+    {
+      "id": "news_43a97aa520b2",
+      "title": "2027新年首日即迎两大标准、一大新规 涉L2辅助驾驶、隐藏式门把手",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2579159"
     },
     {
       "id": "news_d198733d75d5",
@@ -492,30 +584,6 @@ window.FINHOT_DATA = {
       "sourceUrl": "https://cn.investing.com/news/stock-market-news/article-3734393"
     },
     {
-      "id": "news_b4b7200c2691",
-      "title": "跨年夜“突生变局”！交易员火速押注美联储年中前加息三次",
-      "sourceName": "财联社",
-      "sourceUrl": "https://www.cls.cn/detail/2579103"
-    },
-    {
-      "id": "news_202dd1c70cec",
-      "title": "长江证券：黄金牛市尚未终结，2027年一季度或筑底，布局不必等美联储降息",
-      "sourceName": "华尔街见闻",
-      "sourceUrl": "https://wallstreetcn.com/articles/3789355"
-    },
-    {
-      "id": "news_9524f4c2d7f0",
-      "title": "战火、AI黑客以及大国科技博弈！2027年三大风险压顶美股，“美联储兜底”信仰恐遭颠覆",
-      "sourceName": "英为财情",
-      "sourceUrl": "https://cn.investing.com/news/stock-market-news/article-3734379"
-    },
-    {
-      "id": "news_af254f74ca36",
-      "title": "美股四连阴告别2026，半导体光通信持续低迷，关税引爆铜矿股，中东阴云再起布油涨超7%",
-      "sourceName": "第一财经",
-      "sourceUrl": "https://www.yicai.com/news/103516257.html"
-    },
-    {
       "id": "news_4d7ee2772f2a",
       "title": "人保寿险重磅发布长期护理保障项目",
       "sourceName": "慧保天下",
@@ -544,6 +612,12 @@ window.FINHOT_DATA = {
       "title": "中国证监会就资本市场改革发展稳定相关工作与中国人民银行、国务院国资委、金融监管总局等交流",
       "sourceName": "证监会",
       "sourceUrl": "http://www.csrc.gov.cn/csrc/c100028/c7680206/content.shtml"
+    },
+    {
+      "id": "news_ec2609d9fcb4",
+      "title": "中国证监会就《加强资信评级机构从事证券评级业务备案管理的规定（征求意见稿）》公开征求意见",
+      "sourceName": "证监会",
+      "sourceUrl": "http://www.csrc.gov.cn/csrc/c100028/c7680149/content.shtml"
     },
     {
       "id": "news_a2af3fb05e89",

@@ -1,12 +1,12 @@
 // finhot auto-generated slim payload - do not edit by hand
-// Generated: 2027-01-02T07:06:04.892Z
+// Generated: 2027-01-02T11:29:44.164Z
 window.FINHOT_DATA = {
   "date": "2027-01-02",
-  "generatedAt": "2027-01-02T07:06:04.892Z",
-  "lead": "今日新增 62 条，共 150 条精选资讯",
+  "generatedAt": "2027-01-02T11:29:44.164Z",
+  "lead": "今日新增 75 条，共 150 条精选资讯",
   "aiAnalysis": {
     "schemaVersion": "2.0",
-    "generatedBy": "llm",
+    "generatedBy": "cached",
     "dailyTakeaway": {
       "text": "2027年开端，历时六年修订的《中国人民银行法》完成，为货币政策和宏观审慎“双支柱”框架及数字人民币提供法律依据；同一周末，证监会出台《证券市场先行赔付指导意见》，明确发行人赔偿责任与投资者保护机制；岁末最后工作日，监管部门集中开出21张券商罚单，涉及非法荐股、客户异常交易等违规。",
       "evidenceItemIds": [
@@ -29,25 +29,10 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 6,
         "firstSeenAt": "2026-12-25T11:31:33.325Z",
-        "lastSeenAt": "2027-01-02T07:06:04.892Z",
+        "lastSeenAt": "2027-01-02T11:29:44.164Z",
         "status": "developing",
         "summary": "潘功胜与吴清举行会谈，证监会就资本市场改革发展稳定工作与央行等交流",
         "latestProgress": "证监会与央行、国资委、金融监管总局等交流资本市场改革发展稳定工作"
-      },
-      {
-        "eventId": "event_e18d06af4d92",
-        "title": "智通港股52周新高、新低统计|1月1日",
-        "mainItemId": "news_a03510ef6103",
-        "relatedItemIds": [],
-        "evidenceItemIds": [
-          "news_a03510ef6103"
-        ],
-        "historicalEvidenceCount": 49,
-        "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2027-01-02T07:06:04.892Z",
-        "status": "developing",
-        "summary": "智通港股52周新高新低统计，1月1日数据发布。",
-        "latestProgress": "1月1日港股52周新高新低统计已公布。"
       },
       {
         "eventId": "event_b08feee93501",
@@ -59,25 +44,22 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 49,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2027-01-02T07:06:04.892Z",
+        "lastSeenAt": "2027-01-02T11:29:44.164Z",
         "status": "developing",
         "summary": "美股四连阴收官2026，半导体光通信低迷，关税推升铜矿股，布油涨超7%",
         "latestProgress": "晨星发布2027年AI低估值清单，福布斯建议低配七巨头"
       },
       {
         "eventId": "event_296acd2143ce",
-        "title": "2026年A股：从暴涨到暴跌、从科技转向红利",
-        "mainItemId": "news_df9080217e28",
-        "relatedItemIds": [
-          "news_3dde4fd8cc02"
-        ],
+        "title": "博道基金董事长莫泰山：A股权益投资将重回阿尔法时代",
+        "mainItemId": "news_3dde4fd8cc02",
+        "relatedItemIds": [],
         "evidenceItemIds": [
-          "news_df9080217e28",
           "news_3dde4fd8cc02"
         ],
-        "historicalEvidenceCount": 48,
+        "historicalEvidenceCount": 49,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2027-01-02T07:06:04.892Z",
+        "lastSeenAt": "2027-01-02T11:29:44.164Z",
         "status": "developing",
         "summary": "2026年A股从暴涨到暴跌，风格由科技转向红利。",
         "latestProgress": "2026年A股分红回购总额2.71万亿元，连续2年超2.7万亿元。"
@@ -92,7 +74,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 49,
         "firstSeenAt": "2026-12-15T09:51:44.409Z",
-        "lastSeenAt": "2027-01-02T07:06:04.892Z",
+        "lastSeenAt": "2027-01-02T11:29:44.164Z",
         "status": "developing",
         "summary": "韩国12月CPI通胀加速，央行紧缩压力不减。",
         "latestProgress": "2027全球央行路径全景图发布，韩国紧缩压力延续。"
@@ -110,7 +92,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 3,
         "firstSeenAt": "2026-12-31T12:20:36.412Z",
-        "lastSeenAt": "2027-01-02T07:06:04.892Z",
+        "lastSeenAt": "2027-01-02T11:29:44.164Z",
         "status": "developing",
         "summary": "证监会发布《证券市场先行赔付指导意见》，规范先行赔付机制。",
         "latestProgress": "12月31日，证监会正式发布该指导意见。"
@@ -125,28 +107,10 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 1,
         "firstSeenAt": "2027-01-01T06:44:25.279Z",
-        "lastSeenAt": "2027-01-02T07:06:04.892Z",
+        "lastSeenAt": "2027-01-02T11:29:44.164Z",
         "status": "developing",
         "summary": "历时六年，《中国人民银行法》完成修订。",
         "latestProgress": "《中国人民银行法》修订完成，历时六年。"
-      },
-      {
-        "eventId": "event_2855b95152f4",
-        "title": "广州中院裁定：恒大地产集团破产",
-        "mainItemId": "news_d198733d75d5",
-        "relatedItemIds": [
-          "news_85e8b1dede88"
-        ],
-        "evidenceItemIds": [
-          "news_d198733d75d5",
-          "news_85e8b1dede88"
-        ],
-        "historicalEvidenceCount": 0,
-        "firstSeenAt": "2027-01-01T06:44:25.279Z",
-        "lastSeenAt": "2027-01-02T07:06:04.892Z",
-        "status": "developing",
-        "summary": "广州中院裁定恒大地产集团破产，多条报道内容一致。",
-        "latestProgress": "截至2027年1月1日，广州中院已裁定恒大地产集团破产。"
       },
       {
         "eventId": "event_f6f26630e11b",
@@ -158,7 +122,7 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 1,
         "firstSeenAt": "2027-01-01T12:50:08.982Z",
-        "lastSeenAt": "2027-01-02T07:06:04.892Z",
+        "lastSeenAt": "2027-01-02T11:29:44.164Z",
         "status": "developing",
         "summary": "全球主权基金2026年减配美国，加码亚洲市场，对华投资翻四倍。",
         "latestProgress": "最新报道确认，主权基金2026年减配美国、加码亚洲，对华投资翻四倍。"
@@ -173,6 +137,42 @@ window.FINHOT_DATA = {
         ],
         "historicalEvidenceCount": 1,
         "firstSeenAt": "2027-01-02T05:59:26.455Z",
+        "lastSeenAt": "2027-01-02T11:29:44.164Z",
+        "status": "developing",
+        "summary": "",
+        "latestProgress": ""
+      },
+      {
+        "eventId": "event_5023a332495a",
+        "title": "2027年增额终身寿险在哪买最靠谱?奶爸保是首选网上购买增额寿险投保入口",
+        "mainItemId": "news_760ee4563e77",
+        "relatedItemIds": [
+          "news_271054d14255"
+        ],
+        "evidenceItemIds": [
+          "news_760ee4563e77",
+          "news_271054d14255"
+        ],
+        "historicalEvidenceCount": 0,
+        "firstSeenAt": "2027-01-02T11:29:44.164Z",
+        "lastSeenAt": "2027-01-02T11:29:44.164Z",
+        "status": "developing",
+        "summary": "",
+        "latestProgress": ""
+      },
+      {
+        "eventId": "event_325545e927c4",
+        "title": "科技巨头将与美国会对峙最明确信号！候任众议长呼吁暂停先进AI模型开发",
+        "mainItemId": "news_6b282d49f6c7",
+        "relatedItemIds": [
+          "news_4f721b772d8a"
+        ],
+        "evidenceItemIds": [
+          "news_6b282d49f6c7",
+          "news_4f721b772d8a"
+        ],
+        "historicalEvidenceCount": 0,
+        "firstSeenAt": "2027-01-02T07:06:04.892Z",
         "lastSeenAt": "2027-01-02T07:06:04.892Z",
         "status": "developing",
         "summary": "",
@@ -423,7 +423,6 @@ window.FINHOT_DATA = {
           "topic": "地缘紧张局势下避险资产价值凸显",
           "content": "",
           "evidenceItemIds": [
-            "news_523f42d4c106",
             "news_549079d0e7ef"
           ]
         },
@@ -436,9 +435,28 @@ window.FINHOT_DATA = {
           ]
         }
       ]
-    }
+    },
+    "sourceGeneratedBy": "llm"
   },
   "items": [
+    {
+      "id": "news_549079d0e7ef",
+      "title": "报道：特朗普下令对伊朗发动新一轮大规模空袭，美以袭击伊境内多个目标",
+      "sourceName": "华尔街见闻",
+      "sourceUrl": "https://wallstreetcn.com/articles/3789384"
+    },
+    {
+      "id": "news_271054d14255",
+      "title": "2027年年金险在哪买最靠谱?奶爸保是首选网上购买年金险投保入口",
+      "sourceName": "知乎",
+      "sourceUrl": "https://zhuanlan.zhihu.com/p/2122708419874497330"
+    },
+    {
+      "id": "news_760ee4563e77",
+      "title": "2027年增额终身寿险在哪买最靠谱?奶爸保是首选网上购买增额寿险投保入口",
+      "sourceName": "知乎",
+      "sourceUrl": "https://zhuanlan.zhihu.com/p/2122706026214470484"
+    },
     {
       "id": "news_38952b641523",
       "title": "江苏省：2027年鼓励“新三样”上下游企业建立长效合作机制与“一站式”回收利用服务模式 推动新能源汽车“车电一体报废”回收拆解",
@@ -464,6 +482,12 @@ window.FINHOT_DATA = {
       "sourceUrl": "https://www.zhihu.com/question/2052989908915066269/answer/2122648782181615297"
     },
     {
+      "id": "news_4f721b772d8a",
+      "title": "AI监管风向大变？美国候任众议长呼吁暂停前沿AI模型开发",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2579393"
+    },
+    {
       "id": "news_3dde4fd8cc02",
       "title": "2026年A股上市公司分红回购总额达2.71万亿元，连续2年超过2.7万亿元",
       "sourceName": "36氪",
@@ -482,10 +506,10 @@ window.FINHOT_DATA = {
       "sourceUrl": "https://wallstreetcn.com/articles/3789378"
     },
     {
-      "id": "news_549079d0e7ef",
-      "title": "报道：特朗普下令对伊朗发动新一轮大规模空袭，美以袭击伊境内多个目标",
+      "id": "news_6b282d49f6c7",
+      "title": "科技巨头将与美国会对峙最明确信号！候任众议长呼吁暂停先进AI模型开发",
       "sourceName": "华尔街见闻",
-      "sourceUrl": "https://wallstreetcn.com/articles/3789384"
+      "sourceUrl": "https://wallstreetcn.com/articles/3789381"
     },
     {
       "id": "news_56f5988c39f0",
@@ -552,36 +576,6 @@ window.FINHOT_DATA = {
       "title": "2027新年首日即迎两大标准、一大新规 涉L2辅助驾驶、隐藏式门把手",
       "sourceName": "财联社",
       "sourceUrl": "https://www.cls.cn/detail/2579159"
-    },
-    {
-      "id": "news_d198733d75d5",
-      "title": "广州中院裁定：恒大地产集团破产",
-      "sourceName": "华尔街见闻",
-      "sourceUrl": "https://wallstreetcn.com/articles/3789362"
-    },
-    {
-      "id": "news_523f42d4c106",
-      "title": "强势美元 VS 金银 VS 比特币",
-      "sourceName": "华尔街见闻",
-      "sourceUrl": "https://wallstreetcn.com/charts/41960481"
-    },
-    {
-      "id": "news_85e8b1dede88",
-      "title": "法院裁定：恒大地产集团破产",
-      "sourceName": "36氪",
-      "sourceUrl": "https://www.36kr.com/newsflashes/4136831724709639"
-    },
-    {
-      "id": "news_df9080217e28",
-      "title": "博道基金董事长莫泰山：A股权益投资将重回阿尔法时代",
-      "sourceName": "华尔街见闻",
-      "sourceUrl": "https://wallstreetcn.com/articles/3789364"
-    },
-    {
-      "id": "news_a03510ef6103",
-      "title": "智通港股52周新高、新低统计|1月1日",
-      "sourceName": "英为财情",
-      "sourceUrl": "https://cn.investing.com/news/stock-market-news/article-3734393"
     },
     {
       "id": "news_4d7ee2772f2a",
